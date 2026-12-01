@@ -1,0 +1,401 @@
+using System.Buffers.Binary;
+using System.Net;
+using System.Security.Cryptography;
+using System.Text;
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Licensing;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
+
+namespace Aiursoft.LicenseServer.Tests.IntegrationTests;
+
+[TestClass]
+public class LicenseServerTests : TestBase
+{
+    private const string HashPrefix = "AnduinOS-Pro-2:";
+
+    private async Task EnsurePoolReadyAsync()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var poolService = scope.ServiceProvider.GetRequiredService<LicensePoolService>();
+        await poolService.EnsurePoolInitializedAsync();
+    }
+
+    private async Task<HttpResponseMessage> PostJsonAsync(string url, object body)
+    {
+        var json = JsonConvert.SerializeObject(body);
+        return await Http.PostAsync(url, new StringContent(json, Encoding.UTF8, "application/json"));
+    }
+
+    [TestMethod]
+    public async Task PoolAutoInitializationAndArchiveEndpointsWork()
+    {
+        await EnsurePoolReadyAsync();
+
+        // Check DB state
+        string sampleCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var state = await db.LicensePoolStates.FirstOrDefaultAsync();
+            Assert.IsNotNull(state);
+            Assert.IsTrue(state.Initiated);
+            Assert.AreEqual(100, state.TotalCodes);
+            Assert.AreEqual(100, await db.LicenseCodes.CountAsync());
+            sampleCode = await db.LicenseCodes.Select(c => c.Code).FirstAsync();
+        }
+
+        // Fetch /archive/licenses.bin
+        var binResponse = await Http.GetAsync("/archive/licenses.bin");
+        Assert.AreEqual(HttpStatusCode.OK, binResponse.StatusCode);
+        var binBytes = await binResponse.Content.ReadAsByteArrayAsync();
+        Assert.AreEqual(100 * 8, binBytes.Length);
+        var etag = binResponse.Headers.ETag?.Tag;
+        Assert.IsFalse(string.IsNullOrWhiteSpace(etag));
+
+        // Verify strict ascending order and binary search hit/miss
+        var hashes = new ulong[100];
+        for (var i = 0; i < 100; i++)
+        {
+            hashes[i] = BinaryPrimitives.ReadUInt64BigEndian(binBytes.AsSpan(i * 8, 8));
+            if (i > 0)
+            {
+                Assert.IsTrue(hashes[i - 1] < hashes[i], "licenses.bin must be strictly sorted ascending.");
+            }
+        }
+
+        var sampleHash = LicenseCodeFormatter.ComputeHash64(HashPrefix, sampleCode);
+        Assert.IsTrue(Array.BinarySearch(hashes, sampleHash) >= 0, "Sample code hash must exist in licenses.bin.");
+
+        var bogusHash = LicenseCodeFormatter.ComputeHash64(HashPrefix, "00000000000000000000");
+        Assert.IsTrue(Array.BinarySearch(hashes, bogusHash) < 0, "Bogus code hash should not exist in licenses.bin.");
+
+        // Verify ETag 304 Not Modified
+        using var conditionalReq = new HttpRequestMessage(HttpMethod.Get, "/archive/licenses.bin");
+        conditionalReq.Headers.TryAddWithoutValidation("If-None-Match", etag);
+        var notModified = await Http.SendAsync(conditionalReq);
+        Assert.AreEqual(HttpStatusCode.NotModified, notModified.StatusCode);
+
+        // Verify /archive/licenses.bin.sig + /archive/pro-public.key Ed25519 signature
+        var sigJson = JObject.Parse(await (await Http.GetAsync("/archive/licenses.bin.sig")).Content.ReadAsStringAsync());
+        var pubJson = JObject.Parse(await (await Http.GetAsync("/archive/pro-public.key")).Content.ReadAsStringAsync());
+
+        var actualSha256 = Convert.ToHexStringLower(SHA256.HashData(binBytes));
+        Assert.AreEqual(sigJson["sha256"]!.Value<string>(), actualSha256);
+        var messageBytes = Encoding.UTF8.GetBytes($"anduinos-pro-2:v1:{actualSha256}");
+        var signing = GetService<LicenseSigningService>();
+        Assert.IsTrue(signing.VerifyData(
+            messageBytes,
+            sigJson["signature"]!.Value<string>()!,
+            pubJson["public_key_base64"]!.Value<string>()!));
+    }
+
+    [TestMethod]
+    public async Task FullLicenseIssueActivateVerifyLimitsAndRevokeLifecycle()
+    {
+        await EnsurePoolReadyAsync();
+
+        // 1. InStock code cannot be activated or precheck-eligible
+        string inStockCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            inStockCode = await db.LicenseCodes
+                .Where(c => c.Status == LicenseCodeStatus.InStock)
+                .Select(c => c.Code)
+                .FirstAsync();
+        }
+
+        var inStockPrecheck = await PostJsonAsync("/api/pro/precheck", new { code = inStockCode, hw_fingerprint_hash = "hw-1" });
+        Assert.AreEqual(HttpStatusCode.OK, inStockPrecheck.StatusCode);
+        var inStockPrecheckJson = JObject.Parse(await inStockPrecheck.Content.ReadAsStringAsync());
+        Assert.IsTrue(inStockPrecheckJson["valid"]!.Value<bool>());
+        Assert.IsFalse(inStockPrecheckJson["eligible"]!.Value<bool>());
+        Assert.AreEqual(LicenseErrorCodes.NotIssued, inStockPrecheckJson["error_code"]!.Value<string>());
+
+        var inStockActivate = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = inStockCode,
+            hw_fingerprint_hash = "hw-1",
+            board_model_hash = "board-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "host-1"
+        });
+        Assert.AreEqual(HttpStatusCode.Forbidden, inStockActivate.StatusCode);
+
+        // 2. Admin issues a license via UI form
+        await LoginAsAdmin();
+        var issueResp = await PostForm("/Licenses/Issue", new Dictionary<string, string>
+        {
+            { "issueChannel", ((int)LicenseIssueChannel.Gift).ToString() },
+            { "externalOrderId", "GIFT-2026-001" },
+            { "recipientNote", "Early Tester" },
+            { "issueReason", "Wave 1 smoke test" },
+            { "maxActiveDevices", "7" },
+            { "maxLifetimeDevices", "45" }
+        }, tokenUrl: "/Licenses");
+        AssertRedirect(issueResp, "/Licenses");
+
+        int licenseId;
+        string issuedCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var issued = await db.LicenseCodes.SingleAsync(c => c.Status == LicenseCodeStatus.Issued);
+            licenseId = issued.Id;
+            issuedCode = issued.Code;
+            Assert.AreEqual("GIFT-2026-001", issued.ExternalOrderId);
+            // Gift channel does NOT start 1-year support until first bind or activation!
+            Assert.IsNull(issued.SupportStartAtUtc);
+        }
+
+        // 3. Precheck issued code (with display hyphens & lowercase to verify Crockford normalization)
+        var messyCode = LicenseCodeFormatter.FormatDisplay(issuedCode).ToLowerInvariant();
+        var precheckResp = await PostJsonAsync("/api/pro/precheck", new { code = messyCode, hw_fingerprint_hash = "hw-dev-1" });
+        Assert.AreEqual(HttpStatusCode.OK, precheckResp.StatusCode);
+        var precheckJson = JObject.Parse(await precheckResp.Content.ReadAsStringAsync());
+        Assert.IsTrue(precheckJson["valid"]!.Value<bool>());
+        Assert.IsTrue(precheckJson["eligible"]!.Value<bool>());
+        Assert.AreEqual(0, precheckJson["active_devices"]!.Value<int>());
+
+        // 4. Activate device #1 and verify Ed25519 signed envelope
+        var activate1 = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = messyCode,
+            hw_fingerprint_hash = "hw-dev-1",
+            board_model_hash = "board-hash-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "workstation-1"
+        });
+        Assert.AreEqual(HttpStatusCode.OK, activate1.StatusCode);
+        var act1Json = JObject.Parse(await activate1.Content.ReadAsStringAsync());
+        Assert.IsTrue(act1Json["success"]!.Value<bool>());
+        Assert.AreEqual(1, act1Json["active_devices"]!.Value<int>());
+
+        var envelopePayload = act1Json["license_signed"]!["payload"]!.Value<string>()!;
+        var envelopeSignature = act1Json["license_signed"]!["signature"]!.Value<string>()!;
+        var decodedPayloadJson = Encoding.UTF8.GetString(Convert.FromBase64String(envelopePayload));
+        Assert.DoesNotContain(issuedCode, decodedPayloadJson, "Plaintext activation code MUST NOT appear in license-signed.json.");
+        Assert.Contains(issuedCode[^4..], decodedPayloadJson);
+
+        // Verify via /api/pro/verify
+        var verifyOk = await PostJsonAsync("/api/pro/verify", new { payload = envelopePayload, signature = envelopeSignature });
+        Assert.AreEqual(HttpStatusCode.OK, verifyOk.StatusCode);
+        var verifyOkJson = JObject.Parse(await verifyOk.Content.ReadAsStringAsync());
+        Assert.IsTrue(verifyOkJson["valid"]!.Value<bool>());
+
+        // Tampered signature must fail verify
+        var badSig = Convert.FromBase64String(envelopeSignature);
+        badSig[0] ^= 0x5A;
+        var verifyBad = await PostJsonAsync("/api/pro/verify", new { payload = envelopePayload, signature = Convert.ToBase64String(badSig) });
+        var verifyBadJson = JObject.Parse(await verifyBad.Content.ReadAsStringAsync());
+        Assert.IsFalse(verifyBadJson["valid"]!.Value<bool>());
+
+        // First activation should have started 1-year support window on Gift license
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.SingleAsync(c => c.Id == licenseId);
+            Assert.IsNotNull(lic.FirstActivatedAtUtc);
+            Assert.IsNotNull(lic.SupportStartAtUtc);
+            Assert.IsNotNull(lic.SupportExpiresAtUtc);
+        }
+
+        // 5. Idempotent re-activation on device #1 keeps active_devices == 1
+        var reactivate1 = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-1",
+            board_model_hash = "board-hash-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "workstation-1-renamed"
+        });
+        Assert.AreEqual(HttpStatusCode.OK, reactivate1.StatusCode);
+        Assert.AreEqual(1, JObject.Parse(await reactivate1.Content.ReadAsStringAsync())["active_devices"]!.Value<int>());
+
+        // 6. Activate devices #2..#7, then device #8 hits 409 ACTIVE_LIMIT_REACHED
+        for (var i = 2; i <= 7; i++)
+        {
+            var resp = await PostJsonAsync("/api/pro/activate", new
+            {
+                code = issuedCode,
+                hw_fingerprint_hash = $"hw-dev-{i}",
+                board_model_hash = $"board-{i}",
+                motherboard_model = $"Board {i}",
+                hostname = $"host-{i}"
+            });
+            Assert.AreEqual(HttpStatusCode.OK, resp.StatusCode);
+            Assert.AreEqual(i, JObject.Parse(await resp.Content.ReadAsStringAsync())["active_devices"]!.Value<int>());
+        }
+
+        var act8Blocked = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-8",
+            board_model_hash = "board-8",
+            motherboard_model = "Board 8",
+            hostname = "host-8"
+        });
+        Assert.AreEqual(HttpStatusCode.Conflict, act8Blocked.StatusCode);
+        Assert.AreEqual(LicenseErrorCodes.ActiveLimitReached,
+            JObject.Parse(await act8Blocked.Content.ReadAsStringAsync())["error_code"]!.Value<string>());
+
+        // 7. Regular user binds the code, renames device #1, deletes device #1, then device #1 re-installs without double-counting lifetime cap
+        var logoffResp = await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        Assert.AreEqual(HttpStatusCode.Found, logoffResp.StatusCode);
+        await RegisterAndLoginAsync();
+
+        var redeemResp = await PostForm("/MyLicenses/Redeem", new Dictionary<string, string>
+        {
+            { "redeemCodeInput", messyCode }
+        }, tokenUrl: "/MyLicenses");
+        AssertRedirect(redeemResp, "/MyLicenses");
+
+        int dev1ActivationId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var dev1 = await db.LicenseActivations.SingleAsync(a => a.LicenseCodeId == licenseId && a.HardwareFingerprintHash == "hw-dev-1");
+            dev1ActivationId = dev1.Id;
+        }
+
+        var renameResp = await PostForm("/MyLicenses/RenameDevice", new Dictionary<string, string>
+        {
+            { "licenseId", licenseId.ToString() },
+            { "activationId", dev1ActivationId.ToString() },
+            { "nickname", "My Primary Laptop" }
+        }, tokenUrl: "/MyLicenses");
+        AssertRedirect(renameResp, "/MyLicenses");
+
+        var removeResp = await PostForm("/MyLicenses/RemoveDevice", new Dictionary<string, string>
+        {
+            { "licenseId", licenseId.ToString() },
+            { "activationId", dev1ActivationId.ToString() }
+        }, tokenUrl: "/MyLicenses");
+        AssertRedirect(removeResp, "/MyLicenses");
+
+        // Reinstall old device #1 -> re-occupies slot 7/7, DISTINCT lifetime count stays 7!
+        var reinstallDev1 = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-1",
+            board_model_hash = "board-hash-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "workstation-1-reinstalled"
+        });
+        Assert.AreEqual(HttpStatusCode.OK, reinstallDev1.StatusCode);
+        Assert.AreEqual(7, JObject.Parse(await reinstallDev1.Content.ReadAsStringAsync())["active_devices"]!.Value<int>());
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var totalDistinct = await db.LicenseActivations.CountAsync(a => a.LicenseCodeId == licenseId);
+            Assert.AreEqual(7, totalDistinct, "Reinstalling a deleted device must reuse its row and not double-count lifetime distinct hardware.");
+        }
+
+        // 8. Admin sets MaxActive=8, MaxLifetime=8: device #8 succeeds (lifetime=8); remove device #1 so active=7 (<8), then device #9 hits 409 LIFETIME_LIMIT_REACHED
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        await LoginAsAdmin();
+
+        var updateControl = await PostForm($"/Licenses/UpdateControl/{licenseId}", new Dictionary<string, string>
+        {
+            { "editStatus", ((int)LicenseCodeStatus.Issued).ToString() },
+            { "editMaxActiveDevices", "8" },
+            { "editMaxLifetimeDevices", "8" },
+            { "editReason", "Test lifetime anti-abuse cap" }
+        }, tokenUrl: $"/Licenses/Details/{licenseId}");
+        AssertRedirect(updateControl, $"/Licenses/Details/{licenseId}");
+
+        var act8Ok = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-8",
+            board_model_hash = "board-8",
+            motherboard_model = "Board 8",
+            hostname = "host-8"
+        });
+        Assert.AreEqual(HttpStatusCode.OK, act8Ok.StatusCode);
+
+        // Free 1 active slot so active=7 < 8, while distinct lifetime count stays 8 == MaxLifetimeDevices
+        var adminRemoveDev1 = await PostForm($"/Licenses/RemoveDevice/{licenseId}", new Dictionary<string, string>
+        {
+            { "activationId", dev1ActivationId.ToString() }
+        }, tokenUrl: $"/Licenses/Details/{licenseId}");
+        AssertRedirect(adminRemoveDev1, $"/Licenses/Details/{licenseId}");
+
+        var act9Blocked = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-9",
+            board_model_hash = "board-9",
+            motherboard_model = "Board 9",
+            hostname = "host-9"
+        });
+        Assert.AreEqual(HttpStatusCode.Conflict, act9Blocked.StatusCode);
+        Assert.AreEqual(LicenseErrorCodes.LifetimeLimitReached,
+            JObject.Parse(await act9Blocked.Content.ReadAsStringAsync())["error_code"]!.Value<string>());
+
+        // 9. Admin resets all bound devices & revokes license -> subsequent activation returns 403 REVOKED
+        var resetResp = await PostForm($"/Licenses/ResetDevices/{licenseId}", new Dictionary<string, string>(), tokenUrl: $"/Licenses/Details/{licenseId}");
+        AssertRedirect(resetResp, $"/Licenses/Details/{licenseId}");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            Assert.AreEqual(0, await db.LicenseActivations.CountAsync(a => a.LicenseCodeId == licenseId && a.IsActive));
+        }
+
+        var revokeResp = await PostForm($"/Licenses/UpdateControl/{licenseId}", new Dictionary<string, string>
+        {
+            { "editStatus", ((int)LicenseCodeStatus.Revoked).ToString() },
+            { "editMaxActiveDevices", "7" },
+            { "editMaxLifetimeDevices", "45" },
+            { "editReason", "Chargeback / abuse revocation" }
+        }, tokenUrl: $"/Licenses/Details/{licenseId}");
+        AssertRedirect(revokeResp, $"/Licenses/Details/{licenseId}");
+
+        var actAfterRevoke = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = issuedCode,
+            hw_fingerprint_hash = "hw-dev-1",
+            board_model_hash = "board-hash-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "workstation-1"
+        });
+        Assert.AreEqual(HttpStatusCode.Forbidden, actAfterRevoke.StatusCode);
+        Assert.AreEqual(LicenseErrorCodes.Revoked,
+            JObject.Parse(await actAfterRevoke.Content.ReadAsStringAsync())["error_code"]!.Value<string>());
+    }
+
+    [TestMethod]
+    public async Task RbacAndInteractiveVerifyPageWork()
+    {
+        await EnsurePoolReadyAsync();
+
+        // Anonymous users redirected to login on /Licenses and /MyLicenses
+        Assert.AreEqual(HttpStatusCode.Found, (await Http.GetAsync("/Licenses")).StatusCode);
+        Assert.AreEqual(HttpStatusCode.Found, (await Http.GetAsync("/MyLicenses")).StatusCode);
+
+        // Regular user cannot access /Licenses (403 redirect to /Error/Code403), but CAN access /MyLicenses and /Licenses/Verify
+        await RegisterAndLoginAsync();
+
+        var licensesResp = await Http.GetAsync("/Licenses");
+        Assert.AreEqual(HttpStatusCode.Redirect, licensesResp.StatusCode);
+        Assert.Contains("Code403", licensesResp.Headers.Location?.OriginalString ?? string.Empty);
+
+        var myLicensesResp = await Http.GetAsync("/MyLicenses");
+        Assert.AreEqual(HttpStatusCode.OK, myLicensesResp.StatusCode);
+
+        var verifyGetResp = await Http.GetAsync("/Licenses/Verify");
+        Assert.AreEqual(HttpStatusCode.OK, verifyGetResp.StatusCode);
+
+        var verifyPostResp = await PostForm("/Licenses/Verify", new Dictionary<string, string>
+        {
+            { "ActivationCode", "00000-00000-00000-00000" },
+            { "HwFingerprintHash", "demo-hw" },
+            { "actionType", "precheck" }
+        }, tokenUrl: "/Licenses/Verify");
+        Assert.AreEqual(HttpStatusCode.OK, verifyPostResp.StatusCode);
+    }
+}

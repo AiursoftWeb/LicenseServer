@@ -33,13 +33,13 @@ public class AppPermissions
                 localizer["Allows the permanent deletion of user accounts."]),
             new(AppPermissionNames.CanAddUsers,
                 localizer["Add New Users"],
-                    localizer["Grants permission to create new user accounts."]),
+                localizer["Grants permission to create new user accounts."]),
             new(AppPermissionNames.CanEditUsers,
                 localizer["Edit User Information"],
-                    localizer["Allows modification of user details like email and roles, and can also reset user passwords."]),
+                localizer["Allows modification of user details like email and roles, and can also reset user passwords."]),
             new(AppPermissionNames.CanReadRoles,
                 localizer["Read Roles"],
-                    localizer["Allows viewing the list of roles and their assigned permissions."]),
+                localizer["Allows viewing the list of roles and their assigned permissions."]),
             new(AppPermissionNames.CanDeleteRoles,
                 localizer["Delete Roles"],
                 localizer["Allows the permanent deletion of roles."]),
@@ -66,7 +66,16 @@ public class AppPermissions
                 localizer["Allows viewing the background job dashboard and managing jobs."]),
             new(AppPermissionNames.CanManageGlobalSettings,
                 localizer["Manage Global Settings"],
-                localizer["Allows viewing and modifying global application settings."])
+                localizer["Allows viewing and modifying global application settings."]),
+            new(AppPermissionNames.CanReadAllLicenses,
+                localizer["Read All Licenses"],
+                localizer["Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs."]),
+            new(AppPermissionNames.CanIssueLicenses,
+                localizer["Issue Licenses"],
+                localizer["Allows issuing or gifting activation codes from the license pool."]),
+            new(AppPermissionNames.CanManageLicenseLimitsAndStatus,
+                localizer["Manage License Limits and Status"],
+                localizer["Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices."])
         ];
         return allPermission;
     }

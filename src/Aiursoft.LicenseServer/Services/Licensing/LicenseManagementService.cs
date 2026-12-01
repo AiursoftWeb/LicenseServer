@@ -1,0 +1,655 @@
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.Scanner.Abstractions;
+using Microsoft.EntityFrameworkCore;
+
+namespace Aiursoft.LicenseServer.Services.Licensing;
+
+public static class LicenseErrorCodes
+{
+    public const string PoolNotInitiated = "POOL_NOT_INITIATED";
+    public const string InvalidCode = "INVALID_CODE";
+    public const string NotIssued = "NOT_ISSUED";
+    public const string Revoked = "REVOKED";
+    public const string Refunded = "REFUNDED";
+    public const string ActiveLimitReached = "ACTIVE_LIMIT_REACHED";
+    public const string LifetimeLimitReached = "LIFETIME_LIMIT_REACHED";
+    public const string InvalidRequest = "INVALID_REQUEST";
+}
+
+public record LicensePrecheckResult(
+    bool Valid,
+    bool Eligible,
+    string? ErrorCode,
+    string Message,
+    int ActiveDevices = 0,
+    int MaxActiveDevices = 7,
+    bool AlreadyActivated = false,
+    int? LicenseId = null,
+    string? LicenseCodeSuffix = null);
+
+public record LicenseActivateResult(
+    bool Success,
+    string? ErrorCode,
+    string Message,
+    int ActiveDevices = 0,
+    int MaxActiveDevices = 7,
+    int? LicenseId = null,
+    string? LicenseCodeSuffix = null,
+    SignedLicenseEnvelope? Envelope = null);
+
+public record LicenseRedeemResult(
+    bool Success,
+    string Message);
+
+public record LicenseVerifyResult(
+    bool Valid,
+    string Message,
+    SignedLicensePayload? Payload = null,
+    LicenseCodeStatus? CurrentStatus = null,
+    int? ActiveDevices = null,
+    int? MaxActiveDevices = null);
+
+public record AccountSupportSummary(
+    bool HasActiveSupport,
+    DateTime? SupportExpiresAtUtc,
+    int ActiveLicenseCount);
+
+public class LicenseManagementService(
+    TemplateDbContext db,
+    LicensePoolService poolService,
+    LicenseSigningService signingService) : IScopedDependency
+{
+    public async Task<LicenseCode> IssueNextCodeAsync(
+        LicenseIssueChannel channel,
+        string? issuedByUserId,
+        string? ownerUserId = null,
+        string? recipientNote = null,
+        string? externalOrderId = null,
+        string? issueReason = null,
+        int? maxActiveDevices = null,
+        int? maxLifetimeDevices = null,
+        string? ipAddress = null,
+        CancellationToken cancellationToken = default)
+    {
+        var state = await poolService.EnsurePoolInitializedAsync(cancellationToken);
+        if (!state.Initiated)
+        {
+            throw new InvalidOperationException("License pool is not initiated yet.");
+        }
+
+        var nextCode = await db.LicenseCodes
+            .OrderBy(c => c.Id)
+            .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken)
+            ?? throw new InvalidOperationException("No available activation codes left in stock.");
+
+        var now = DateTime.UtcNow;
+        nextCode.Status = LicenseCodeStatus.Issued;
+        nextCode.Channel = channel == LicenseIssueChannel.None ? LicenseIssueChannel.Internal : channel;
+        nextCode.IssuedAtUtc = now;
+        nextCode.IssuedByUserId = issuedByUserId;
+        nextCode.RecipientNote = string.IsNullOrWhiteSpace(recipientNote) ? null : recipientNote.Trim();
+        nextCode.ExternalOrderId = string.IsNullOrWhiteSpace(externalOrderId) ? null : externalOrderId.Trim();
+        nextCode.IssueReason = string.IsNullOrWhiteSpace(issueReason) ? null : issueReason.Trim();
+
+        if (maxActiveDevices is > 0)
+        {
+            nextCode.MaxActiveDevices = maxActiveDevices.Value;
+        }
+
+        if (maxLifetimeDevices is > 0)
+        {
+            nextCode.MaxLifetimeDevices = maxLifetimeDevices.Value;
+        }
+
+        if (!string.IsNullOrWhiteSpace(ownerUserId))
+        {
+            nextCode.OwnerUserId = ownerUserId;
+            nextCode.BoundAtUtc = now;
+        }
+
+        // Direct website / Paddle sales start 1-year official support on issuance.
+        // External channels (Taobao/Amazon) & Gifts start on first bind or first online activation.
+        if (nextCode.Channel is LicenseIssueChannel.Website or LicenseIssueChannel.Paddle ||
+            nextCode.BoundAtUtc.HasValue)
+        {
+            nextCode.SupportStartAtUtc = now;
+            nextCode.SupportExpiresAtUtc = now.AddYears(1);
+        }
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = nextCode.Id,
+            Action = "Issued",
+            ActorUserId = issuedByUserId,
+            Detail = $"Issued via {nextCode.Channel}. Order={nextCode.ExternalOrderId ?? "-"}, Recipient={nextCode.RecipientNote ?? "-"}, Reason={nextCode.IssueReason ?? "-"}",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return nextCode;
+    }
+
+    public async Task<LicensePrecheckResult> PrecheckAsync(
+        string? rawCode,
+        string? hardwareFingerprintHash,
+        CancellationToken cancellationToken = default)
+    {
+        var state = await poolService.GetPoolStateAsync(cancellationToken);
+        if (state is not { Initiated: true })
+        {
+            return new LicensePrecheckResult(false, false, LicenseErrorCodes.PoolNotInitiated,
+                "License pool is still initializing. Please try again shortly.");
+        }
+
+        if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
+        {
+            return new LicensePrecheckResult(false, false, LicenseErrorCodes.InvalidCode,
+                "The activation code format is invalid.");
+        }
+
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.Activations)
+            .FirstOrDefaultAsync(c => c.Code == normalized, cancellationToken);
+
+        if (license == null)
+        {
+            return new LicensePrecheckResult(false, false, LicenseErrorCodes.InvalidCode,
+                "The activation code was not found.");
+        }
+
+        var activeCount = license.Activations.Count(a => a.IsActive);
+        var lifetimeCount = license.Activations.Count;
+        var suffix = LicenseCodeFormatter.GetSuffix(license.Code);
+
+        switch (license.Status)
+        {
+            case LicenseCodeStatus.InStock:
+                return new LicensePrecheckResult(true, false, LicenseErrorCodes.NotIssued,
+                    "This activation code has not been issued yet.",
+                    activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+            case LicenseCodeStatus.Revoked:
+                return new LicensePrecheckResult(true, false, LicenseErrorCodes.Revoked,
+                    "This activation code has been revoked.",
+                    activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+            case LicenseCodeStatus.Refunded:
+                return new LicensePrecheckResult(true, false, LicenseErrorCodes.Refunded,
+                    "This activation code has been refunded and is no longer valid.",
+                    activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+        }
+
+        var normalizedFp = hardwareFingerprintHash?.Trim();
+        var existing = string.IsNullOrWhiteSpace(normalizedFp)
+            ? null
+            : license.Activations.FirstOrDefault(a =>
+                string.Equals(a.HardwareFingerprintHash, normalizedFp, StringComparison.OrdinalIgnoreCase));
+
+        if (existing is { IsActive: true })
+        {
+            return new LicensePrecheckResult(true, true, null,
+                "This device is already activated on this license.",
+                activeCount, license.MaxActiveDevices, true, license.Id, suffix);
+        }
+
+        if (activeCount >= license.MaxActiveDevices)
+        {
+            return new LicensePrecheckResult(true, false, LicenseErrorCodes.ActiveLimitReached,
+                $"Active device limit reached ({activeCount}/{license.MaxActiveDevices}). Please remove an old device in your account portal and retry.",
+                activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+        }
+
+        if (existing == null && lifetimeCount >= license.MaxLifetimeDevices)
+        {
+            return new LicensePrecheckResult(true, false, LicenseErrorCodes.LifetimeLimitReached,
+                "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
+                activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+        }
+
+        return new LicensePrecheckResult(true, true, null,
+            "Activation code is valid and eligible for activation.",
+            activeCount, license.MaxActiveDevices, false, license.Id, suffix);
+    }
+
+    public async Task<LicenseActivateResult> ActivateAsync(
+        string? rawCode,
+        string? hardwareFingerprintHash,
+        string? boardModelHash,
+        string? motherboardModel,
+        string? hostname,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var state = await poolService.GetPoolStateAsync(cancellationToken);
+        if (state is not { Initiated: true })
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.PoolNotInitiated,
+                "License pool is still initializing. Please try again shortly.");
+        }
+
+        if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidCode,
+                "The activation code format is invalid.");
+        }
+
+        if (string.IsNullOrWhiteSpace(hardwareFingerprintHash) || string.IsNullOrWhiteSpace(boardModelHash))
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidRequest,
+                "Both hw_fingerprint_hash and board_model_hash are required.");
+        }
+
+        var license = await db.LicenseCodes
+            .Include(c => c.Activations)
+            .FirstOrDefaultAsync(c => c.Code == normalized, cancellationToken);
+
+        if (license == null)
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidCode,
+                "The activation code was not found.");
+        }
+
+        var activeCount = license.Activations.Count(a => a.IsActive);
+        var lifetimeCount = license.Activations.Count;
+        var suffix = LicenseCodeFormatter.GetSuffix(license.Code);
+
+        switch (license.Status)
+        {
+            case LicenseCodeStatus.InStock:
+                return new LicenseActivateResult(false, LicenseErrorCodes.NotIssued,
+                    "This activation code has not been issued yet.",
+                    activeCount, license.MaxActiveDevices, license.Id, suffix);
+            case LicenseCodeStatus.Revoked:
+                return new LicenseActivateResult(false, LicenseErrorCodes.Revoked,
+                    "This activation code has been revoked.",
+                    activeCount, license.MaxActiveDevices, license.Id, suffix);
+            case LicenseCodeStatus.Refunded:
+                return new LicenseActivateResult(false, LicenseErrorCodes.Refunded,
+                    "This activation code has been refunded and is no longer valid.",
+                    activeCount, license.MaxActiveDevices, license.Id, suffix);
+        }
+
+        var fp = hardwareFingerprintHash.Trim();
+        var bmHash = boardModelHash.Trim();
+        var boardModel = string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim();
+        var host = string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim();
+        var now = DateTime.UtcNow;
+
+        var existing = license.Activations.FirstOrDefault(a =>
+            string.Equals(a.HardwareFingerprintHash, fp, StringComparison.OrdinalIgnoreCase));
+
+        if (existing is { IsActive: true })
+        {
+            existing.BoardModelHash = bmHash;
+            existing.MotherboardModel = boardModel;
+            existing.Hostname = host;
+            existing.LastIpAddress = ipAddress;
+            existing.LastActivatedAtUtc = now;
+        }
+        else
+        {
+            if (activeCount >= license.MaxActiveDevices)
+            {
+                return new LicenseActivateResult(false, LicenseErrorCodes.ActiveLimitReached,
+                    $"Active device limit reached ({activeCount}/{license.MaxActiveDevices}). Please remove an old device in your account portal and retry.",
+                    activeCount, license.MaxActiveDevices, license.Id, suffix);
+            }
+
+            if (existing != null)
+            {
+                // Previously removed device re-activating: re-occupies 1 active slot without double-counting lifetime cap.
+                existing.IsActive = true;
+                existing.DeletedAtUtc = null;
+                existing.BoardModelHash = bmHash;
+                existing.MotherboardModel = boardModel;
+                existing.Hostname = host;
+                existing.LastIpAddress = ipAddress;
+                existing.LastActivatedAtUtc = now;
+                activeCount++;
+            }
+            else
+            {
+                if (lifetimeCount >= license.MaxLifetimeDevices)
+                {
+                    return new LicenseActivateResult(false, LicenseErrorCodes.LifetimeLimitReached,
+                        "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
+                        activeCount, license.MaxActiveDevices, license.Id, suffix);
+                }
+
+                db.LicenseActivations.Add(new LicenseActivation
+                {
+                    LicenseCodeId = license.Id,
+                    HardwareFingerprintHash = fp,
+                    BoardModelHash = bmHash,
+                    MotherboardModel = boardModel,
+                    Hostname = host,
+                    LastIpAddress = ipAddress,
+                    IsActive = true,
+                    FirstActivatedAtUtc = now,
+                    LastActivatedAtUtc = now
+                });
+                activeCount++;
+            }
+        }
+
+        license.FirstActivatedAtUtc ??= now;
+        if (!license.SupportStartAtUtc.HasValue)
+        {
+            license.SupportStartAtUtc = now;
+            license.SupportExpiresAtUtc = now.AddYears(1);
+        }
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = license.Id,
+            Action = "Activated",
+            Detail = $"Activated device host={host}, board={boardModel}, fp={fp[..Math.Min(8, fp.Length)]}...",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+
+        var payload = new SignedLicensePayload(
+            SchemaVersion: 1,
+            KeyId: state.SigningKeyId,
+            ProductEdition: license.ProductEdition,
+            LicenseId: license.Id,
+            LicenseCodeSuffix: suffix,
+            BoardModelHash: bmHash,
+            HwFingerprintHash: fp,
+            ActivatedAt: now.ToString("O"));
+
+        var envelope = signingService.SignLicensePayload(payload, state.SigningPrivateKeyProtected);
+        return new LicenseActivateResult(
+            Success: true,
+            ErrorCode: null,
+            Message: "Device activated successfully.",
+            ActiveDevices: activeCount,
+            MaxActiveDevices: license.MaxActiveDevices,
+            LicenseId: license.Id,
+            LicenseCodeSuffix: suffix,
+            Envelope: envelope);
+    }
+
+    public async Task<LicenseVerifyResult> VerifyEnvelopeAsync(
+        string? payloadBase64,
+        string? signatureBase64,
+        CancellationToken cancellationToken = default)
+    {
+        var state = await poolService.GetPoolStateAsync(cancellationToken);
+        if (state is not { Initiated: true })
+        {
+            return new LicenseVerifyResult(false, "License pool is not initiated.");
+        }
+
+        if (string.IsNullOrWhiteSpace(payloadBase64) || string.IsNullOrWhiteSpace(signatureBase64))
+        {
+            return new LicenseVerifyResult(false, "Both payload and signature are required.");
+        }
+
+        var (isValid, payload) = signingService.VerifyLicenseEnvelope(
+            payloadBase64.Trim(),
+            signatureBase64.Trim(),
+            state.SigningPublicKeyBase64);
+
+        if (!isValid || payload == null)
+        {
+            return new LicenseVerifyResult(false, "Invalid Ed25519 signature or malformed payload.");
+        }
+
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.Activations)
+            .FirstOrDefaultAsync(c => c.Id == payload.LicenseId, cancellationToken);
+
+        return new LicenseVerifyResult(
+            Valid: true,
+            Message: "Ed25519 signature verified successfully.",
+            Payload: payload,
+            CurrentStatus: license?.Status,
+            ActiveDevices: license?.Activations.Count(a => a.IsActive),
+            MaxActiveDevices: license?.MaxActiveDevices);
+    }
+
+    public async Task<LicenseRedeemResult> RedeemCodeAsync(
+        string? rawCode,
+        string userId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
+        {
+            return new LicenseRedeemResult(false, "The activation code format is invalid.");
+        }
+
+        var license = await db.LicenseCodes
+            .FirstOrDefaultAsync(c => c.Code == normalized, cancellationToken);
+
+        if (license == null)
+        {
+            return new LicenseRedeemResult(false, "The activation code was not found.");
+        }
+
+        if (license.Status != LicenseCodeStatus.Issued)
+        {
+            return new LicenseRedeemResult(false, $"This activation code cannot be redeemed (current status: {license.Status}).");
+        }
+
+        if (license.OwnerUserId != null)
+        {
+            if (license.OwnerUserId == userId)
+            {
+                return new LicenseRedeemResult(true, "This activation code is already bound to your account.");
+            }
+
+            return new LicenseRedeemResult(false, "This activation code has already been bound to another account.");
+        }
+
+        var now = DateTime.UtcNow;
+        license.OwnerUserId = userId;
+        license.BoundAtUtc = now;
+        if (!license.SupportStartAtUtc.HasValue)
+        {
+            license.SupportStartAtUtc = now;
+            license.SupportExpiresAtUtc = now.AddYears(1);
+        }
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = license.Id,
+            Action = "Redeemed",
+            ActorUserId = userId,
+            Detail = "Activation code bound to user account.",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return new LicenseRedeemResult(true, "Activation code redeemed and bound to your account.");
+    }
+
+    public async Task<bool> RemoveDeviceAsync(
+        int licenseId,
+        int activationId,
+        string actorUserId,
+        bool allowAnyOwner,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var activation = await db.LicenseActivations
+            .Include(a => a.LicenseCode)
+            .FirstOrDefaultAsync(a => a.Id == activationId && a.LicenseCodeId == licenseId, cancellationToken);
+
+        if (activation == null)
+        {
+            return false;
+        }
+
+        if (!allowAnyOwner && activation.LicenseCode.OwnerUserId != actorUserId)
+        {
+            return false;
+        }
+
+        if (!activation.IsActive)
+        {
+            return true;
+        }
+
+        var now = DateTime.UtcNow;
+        activation.IsActive = false;
+        activation.DeletedAtUtc = now;
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = licenseId,
+            Action = "DeviceRemoved",
+            ActorUserId = actorUserId,
+            Detail = $"Removed device #{activationId} ({activation.Hostname} / {activation.MotherboardModel}).",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return true;
+    }
+
+    public async Task<bool> RenameDeviceAsync(
+        int licenseId,
+        int activationId,
+        string? nickname,
+        string actorUserId,
+        bool allowAnyOwner,
+        CancellationToken cancellationToken = default)
+    {
+        var activation = await db.LicenseActivations
+            .Include(a => a.LicenseCode)
+            .FirstOrDefaultAsync(a => a.Id == activationId && a.LicenseCodeId == licenseId, cancellationToken);
+
+        if (activation == null)
+        {
+            return false;
+        }
+
+        if (!allowAnyOwner && activation.LicenseCode.OwnerUserId != actorUserId)
+        {
+            return false;
+        }
+
+        activation.Nickname = string.IsNullOrWhiteSpace(nickname) ? null : nickname.Trim();
+        await db.SaveChangesAsync(cancellationToken);
+        return true;
+    }
+
+    public async Task<bool> UpdateLicenseControlAsync(
+        int licenseId,
+        LicenseCodeStatus status,
+        int maxActiveDevices,
+        int maxLifetimeDevices,
+        string? reason,
+        string actorUserId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var license = await db.LicenseCodes.FirstOrDefaultAsync(c => c.Id == licenseId, cancellationToken);
+        if (license == null)
+        {
+            return false;
+        }
+
+        var oldStatus = license.Status;
+        var oldMaxActive = license.MaxActiveDevices;
+        var oldMaxLifetime = license.MaxLifetimeDevices;
+
+        license.Status = status;
+        license.MaxActiveDevices = Math.Clamp(maxActiveDevices, 1, 1000);
+        license.MaxLifetimeDevices = Math.Clamp(maxLifetimeDevices, license.MaxActiveDevices, 10000);
+
+        var now = DateTime.UtcNow;
+        if (status is LicenseCodeStatus.Revoked or LicenseCodeStatus.Refunded)
+        {
+            license.RevokedAtUtc ??= now;
+            if (!string.IsNullOrWhiteSpace(reason))
+            {
+                license.RevokedReason = reason.Trim();
+            }
+        }
+        else if (status == LicenseCodeStatus.Issued)
+        {
+            license.RevokedAtUtc = null;
+            license.RevokedReason = null;
+        }
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = licenseId,
+            Action = "ControlUpdated",
+            ActorUserId = actorUserId,
+            Detail = $"Status: {oldStatus}->{license.Status}, MaxActive: {oldMaxActive}->{license.MaxActiveDevices}, MaxLifetime: {oldMaxLifetime}->{license.MaxLifetimeDevices}, Reason: {reason ?? "-"}",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return true;
+    }
+
+    public async Task<int> ResetAllDevicesAsync(
+        int licenseId,
+        string actorUserId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var activeDevices = await db.LicenseActivations
+            .Where(a => a.LicenseCodeId == licenseId && a.IsActive)
+            .ToListAsync(cancellationToken);
+
+        var now = DateTime.UtcNow;
+        foreach (var device in activeDevices)
+        {
+            device.IsActive = false;
+            device.DeletedAtUtc = now;
+        }
+
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = licenseId,
+            Action = "DevicesReset",
+            ActorUserId = actorUserId,
+            Detail = $"Reset {activeDevices.Count} active bound device(s).",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return activeDevices.Count;
+    }
+
+    public static AccountSupportSummary CalculateUnifiedSupportSummary(IEnumerable<LicenseCode> ownedCodes)
+    {
+        var validCodes = ownedCodes
+            .Where(c => c.Status == LicenseCodeStatus.Issued && c.SupportStartAtUtc.HasValue)
+            .OrderBy(c => c.SupportStartAtUtc!.Value)
+            .ToList();
+
+        if (validCodes.Count == 0)
+        {
+            return new AccountSupportSummary(false, null, 0);
+        }
+
+        DateTime? currentExpiry = null;
+        foreach (var code in validCodes)
+        {
+            var start = code.SupportStartAtUtc!.Value;
+            currentExpiry = currentExpiry.HasValue && currentExpiry.Value > start
+                ? currentExpiry.Value.AddYears(1)
+                : start.AddYears(1);
+        }
+
+        var now = DateTime.UtcNow;
+        return new AccountSupportSummary(
+            HasActiveSupport: currentExpiry.HasValue && currentExpiry.Value > now,
+            SupportExpiresAtUtc: currentExpiry,
+            ActiveLicenseCount: validCodes.Count);
+    }
+}

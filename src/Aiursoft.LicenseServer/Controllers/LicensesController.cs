@@ -1,0 +1,304 @@
+using Aiursoft.LicenseServer.Authorization;
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Models.LicensesViewModels;
+using Aiursoft.LicenseServer.Services;
+using Aiursoft.LicenseServer.Services.Licensing;
+using Aiursoft.UiStack.Navigation;
+using Aiursoft.WebTools.Attributes;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace Aiursoft.LicenseServer.Controllers;
+
+[Authorize]
+[LimitPerMin]
+public class LicensesController(
+    UserManager<User> userManager,
+    IAuthorizationService authorizationService,
+    TemplateDbContext db,
+    LicensePoolService poolService,
+    LicenseManagementService licenseService) : Controller
+{
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
+    [RenderInNavBar(
+        NavGroupName = "Administration",
+        NavGroupOrder = 9999,
+        CascadedLinksGroupName = "Licensing",
+        CascadedLinksIcon = "shield-check",
+        CascadedLinksOrder = 9997,
+        LinkText = "License Pool",
+        LinkOrder = 1)]
+    public async Task<IActionResult> Index(
+        string? searchQuery,
+        LicenseCodeStatus? statusFilter,
+        CancellationToken cancellationToken)
+    {
+        var poolState = await poolService.GetPoolStateAsync(cancellationToken);
+        var inStockCount = await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
+        var issuedCount = await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.Issued, cancellationToken);
+        var revokedOrRefundedCount = await db.LicenseCodes.CountAsync(
+            c => c.Status == LicenseCodeStatus.Revoked || c.Status == LicenseCodeStatus.Refunded, cancellationToken);
+        var activeDevicesCount = await db.LicenseActivations.CountAsync(a => a.IsActive, cancellationToken);
+
+        var query = db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.OwnerUser)
+            .Include(c => c.IssuedByUser)
+            .Include(c => c.Activations)
+            .AsQueryable();
+
+        if (!string.IsNullOrWhiteSpace(searchQuery))
+        {
+            var trimmed = searchQuery.Trim();
+            if (LicenseCodeFormatter.TryNormalize(trimmed, out var normalized))
+            {
+                query = query.Where(c => c.Code == normalized);
+            }
+            else
+            {
+                var upper = trimmed.ToUpperInvariant();
+                query = query.Where(c =>
+                    c.Code.Contains(upper) ||
+                    (c.ExternalOrderId != null && c.ExternalOrderId.Contains(trimmed)) ||
+                    (c.RecipientNote != null && c.RecipientNote.Contains(trimmed)) ||
+                    (c.IssueReason != null && c.IssueReason.Contains(trimmed)) ||
+                    (c.OwnerUser != null && (c.OwnerUser.Email!.Contains(trimmed) || c.OwnerUser.UserName!.Contains(trimmed))));
+            }
+        }
+        else if (statusFilter.HasValue)
+        {
+            query = query.Where(c => c.Status == statusFilter.Value);
+        }
+        else
+        {
+            query = query.Where(c => c.Status != LicenseCodeStatus.InStock);
+        }
+
+        var licenses = await query
+            .OrderByDescending(c => c.IssuedAtUtc)
+            .ThenBy(c => c.Id)
+            .Take(100)
+            .ToListAsync(cancellationToken);
+
+        var canIssue = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var canManage = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanManageLicenseLimitsAndStatus)).Succeeded;
+
+        var model = new IndexViewModel
+        {
+            PoolState = poolState,
+            IsInitializing = poolService.IsInitializing,
+            InStockCount = inStockCount,
+            IssuedCount = issuedCount,
+            RevokedOrRefundedCount = revokedOrRefundedCount,
+            ActiveDevicesCount = activeDevicesCount,
+            Licenses = licenses,
+            SearchQuery = searchQuery,
+            StatusFilter = statusFilter,
+            CanIssueLicenses = canIssue,
+            CanManageLimitsAndStatus = canManage,
+            NewlyIssuedCodeDisplay = TempData["NewlyIssuedCodeDisplay"] as string,
+            NewlyIssuedLicenseId = TempData["NewlyIssuedLicenseId"] as int?,
+            StatusMessage = TempData["StatusMessage"] as string,
+            ErrorMessage = TempData["ErrorMessage"] as string
+        };
+        return this.StackView(model);
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanIssueLicenses)]
+    public async Task<IActionResult> Issue(
+        LicenseIssueChannel issueChannel,
+        string? externalOrderId,
+        string? recipientNote,
+        string? issueReason,
+        int maxActiveDevices = 7,
+        int maxLifetimeDevices = 45,
+        CancellationToken cancellationToken = default)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        try
+        {
+            var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+            var issued = await licenseService.IssueNextCodeAsync(
+                channel: issueChannel,
+                issuedByUserId: user.Id,
+                ownerUserId: null,
+                recipientNote: recipientNote,
+                externalOrderId: externalOrderId,
+                issueReason: issueReason,
+                maxActiveDevices: maxActiveDevices,
+                maxLifetimeDevices: maxLifetimeDevices,
+                ipAddress: ip,
+                cancellationToken: cancellationToken);
+
+            TempData["NewlyIssuedCodeDisplay"] = LicenseCodeFormatter.FormatDisplay(issued.Code);
+            TempData["NewlyIssuedLicenseId"] = issued.Id;
+            TempData["StatusMessage"] = "Activation code issued successfully.";
+        }
+        catch (InvalidOperationException ex)
+        {
+            TempData["ErrorMessage"] = ex.Message;
+        }
+
+        return RedirectToAction(nameof(Index));
+    }
+
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
+    public async Task<IActionResult> Details(int id, CancellationToken cancellationToken)
+    {
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.OwnerUser)
+            .Include(c => c.IssuedByUser)
+            .Include(c => c.Activations.OrderByDescending(a => a.IsActive).ThenByDescending(a => a.LastActivatedAtUtc))
+            .Include(c => c.AuditLogs.OrderByDescending(l => l.CreatedAtUtc))
+            .ThenInclude(l => l.ActorUser)
+            .FirstOrDefaultAsync(c => c.Id == id, cancellationToken);
+
+        if (license == null)
+        {
+            return NotFound();
+        }
+
+        var canManage = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanManageLicenseLimitsAndStatus)).Succeeded;
+        var model = new DetailsViewModel
+        {
+            License = license,
+            CanManageLimitsAndStatus = canManage,
+            EditStatus = license.Status,
+            EditMaxActiveDevices = license.MaxActiveDevices,
+            EditMaxLifetimeDevices = license.MaxLifetimeDevices,
+            StatusMessage = TempData["StatusMessage"] as string
+        };
+        return this.StackView(model);
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    public async Task<IActionResult> UpdateControl(
+        int id,
+        LicenseCodeStatus editStatus,
+        int editMaxActiveDevices,
+        int editMaxLifetimeDevices,
+        string? editReason,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var ok = await licenseService.UpdateLicenseControlAsync(
+            id, editStatus, editMaxActiveDevices, editMaxLifetimeDevices, editReason, user.Id, ip, cancellationToken);
+        if (!ok)
+        {
+            return NotFound();
+        }
+
+        TempData["StatusMessage"] = "License status and limits updated.";
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    public async Task<IActionResult> ResetDevices(int id, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var count = await licenseService.ResetAllDevicesAsync(id, user.Id, ip, cancellationToken);
+        TempData["StatusMessage"] = $"Reset {count} active bound device(s).";
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    public async Task<IActionResult> RemoveDevice(int id, int activationId, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        await licenseService.RemoveDeviceAsync(id, activationId, user.Id, allowAnyOwner: true, ip, cancellationToken);
+        TempData["StatusMessage"] = "Device removed.";
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [RenderInNavBar(
+        NavGroupName = "Features",
+        NavGroupOrder = 1,
+        CascadedLinksGroupName = "Licenses",
+        CascadedLinksIcon = "key-round",
+        CascadedLinksOrder = 2,
+        LinkText = "Verify & Test",
+        LinkOrder = 2)]
+    public IActionResult Verify(string? code)
+    {
+        return this.StackView(new VerifyViewModel
+        {
+            ActivationCode = code,
+            HwFingerprintHash = "demo-hw-fp-0001",
+            BoardModelHash = "demo-board-hash-0001",
+            MotherboardModel = "ASUSTeK ProArt X870E",
+            Hostname = "anduinos-workstation"
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Verify(
+        VerifyViewModel model,
+        string actionType,
+        CancellationToken cancellationToken)
+    {
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        switch (actionType)
+        {
+            case "precheck":
+                model.PrecheckResult = await licenseService.PrecheckAsync(
+                    model.ActivationCode, model.HwFingerprintHash, cancellationToken);
+                break;
+            case "activate":
+                model.ActivateResult = await licenseService.ActivateAsync(
+                    model.ActivationCode,
+                    model.HwFingerprintHash,
+                    model.BoardModelHash,
+                    model.MotherboardModel,
+                    model.Hostname,
+                    ip,
+                    cancellationToken);
+                if (model.ActivateResult.Envelope != null)
+                {
+                    model.SignedPayloadBase64 = model.ActivateResult.Envelope.Payload;
+                    model.SignedSignatureBase64 = model.ActivateResult.Envelope.Signature;
+                }
+                break;
+            case "verify-envelope":
+                model.VerifyResult = await licenseService.VerifyEnvelopeAsync(
+                    model.SignedPayloadBase64, model.SignedSignatureBase64, cancellationToken);
+                break;
+        }
+
+        return this.StackView(model);
+    }
+}
