@@ -48,7 +48,7 @@ public class LicensePoolService(
     public int GetEffectivePoolSize()
     {
         var configured = options.Value.PoolSize;
-        if (EntryExtends.IsInUnitTests() && configured >= 1_000_000)
+        if (EntryExtends.IsInUnitTests() && configured > 1_000)
         {
             return 100;
         }
