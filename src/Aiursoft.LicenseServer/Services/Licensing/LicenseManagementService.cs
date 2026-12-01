@@ -57,6 +57,7 @@ public record AccountSupportSummary(
 public class LicenseManagementService(
     TemplateDbContext db,
     LicensePoolService poolService,
+    LicenseHashIndexService hashIndex,
     LicenseSigningService signingService) : IScopedDependency
 {
     public async Task<LicenseCode> IssueNextCodeAsync(
@@ -148,6 +149,12 @@ public class LicenseManagementService(
                 "The activation code format is invalid.");
         }
 
+        if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
+        {
+            return new LicensePrecheckResult(false, false, LicenseErrorCodes.InvalidCode,
+                "The activation code was not found.");
+        }
+
         var license = await db.LicenseCodes
             .AsNoTracking()
             .Include(c => c.Activations)
@@ -237,6 +244,12 @@ public class LicenseManagementService(
         {
             return new LicenseActivateResult(false, LicenseErrorCodes.InvalidRequest,
                 "Both hw_fingerprint_hash and board_model_hash are required.");
+        }
+
+        if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidCode,
+                "The activation code was not found.");
         }
 
         var license = await db.LicenseCodes
@@ -421,6 +434,11 @@ public class LicenseManagementService(
         if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
         {
             return new LicenseRedeemResult(false, "The activation code format is invalid.");
+        }
+
+        if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
+        {
+            return new LicenseRedeemResult(false, "The activation code was not found.");
         }
 
         var license = await db.LicenseCodes
