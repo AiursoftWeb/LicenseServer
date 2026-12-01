@@ -1,3 +1,4 @@
+@using System.Globalization
 @using Aiursoft.WebTools
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.Licensing
@@ -66,7 +67,7 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
                     @if (Model.HashIndexLoaded)
                     {
                         var memMiB = (double)Model.HashIndexMemoryBytes / (1024 * 1024);
-                        <small class="text-muted d-block">@Localizer["RAM Index"]: @Model.HashIndexCount.ToString("N0") (@memMiB.ToString("F2") MiB)</small>
+                        <small class="text-muted d-block">@Localizer["RAM Index"]: @Model.HashIndexCount.ToString("N0") (@memMiB.ToString("F2", CultureInfo.InvariantCulture) MiB)</small>
                     }
                 }
                 else if (Model.IsInitializing)
