@@ -4,7 +4,7 @@ public class LicensePoolOptions
 {
     public const string SectionName = "LicensePool";
 
-    public int PoolSize { get; set; } = 1_000_000;
+    public int PoolSize { get; set; } = 2_097_152;
 
     public string ProductEdition { get; set; } = "anduinos-pro-2";
 
