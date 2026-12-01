@@ -1,0 +1,135 @@
+@model Aiursoft.LicenseServer.Models.LicensesViewModels.VerifyViewModel
+
+<div class="row mb-2 mb-xl-3">
+    <div class="col-auto d-none d-sm-block">
+        <h3>@Localizer["Verify & Activate Playground"]</h3>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12 col-lg-6 mb-3">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Precheck & Online Activation"]</h5>
+            </div>
+            <div class="card-body">
+                <form asp-action="Verify" method="post">
+                    <div class="mb-3">
+                        <label asp-for="ActivationCode" class="form-label"></label>
+                        <input asp-for="ActivationCode" class="form-control font-monospace" placeholder="XXXXX-XXXXX-XXXXX-XXXXX" />
+                    </div>
+                    <div class="row g-2 mb-3">
+                        <div class="col-12 col-md-6">
+                            <label asp-for="HwFingerprintHash" class="form-label"></label>
+                            <input asp-for="HwFingerprintHash" class="form-control font-monospace" />
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label asp-for="BoardModelHash" class="form-label"></label>
+                            <input asp-for="BoardModelHash" class="form-control font-monospace" />
+                        </div>
+                    </div>
+                    <div class="row g-2 mb-3">
+                        <div class="col-12 col-md-6">
+                            <label asp-for="MotherboardModel" class="form-label"></label>
+                            <input asp-for="MotherboardModel" class="form-control" />
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label asp-for="Hostname" class="form-label"></label>
+                            <input asp-for="Hostname" class="form-control" />
+                        </div>
+                    </div>
+                    <input type="hidden" asp-for="SignedPayloadBase64" />
+                    <input type="hidden" asp-for="SignedSignatureBase64" />
+                    <div class="d-flex gap-2">
+                        <button type="submit" name="actionType" value="precheck" class="btn btn-outline-primary">
+                            @Localizer["Precheck (Read-Only)"]
+                        </button>
+                        <button type="submit" name="actionType" value="activate" class="btn btn-primary">
+                            @Localizer["Activate & Sign (Ed25519)"]
+                        </button>
+                    </div>
+                </form>
+
+                @if (Model.PrecheckResult != null)
+                {
+                    <div class="alert @(Model.PrecheckResult.Eligible ? "alert-success" : "alert-warning") mt-3 mb-0">
+                        <div class="alert-message">
+                            <strong>@Localizer["Precheck Result"]:</strong> @Model.PrecheckResult.Message
+                            <div class="small mt-1">
+                                Valid=@Model.PrecheckResult.Valid, Eligible=@Model.PrecheckResult.Eligible,
+                                Devices=@Model.PrecheckResult.ActiveDevices/@Model.PrecheckResult.MaxActiveDevices
+                                @if (!string.IsNullOrWhiteSpace(Model.PrecheckResult.ErrorCode))
+                                {
+                                    <span>(@Model.PrecheckResult.ErrorCode)</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+
+                @if (Model.ActivateResult != null)
+                {
+                    <div class="alert @(Model.ActivateResult.Success ? "alert-success" : "alert-danger") mt-3 mb-0">
+                        <div class="alert-message">
+                            <strong>@Localizer["Activation Result"]:</strong> @Model.ActivateResult.Message
+                            <div class="small mt-1">
+                                Devices=@Model.ActivateResult.ActiveDevices/@Model.ActivateResult.MaxActiveDevices
+                                @if (!string.IsNullOrWhiteSpace(Model.ActivateResult.ErrorCode))
+                                {
+                                    <span>(@Model.ActivateResult.ErrorCode)</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-6 mb-3">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Verify Signed License Envelope (Ed25519)"]</h5>
+            </div>
+            <div class="card-body">
+                <form asp-action="Verify" method="post">
+                    <input type="hidden" asp-for="ActivationCode" />
+                    <input type="hidden" asp-for="HwFingerprintHash" />
+                    <input type="hidden" asp-for="BoardModelHash" />
+                    <input type="hidden" asp-for="MotherboardModel" />
+                    <input type="hidden" asp-for="Hostname" />
+                    <div class="mb-3">
+                        <label asp-for="SignedPayloadBase64" class="form-label"></label>
+                        <textarea asp-for="SignedPayloadBase64" class="form-control font-monospace" rows="4"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="SignedSignatureBase64" class="form-label"></label>
+                        <textarea asp-for="SignedSignatureBase64" class="form-control font-monospace" rows="3"></textarea>
+                    </div>
+                    <button type="submit" name="actionType" value="verify-envelope" class="btn btn-success">
+                        @Localizer["Verify Ed25519 Signature"]
+                    </button>
+                </form>
+
+                @if (Model.VerifyResult != null)
+                {
+                    <div class="alert @(Model.VerifyResult.Valid ? "alert-success" : "alert-danger") mt-3 mb-0">
+                        <div class="alert-message">
+                            <strong>@Model.VerifyResult.Message</strong>
+                            @if (Model.VerifyResult.Payload != null)
+                            {
+                                <div class="small font-monospace mt-2">
+                                    edition=@Model.VerifyResult.Payload.ProductEdition |
+                                    key_id=@Model.VerifyResult.Payload.KeyId |
+                                    license_id=@Model.VerifyResult.Payload.LicenseId |
+                                    suffix=****-@Model.VerifyResult.Payload.LicenseCodeSuffix |
+                                    activated_at=@Model.VerifyResult.Payload.ActivatedAt
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

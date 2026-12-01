@@ -1,0 +1,175 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Licensing
+@model Aiursoft.LicenseServer.Models.MyLicensesViewModels.IndexViewModel
+
+<div class="row mb-2 mb-xl-3">
+    <div class="col-auto d-none d-sm-block">
+        <h3>@Localizer["My Licenses"]</h3>
+    </div>
+    <div class="col-auto ms-auto text-end mt-n1">
+        <a asp-controller="Licenses" asp-action="Verify" class="btn btn-outline-primary">
+            <i class="align-middle" data-lucide="shield-check"></i> @Localizer["Verify & Test"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row">
+    <div class="col-12 col-lg-7 mb-3">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Redeem Activation Code"]</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">@Localizer["Bind an AnduinOS 2 Pro activation code to your account to manage active devices and view your official support status."]</p>
+                <form asp-action="Redeem" method="post" class="row g-2">
+                    <div class="col-12 col-md-8">
+                        <input asp-for="RedeemCodeInput" class="form-control font-monospace" placeholder="XXXXX-XXXXX-XXXXX-XXXXX" required />
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="align-middle" data-lucide="key-round"></i> @Localizer["Redeem"]
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-lg-5 mb-3">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Official Support Entitlement"]</h5>
+            </div>
+            <div class="card-body">
+                @if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                {
+                    <div class="mb-2">
+                        @if (Model.SupportSummary.HasActiveSupport)
+                        {
+                            <span class="badge bg-success">@Localizer["Active"]</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary">@Localizer["Expired"]</span>
+                        }
+                        <span class="ms-2 text-muted">@Localizer["Bound Pro Licenses"]: @Model.SupportSummary.ActiveLicenseCount</span>
+                    </div>
+                    <p class="mb-1">
+                        <strong>@Localizer["Support Expires (UTC)"]:</strong>
+                        <label data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></label>
+                    </p>
+                    <p class="text-muted small mb-0">@Localizer["Annual allowance: 4 urgent + 25 standard support requests per active support year."]</p>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">@Localizer["No active official support entitlement yet. Redeem a Pro license to activate support."]</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (!Model.Licenses.Any())
+{
+    <div class="card">
+        <div class="card-body text-center py-5">
+            <h5 class="text-muted">@Localizer["You have no bound licenses yet."]</h5>
+            <p class="text-muted mb-0">@Localizer["Enter an activation code above to bind it to your account."]</p>
+        </div>
+    </div>
+}
+else
+{
+    @foreach (var license in Model.Licenses)
+    {
+        var activeDevices = license.Activations.Where(a => a.IsActive).ToList();
+        <div class="card mb-3">
+            <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div>
+                    <h5 class="card-title mb-0">
+                        <span class="font-monospace">@LicenseCodeFormatter.FormatDisplay(license.Code)</span>
+                        <span class="badge bg-primary ms-2">@license.ProductEdition</span>
+                        @if (license.Status == LicenseCodeStatus.Issued)
+                        {
+                            <span class="badge bg-success ms-1">@Localizer["Active"]</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger ms-1">@license.Status</span>
+                        }
+                    </h5>
+                    <small class="text-muted">
+                        @Localizer["Active Devices"]: @activeDevices.Count / @license.MaxActiveDevices
+                    </small>
+                </div>
+                <a asp-controller="Licenses" asp-action="Verify" asp-route-code="@LicenseCodeFormatter.FormatDisplay(license.Code)" class="btn btn-sm btn-outline-secondary">
+                    @Localizer["Test Activate"]
+                </a>
+            </div>
+            <div class="card-body">
+                @if (!activeDevices.Any())
+                {
+                    <p class="text-muted mb-0">@Localizer["No devices have been activated with this license code yet."]</p>
+                }
+                else
+                {
+                    <div class="table-responsive">
+                        <table class="table table-striped mb-0">
+                            <thead>
+                                <tr>
+                                    <th>@Localizer["Device"]</th>
+                                    <th>@Localizer["Motherboard"]</th>
+                                    <th>@Localizer["Hostname"]</th>
+                                    <th>@Localizer["Fingerprint"]</th>
+                                    <th>@Localizer["Last Activated"]</th>
+                                    <th class="text-end">@Localizer["Actions"]</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var device in activeDevices)
+                                {
+                                    <tr>
+                                        <td>
+                                            <form asp-action="RenameDevice" method="post" class="d-flex gap-1">
+                                                <input type="hidden" name="licenseId" value="@license.Id" />
+                                                <input type="hidden" name="activationId" value="@device.Id" />
+                                                <input type="text" name="nickname" value="@device.Nickname" class="form-control form-control-sm" placeholder="@Localizer["Add note..."]" maxlength="128" />
+                                                <button type="submit" class="btn btn-sm btn-outline-primary">@Localizer["Save"]</button>
+                                            </form>
+                                        </td>
+                                        <td>@device.MotherboardModel</td>
+                                        <td>@device.Hostname</td>
+                                        <td class="font-monospace">@device.HardwareFingerprintHash[..Math.Min(8, device.HardwareFingerprintHash.Length)]</td>
+                                        <td><label data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></label></td>
+                                        <td class="text-end">
+                                            <form asp-action="RemoveDevice" method="post" class="d-inline">
+                                                <input type="hidden" name="licenseId" value="@license.Id" />
+                                                <input type="hidden" name="activationId" value="@device.Id" />
+                                                <button type="submit" class="btn btn-sm btn-outline-danger">@Localizer["Remove"]</button>
+                                            </form>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+}

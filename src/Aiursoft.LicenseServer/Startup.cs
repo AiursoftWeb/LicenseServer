@@ -10,6 +10,7 @@ using Aiursoft.LicenseServer.InMemory;
 using Aiursoft.LicenseServer.MySql;
 using Aiursoft.LicenseServer.Services.Authentication;
 using Aiursoft.LicenseServer.Services.BackgroundJobs;
+using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.LicenseServer.Sqlite;
 using Aiursoft.UiStack.Layout;
 using Aiursoft.UiStack.Navigation;
@@ -28,6 +29,7 @@ public class Startup : IWebStartup
     {
         // AppSettings.
         services.Configure<AppSettings>(configuration.GetSection("AppSettings"));
+        services.Configure<LicensePoolOptions>(configuration.GetSection(LicensePoolOptions.SectionName));
 
         // Relational database
         var (connectionString, dbType, allowCache) = configuration.GetDbSettings();
@@ -54,6 +56,7 @@ public class Startup : IWebStartup
         services.AddHttpClient();
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
         services.AddSingleton<NavigationState<Startup>>();
+        services.AddHostedService<LicensePoolStartupService>();
 
         // Background job infrastructure
         services.AddTaskQueueEngine();

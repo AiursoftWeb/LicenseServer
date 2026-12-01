@@ -26,4 +26,9 @@ public static class AppPermissionNames
     public const string CanRebootThisApp = nameof(CanRebootThisApp);
     public const string CanViewBackgroundJobs = nameof(CanViewBackgroundJobs);
     public const string CanManageGlobalSettings = nameof(CanManageGlobalSettings);
+
+    // License Management
+    public const string CanReadAllLicenses = nameof(CanReadAllLicenses);
+    public const string CanIssueLicenses = nameof(CanIssueLicenses);
+    public const string CanManageLicenseLimitsAndStatus = nameof(CanManageLicenseLimitsAndStatus);
 }

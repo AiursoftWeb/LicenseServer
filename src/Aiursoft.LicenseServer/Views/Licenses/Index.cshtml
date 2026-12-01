@@ -1,0 +1,258 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Licensing
+@model Aiursoft.LicenseServer.Models.LicensesViewModels.IndexViewModel
+
+<div class="row mb-2 mb-xl-3">
+    <div class="col-auto d-none d-sm-block">
+        <h3>@Localizer["License Pool"]</h3>
+    </div>
+    <div class="col-auto ms-auto text-end mt-n1">
+        <a href="/archive/licenses.bin" class="btn btn-outline-secondary me-1" target="_blank">
+            <i class="align-middle" data-lucide="download"></i> licenses.bin
+        </a>
+        <a href="/archive/pro-public.key" class="btn btn-outline-secondary me-1" target="_blank">
+            <i class="align-middle" data-lucide="key"></i> pro-public.key
+        </a>
+        <a asp-action="Verify" class="btn btn-primary">
+            <i class="align-middle" data-lucide="shield-check"></i> @Localizer["Verify & Test"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.NewlyIssuedCodeDisplay))
+{
+    <div class="alert alert-success" role="alert">
+        <div class="alert-message">
+            <strong>@Localizer["New Activation Code Issued"]:</strong>
+            <span class="font-monospace fs-4 ms-2">@Model.NewlyIssuedCodeDisplay</span>
+            <a asp-action="Verify" asp-route-code="@Model.NewlyIssuedCodeDisplay" class="btn btn-sm btn-light ms-3">
+                @Localizer["Test Verify / Activate"]
+            </a>
+            @if (Model.NewlyIssuedLicenseId.HasValue)
+            {
+                <a asp-action="Details" asp-route-id="@Model.NewlyIssuedLicenseId.Value" class="btn btn-sm btn-outline-dark ms-1">
+                    @Localizer["View Details"]
+                </a>
+            }
+        </div>
+    </div>
+}
+else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row">
+    <div class="col-12 col-sm-6 col-xl-3 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="text-muted">@Localizer["Pool Status"]</h6>
+                @if (Model.PoolState is { Initiated: true })
+                {
+                    <h4 class="text-success mb-1">@Localizer["Initiated"]</h4>
+                    <small class="text-muted">@Localizer["Total Codes"]: @Model.PoolState.TotalCodes.ToString("N0")</small>
+                }
+                else if (Model.IsInitializing)
+                {
+                    <h4 class="text-warning mb-1">@Localizer["Initializing..."]</h4>
+                    <small class="text-muted">@Localizer["Generating pool in background."]</small>
+                }
+                else
+                {
+                    <h4 class="text-secondary mb-1">@Localizer["Pending"]</h4>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="text-muted">@Localizer["In Stock"]</h6>
+                <h4 class="mb-1">@Model.InStockCount.ToString("N0")</h4>
+                <small class="text-muted">@Localizer["Available to issue"]</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="text-muted">@Localizer["Issued"]</h6>
+                <h4 class="mb-1">@Model.IssuedCount.ToString("N0")</h4>
+                <small class="text-muted">@Localizer["Revoked / Refunded"]: @Model.RevokedOrRefundedCount.ToString("N0")</small>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="text-muted">@Localizer["Active Devices"]</h6>
+                <h4 class="mb-1">@Model.ActiveDevicesCount.ToString("N0")</h4>
+                @if (Model.PoolState is { Initiated: true })
+                {
+                    <small class="text-muted font-monospace">@Model.PoolState.SigningKeyId</small>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.CanIssueLicenses)
+{
+    <div class="card mb-3">
+        <div class="card-header">
+            <h5 class="card-title mb-0">@Localizer["Issue Activation Code"]</h5>
+        </div>
+        <div class="card-body">
+            <form asp-action="Issue" method="post" class="row g-3">
+                <div class="col-12 col-md-2">
+                    <label asp-for="IssueChannel" class="form-label"></label>
+                    <select asp-for="IssueChannel" class="form-select">
+                        <option value="@LicenseIssueChannel.Gift">@Localizer["Gift"]</option>
+                        <option value="@LicenseIssueChannel.Internal">@Localizer["Internal"]</option>
+                        <option value="@LicenseIssueChannel.Website">@Localizer["Website"]</option>
+                        <option value="@LicenseIssueChannel.Paddle">@Localizer["Paddle"]</option>
+                        <option value="@LicenseIssueChannel.Taobao">@Localizer["Taobao"]</option>
+                        <option value="@LicenseIssueChannel.Amazon">@Localizer["Amazon"]</option>
+                    </select>
+                </div>
+                <div class="col-12 col-md-2">
+                    <label asp-for="ExternalOrderId" class="form-label"></label>
+                    <input asp-for="ExternalOrderId" class="form-control" placeholder="ORD-2026-001" />
+                </div>
+                <div class="col-12 col-md-2">
+                    <label asp-for="RecipientNote" class="form-label"></label>
+                    <input asp-for="RecipientNote" class="form-control" placeholder="user@example.com" />
+                </div>
+                <div class="col-12 col-md-3">
+                    <label asp-for="IssueReason" class="form-label"></label>
+                    <input asp-for="IssueReason" class="form-control" placeholder="@Localizer["Reason or note"]" />
+                </div>
+                <div class="col-6 col-md-1">
+                    <label asp-for="MaxActiveDevices" class="form-label"></label>
+                    <input asp-for="MaxActiveDevices" type="number" class="form-control" min="1" max="1000" />
+                </div>
+                <div class="col-6 col-md-1">
+                    <label asp-for="MaxLifetimeDevices" class="form-label"></label>
+                    <input asp-for="MaxLifetimeDevices" type="number" class="form-control" min="1" max="10000" />
+                </div>
+                <div class="col-12 col-md-1 d-flex align-items-end">
+                    <button type="submit" class="btn btn-primary w-100">@Localizer["Issue"]</button>
+                </div>
+            </form>
+        </div>
+    </div>
+}
+
+<div class="card">
+    <div class="card-header">
+        <form method="get" class="row g-2 align-items-center">
+            <div class="col-12 col-md-5">
+                <input type="text" name="searchQuery" value="@Model.SearchQuery" class="form-control" placeholder="@Localizer["Search code, order ID, recipient, reason, or owner..."]" />
+            </div>
+            <div class="col-12 col-md-3">
+                <select name="statusFilter" class="form-select">
+                    <option value="">@Localizer["All Issued / Revoked"]</option>
+                    <option value="@LicenseCodeStatus.Issued" selected="@(Model.StatusFilter == LicenseCodeStatus.Issued)">@Localizer["Issued"]</option>
+                    <option value="@LicenseCodeStatus.Revoked" selected="@(Model.StatusFilter == LicenseCodeStatus.Revoked)">@Localizer["Revoked"]</option>
+                    <option value="@LicenseCodeStatus.Refunded" selected="@(Model.StatusFilter == LicenseCodeStatus.Refunded)">@Localizer["Refunded"]</option>
+                    <option value="@LicenseCodeStatus.InStock" selected="@(Model.StatusFilter == LicenseCodeStatus.InStock)">@Localizer["In Stock"]</option>
+                </select>
+            </div>
+            <div class="col-12 col-md-2">
+                <button type="submit" class="btn btn-outline-primary w-100">@Localizer["Search"]</button>
+            </div>
+        </form>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead>
+                <tr>
+                    <th>@Localizer["Code"]</th>
+                    <th>@Localizer["Status"]</th>
+                    <th>@Localizer["Channel"]</th>
+                    <th>@Localizer["Owner / Recipient"]</th>
+                    <th>@Localizer["Order / Reason"]</th>
+                    <th>@Localizer["Devices"]</th>
+                    <th>@Localizer["Issued At"]</th>
+                    <th class="text-end">@Localizer["Actions"]</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.Licenses.Any())
+                {
+                    <tr>
+                        <td colspan="8" class="text-center text-muted py-4">@Localizer["No matching licenses found."]</td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var item in Model.Licenses)
+                    {
+                        var activeCount = item.Activations.Count(a => a.IsActive);
+                        var lifetimeCount = item.Activations.Count;
+                        <tr>
+                            <td class="font-monospace">@LicenseCodeFormatter.FormatDisplay(item.Code)</td>
+                            <td>
+                                @if (item.Status == LicenseCodeStatus.Issued)
+                                {
+                                    <span class="badge bg-success">@Localizer["Issued"]</span>
+                                }
+                                else if (item.Status == LicenseCodeStatus.InStock)
+                                {
+                                    <span class="badge bg-secondary">@Localizer["In Stock"]</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">@item.Status</span>
+                                }
+                            </td>
+                            <td>@item.Channel</td>
+                            <td>
+                                @if (item.OwnerUser != null)
+                                {
+                                    <div>@item.OwnerUser.DisplayName (@item.OwnerUser.Email)</div>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(item.RecipientNote))
+                                {
+                                    <small class="text-muted">@item.RecipientNote</small>
+                                }
+                            </td>
+                            <td>
+                                @if (!string.IsNullOrWhiteSpace(item.ExternalOrderId))
+                                {
+                                    <div class="font-monospace small">@item.ExternalOrderId</div>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(item.IssueReason))
+                                {
+                                    <small class="text-muted">@item.IssueReason</small>
+                                }
+                            </td>
+                            <td>@activeCount / @item.MaxActiveDevices (@lifetimeCount / @item.MaxLifetimeDevices)</td>
+                            <td>
+                                @if (item.IssuedAtUtc.HasValue)
+                                {
+                                    <label data-utc-time="@item.IssuedAtUtc.Value.ToHtmlDateTime()"></label>
+                                }
+                            </td>
+                            <td class="text-end">
+                                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary">@Localizer["Details"]</a>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
