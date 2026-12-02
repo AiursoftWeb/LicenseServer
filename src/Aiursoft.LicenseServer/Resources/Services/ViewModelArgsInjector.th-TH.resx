@@ -33,6 +33,9 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>เทมเพลต Aiursoft</value>
   </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS ศูนย์รวมใบอนุญาต</value>
+  </data>
   <data name="Anonymous" xml:space="preserve">
     <value>ไม่ระบุชื่อ</value>
   </data>
@@ -54,6 +57,9 @@
   <data name="Click to login" xml:space="preserve">
     <value>คลิกเพื่อเข้าสู่ระบบ</value>
   </data>
+  <data name="Contact" xml:space="preserve">
+    <value>ติดต่อ</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>สร้างบทบาท</value>
   </data>
@@ -71,6 +77,9 @@
   </data>
   <data name="Delete User" xml:space="preserve">
     <value>ลบผู้ใช้</value>
+  </data>
+  <data name="Devices &amp; Licenses" xml:space="preserve">
+    <value>อุปกรณ์และใบอนุญาต</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>ไดเรกทอรี</value>
@@ -102,6 +111,18 @@
   <data name="Internal Server Error" xml:space="preserve">
     <value>ข้อผิดพลาดของเซิร์ฟเวอร์ภายใน</value>
   </data>
+  <data name="License Details" xml:space="preserve">
+    <value>รายละเอียดใบอนุญาต</value>
+  </data>
+  <data name="License Management" xml:space="preserve">
+    <value>การจัดการใบอนุญาต</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>พูลใบอนุญาต</value>
+  </data>
+  <data name="Licensing" xml:space="preserve">
+    <value>การออกใบอนุญาต</value>
+  </data>
   <data name="Lockout" xml:space="preserve">
     <value>บล็อกการเข้าถึง</value>
   </data>
@@ -113,6 +134,9 @@
   </data>
   <data name="Manage" xml:space="preserve">
     <value>จัดการ</value>
+  </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>อุปกรณ์และใบอนุญาตของฉัน</value>
   </data>
   <data name="Not Found" xml:space="preserve">
     <value>ไม่พบ</value>
@@ -126,11 +150,17 @@
   <data name="Personal" xml:space="preserve">
     <value>ส่วนตัว</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>นโยบายความเป็นส่วนตัว</value>
+  </data>
   <data name="Profile" xml:space="preserve">
     <value>โปรไฟล์</value>
   </data>
   <data name="Profile Settings" xml:space="preserve">
     <value>การตั้งค่าโปรไฟล์</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>นโยบายการคืนเงิน</value>
   </data>
   <data name="Register" xml:space="preserve">
     <value>สมัครสมาชิก</value>
@@ -156,6 +186,9 @@
   <data name="Template" xml:space="preserve">
     <value>แม่แบบ</value>
   </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>ข้อกำหนดในการให้บริการ</value>
+  </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>ไม่ได้รับอนุญาต</value>
   </data>
@@ -164,6 +197,12 @@
   </data>
   <data name="Users" xml:space="preserve">
     <value>ผู้ใช้</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>ตรวจสอบและทดสอบ</value>
+  </data>
+  <data name="Verify Activation Code" xml:space="preserve">
+    <value>ตรวจสอบรหัสการเปิดใช้งาน</value>
   </data>
 
 </root>

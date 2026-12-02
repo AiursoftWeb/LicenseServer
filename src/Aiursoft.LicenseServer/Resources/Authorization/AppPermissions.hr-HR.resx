@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Omogućuje dodjeljivanje ili uklanjanje uloga za bilo kojeg korisnika.</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>Omogućuje promjenu statusa licence, prilagodbu ograničenja aktivnih/doživotnih uređaja i ponovno postavljanje vezanih uređaja.</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>Omogućuje pregledavanje licenci, vezanih vlasnika, ID-jeva narudžbi, razloga poklona, vezanih uređaja i revizijskih zapisa.</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>Omogućuje izdavanje ili darivanje aktivacijskih kodova iz licence poola.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Omogućuje izmjenu imena uloga i njihovih dodijeljenih dozvola.</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>Dodjeljuje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se svi postavke i predmemori ponovno učitati.</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>Izdavanje licenci</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Upravljanje globalnim postavkama</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>Upravljanje ograničenjima i statusom licenci</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>Pregled svih licenci</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>Čitanje dopuštenja</value>

@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>允許對任何使用者指派或移除角色。</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>允許變更授權狀態、調整啟用/終身裝置數量上限，以及重設已綁定的裝置。</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>允許檢視授權碼、綁定擁有者、訂單編號、贈送原因、綁定裝置以及稽核日誌。</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>允許從授權池中發行或贈送啟用碼。</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>允許修改角色名稱及其分配的權限。</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>授予重新啟動應用程式實例的權限。可能導致服務中斷，但所有設定和快取都將重新載入。</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>發行授權</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>管理全域設定</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>管理授權限制與狀態</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>檢視所有授權</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>讀取權限</value>

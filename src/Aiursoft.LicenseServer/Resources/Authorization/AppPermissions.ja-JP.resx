@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>任意のユーザーに対してロールの割り当てまたは削除を許可します。</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>ライセンス状態の変更、アクティブ/ライフタイムデバイス数制限の調整、およびバインド済みデバイスのリセットを許可します。</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>ライセンスコード、紐付け所有者、注文ID、ギフト理由、紐付けデバイス、監査ログの閲覧を許可します。</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>ライセンスプールからアクティベーションコードを発行または贈呈することを許可します。</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>ロール名とその割り当てられた権限の変更を許可します。</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>アプリケーションインスタンスの再起動を許可します。可用性の中断を引き起こす可能性がありますが、すべての設定とキャッシュは再読み込みされます。</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>ライセンス発行</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>グローバル設定の管理</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>ライセンス制限とステータスの管理</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>すべてのライセンスを表示</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>権限の閲覧</value>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>活躍裝置</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>操作者</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>您確定要將此授權上所有目前處於啟用狀態的裝置標記為已移除嗎？此操作將記錄在稽核日誌中。</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>稽核日誌</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>稽核原因</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>返回授權池</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>已綁定裝置</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>綁定擁有者</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>複製啟用碼</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>複製指紋雜湊</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>裝置</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>外部訂單編號</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>硬體指紋雜湊</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>庫存中</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>發行原因</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>已發行</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>簽發者</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>最後啟用</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>最後 IP</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>授權</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>授權總覽與配額</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>授權池</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>終身不同硬體</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>主機板</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>沒有記錄到任何裝置啟用。</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>收件人備註</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>已退款</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>已移除</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>重設啟用中的裝置</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>重設所有活躍裝置</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>已撤銷</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>儲存變更</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>狀態與限制控制</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>支援期間</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>測試驗證 / 啟用</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>時間</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>總數</value>
+  </data>
+
+</root>

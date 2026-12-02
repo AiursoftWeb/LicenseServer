@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>모든 사용자에게 역할을 할당하거나 제거할 수 있습니다.</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>라이선스 상태를 변경하고, 활성/평생 장치 한도를 조정하며, 바인딩된 장치를 재설정할 수 있습니다.</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>라이선스 코드, 바인딩된 소유자, 주문 ID, 선물 사유, 바인딩된 장치, 감사 로그를 검사할 수 있습니다.</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>라이선스 풀에서 활성화 코드를 발급하거나 선물하는 것을 허용합니다.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>역할 이름과 할당된 권한을 수정할 수 있습니다.</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>애플리케이션 인스턴스를 재시작할 수 있는 권한을 부여합니다. 가용성 중단을 초래할 수 있으나 모든 설정과 캐시가 다시 로드됩니다.</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>라이선스 발급</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>전역 설정 관리</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>라이선스 한도 및 상태 관리</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>모든 라이선스 읽기</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>권한 읽기</value>
