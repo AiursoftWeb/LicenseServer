@@ -2,16 +2,70 @@
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.Licensing
 @model Aiursoft.LicenseServer.Models.LicensesViewModels.DetailsViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" />
+}
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/license-portal.js" defer></script>
+}
 
-<div class="row mb-2 mb-xl-3">
-    <div class="col-auto d-none d-sm-block">
-        <h3>@Localizer["License Details"] #@Model.License.Id</h3>
+@{
+    var formattedCode = LicenseCodeFormatter.FormatDisplay(Model.License.Code);
+    var activeCount = Model.License.Activations.Count(a => a.IsActive);
+    var lifetimeCount = Model.License.Activations.Count;
+    var activePct = DevicePresentationHelper.GetUsagePercent(activeCount, Model.License.MaxActiveDevices);
+    var activeBarClass = DevicePresentationHelper.GetUsageBarClass(activeCount, Model.License.MaxActiveDevices);
+    var lifetimePct = DevicePresentationHelper.GetUsagePercent(lifetimeCount, Model.License.MaxLifetimeDevices);
+    var lifetimeBarClass = DevicePresentationHelper.GetUsageBarClass(lifetimeCount, Model.License.MaxLifetimeDevices);
+    var channelMeta = DevicePresentationHelper.GetChannelMeta(Model.License.Channel);
+}
+
+<nav aria-label="breadcrumb" class="mb-2">
+    <ol class="breadcrumb mb-0 small">
+        <li class="breadcrumb-item"><a asp-action="Index">@Localizer["License Pool"]</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@Localizer["License"] #@Model.License.Id</li>
+    </ol>
+</nav>
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+            <h3 class="mb-0 font-monospace fw-semibold">@formattedCode</h3>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-lp-copy="@formattedCode" title="@Localizer["Copy activation code"]">
+                <span data-lp-icon="copy"><i data-lucide="copy" style="width: 14px; height: 14px;"></i></span>
+                <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+            </button>
+            @if (Model.License.Status == LicenseCodeStatus.Issued)
+            {
+                <span class="badge bg-success-subtle text-success">
+                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Issued"]
+                </span>
+            }
+            else if (Model.License.Status == LicenseCodeStatus.InStock)
+            {
+                <span class="badge bg-secondary-subtle text-secondary">@Localizer["In Stock"]</span>
+            }
+            else
+            {
+                <span class="badge bg-danger-subtle text-danger">@Model.License.Status</span>
+            }
+            <span class="badge @channelMeta.BadgeClass">
+                <i class="align-middle me-1" data-lucide="@channelMeta.Icon" style="width: 13px; height: 13px;"></i>@Model.License.Channel
+            </span>
+        </div>
+        <div class="text-muted small">
+            @Localizer["Edition"]: <code>@Model.License.ProductEdition</code> &middot; ID #@Model.License.Id
+        </div>
     </div>
-    <div class="col-auto ms-auto text-end mt-n1">
-        <a asp-action="Verify" asp-route-code="@LicenseCodeFormatter.FormatDisplay(Model.License.Code)" class="btn btn-outline-primary me-1">
-            @Localizer["Test Verify / Activate"]
+    <div class="col-auto d-flex gap-2">
+        <a asp-action="Verify" asp-route-code="@formattedCode" class="btn btn-outline-primary">
+            <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["Test Verify / Activate"]
         </a>
-        <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Back to Pool"]</a>
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Pool"]
+        </a>
     </div>
 </div>
 
@@ -23,50 +77,55 @@
     </div>
 }
 
-<div class="row">
-    <div class="col-12 col-lg-7 mb-3">
-        <div class="card h-100">
-            <div class="card-header">
-                <h5 class="card-title mb-0 font-monospace">@LicenseCodeFormatter.FormatDisplay(Model.License.Code)</h5>
+<div class="row g-3 mb-4">
+    <div class="col-12 col-lg-7 d-flex">
+        <div class="card lp-card w-100">
+            <div class="card-header py-3">
+                <h5 class="card-title mb-0">@Localizer["License Overview & Quotas"]</h5>
             </div>
-            <div class="card-body">
-                <dl class="row mb-0">
-                    <dt class="col-sm-4">@Localizer["Product Edition"]</dt>
-                    <dd class="col-sm-8">@Model.License.ProductEdition</dd>
+            <div class="card-body p-4">
+                <div class="row g-3 mb-4">
+                    <div class="col-12 col-sm-6">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span class="text-muted">@Localizer["Active Devices"]</span>
+                            <span class="fw-semibold">@activeCount / @Model.License.MaxActiveDevices</span>
+                        </div>
+                        <div class="progress lp-progress">
+                            <div class="progress-bar @activeBarClass" role="progressbar" style="width: @activePct%;" aria-valuenow="@activePct" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span class="text-muted">@Localizer["Lifetime Distinct Hardware"]</span>
+                            <span class="fw-semibold">@lifetimeCount / @Model.License.MaxLifetimeDevices</span>
+                        </div>
+                        <div class="progress lp-progress">
+                            <div class="progress-bar @lifetimeBarClass" role="progressbar" style="width: @lifetimePct%;" aria-valuenow="@lifetimePct" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
 
-                    <dt class="col-sm-4">@Localizer["Status"]</dt>
-                    <dd class="col-sm-8">@Model.License.Status</dd>
+                <dl class="row mb-0 small">
+                    <dt class="col-sm-4 text-muted mb-2">@Localizer["Bound Owner"]</dt>
+                    <dd class="col-sm-8 mb-2">@(Model.License.OwnerUser != null ? $"{Model.License.OwnerUser.DisplayName} ({Model.License.OwnerUser.Email})" : "-")</dd>
 
-                    <dt class="col-sm-4">@Localizer["Channel"]</dt>
-                    <dd class="col-sm-8">@Model.License.Channel</dd>
+                    <dt class="col-sm-4 text-muted mb-2">@Localizer["Issued By"]</dt>
+                    <dd class="col-sm-8 mb-2">@(Model.License.IssuedByUser?.DisplayName ?? "-")</dd>
 
-                    <dt class="col-sm-4">@Localizer["Bound Owner"]</dt>
-                    <dd class="col-sm-8">@(Model.License.OwnerUser != null ? $"{Model.License.OwnerUser.DisplayName} ({Model.License.OwnerUser.Email})" : "-")</dd>
+                    <dt class="col-sm-4 text-muted mb-2">@Localizer["External Order ID"]</dt>
+                    <dd class="col-sm-8 font-monospace mb-2">@(Model.License.ExternalOrderId ?? "-")</dd>
 
-                    <dt class="col-sm-4">@Localizer["Issued By"]</dt>
-                    <dd class="col-sm-8">@(Model.License.IssuedByUser?.DisplayName ?? "-")</dd>
+                    <dt class="col-sm-4 text-muted mb-2">@Localizer["Recipient Note"]</dt>
+                    <dd class="col-sm-8 mb-2">@(Model.License.RecipientNote ?? "-")</dd>
 
-                    <dt class="col-sm-4">@Localizer["External Order ID"]</dt>
-                    <dd class="col-sm-8 font-monospace">@(Model.License.ExternalOrderId ?? "-")</dd>
+                    <dt class="col-sm-4 text-muted mb-2">@Localizer["Issue Reason"]</dt>
+                    <dd class="col-sm-8 mb-2">@(Model.License.IssueReason ?? "-")</dd>
 
-                    <dt class="col-sm-4">@Localizer["Recipient Note"]</dt>
-                    <dd class="col-sm-8">@(Model.License.RecipientNote ?? "-")</dd>
-
-                    <dt class="col-sm-4">@Localizer["Issue Reason"]</dt>
-                    <dd class="col-sm-8">@(Model.License.IssueReason ?? "-")</dd>
-
-                    <dt class="col-sm-4">@Localizer["Device Limits"]</dt>
-                    <dd class="col-sm-8">
-                        @Model.License.Activations.Count(a => a.IsActive) / @Model.License.MaxActiveDevices (@Localizer["Active"])
-                        &middot;
-                        @Model.License.Activations.Count / @Model.License.MaxLifetimeDevices (@Localizer["Lifetime Distinct"])
-                    </dd>
-
-                    <dt class="col-sm-4">@Localizer["Support Window"]</dt>
-                    <dd class="col-sm-8">
+                    <dt class="col-sm-4 text-muted mb-0">@Localizer["Support Window"]</dt>
+                    <dd class="col-sm-8 mb-0">
                         @if (Model.License.SupportExpiresAtUtc.HasValue)
                         {
-                            <label data-utc-time="@Model.License.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></label>
+                            <span data-utc-time="@Model.License.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
                         }
                         else
                         {
@@ -80,14 +139,14 @@
 
     @if (Model.CanManageLimitsAndStatus)
     {
-        <div class="col-12 col-lg-5 mb-3">
-            <div class="card h-100">
-                <div class="card-header">
+        <div class="col-12 col-lg-5 d-flex">
+            <div class="card lp-card w-100">
+                <div class="card-header py-3">
                     <h5 class="card-title mb-0">@Localizer["Status & Limits Control"]</h5>
                 </div>
-                <div class="card-body">
+                <div class="card-body p-4">
                     <form asp-action="UpdateControl" asp-route-id="@Model.License.Id" method="post">
-                        <div class="mb-2">
+                        <div class="mb-3">
                             <label asp-for="EditStatus" class="form-label"></label>
                             <select asp-for="EditStatus" class="form-select">
                                 <option value="@LicenseCodeStatus.Issued">@Localizer["Issued"]</option>
@@ -96,7 +155,7 @@
                                 <option value="@LicenseCodeStatus.InStock">@Localizer["In Stock"]</option>
                             </select>
                         </div>
-                        <div class="row g-2 mb-2">
+                        <div class="row g-2 mb-3">
                             <div class="col-6">
                                 <label asp-for="EditMaxActiveDevices" class="form-label"></label>
                                 <input asp-for="EditMaxActiveDevices" type="number" class="form-control" min="1" max="1000" />
@@ -110,30 +169,32 @@
                             <label asp-for="EditReason" class="form-label"></label>
                             <input asp-for="EditReason" class="form-control" placeholder="@Localizer["Audit reason"]" />
                         </div>
-                        <button type="submit" class="btn btn-primary w-100 mb-2">@Localizer["Save Changes"]</button>
+                        <button type="submit" class="btn btn-primary w-100 mb-2">
+                            <i class="align-middle me-1" data-lucide="save"></i> @Localizer["Save Changes"]
+                        </button>
                     </form>
-                    <form asp-action="ResetDevices" asp-route-id="@Model.License.Id" method="post">
-                        <button type="submit" class="btn btn-outline-danger w-100">@Localizer["Reset All Active Devices"]</button>
-                    </form>
+                    <button type="button" class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#resetDevicesModal">
+                        <i class="align-middle me-1" data-lucide="rotate-ccw"></i> @Localizer["Reset All Active Devices"]
+                    </button>
                 </div>
             </div>
         </div>
     }
 </div>
 
-<div class="card mb-3">
-    <div class="card-header">
+<div class="card lp-card mb-4">
+    <div class="card-header py-3 d-flex justify-content-between align-items-center">
         <h5 class="card-title mb-0">@Localizer["Bound Devices"]</h5>
+        <span class="badge bg-primary-subtle text-primary">@activeCount @Localizer["Active"] / @lifetimeCount @Localizer["Total"]</span>
     </div>
     <div class="table-responsive">
-        <table class="table table-striped mb-0">
+        <table class="table table-hover align-middle mb-0">
             <thead>
                 <tr>
+                    <th>@Localizer["Device"]</th>
                     <th>@Localizer["State"]</th>
-                    <th>@Localizer["Hostname"]</th>
                     <th>@Localizer["Motherboard"]</th>
-                    <th>@Localizer["Nickname"]</th>
-                    <th>@Localizer["Fingerprint"]</th>
+                    <th>@Localizer["Hardware Fingerprint Hash"]</th>
                     <th>@Localizer["Last IP"]</th>
                     <th>@Localizer["Last Activated"]</th>
                     @if (Model.CanManageLimitsAndStatus)
@@ -146,30 +207,60 @@
                 @if (!Model.License.Activations.Any())
                 {
                     <tr>
-                        <td colspan="8" class="text-center text-muted py-3">@Localizer["No device activations recorded."]</td>
+                        <td colspan="7" class="text-center text-muted py-4">@Localizer["No device activations recorded."]</td>
                     </tr>
                 }
                 else
                 {
                     @foreach (var device in Model.License.Activations)
                     {
+                        var category = DevicePresentationHelper.ClassifyDevice(device.MotherboardModel, device.Hostname);
+                        var iconName = DevicePresentationHelper.GetLucideIcon(category);
+                        var iconClass = DevicePresentationHelper.GetCategoryIconClass(category);
+                        var displayName = DevicePresentationHelper.GetDisplayName(device);
+                        var shortFp = device.HardwareFingerprintHash.Length > 14
+                            ? $"{device.HardwareFingerprintHash[..14]}..."
+                            : device.HardwareFingerprintHash;
+
                         <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="lp-device-icon-sm @iconClass">
+                                        <i data-lucide="@iconName"></i>
+                                    </span>
+                                    <div>
+                                        <div class="fw-semibold">@displayName</div>
+                                        @if (!string.IsNullOrWhiteSpace(device.Hostname))
+                                        {
+                                            <div class="small text-muted">@device.Hostname</div>
+                                        }
+                                    </div>
+                                </div>
+                            </td>
                             <td>
                                 @if (device.IsActive)
                                 {
-                                    <span class="badge bg-success">@Localizer["Active"]</span>
+                                    <span class="badge bg-success-subtle text-success">
+                                        <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
+                                    </span>
                                 }
                                 else
                                 {
-                                    <span class="badge bg-secondary">@Localizer["Removed"]</span>
+                                    <span class="badge bg-secondary-subtle text-secondary">@Localizer["Removed"]</span>
                                 }
                             </td>
-                            <td>@device.Hostname</td>
-                            <td>@device.MotherboardModel</td>
-                            <td>@(device.Nickname ?? "-")</td>
-                            <td class="font-monospace small">@device.HardwareFingerprintHash</td>
-                            <td class="font-monospace small">@device.LastIpAddress</td>
-                            <td><label data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></label></td>
+                            <td class="text-muted">@device.MotherboardModel</td>
+                            <td>
+                                <div class="d-flex align-items-center gap-1">
+                                    <code class="small" title="@device.HardwareFingerprintHash">@shortFp</code>
+                                    <button type="button" class="btn btn-sm btn-link p-0 text-muted" data-lp-copy="@device.HardwareFingerprintHash" title="@Localizer["Copy fingerprint hash"]">
+                                        <span data-lp-icon="copy"><i data-lucide="copy" style="width: 13px; height: 13px;"></i></span>
+                                        <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 13px; height: 13px;"></i></span>
+                                    </button>
+                                </div>
+                            </td>
+                            <td class="font-monospace small text-muted">@device.LastIpAddress</td>
+                            <td class="small text-muted"><span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span></td>
                             @if (Model.CanManageLimitsAndStatus)
                             {
                                 <td class="text-end">
@@ -190,12 +281,12 @@
     </div>
 </div>
 
-<div class="card">
-    <div class="card-header">
+<div class="card lp-card">
+    <div class="card-header py-3">
         <h5 class="card-title mb-0">@Localizer["Audit Log"]</h5>
     </div>
     <div class="table-responsive">
-        <table class="table table-sm mb-0">
+        <table class="table table-sm table-hover align-middle mb-0">
             <thead>
                 <tr>
                     <th>@Localizer["Time"]</th>
@@ -209,14 +300,41 @@
                 @foreach (var log in Model.License.AuditLogs)
                 {
                     <tr>
-                        <td><label data-utc-time="@log.CreatedAtUtc.ToHtmlDateTime()"></label></td>
-                        <td><span class="badge bg-light text-dark">@log.Action</span></td>
+                        <td class="small text-muted"><span data-utc-time="@log.CreatedAtUtc.ToHtmlDateTime()"></span></td>
+                        <td><span class="badge bg-secondary-subtle text-body">@log.Action</span></td>
                         <td>@(log.ActorUser?.DisplayName ?? "-")</td>
-                        <td class="font-monospace small">@(log.IpAddress ?? "-")</td>
-                        <td>@log.Detail</td>
+                        <td class="font-monospace small text-muted">@(log.IpAddress ?? "-")</td>
+                        <td class="small">@log.Detail</td>
                     </tr>
                 }
             </tbody>
         </table>
     </div>
 </div>
+
+@if (Model.CanManageLimitsAndStatus)
+{
+    <div class="modal fade" id="resetDevicesModal" tabindex="-1" aria-labelledby="resetDevicesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <form asp-action="ResetDevices" asp-route-id="@Model.License.Id" method="post">
+                    <div class="modal-header">
+                        <h5 class="modal-title text-danger" id="resetDevicesModalLabel">
+                            <i class="align-middle me-1" data-lucide="rotate-ccw"></i> @Localizer["Reset All Active Devices"]
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-0">
+                            @Localizer["Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log."]
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                        <button type="submit" class="btn btn-danger">@Localizer["Reset Active Devices"]</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+}

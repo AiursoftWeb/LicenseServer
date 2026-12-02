@@ -1,18 +1,47 @@
 @model Aiursoft.LicenseServer.Models.LicensesViewModels.VerifyViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" />
+}
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/license-portal.js" defer></script>
+}
 
-<div class="row mb-2 mb-xl-3">
-    <div class="col-auto d-none d-sm-block">
-        <h3>@Localizer["Verify & Activate Playground"]</h3>
+<nav aria-label="breadcrumb" class="mb-2">
+    <ol class="breadcrumb mb-0 small">
+        <li class="breadcrumb-item"><a asp-action="Index">@Localizer["License Pool"]</a></li>
+        <li class="breadcrumb-item active" aria-current="page">@Localizer["Verify & Test"]</li>
+    </ol>
+</nav>
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["Verify & Activate Playground"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Administrative workbench for testing license precheck, online Ed25519 activation, and signed license envelope verification."]
+        </p>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Pool"]
+        </a>
     </div>
 </div>
 
-<div class="row">
-    <div class="col-12 col-lg-6 mb-3">
-        <div class="card h-100">
-            <div class="card-header">
-                <h5 class="card-title mb-0">@Localizer["Precheck & Online Activation"]</h5>
+<div class="row g-3">
+    <div class="col-12 col-lg-6 d-flex">
+        <div class="card lp-card w-100">
+            <div class="card-header py-3 d-flex align-items-center gap-2">
+                <span class="lp-device-icon-sm lp-icon-desktop">
+                    <i data-lucide="cpu"></i>
+                </span>
+                <div>
+                    <h5 class="card-title mb-0">@Localizer["Precheck & Online Activation"]</h5>
+                    <small class="text-muted">@Localizer["Simulates /api/pro/precheck and /api/pro/activate"]</small>
+                </div>
             </div>
-            <div class="card-body">
+            <div class="card-body p-4">
                 <form asp-action="Verify" method="post">
                     <div class="mb-3">
                         <label asp-for="ActivationCode" class="form-label"></label>
@@ -40,12 +69,12 @@
                     </div>
                     <input type="hidden" asp-for="SignedPayloadBase64" />
                     <input type="hidden" asp-for="SignedSignatureBase64" />
-                    <div class="d-flex gap-2">
+                    <div class="d-flex gap-2 flex-wrap">
                         <button type="submit" name="actionType" value="precheck" class="btn btn-outline-primary">
-                            @Localizer["Precheck (Read-Only)"]
+                            <i class="align-middle me-1" data-lucide="search-check"></i> @Localizer["Precheck (Read-Only)"]
                         </button>
                         <button type="submit" name="actionType" value="activate" class="btn btn-primary">
-                            @Localizer["Activate & Sign (Ed25519)"]
+                            <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Activate & Sign (Ed25519)"]
                         </button>
                     </div>
                 </form>
@@ -55,9 +84,8 @@
                     <div class="alert @(Model.PrecheckResult.Eligible ? "alert-success" : "alert-warning") mt-3 mb-0">
                         <div class="alert-message">
                             <strong>@Localizer["Precheck Result"]:</strong> @Model.PrecheckResult.Message
-                            <div class="small mt-1">
-                                Valid=@Model.PrecheckResult.Valid, Eligible=@Model.PrecheckResult.Eligible,
-                                Devices=@Model.PrecheckResult.ActiveDevices/@Model.PrecheckResult.MaxActiveDevices
+                            <div class="small mt-1 font-monospace">
+                                Valid=@Model.PrecheckResult.Valid &middot; Eligible=@Model.PrecheckResult.Eligible &middot; Devices=@Model.PrecheckResult.ActiveDevices/@Model.PrecheckResult.MaxActiveDevices
                                 @if (!string.IsNullOrWhiteSpace(Model.PrecheckResult.ErrorCode))
                                 {
                                     <span>(@Model.PrecheckResult.ErrorCode)</span>
@@ -72,7 +100,7 @@
                     <div class="alert @(Model.ActivateResult.Success ? "alert-success" : "alert-danger") mt-3 mb-0">
                         <div class="alert-message">
                             <strong>@Localizer["Activation Result"]:</strong> @Model.ActivateResult.Message
-                            <div class="small mt-1">
+                            <div class="small mt-1 font-monospace">
                                 Devices=@Model.ActivateResult.ActiveDevices/@Model.ActivateResult.MaxActiveDevices
                                 @if (!string.IsNullOrWhiteSpace(Model.ActivateResult.ErrorCode))
                                 {
@@ -86,12 +114,18 @@
         </div>
     </div>
 
-    <div class="col-12 col-lg-6 mb-3">
-        <div class="card h-100">
-            <div class="card-header">
-                <h5 class="card-title mb-0">@Localizer["Verify Signed License Envelope (Ed25519)"]</h5>
+    <div class="col-12 col-lg-6 d-flex">
+        <div class="card lp-card w-100">
+            <div class="card-header py-3 d-flex align-items-center gap-2">
+                <span class="lp-device-icon-sm lp-icon-success">
+                    <i data-lucide="shield-check"></i>
+                </span>
+                <div>
+                    <h5 class="card-title mb-0">@Localizer["Verify Signed License Envelope (Ed25519)"]</h5>
+                    <small class="text-muted">@Localizer["Validates Base64 payload and Ed25519 detached signature"]</small>
+                </div>
             </div>
-            <div class="card-body">
+            <div class="card-body p-4">
                 <form asp-action="Verify" method="post">
                     <input type="hidden" asp-for="ActivationCode" />
                     <input type="hidden" asp-for="HwFingerprintHash" />
@@ -99,32 +133,55 @@
                     <input type="hidden" asp-for="MotherboardModel" />
                     <input type="hidden" asp-for="Hostname" />
                     <div class="mb-3">
-                        <label asp-for="SignedPayloadBase64" class="form-label"></label>
-                        <textarea asp-for="SignedPayloadBase64" class="form-control font-monospace" rows="4"></textarea>
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label asp-for="SignedPayloadBase64" class="form-label mb-0"></label>
+                            @if (!string.IsNullOrWhiteSpace(Model.SignedPayloadBase64))
+                            {
+                                <button type="button" class="btn btn-sm btn-link p-0 text-muted" data-lp-copy="@Model.SignedPayloadBase64">
+                                    <span data-lp-icon="copy"><i data-lucide="copy" style="width: 14px; height: 14px;"></i></span>
+                                    <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+                                </button>
+                            }
+                        </div>
+                        <textarea asp-for="SignedPayloadBase64" class="form-control font-monospace small" rows="4"></textarea>
                     </div>
                     <div class="mb-3">
-                        <label asp-for="SignedSignatureBase64" class="form-label"></label>
-                        <textarea asp-for="SignedSignatureBase64" class="form-control font-monospace" rows="3"></textarea>
+                        <div class="d-flex justify-content-between align-items-center mb-1">
+                            <label asp-for="SignedSignatureBase64" class="form-label mb-0"></label>
+                            @if (!string.IsNullOrWhiteSpace(Model.SignedSignatureBase64))
+                            {
+                                <button type="button" class="btn btn-sm btn-link p-0 text-muted" data-lp-copy="@Model.SignedSignatureBase64">
+                                    <span data-lp-icon="copy"><i data-lucide="copy" style="width: 14px; height: 14px;"></i></span>
+                                    <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 14px; height: 14px;"></i></span>
+                                </button>
+                            }
+                        </div>
+                        <textarea asp-for="SignedSignatureBase64" class="form-control font-monospace small" rows="3"></textarea>
                     </div>
                     <button type="submit" name="actionType" value="verify-envelope" class="btn btn-success">
-                        @Localizer["Verify Ed25519 Signature"]
+                        <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["Verify Ed25519 Signature"]
                     </button>
                 </form>
 
                 @if (Model.VerifyResult != null)
                 {
                     <div class="alert @(Model.VerifyResult.Valid ? "alert-success" : "alert-danger") mt-3 mb-0">
-                        <div class="alert-message">
+                        <div class="alert-message w-100">
                             <strong>@Model.VerifyResult.Message</strong>
                             @if (Model.VerifyResult.Payload != null)
                             {
-                                <div class="small font-monospace mt-2">
-                                    edition=@Model.VerifyResult.Payload.ProductEdition |
-                                    key_id=@Model.VerifyResult.Payload.KeyId |
-                                    license_id=@Model.VerifyResult.Payload.LicenseId |
-                                    suffix=****-@Model.VerifyResult.Payload.LicenseCodeSuffix |
-                                    activated_at=@Model.VerifyResult.Payload.ActivatedAt
-                                </div>
+                                <dl class="row small font-monospace mt-2 mb-0">
+                                    <dt class="col-4">edition</dt>
+                                    <dd class="col-8 mb-1">@Model.VerifyResult.Payload.ProductEdition</dd>
+                                    <dt class="col-4">key_id</dt>
+                                    <dd class="col-8 mb-1">@Model.VerifyResult.Payload.KeyId</dd>
+                                    <dt class="col-4">license_id</dt>
+                                    <dd class="col-8 mb-1">@Model.VerifyResult.Payload.LicenseId</dd>
+                                    <dt class="col-4">suffix</dt>
+                                    <dd class="col-8 mb-1">****-@Model.VerifyResult.Payload.LicenseCodeSuffix</dd>
+                                    <dt class="col-4">activated_at</dt>
+                                    <dd class="col-8 mb-0">@Model.VerifyResult.Payload.ActivatedAt</dd>
+                                </dl>
                             }
                         </div>
                     </div>

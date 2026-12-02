@@ -1,96 +1,113 @@
 @model Aiursoft.LicenseServer.Models.HomeViewModels.IndexViewModel
-@using System.Globalization
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
     <link rel="stylesheet" href="~/styles/site.css" xmlns="http://www.w3.org/1999/html"/>
     <link rel="stylesheet" href="~/styles/marketing.css" xmlns="http://www.w3.org/1999/html"/>
+    <link rel="stylesheet" href="~/styles/license-portal.css" xmlns="http://www.w3.org/1999/html"/>
 }
 
 <vc:marketing-navbar></vc:marketing-navbar>
 
-<section class="landing-intro text-bg-dark pt-5 pt-lg-6 pb-5 pb-lg-7">
+<section class="landing-intro lp-hero-section text-bg-dark pt-5 pt-lg-6 pb-5 pb-lg-7">
     <div class="landing-intro-content container h-100">
         <div class="row align-items-center h-100 g-5">
             <div class="col-lg-6">
-                <span class="badge badge-subtle-primary p-1">@Localizer["AnduinOS 2 Pro"]</span>
-                <span class="badge badge-subtle-primary p-1">@Localizer["Ed25519 Offline Licensing"]</span>
-                <span class="badge badge-subtle-primary p-1">@Localizer["Zero Background Daemon"]</span>
-                <h1 id="main-slogan" class="my-4 text-white" style="font-size: 3rem;">
-                    @Localizer["AnduinOS"] <span class="text-primary">@Localizer["License Center"]</span>
+                <span class="badge badge-subtle-primary px-2 py-1 me-1">@Localizer["AnduinOS 2 Pro"]</span>
+                <span class="badge badge-subtle-primary px-2 py-1 me-1">@Localizer["Up to 7 Active Devices"]</span>
+                <span class="badge badge-subtle-primary px-2 py-1">@Localizer["Works Offline Forever"]</span>
+                <h1 id="main-slogan" class="my-4 text-white fw-semibold" style="font-size: 3rem; line-height: 1.15;">
+                    @Localizer["Your AnduinOS Devices,"] <span class="text-primary">@Localizer["All in One Place."]</span>
                 </h1>
-                <p class="text-lg text-white-50">
-                    @Localizer["Redeem activation codes, manage your personal AnduinOS 2 Pro devices, and verify our public Ed25519 signing key and offline hash archive."]
+                <p class="text-lg text-white-50 mb-4">
+                    @Localizer["Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime."]
                 </p>
-                <div class="my-4 d-flex gap-2 flex-wrap">
-                    <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill">
-                        <i class="align-middle" data-lucide="key-round"></i> @Localizer["My Licenses & Devices"]
+                <div class="d-flex gap-2 flex-wrap">
+                    <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill px-4">
+                        <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Manage My Devices"]
                     </a>
-                    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-outline-light btn-lg btn-pill">
-                        <i class="align-middle" data-lucide="layout-dashboard"></i> @Localizer["Open Dashboard"]
+                    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-outline-light btn-lg btn-pill px-4">
+                        <i class="align-middle me-1" data-lucide="layout-dashboard"></i> @Localizer["Open Dashboard"]
                     </a>
                     <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg btn-pill">
-                        <i class="align-middle" data-lucide="sparkles"></i> @Localizer["Learn About Pro"]
+                        <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Explore Pro"]
                     </a>
                 </div>
             </div>
 
             <div class="col-lg-6">
-                <div class="card bg-body-tertiary text-body border-0 shadow-lg">
-                    <div class="card-header d-flex justify-content-between align-items-center">
-                        <h5 class="card-title mb-0">
-                            <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["Public Cryptographic Root of Trust"]
-                        </h5>
-                        @if (Model.PoolInitiated)
-                        {
-                            <span class="badge bg-success">@Localizer["Live"]</span>
-                        }
-                        else
-                        {
-                            <span class="badge bg-warning text-dark">@Localizer["Initializing"]</span>
-                        }
+                <div class="lp-hero-showcase text-white">
+                    <div class="lp-hero-showcase-header d-flex justify-content-between align-items-center">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="lp-device-icon-sm lp-icon-desktop">
+                                <i data-lucide="shield-check"></i>
+                            </span>
+                            <div>
+                                <div class="fw-semibold text-white">@Localizer["AnduinOS 2 Pro"]</div>
+                                <div class="small text-white-50">@Localizer["Personal Account Preview"]</div>
+                            </div>
+                        </div>
+                        <span class="badge bg-success-subtle text-success border border-success border-opacity-25 px-2 py-1">
+                            <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
+                        </span>
                     </div>
-                    <div class="card-body">
-                        <dl class="row mb-0 small">
-                            <dt class="col-sm-4 text-muted">@Localizer["Product Edition"]</dt>
-                            <dd class="col-sm-8"><code>@Model.ProductEdition</code></dd>
 
-                            <dt class="col-sm-4 text-muted">@Localizer["Signing Key ID"]</dt>
-                            <dd class="col-sm-8">
-                                <code>@(string.IsNullOrWhiteSpace(Model.SigningKeyId) ? "-" : Model.SigningKeyId)</code>
-                                <span class="text-muted">(Ed25519)</span>
-                            </dd>
+                    <div class="p-4">
+                        <div class="d-flex justify-content-between align-items-center small mb-2">
+                            <span class="text-white-50">@Localizer["Active Devices"]</span>
+                            <span class="fw-semibold text-white">3 / 7</span>
+                        </div>
+                        <div class="progress lp-progress mb-4" style="background-color: rgba(255,255,255,0.12);">
+                            <div class="progress-bar bg-primary" role="progressbar" style="width: 43%;" aria-valuenow="43" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
 
-                            <dt class="col-sm-4 text-muted">@Localizer["Offline Hash Pool"]</dt>
-                            <dd class="col-sm-8">
-                                <strong>@Model.TotalCodes.ToString("N0", CultureInfo.InvariantCulture)</strong>
-                                @if (Model.HashIndexLoaded)
-                                {
-                                    var mib = (Model.HashIndexMemoryBytes / (1024.0 * 1024.0)).ToString("F2", CultureInfo.InvariantCulture);
-                                    <span class="text-muted">(@mib MiB)</span>
-                                }
-                            </dd>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="lp-hero-device-row d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <span class="lp-device-icon-sm lp-icon-desktop">
+                                        <i data-lucide="monitor"></i>
+                                    </span>
+                                    <div class="min-w-0">
+                                        <div class="fw-semibold text-white text-truncate">@Localizer["Studio Workstation"]</div>
+                                        <div class="small text-white-50 text-truncate">ASUSTeK ProArt X870E</div>
+                                    </div>
+                                </div>
+                                <span class="badge bg-success bg-opacity-25 text-success flex-shrink-0">@Localizer["Active"]</span>
+                            </div>
 
-                            <dt class="col-sm-4 text-muted">@Localizer["Public Key"]</dt>
-                            <dd class="col-sm-8 text-break">
-                                <code class="small">@(string.IsNullOrWhiteSpace(Model.SigningPublicKeyBase64) ? "-" : Model.SigningPublicKeyBase64)</code>
-                            </dd>
+                            <div class="lp-hero-device-row d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <span class="lp-device-icon-sm lp-icon-laptop">
+                                        <i data-lucide="laptop"></i>
+                                    </span>
+                                    <div class="min-w-0">
+                                        <div class="fw-semibold text-white text-truncate">@Localizer["Work ThinkPad"]</div>
+                                        <div class="small text-white-50 text-truncate">Lenovo ThinkPad X1 Carbon</div>
+                                    </div>
+                                </div>
+                                <span class="badge bg-success bg-opacity-25 text-success flex-shrink-0">@Localizer["Active"]</span>
+                            </div>
 
-                            <dt class="col-sm-4 text-muted">@Localizer["Archive SHA-256"]</dt>
-                            <dd class="col-sm-8 text-break mb-0">
-                                <code class="small">@(string.IsNullOrWhiteSpace(Model.ArchiveSha256) ? "-" : Model.ArchiveSha256)</code>
-                            </dd>
-                        </dl>
-                    </div>
-                    <div class="card-footer d-flex flex-wrap gap-2">
-                        <a href="/archive/pro-public.key" class="btn btn-sm btn-outline-primary">
-                            <i class="align-middle" data-lucide="file-key-2"></i> pro-public.key
-                        </a>
-                        <a href="/archive/licenses.bin.sig" class="btn btn-sm btn-outline-secondary">
-                            <i class="align-middle" data-lucide="file-check-2"></i> licenses.bin.sig
-                        </a>
-                        <a href="/archive/licenses.bin" class="btn btn-sm btn-outline-secondary">
-                            <i class="align-middle" data-lucide="download"></i> licenses.bin
-                        </a>
+                            <div class="lp-hero-device-row d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <span class="lp-device-icon-sm lp-icon-vm">
+                                        <i data-lucide="layers"></i>
+                                    </span>
+                                    <div class="min-w-0">
+                                        <div class="fw-semibold text-white text-truncate">@Localizer["Dev Sandbox VM"]</div>
+                                        <div class="small text-white-50 text-truncate">QEMU Standard PC</div>
+                                    </div>
+                                </div>
+                                <span class="badge bg-success bg-opacity-25 text-success flex-shrink-0">@Localizer["Active"]</span>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4 pt-3 border-top border-white border-opacity-10 small text-white-50">
+                            <span>
+                                <i class="align-middle me-1 text-primary" data-lucide="headphones" style="width: 15px; height: 15px;"></i>
+                                @Localizer["Official Support Included"]
+                            </span>
+                            <span>@Localizer["4 Urgent · 25 Standard / yr"]</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -101,48 +118,49 @@
 <section class="py-6">
     <div class="container">
         <div class="mb-5 text-center">
-            <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Privacy-First Licensing"]</span>
-            <h2 class="h1">@Localizer["Built to Respect Users — Never Lock You Out."]</h2>
+            <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Designed Around You"]</span>
+            <h2 class="h1">@Localizer["Simple Licensing That Stays Out of Your Way."]</h2>
+            <p class="text-muted fs-lg mb-0">@Localizer["No nags, no lockouts, and full control over the computers you own."]</p>
         </div>
 
         <div class="row g-4">
             <div class="col-12 col-md-4 d-flex">
-                <div class="d-flex align-items-start py-2">
-                    <div class="landing-feature">
-                        <i data-lucide="wifi-off"></i>
-                    </div>
-                    <div class="flex-grow-1">
-                        <h4 class="mt-0">@Localizer["Permanent Offline Activation"]</h4>
-                        <p class="text-muted">
-                            @Localizer["Online activation issues a locally signed Ed25519 license file. No background daemon, no boot service, and no desktop watermark—your activated AnduinOS 2 Pro stays usable offline permanently."]
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-device-icon lp-icon-laptop mb-3">
+                            <i data-lucide="laptop"></i>
+                        </div>
+                        <h4 class="mb-2">@Localizer["Up to 7 Active Computers"]</h4>
+                        <p class="text-muted mb-0">
+                            @Localizer["Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot."]
                         </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 d-flex">
-                <div class="d-flex align-items-start py-2">
-                    <div class="landing-feature">
-                        <i data-lucide="laptop"></i>
-                    </div>
-                    <div class="flex-grow-1">
-                        <h4 class="mt-0">@Localizer["Self-Service Device Management"]</h4>
-                        <p class="text-muted">
-                            @Localizer["Each personal activation code supports up to 7 active devices across the AnduinOS 2.x series. Redeem official or channel codes and remove retired machines anytime in My Licenses."]
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-device-icon lp-icon-success mb-3">
+                            <i data-lucide="wifi-off"></i>
+                        </div>
+                        <h4 class="mb-2">@Localizer["Activate Once, Use Offline Forever"]</h4>
+                        <p class="text-muted mb-0">
+                            @Localizer["No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline."]
                         </p>
                     </div>
                 </div>
             </div>
 
             <div class="col-12 col-md-4 d-flex">
-                <div class="d-flex align-items-start py-2">
-                    <div class="landing-feature">
-                        <i data-lucide="lock-open"></i>
-                    </div>
-                    <div class="flex-grow-1">
-                        <h4 class="mt-0">@Localizer["Zero Data Lockout & Minimal Data"]</h4>
-                        <p class="text-muted">
-                            @Localizer["Community Edition sends zero activation data. Pro activation hashes hardware identifiers locally—raw motherboard serials never leave your device, and your encrypted disks are never locked."]
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-device-icon lp-icon-desktop mb-3">
+                            <i data-lucide="lock-open"></i>
+                        </div>
+                        <h4 class="mb-2">@Localizer["Your Files Always Stay Yours"]</h4>
+                        <p class="text-muted mb-0">
+                            @Localizer["We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected."]
                         </p>
                     </div>
                 </div>
@@ -151,18 +169,60 @@
     </div>
 </section>
 
-<section class="py-5 bg-light">
+<section class="py-6 bg-body-tertiary border-top border-bottom">
+    <div class="container">
+        <div class="mb-5 text-center">
+            <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["How It Works"]</span>
+            <h2 class="h1">@Localizer["Get Started in Three Easy Steps"]</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-start gap-3">
+                    <span class="lp-step-num">1</span>
+                    <div>
+                        <h5 class="mb-1">@Localizer["Redeem Your Activation Code"]</h5>
+                        <p class="text-muted mb-0">@Localizer["Sign in and add your 20-character activation code to link it safely to your account."]</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-start gap-3">
+                    <span class="lp-step-num">2</span>
+                    <div>
+                        <h5 class="mb-1">@Localizer["Activate Your Computers"]</h5>
+                        <p class="text-muted mb-0">@Localizer["Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically."]</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-start gap-3">
+                    <span class="lp-step-num">3</span>
+                    <div>
+                        <h5 class="mb-1">@Localizer["Organize & Get Official Support"]</h5>
+                        <p class="text-muted mb-0">@Localizer["Label each PC, free slots whenever you switch hardware, and check your official support plan anytime."]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-6">
     <div class="container text-center">
-        <h3 class="mb-3">@Localizer["Already have an AnduinOS 2 Pro activation code?"]</h3>
-        <p class="text-muted mb-4">
-            @Localizer["Sign in with your AIURSOFT account to redeem your code, manage active devices, and check your official support period."]
+        <h3 class="h2 mb-3">@Localizer["Already have an AnduinOS 2 Pro activation code?"]</h3>
+        <p class="text-muted fs-lg mb-4">
+            @Localizer["Sign in to view your computers, redeem a new code, and check your official support status."]
         </p>
         <div class="d-flex justify-content-center gap-2 flex-wrap">
-            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill">
-                <i class="align-middle" data-lucide="key-round"></i> @Localizer["Go to My Licenses"]
+            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill px-4">
+                <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Go to My Devices"]
             </a>
             <a href="https://www.anduinos.com/terms.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg btn-pill">
                 @Localizer["Terms of Service"]
+            </a>
+            <a href="https://www.anduinos.com/privacy.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg btn-pill">
+                @Localizer["Privacy Policy"]
             </a>
             <a href="https://www.anduinos.com/refund.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg btn-pill">
                 @Localizer["Refund Policy"]

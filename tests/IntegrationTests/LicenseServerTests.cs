@@ -421,19 +421,40 @@ public class LicenseServerTests : TestBase
     {
         await EnsurePoolReadyAsync();
 
-        // Anonymous users redirected to login on /Licenses and /MyLicenses
+        // Anonymous users redirected to login on /Licenses, /Licenses/Verify, and /MyLicenses
         Assert.AreEqual(HttpStatusCode.Found, (await Http.GetAsync("/Licenses")).StatusCode);
+        Assert.AreEqual(HttpStatusCode.Found, (await Http.GetAsync("/Licenses/Verify")).StatusCode);
         Assert.AreEqual(HttpStatusCode.Found, (await Http.GetAsync("/MyLicenses")).StatusCode);
 
-        // Regular user cannot access /Licenses (403 redirect to /Error/Code403), but CAN access /MyLicenses and /Licenses/Verify
+        // Regular user cannot access admin /Licenses or /Licenses/Verify, and /MyLicenses stays consumer-friendly
         await RegisterAndLoginAsync();
 
         var licensesResp = await Http.GetAsync("/Licenses");
         Assert.AreEqual(HttpStatusCode.Redirect, licensesResp.StatusCode);
         Assert.Contains("Code403", licensesResp.Headers.Location?.OriginalString ?? string.Empty);
 
+        var regularVerifyResp = await Http.GetAsync("/Licenses/Verify");
+        Assert.AreEqual(HttpStatusCode.Redirect, regularVerifyResp.StatusCode);
+        Assert.Contains("Code403", regularVerifyResp.Headers.Location?.OriginalString ?? string.Empty);
+
         var myLicensesResp = await Http.GetAsync("/MyLicenses");
         Assert.AreEqual(HttpStatusCode.OK, myLicensesResp.StatusCode);
+        var myLicensesHtml = await myLicensesResp.Content.ReadAsStringAsync();
+        Assert.Contains("My Devices", myLicensesHtml);
+        Assert.DoesNotContain("Ed25519", myLicensesHtml);
+        Assert.DoesNotContain("Fingerprint", myLicensesHtml);
+        Assert.DoesNotContain("Test Activate", myLicensesHtml);
+
+        // Admin CAN access /Licenses (with cryptographic artifacts) and /Licenses/Verify workbench
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        await LoginAsAdmin();
+
+        var adminLicensesResp = await Http.GetAsync("/Licenses");
+        Assert.AreEqual(HttpStatusCode.OK, adminLicensesResp.StatusCode);
+        var adminLicensesHtml = await adminLicensesResp.Content.ReadAsStringAsync();
+        Assert.Contains("/archive/pro-public.key", adminLicensesHtml);
+        Assert.Contains("/archive/licenses.bin", adminLicensesHtml);
+        Assert.Contains("Ed25519", adminLicensesHtml);
 
         var verifyGetResp = await Http.GetAsync("/Licenses/Verify");
         Assert.AreEqual(HttpStatusCode.OK, verifyGetResp.StatusCode);
