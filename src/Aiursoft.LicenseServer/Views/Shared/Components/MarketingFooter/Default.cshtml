@@ -8,7 +8,7 @@
                     <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" loading="lazy" />
                 </div>
                 <p class="text-white-50">
-                    @Localizer["Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application."]
+                    @Localizer["Official licensing, offline archive verification, and personal device management portal for AnduinOS 2 Pro, operated by AIURSOFT LIMITED."]
                 </p>
                 <div class="dropdown mt-3 mb-3">
                     @{
@@ -30,30 +30,33 @@
                 </div>
             </div>
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
-                <h4 class="text-light fs-5">@Localizer["Resources"]</h4>
+                <h4 class="text-light fs-5">@Localizer["AnduinOS"]</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
                     <li class="mt-2">
-                        <a href="https://template-docs.aiursoft.com/Tutorial/before.html" class="text-white-50">@Localizer["Get Started"]</a>
+                        <a href="https://www.anduinos.com" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["Home"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="https://template-docs.aiursoft.com/" class="text-white-50">@Localizer["Documentation"]</a>
+                        <a href="https://www.anduinos.com/pro" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS Pro"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="https://github.com/aiursoftweb/template/discussions" class="text-white-50">@Localizer["Community"]</a>
+                        <a href="https://docs.anduinos.com" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["Documentation"]</a>
                     </li>
                 </ul>
             </div>
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
-                <h4 class="text-light fs-5">@Localizer["Project"]</h4>
+                <h4 class="text-light fs-5">@Localizer["Licensing"]</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
                     <li class="mt-2">
-                        <a href="https://github.com/aiursoftweb/template" class="text-white-50">@Localizer["Source Code"]</a>
+                        <a asp-controller="MyLicenses" asp-action="Index" class="text-white-50">@Localizer["My Licenses"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="https://github.com/aiursoftweb/template/issues" class="text-white-50">@Localizer["Report an Issue"]</a>
+                        <a href="/archive/pro-public.key" class="text-white-50">@Localizer["Public Signing Key"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="https://github.com/aiursoftweb/template/pulls" class="text-white-50">@Localizer["Contributions"]</a>
+                        <a href="/archive/licenses.bin.sig" class="text-white-50">@Localizer["Archive Signature"]</a>
+                    </li>
+                    <li class="mt-2">
+                        <a href="/archive/licenses.bin" class="text-white-50">@Localizer["Offline Hash Archive"]</a>
                     </li>
                 </ul>
             </div>
@@ -61,16 +64,28 @@
                 <h4 class="text-light fs-5">@Localizer["Legal"]</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
                     <li class="mt-2">
-                        <a href="https://github.com/AiursoftWeb/Template/blob/master/LICENSE" class="text-white-50">@Localizer["Licence"]</a>
+                        <a href="https://www.anduinos.com/terms.html" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["Terms of Service"]</a>
+                    </li>
+                    <li class="mt-2">
+                        <a href="https://www.anduinos.com/privacy.html" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["Privacy Policy"]</a>
+                    </li>
+                    <li class="mt-2">
+                        <a href="https://www.anduinos.com/refund.html" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["Refund Policy"]</a>
+                    </li>
+                    <li class="mt-2">
+                        <a href="mailto:leadership@aiursoft.com" class="text-white-50">@Localizer["Contact Us"]</a>
                     </li>
                 </ul>
             </div>
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
-                <h4 class="text-light fs-5">@Localizer["Social"]</h4>
+                <h4 class="text-light fs-5">@Localizer["Community"]</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
                     <li class="mt-2">
                         <i class="fa-brands fa-github"></i>
-                        <a href="https://github.com/aiursoftweb" class="text-white-50" target="_blank">@Localizer["Github"]</a>
+                        <a href="https://github.com/Anduin2017/AnduinOS" class="text-white-50" target="_blank" rel="noopener noreferrer">@Localizer["GitHub"]</a>
+                    </li>
+                    <li class="mt-2">
+                        <a href="https://www.aiursoft.com" class="text-white-50" target="_blank" rel="noopener noreferrer">Aiursoft</a>
                     </li>
                 </ul>
             </div>
@@ -78,11 +93,11 @@
         <div class="row">
             <div class="col-lg-12">
                 <p class="text-white-50 mt-4 text-center mb-0">
-                    © @DateTime.Now.Year <a href="@Model.BrandHomeUrl" target="_blank">@Model.BrandName</a>
+                    © @DateTime.Now.Year <a href="@Model.BrandHomeUrl" target="_blank" rel="noopener noreferrer">@Model.BrandName</a>
                     @if (!string.IsNullOrWhiteSpace(Model.Icp) && System.Globalization.CultureInfo.CurrentCulture.Name == "zh-CN")
                     {
                         <span> | </span>
-                        <a href="https://beian.miit.gov.cn/" target="_blank">@Model.Icp</a>
+                        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">@Model.Icp</a>
                     }
                 </p>
             </div>

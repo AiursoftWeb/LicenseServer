@@ -28,7 +28,7 @@ public class SettingsMap
             Name = Localizer["Project Name"],
             Description = Localizer["The name of the project displayed in the frontend."],
             Type = SettingType.Text,
-            DefaultValue = "Aiursoft LicenseServer"
+            DefaultValue = "AnduinOS License Center"
         },
         new GlobalSettingDefinition
         {
@@ -36,7 +36,7 @@ public class SettingsMap
             Name = Localizer["Brand Name"],
             Description = Localizer["The brand name displayed in the footer."],
             Type = SettingType.Text,
-            DefaultValue = "Aiursoft"
+            DefaultValue = "AIURSOFT LIMITED"
         },
         new GlobalSettingDefinition
         {
@@ -44,7 +44,7 @@ public class SettingsMap
             Name = Localizer["Brand Home URL"],
             Description = Localizer[" The link to the brand's home page."],
             Type = SettingType.Text,
-            DefaultValue = "https://www.aiursoft.com/"
+            DefaultValue = "https://www.anduinos.com/"
         },
         new GlobalSettingDefinition
         {
