@@ -1,18 +1,21 @@
 using Aiursoft.LicenseServer.Authorization;
+using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.DashboardViewModels;
 using Aiursoft.LicenseServer.Services;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
 [LimitPerMin]
 public class DashboardController(
-    LicensePoolService poolService,
-    LicenseHashIndexService hashIndex,
+    UserManager<User> userManager,
+    TemplateDbContext db,
     IAuthorizationService authorizationService) : Controller
 {
     [RenderInNavBar(
@@ -25,22 +28,46 @@ public class DashboardController(
         LinkOrder = 1)]
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
     {
-        var state = await poolService.GetPoolStateAsync(cancellationToken);
-        var canReadAll = User.Identity?.IsAuthenticated == true &&
+        var isSignedIn = User.Identity?.IsAuthenticated == true;
+        var canReadAll = isSignedIn &&
                          (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanReadAllLicenses)).Succeeded;
 
         var model = new IndexViewModel
         {
-            PoolInitiated = state is { Initiated: true },
-            ProductEdition = state?.ProductEdition ?? "anduinos-pro-2",
-            TotalCodes = state?.TotalCodes ?? 0,
-            SigningKeyId = state?.SigningKeyId ?? string.Empty,
-            ArchiveSha256 = state?.ArchiveSha256 ?? string.Empty,
-            HashIndexLoaded = hashIndex.IsLoaded,
-            HashIndexCount = hashIndex.Count,
-            HashIndexMemoryBytes = hashIndex.MemoryBytes,
+            IsSignedIn = isSignedIn,
             CanReadAllLicenses = canReadAll
         };
+
+        if (isSignedIn)
+        {
+            var user = await userManager.GetUserAsync(User);
+            if (user != null)
+            {
+                model.UserDisplayName = string.IsNullOrWhiteSpace(user.DisplayName)
+                    ? user.UserName ?? string.Empty
+                    : user.DisplayName;
+
+                var licenses = await db.LicenseCodes
+                    .AsNoTracking()
+                    .Include(c => c.Activations.OrderByDescending(a => a.IsActive).ThenByDescending(a => a.LastActivatedAtUtc))
+                    .Where(c => c.OwnerUserId == user.Id)
+                    .OrderByDescending(c => c.BoundAtUtc)
+                    .ToListAsync(cancellationToken);
+
+                var activeLicenses = licenses.Where(l => l.Status == LicenseCodeStatus.Issued).ToList();
+                var activeDevices = licenses
+                    .SelectMany(l => l.Activations.Where(a => a.IsActive))
+                    .OrderByDescending(a => a.LastActivatedAtUtc)
+                    .ToList();
+
+                model.Licenses = licenses;
+                model.ActiveDevices = activeDevices;
+                model.TotalActiveDevices = activeDevices.Count;
+                model.TotalDeviceSlots = activeLicenses.Sum(l => l.MaxActiveDevices);
+                model.SupportSummary = LicenseManagementService.CalculateUnifiedSupportSummary(licenses);
+            }
+        }
+
         return this.StackView(model);
     }
 }

@@ -266,12 +266,13 @@ public class LicensesController(
         return RedirectToAction(nameof(Details), new { id });
     }
 
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
     [RenderInNavBar(
-        NavGroupName = "Features",
-        NavGroupOrder = 1,
-        CascadedLinksGroupName = "Licenses",
-        CascadedLinksIcon = "key-round",
-        CascadedLinksOrder = 2,
+        NavGroupName = "Administration",
+        NavGroupOrder = 9999,
+        CascadedLinksGroupName = "Licensing",
+        CascadedLinksIcon = "shield-check",
+        CascadedLinksOrder = 9997,
         LinkText = "Verify & Test",
         LinkOrder = 2)]
     public IActionResult Verify(string? code)
@@ -288,6 +289,7 @@ public class LicensesController(
 
     [HttpPost]
     [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
     public async Task<IActionResult> Verify(
         VerifyViewModel model,
         string actionType,

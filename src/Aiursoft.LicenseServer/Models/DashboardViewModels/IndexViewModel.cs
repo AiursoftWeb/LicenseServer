@@ -1,3 +1,5 @@
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Layout;
 
 namespace Aiursoft.LicenseServer.Models.DashboardViewModels;
@@ -9,13 +11,12 @@ public class IndexViewModel : UiStackLayoutViewModel
         PageTitle = "Dashboard";
     }
 
-    public bool PoolInitiated { get; set; }
-    public string ProductEdition { get; set; } = "anduinos-pro-2";
-    public int TotalCodes { get; set; }
-    public string SigningKeyId { get; set; } = string.Empty;
-    public string ArchiveSha256 { get; set; } = string.Empty;
-    public bool HashIndexLoaded { get; set; }
-    public int HashIndexCount { get; set; }
-    public long HashIndexMemoryBytes { get; set; }
+    public bool IsSignedIn { get; set; }
+    public string UserDisplayName { get; set; } = string.Empty;
     public bool CanReadAllLicenses { get; set; }
+    public List<LicenseCode> Licenses { get; set; } = [];
+    public List<LicenseActivation> ActiveDevices { get; set; } = [];
+    public int TotalActiveDevices { get; set; }
+    public int TotalDeviceSlots { get; set; }
+    public AccountSupportSummary SupportSummary { get; set; } = new(false, null, 0);
 }

@@ -22,7 +22,10 @@
     <ProjectReference Include="..\src\Aiursoft.LicenseServer\Aiursoft.LicenseServer.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../src/Aiursoft.LicenseServer/wwwroot/scripts/uploader.js" TargetPath="wwwroot/scripts/uploader.js" CopyToOutputDirectory="PreserveNewest" />
-    <None Include="../src/Aiursoft.LicenseServer/wwwroot/styles/uploader.css" TargetPath="wwwroot/styles/uploader.css" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/scripts/**/*" TargetPath="wwwroot/scripts/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/styles/**/*" TargetPath="wwwroot/styles/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/images/default-avatar.jpg" TargetPath="wwwroot/images/default-avatar.jpg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/logo.svg" TargetPath="wwwroot/logo.svg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/favicon.svg" TargetPath="wwwroot/favicon.svg" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

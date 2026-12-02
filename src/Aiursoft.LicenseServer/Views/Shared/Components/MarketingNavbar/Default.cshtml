@@ -2,9 +2,9 @@
 
 <nav class="navbar navbar-expand-md navbar-dark bg-dark landing-navbar">
     <div class="container">
-        <a class="navbar-brand landing-brand text-white" href="/">
+        <a class="navbar-brand landing-brand text-white d-flex align-items-center gap-2" href="/">
             <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" />
-            @Model.ProjectName
+            <span>@Model.ProjectName</span>
         </a>
         <ul class="navbar-nav ms-auto">
             <li class="nav-item">
@@ -18,10 +18,10 @@
             </li>
         </ul>
         <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-lg btn-primary btn-pill my-2 my-sm-0 ms-3">
-            <i class="align-middle" data-lucide="key-round"></i> @Localizer["My Licenses"]
+            <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["My Devices"]
         </a>
-        <a asp-controller="Dashboard" asp-action="Index" class="btn btn-lg btn-outline-light btn-pill my-2 my-sm-0 ms-3">
-            <i class="align-middle" data-lucide="layout-dashboard"></i> @Localizer["Dashboard"]
+        <a asp-controller="Dashboard" asp-action="Index" class="btn btn-lg btn-outline-light btn-pill my-2 my-sm-0 ms-2">
+            <i class="align-middle me-1" data-lucide="layout-dashboard"></i> @Localizer["Dashboard"]
         </a>
     </div>
 </nav>

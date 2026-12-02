@@ -21,10 +21,10 @@ public class MyLicensesController(
     [RenderInNavBar(
         NavGroupName = "Features",
         NavGroupOrder = 1,
-        CascadedLinksGroupName = "Licenses",
-        CascadedLinksIcon = "key-round",
+        CascadedLinksGroupName = "Devices & Licenses",
+        CascadedLinksIcon = "laptop",
         CascadedLinksOrder = 2,
-        LinkText = "My Licenses",
+        LinkText = "My Devices & Licenses",
         LinkOrder = 1)]
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
     {
@@ -89,7 +89,7 @@ public class MyLicensesController(
         var ok = await licenseService.RemoveDeviceAsync(
             licenseId, activationId, user.Id, allowAnyOwner: false, ip, cancellationToken);
         TempData[ok ? "StatusMessage" : "ErrorMessage"] = ok
-            ? "Device removed. The active slot is now available."
+            ? "Device removed. The slot is now available for another computer."
             : "Could not remove the specified device.";
         return RedirectToAction(nameof(Index));
     }
@@ -111,8 +111,8 @@ public class MyLicensesController(
         var ok = await licenseService.RenameDeviceAsync(
             licenseId, activationId, nickname, user.Id, allowAnyOwner: false, cancellationToken);
         TempData[ok ? "StatusMessage" : "ErrorMessage"] = ok
-            ? "Device nickname updated."
-            : "Could not update device nickname.";
+            ? "Device name updated."
+            : "Could not update device name.";
         return RedirectToAction(nameof(Index));
     }
 }

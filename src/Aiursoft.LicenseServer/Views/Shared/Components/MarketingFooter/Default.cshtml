@@ -4,11 +4,12 @@
     <div class="container">
         <div class="row mb-4">
             <div class="col-12 col-lg-4">
-                <div class="mb-3">
+                <div class="mb-3 d-flex align-items-center gap-2">
                     <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" loading="lazy" />
+                    <span class="text-white fw-semibold">@Localizer["AnduinOS License Center"]</span>
                 </div>
                 <p class="text-white-50">
-                    @Localizer["Official licensing, offline archive verification, and personal device management portal for AnduinOS 2 Pro, operated by AIURSOFT LIMITED."]
+                    @Localizer["Your official account portal for managing AnduinOS 2 Pro activation codes, personal computers, and support benefits, operated by AIURSOFT LIMITED."]
                 </p>
                 <div class="dropdown mt-3 mb-3">
                     @{
@@ -44,19 +45,16 @@
                 </ul>
             </div>
             <div class="col-12 col-md-4 col-lg-2 mb-3 mb-md-0">
-                <h4 class="text-light fs-5">@Localizer["Licensing"]</h4>
+                <h4 class="text-light fs-5">@Localizer["Account"]</h4>
                 <ul class="list-unstyled ps-0 mb-0 mt-3">
                     <li class="mt-2">
-                        <a asp-controller="MyLicenses" asp-action="Index" class="text-white-50">@Localizer["My Licenses"]</a>
+                        <a asp-controller="MyLicenses" asp-action="Index" class="text-white-50">@Localizer["My Devices & Licenses"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="/archive/pro-public.key" class="text-white-50">@Localizer["Public Signing Key"]</a>
+                        <a asp-controller="Dashboard" asp-action="Index" class="text-white-50">@Localizer["Dashboard"]</a>
                     </li>
                     <li class="mt-2">
-                        <a href="/archive/licenses.bin.sig" class="text-white-50">@Localizer["Archive Signature"]</a>
-                    </li>
-                    <li class="mt-2">
-                        <a href="/archive/licenses.bin" class="text-white-50">@Localizer["Offline Hash Archive"]</a>
+                        <a asp-controller="Manage" asp-action="Index" class="text-white-50">@Localizer["Profile Settings"]</a>
                     </li>
                 </ul>
             </div>

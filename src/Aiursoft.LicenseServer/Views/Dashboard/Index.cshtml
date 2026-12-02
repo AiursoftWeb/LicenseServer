@@ -1,150 +1,337 @@
 @model Aiursoft.LicenseServer.Models.DashboardViewModels.IndexViewModel
-@using System.Globalization
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Licensing
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" />
+}
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/license-portal.js" defer></script>
+}
 
 <div class="container-fluid p-0">
-    <div class="row mb-3 align-items-center">
-        <div class="col">
-            <h1 class="display-4 h2 mb-1">@Localizer["AnduinOS License Center"]</h1>
-            <p class="text-muted mb-0">
-                @Localizer["Manage your AnduinOS 2 Pro activation codes, personal devices, and public Ed25519 trust artifacts."]
-            </p>
+    @if (!Model.IsSignedIn)
+    {
+        <div class="row mb-4 align-items-center g-3">
+            <div class="col">
+                <h1 class="display-4 h2 mb-1">@Localizer["AnduinOS License Center"]</h1>
+                <p class="text-muted mb-0">
+                    @Localizer["Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan."]
+                </p>
+            </div>
+            <div class="col-auto d-flex gap-2">
+                <a asp-controller="Account" asp-action="Login" class="btn btn-primary shadow-sm">
+                    <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In"]
+                </a>
+                <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
+                    <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Learn About Pro"]
+                </a>
+            </div>
         </div>
-        <div class="col-auto d-flex gap-2">
-            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary shadow-sm">
-                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["My Licenses"]
-            </a>
-            @if (Model.CanReadAllLicenses)
+
+        <div class="card lp-card mb-4">
+            <div class="card-body text-center py-5 px-4">
+                <div class="lp-empty-icon mb-3">
+                    <i data-lucide="laptop"></i>
+                </div>
+                <h3 class="mb-2">@Localizer["All Your AnduinOS 2 Pro Computers in One Place"]</h3>
+                <p class="text-muted mx-auto mb-4" style="max-width: 560px;">
+                    @Localizer["Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade."]
+                </p>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                    <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg px-4">
+                        <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In to Continue"]
+                    </a>
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                        @Localizer["Back to Home"]
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-stat-icon lp-icon-laptop mb-3">
+                            <i data-lucide="laptop"></i>
+                        </div>
+                        <h5 class="mb-1">@Localizer["Up to 7 Active Devices"]</h5>
+                        <p class="text-muted small mb-0">@Localizer["Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime."]</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-stat-icon lp-icon-success mb-3">
+                            <i data-lucide="wifi-off"></i>
+                        </div>
+                        <h5 class="mb-1">@Localizer["Works Offline Forever"]</h5>
+                        <p class="text-muted small mb-0">@Localizer["No background service and no desktop watermark—once activated, your PC stays ready even offline."]</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card lp-card-hover w-100">
+                    <div class="card-body p-4">
+                        <div class="lp-stat-icon lp-icon-desktop mb-3">
+                            <i data-lucide="headphones"></i>
+                        </div>
+                        <h5 class="mb-1">@Localizer["Official Support Included"]</h5>
+                        <p class="text-muted small mb-0">@Localizer["Includes 4 urgent and 25 standard official support requests during each active support year."]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        var activeLicensesCount = Model.Licenses.Count(l => l.Status == LicenseCodeStatus.Issued);
+        var usagePct = DevicePresentationHelper.GetUsagePercent(Model.TotalActiveDevices, Model.TotalDeviceSlots);
+        var usageBarClass = DevicePresentationHelper.GetUsageBarClass(Model.TotalActiveDevices, Model.TotalDeviceSlots);
+        var remainingDays = Model.SupportSummary.SupportExpiresAtUtc.HasValue
+            ? Math.Max(0, (int)Math.Ceiling((Model.SupportSummary.SupportExpiresAtUtc.Value - DateTime.UtcNow).TotalDays))
+            : 0;
+
+        <div class="row mb-4 align-items-center g-3">
+            <div class="col">
+                <h1 class="display-4 h2 mb-1">
+                    @if (!string.IsNullOrWhiteSpace(Model.UserDisplayName))
+                    {
+                        @Localizer["Welcome back,"] @Model.UserDisplayName
+                    }
+                    else
+                    {
+                        @Localizer["AnduinOS License Center"]
+                    }
+                </h1>
+                <p class="text-muted mb-0">
+                    @Localizer["Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan."]
+                </p>
+            </div>
+            <div class="col-auto d-flex gap-2 flex-wrap">
+                <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
+                    <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
+                </button>
+                <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-primary">
+                    <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["My Devices & Licenses"]
+                </a>
+                @if (Model.CanReadAllLicenses)
+                {
+                    <a asp-controller="Licenses" asp-action="Index" class="btn btn-outline-secondary">
+                        <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["License Pool"]
+                    </a>
+                }
+            </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card w-100">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <div class="text-muted small mb-1">@Localizer["Active Devices"]</div>
+                                <h2 class="mb-0 fw-semibold">
+                                    @Model.TotalActiveDevices
+                                    @if (Model.TotalDeviceSlots > 0)
+                                    {
+                                        <span class="fs-5 text-muted fw-normal">/ @Model.TotalDeviceSlots</span>
+                                    }
+                                </h2>
+                            </div>
+                            <span class="lp-stat-icon lp-icon-laptop">
+                                <i data-lucide="laptop"></i>
+                            </span>
+                        </div>
+                        @if (Model.TotalDeviceSlots > 0)
+                        {
+                            <div>
+                                <div class="progress lp-progress lp-progress-sm mb-2">
+                                    <div class="progress-bar @usageBarClass" role="progressbar" style="width: @usagePct%;" aria-valuenow="@usagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="small text-muted">
+                                    @(Math.Max(0, Model.TotalDeviceSlots - Model.TotalActiveDevices)) @Localizer["device slots available"]
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="small text-muted">@Localizer["Redeem an activation code to link your PCs."]</div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card w-100">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <div class="text-muted small mb-1">@Localizer["My Pro Licenses"]</div>
+                                <h2 class="mb-0 fw-semibold">@activeLicensesCount</h2>
+                            </div>
+                            <span class="lp-stat-icon lp-icon-desktop">
+                                <i data-lucide="key-round"></i>
+                            </span>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between small">
+                            <span class="text-muted">@Localizer["AnduinOS 2 Pro"]</span>
+                            <a asp-controller="MyLicenses" asp-action="Index" class="text-decoration-none fw-medium">
+                                @Localizer["Manage"] &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 d-flex">
+                <div class="card lp-card w-100">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <div class="text-muted small mb-1">@Localizer["Official Support"]</div>
+                                @if (Model.SupportSummary.HasActiveSupport && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                                {
+                                    <div class="d-flex align-items-center gap-2">
+                                        <h2 class="mb-0 fw-semibold text-success">@Localizer["Active"]</h2>
+                                        <span class="badge bg-success-subtle text-success">@remainingDays @Localizer["days left"]</span>
+                                    </div>
+                                }
+                                else if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                                {
+                                    <h2 class="mb-0 fw-semibold text-muted">@Localizer["Expired"]</h2>
+                                }
+                                else
+                                {
+                                    <h2 class="mb-0 fw-semibold text-muted">@Localizer["Not Active"]</h2>
+                                }
+                            </div>
+                            <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : "lp-icon-server")">
+                                <i data-lucide="headphones"></i>
+                            </span>
+                        </div>
+                        @if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                        {
+                            <div class="small text-muted">
+                                @Localizer["Valid through"]
+                                <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                                &middot; @Localizer["4 Urgent · 25 Standard / yr"]
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="small text-muted">@Localizer["Starts automatically when you activate a Pro license."]</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+                <h4 class="mb-0">@Localizer["Your Devices"]</h4>
+                <small class="text-muted">@Localizer["Computers currently linked to your AnduinOS 2 Pro licenses"]</small>
+            </div>
+            @if (Model.ActiveDevices.Any())
             {
-                <a asp-controller="Licenses" asp-action="Index" class="btn btn-outline-primary shadow-sm">
-                    <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["License Administration"]
+                <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-sm btn-outline-primary">
+                    @Localizer["View All & Manage"]
                 </a>
             }
         </div>
-    </div>
 
-    <div class="row g-3 mb-4">
-        <div class="col-sm-6 col-xl-3">
-            <div class="card h-100">
-                <div class="card-body">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="text-muted small">@Localizer["Pool Status"]</span>
-                        <i class="text-primary" data-lucide="database"></i>
-                    </div>
-                    <h3 class="mb-1">
-                        @if (Model.PoolInitiated)
-                        {
-                            <span class="text-success">@Localizer["Ready"]</span>
-                        }
-                        else
-                        {
-                            <span class="text-warning">@Localizer["Initializing"]</span>
-                        }
-                    </h3>
-                    <small class="text-muted"><code>@Model.ProductEdition</code></small>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-sm-6 col-xl-3">
-            <div class="card h-100">
-                <div class="card-body">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="text-muted small">@Localizer["Pre-generated Pool"]</span>
-                        <i class="text-primary" data-lucide="hash"></i>
-                    </div>
-                    <h3 class="mb-1">@Model.TotalCodes.ToString("N0", CultureInfo.InvariantCulture)</h3>
-                    <small class="text-muted">@Localizer["Offline-verifiable activation codes"]</small>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-sm-6 col-xl-3">
-            <div class="card h-100">
-                <div class="card-body">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="text-muted small">@Localizer["In-Memory Hash Filter"]</span>
-                        <i class="text-primary" data-lucide="cpu"></i>
-                    </div>
-                    <h3 class="mb-1">
-                        @if (Model.HashIndexLoaded)
-                        {
-                            @((Model.HashIndexMemoryBytes / (1024.0 * 1024.0)).ToString("F2", CultureInfo.InvariantCulture))<span class="fs-5"> MiB</span>
-                        }
-                        else
-                        {
-                            @Localizer["Not Loaded"]
-                        }
-                    </h3>
-                    <small class="text-muted">@Model.HashIndexCount.ToString("N0", CultureInfo.InvariantCulture) @Localizer["sorted 64-bit hashes"]</small>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-sm-6 col-xl-3">
-            <div class="card h-100">
-                <div class="card-body">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="text-muted small">@Localizer["Signing Key"]</span>
-                        <i class="text-primary" data-lucide="file-key-2"></i>
-                    </div>
-                    <h3 class="mb-1"><code>@(string.IsNullOrWhiteSpace(Model.SigningKeyId) ? "-" : Model.SigningKeyId)</code></h3>
-                    <small class="text-muted">Ed25519 (BouncyCastle)</small>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row g-3">
-        <div class="col-lg-6">
-            <div class="card h-100">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">@Localizer["For AnduinOS 2 Pro Users"]</h5>
-                </div>
-                <div class="card-body">
-                    <p class="text-muted">
-                        @Localizer["Sign in with your AIURSOFT account to redeem an activation code, inspect your active devices (up to 7 active devices per personal code), rename machines, or remove retired devices to free slots."]
-                    </p>
-                    <div class="d-flex gap-2 flex-wrap">
-                        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary">
-                            <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Open My Licenses"]
-                        </a>
-                        <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
-                            @Localizer["AnduinOS Pro Overview"]
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="card h-100">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">@Localizer["Public Verification & Archive Endpoints"]</h5>
-                </div>
-                <div class="card-body">
-                    <p class="text-muted mb-3">
-                        @Localizer["Public artifacts embedded into official AnduinOS ISO images for offline verification and local Ed25519 signature checks:"]
-                    </p>
-                    @if (!string.IsNullOrWhiteSpace(Model.ArchiveSha256))
-                    {
-                        <div class="mb-3 small">
-                            <span class="text-muted">@Localizer["Archive SHA-256"]:</span>
-                            <code class="d-block text-break">@Model.ArchiveSha256</code>
+        <div class="row g-3">
+            @foreach (var device in Model.ActiveDevices.Take(5))
+            {
+                var category = DevicePresentationHelper.ClassifyDevice(device.MotherboardModel, device.Hostname);
+                var iconName = DevicePresentationHelper.GetLucideIcon(category);
+                var iconClass = DevicePresentationHelper.GetCategoryIconClass(category);
+                var displayName = DevicePresentationHelper.GetDisplayName(device);
+                var hardwareSummary = DevicePresentationHelper.GetHardwareSummary(device);
+                <div class="col-12 col-md-6 col-xl-4 d-flex">
+                    <a asp-controller="MyLicenses" asp-action="Index" class="text-decoration-none text-reset w-100">
+                        <div class="card lp-device-card h-100">
+                            <div class="card-body p-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                                        <span class="lp-device-icon @iconClass">
+                                            <i data-lucide="@iconName"></i>
+                                        </span>
+                                        <span class="badge bg-success-subtle text-success px-2 py-1">
+                                            <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
+                                        </span>
+                                    </div>
+                                    <h5 class="fw-semibold mb-1 text-truncate" title="@displayName">@displayName</h5>
+                                    <div class="text-muted small text-truncate mb-2" title="@hardwareSummary">@hardwareSummary</div>
+                                </div>
+                                <div class="pt-3 mt-2 border-top d-flex justify-content-between align-items-center small text-muted">
+                                    <span>@Localizer[DevicePresentationHelper.GetCategoryLabel(category)]</span>
+                                    <span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span>
+                                </div>
+                            </div>
                         </div>
-                    }
-                    <div class="d-flex gap-2 flex-wrap">
-                        <a href="/archive/pro-public.key" class="btn btn-sm btn-outline-primary">
-                            <i class="align-middle me-1" data-lucide="file-key-2"></i> /archive/pro-public.key
-                        </a>
-                        <a href="/archive/licenses.bin.sig" class="btn btn-sm btn-outline-secondary">
-                            <i class="align-middle me-1" data-lucide="file-check-2"></i> /archive/licenses.bin.sig
-                        </a>
-                        <a href="/archive/licenses.bin" class="btn btn-sm btn-outline-secondary">
-                            <i class="align-middle me-1" data-lucide="download"></i> /archive/licenses.bin
-                        </a>
-                    </div>
+                    </a>
                 </div>
+            }
+
+            <div class="col-12 col-md-6 col-xl-4 d-flex">
+                <button type="button"
+                        class="card lp-add-card w-100 text-center d-flex justify-content-center align-items-center p-4"
+                        data-bs-toggle="modal"
+                        data-bs-target="#redeemCodeModal">
+                    <div class="d-flex flex-column align-items-center">
+                        <span class="lp-device-icon lp-icon-desktop mb-3">
+                            <i data-lucide="plus"></i>
+                        </span>
+                        <h5 class="fw-semibold mb-1">@Localizer["Redeem Activation Code"]</h5>
+                        <span class="small text-muted">@Localizer["Link a new AnduinOS 2 Pro code to your account"]</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    }
+</div>
+
+@if (Model.IsSignedIn)
+{
+    <div class="modal fade" id="redeemCodeModal" tabindex="-1" aria-labelledby="redeemCodeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <form asp-controller="MyLicenses" asp-action="Redeem" method="post">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="redeemCodeModalLabel">
+                            <i class="align-middle me-1 text-primary" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-muted small mb-3">
+                            @Localizer["Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers."]
+                        </p>
+                        <div class="mb-2">
+                            <label for="dashboardRedeemCodeInput" class="form-label fw-medium">@Localizer["Activation Code"]</label>
+                            <input id="dashboardRedeemCodeInput"
+                                   name="redeemCodeInput"
+                                   type="text"
+                                   class="form-control form-control-lg font-monospace text-center lp-redeem-input"
+                                   placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
+                                   maxlength="32"
+                                   data-lp-format-code
+                                   required />
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Redeem Code"]
+                        </button>
+                    </div>
+                </form>
             </div>
         </div>
     </div>
-</div>
+}

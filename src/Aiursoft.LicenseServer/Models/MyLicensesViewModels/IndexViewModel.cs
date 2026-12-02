@@ -9,7 +9,7 @@ public class IndexViewModel : UiStackLayoutViewModel
 {
     public IndexViewModel()
     {
-        PageTitle = "My Licenses";
+        PageTitle = "My Devices & Licenses";
     }
 
     public List<LicenseCode> Licenses { get; set; } = [];

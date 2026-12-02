@@ -79,8 +79,17 @@ public class ViewModelArgsInjector(
         _ = localizer["Not Found"];
         _ = localizer["Permission Details"];
         _ = localizer["Register"];
-    
         _ = localizer["Delete Account"];
+
+        _ = localizer["AnduinOS License Center"];
+        _ = localizer["Devices & Licenses"];
+        _ = localizer["My Devices & Licenses"];
+        _ = localizer["Licensing"];
+        _ = localizer["License Pool"];
+        _ = localizer["Verify & Test"];
+        _ = localizer["License Management"];
+        _ = localizer["License Details"];
+        _ = localizer["Verify Activation Code"];
     }
 
     public void InjectSimple(
