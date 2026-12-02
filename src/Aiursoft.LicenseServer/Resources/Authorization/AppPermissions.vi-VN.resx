@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Cho phép gán hoặc gỡ bỏ vai trò cho bất kỳ người dùng nào.</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>Cho phép thay đổi trạng thái giấy phép, điều chỉnh giới hạn thiết bị đang hoạt động/trọn đời và đặt lại các thiết bị đã liên kết.</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>Cho phép kiểm tra mã giấy phép, chủ sở hữu liên kết, ID đơn hàng, lý do tặng, thiết bị liên kết và nhật ký kiểm toán.</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>Cho phép phát hành hoặc tặng mã kích hoạt từ kho giấy phép.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Cho phép sửa đổi tên vai trò và các quyền đã được gán.</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>Cấp quyền khởi động lại phiên bản ứng dụng. Có thể gây ra gián đoạn về tính khả dụng nhưng tất cả cài đặt và bộ nhớ đệm sẽ được tải lại.</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>Phát hành giấy phép</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Quản lý Cài đặt Toàn cầu</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>Quản lý giới hạn và trạng thái giấy phép</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>Đọc Tất Cả Giấy Phép</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>Đọc Quyền</value>

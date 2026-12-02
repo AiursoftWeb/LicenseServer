@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Activation Code</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Active Devices</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>All Issued / Revoked</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>Archive SHA-256</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>Available to issue</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Channel</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>Copy SHA-256</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Copy activation code</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>Copy code</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>Device Quota</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>Generating pool in the background.</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>Gift</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>In Stock</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>Initialising...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Internal</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>Issue Activation Code</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>Issue Next Code</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Issued</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>Issued At</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>Issued Licences</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>License Pool</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>Lifetime</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>Manage pre-generated AnduinOS 2 Pro activation codes, issue licences, and inspect Ed25519 signing artefacts.</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>New Activation Code Issued</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>No matching licences found.</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>Order / Reason</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>Owner / Recipient</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>Pool &amp; RAM Index</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>Public Artifacts</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>Reason or audit note</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Refunded</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Revoked</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>Revoked / Refunded</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>Search code, order ID, recipient, reason, or owner...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>Signing Key (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Test Verify / Activate</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Verify &amp; Test</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>View Details</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>codes</value>
+  </data>
+
+</root>

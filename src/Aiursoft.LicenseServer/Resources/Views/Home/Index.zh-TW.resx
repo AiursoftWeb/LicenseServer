@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「Fire-and-forget」支援長時間執行的作業（例如電子郵件或 AI），並提供圖形使用者介面以進行佇列管理、平行處理和取消。</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 急件 · 25 標準件 / 年</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>內建的角色型存取控制（RBAC）系統，用於細粒度的權限管理。</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>使用 Aiursoft Template 成就更多</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>啟用一次，離線永久使用</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>啟用您的電腦</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>啟用裝置</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>內建 Actuator 健康檢查端點</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並始終可透過建構函式注入使用。</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>盡在一處。</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>已有 AnduinOS 2 Pro 啟用碼嗎？</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>人工智慧翻譯</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>預設 SQLite 資料庫，無需設定</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>為您量身打造</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>為所有人設計，從新手到專家皆適用。</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>開發與生產</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>開發沙箱虛擬機器</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps 原生</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>強制品質閘道</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>在 AnduinOS 2 Pro 安裝過程中或系統設定中輸入您的代碼——您的電腦將自動顯示在此處。</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>企業級 C#</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>內建 Entity Framework Core</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>探索 Pro</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>常見問題</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>通用設定</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>輕鬆三步，立即上手</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>全球拓展，無需額外努力。</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>前往我的裝置</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>前往儀表板</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>內建 Horizon</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>運作方式</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>如何取得支援？</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>K8s / Swarm 準備就緒</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>為每部電腦標示名稱，更換硬體時隨時釋放授權額度，並隨時查看您的官方支援方案。</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Lint Check</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>維持高品質程式碼</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>管理我的裝置</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>管理儀表板</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>需要第三方外掛程式</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>無背景服務、無桌面浮水印，也無需持續連線驗證。啟用後，您的 AnduinOS 2 Pro 機器將永久保持就緒狀態——即使完全離線亦然。</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>無需依賴任何雲端供應商。隨時隨地執行。</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>沒有煩人的提示，沒有鎖定，對您擁有的電腦擁有完全的控制權。</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>物件關聯映射與資料庫遷移</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>含官方支援</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>離線可用</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>一键啟動</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>開啟儀表板</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>開放原始碼</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>優化的 Docker 與 K8s 設定</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>整理並取得官方支援</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>開箱即用</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>權限偵測與同步</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>個人帳戶預覽</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>需要 Pint 或類似工具</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>預先配置的開發/生產環境管道</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>隱私權政策</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>品質門檻</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>閱讀文件</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>兌換您的啟用碼</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>兌換您的 AnduinOS 2 Pro 啟用碼，一覽與您帳戶連結的所有電腦，為每部 PC 設定友善名稱，或隨時移除舊裝置。</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>退款政策</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>需要 Laravel Socialite 設定</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>自信移轉</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>登入並輸入您的 20 位元啟用碼，即可安全地將其連結至您的帳戶。</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>登入以查看您的電腦、兌換新代碼，並檢查您的官方支援狀態。</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>簡單且容易</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>簡易授權，不打擾您的使用。</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>單一容器</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>強一致的程式碼檢查</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>工作室工作站</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>支援 JetBrains Rider，輕鬆修正程式碼風格。</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>支援 Terminus 整合</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>服務條款</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>使用 MockMvc 測試切片</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>統一身分識別</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>最多 7 台啟用中的電腦</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>最多 7 台啟用裝置</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>使用方式</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>無論是作為您 SaaS 的基礎架構、行動應用程式的後端、企業網站或個人部落格，都能完美適用。可能性永無止境。</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>在 AnduinOS 2.x 上，使用同一個個人啟用碼即可在您的桌上型電腦、筆記型電腦及備用電腦上啟用。升級或淘汰電腦？在此一鍵移除即可釋放該裝置的使用額度。</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>在 GitHub 上查看</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>我們從不鎖定您的檔案、加密磁碟或標準 Linux 工具。在同一台電腦上重新安裝 AnduinOS 時，永遠不會佔用額外的裝置槽位，您的隱私也始終受到尊重。</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>提供 WebApplicationFactory</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Windows/Linux/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>工作用 ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>永久離線可用</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>是的，Aiursoft Template 在 MIT 許可證下完全免費且開放原始碼。您可以在個人和商業專案中免費使用它，無需任何費用。</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>您需要安裝 .NET 10 SDK、npm 以及您喜愛的 IDE，例如 Visual Studio 或 JetBrains Rider。您可以在我們的文件中找到完整的設定指南。</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>您的 AnduinOS 裝置，</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>您的檔案永遠屬於您</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>您的企業使用者無需重複註冊。</value>

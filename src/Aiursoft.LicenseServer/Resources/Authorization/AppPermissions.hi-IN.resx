@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>किसी भी उपयोगकर्ता को भूमिकाएँ सौंपने या हटाने की अनुमति देता है।</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>लाइसेंस स्थिति को बदलने, सक्रिय/आजीवन डिवाइस सीमाओं को समायोजित करने, और बाउंड डिवाइस को रीसेट करने की अनुमति देता है।</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>लाइसेंस कोड, बाउंड मालिक, ऑर्डर आईडी, गिफ्ट कारण, बाउंड डिवाइस और ऑडिट लॉग की जांच की अनुमति देता है।</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>लाइसेंस पूल से एक्टिवेशन कोड जारी करने या उपहार के रूप में देने की अनुमति देता है।</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>रोल नामों और उनके सौंपे गए अनुमतियों में संशोधन की अनुमति देता है।</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>एप्लिकेशन इंस्टेंस को पुनरारंभ करने की अनुमति प्रदान करता है। इससे उपलब्धता में व्यवधान हो सकता है, लेकिन सभी सेटिंग्स और कैश पुनः लोड हो जाएंगे।</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>लाइसेंस जारी करें</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>ग्लोबल सेटिंग्स प्रबंधित करें</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>लाइसेंस सीमाओं और स्थिति का प्रबंधन</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>सभी लाइसेंस पढ़ें</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>अनुमतियाँ पढ़ें</value>

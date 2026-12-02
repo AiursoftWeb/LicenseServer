@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Дозволяє призначати або знімати ролі для будь-кого користувача.</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>Дозволяє змінювати статус ліцензії, налаштовувати обмеження на активні/безстрокові пристрої та скидати прив&apos;язані пристрої.</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>Дозволяє переглядати коди ліцензій, прив&apos;язаних власників, ідентифікатори замовлень, причини подарунку, прив&apos;язані пристрої та журнали аудиту.</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>Дозволяє видавати або дарувати коди активації з пулу ліцензій.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Дозволяє змінювати назви ролей та призначені для них дозволи.</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>Надає дозвіл на перезапуск екземпляра програми. Може призвести до перерв у доступності, але всі налаштування та кеш буде перезавантажено.</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>Видати ліцензії</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Керування загальними параметрами</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>Керування лімітами та статусом ліцензій</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>Читати всі ліцензії</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>Читати дозволи</value>

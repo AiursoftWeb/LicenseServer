@@ -27,6 +27,15 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Tillåter att tilldela eller ta bort roller för alla användare.</value>
   </data>
+  <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
+    <value>Tillåter att ändra licensstatus, justera gränser för aktiva/livstidens enheter och återställa bundna enheter.</value>
+  </data>
+  <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
+    <value>Tillåter inspektion av licenskoder, bundna ägare, ordernummer, presentanledningar, bundna enheter och revisionsloggar.</value>
+  </data>
+  <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
+    <value>Tillåter att utfärda eller ge bort aktiveringskoder från licenspoolen.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Tillåter modifiering av rollnamn och deras tilldelade behörigheter.</value>
   </data>
@@ -81,8 +90,17 @@
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
     <value>Ger tillstånd att starta om applikationsinstansen. Kan orsaka tillgänglighetsavbrott men alla inställningar och cacheminnen kommer att laddas om.</value>
   </data>
+  <data name="Issue Licenses" xml:space="preserve">
+    <value>Utfärda licenser</value>
+  </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Hantera globala inställningar</value>
+  </data>
+  <data name="Manage License Limits and Status" xml:space="preserve">
+    <value>Hantera licensgränser och status</value>
+  </data>
+  <data name="Read All Licenses" xml:space="preserve">
+    <value>Läs alla licenser</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>Läs behörigheter</value>
