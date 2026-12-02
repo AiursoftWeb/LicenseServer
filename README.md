@@ -8,6 +8,8 @@
 
 Aiursoft LicenseServer is the licensing, activation, and device management server for AnduinOS Pro.
 
+![screenshot](./screenshot.png)
+
 Default user name is `admin@default.com` and default password is `Admin@123456!`.
 
 ## Overview
