@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="25 Standard / yr" xml:space="preserve">
+    <value>25 มาตรฐาน / ปี</value>
+  </data>
+  <data name="4 Urgent / yr" xml:space="preserve">
+    <value>4 ระดับด่วน / ปี</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="Activated" xml:space="preserve">
+    <value>เปิดใช้งานแล้ว</value>
+  </data>
+  <data name="Activated Computers" xml:space="preserve">
+    <value>คอมพิวเตอร์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Added" xml:space="preserve">
+    <value>เพิ่มแล้ว</value>
+  </data>
+  <data name="Are you sure you want to remove" xml:space="preserve">
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบ</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ยกเลิก</value>
+  </data>
+  <data name="Card View" xml:space="preserve">
+    <value>มุมมองการ์ด</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>คัดลอกแล้ว</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>คัดลอกโค้ดเปิดใช้งาน</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>อุปกรณ์</value>
+  </data>
+  <data name="Device Name" xml:space="preserve">
+    <value>ชื่ออุปกรณ์</value>
+  </data>
+  <data name="Device Usage" xml:space="preserve">
+    <value>การใช้ดีไวซ์</value>
+  </data>
+  <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
+    <value>ป้อนรหัสการเปิดใช้งานนี้ระหว่างการตั้งค่า AnduinOS 2 Pro หรือในตั้งค่าระบบ คอมพิวเตอร์ของคุณจะแสดงที่นี่โดยอัตโนมัติ</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Explore AnduinOS Pro" xml:space="preserve">
+    <value>สำรวจ AnduinOS Pro</value>
+  </data>
+  <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
+    <value>ตั้งชื่อที่เข้าใจง่ายสำหรับคอมพิวเตอร์เครื่องนี้ เพื่อให้คุณจดจำได้สะดวก</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>ฮาร์ดแวร์</value>
+  </data>
+  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
+    <value>มีรหัสเปิดใช้งาน AnduinOS 2 Pro หรือไม่? เพิ่มที่นี่เพื่อติดตามคอมพิวเตอร์ที่เปิดใช้งานทั้งหมดและสิทธิประโยชน์การสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>ไม่ใช้งาน</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
+    <value>รวมคำขอรับการสนับสนุนอย่างเป็นทางการระดับเร่งด่วน 4 ครั้ง และระดับมาตรฐาน 25 ครั้งต่อปีการสนับสนุนที่ใช้งานอยู่ เมื่อมีการแลกใช้งานใบอนุญาต Pro แล้ว</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>เปิดใช้งานล่าสุด</value>
+  </data>
+  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
+    <value>ผูกโค้ดเปิดใช้งาน AnduinOS 2 Pro เข้ากับบัญชีของคุณเพื่อจัดการอุปกรณ์และดูสถานะการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>อุปกรณ์และใบอนุญาตของฉัน</value>
+  </data>
+  <data name="No Licenses Linked Yet" xml:space="preserve">
+    <value>ยังไม่ได้ผูกใบอนุญาต</value>
+  </data>
+  <data name="Not Active Yet" xml:space="preserve">
+    <value>ยังไม่ได้เปิดใช้งาน</value>
+  </data>
+  <data name="Official Support Plan" xml:space="preserve">
+    <value>แผนการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>พร้อมสำหรับคอมพิวเตอร์เครื่องแรกของคุณ</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>ใช้รหัสเปิดใช้งาน</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>ใช้รหัส</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>ใช้รหัสเปิดใช้งาน AnduinOS 2 Pro เพื่อปลดล็อกช่องอุปกรณ์ที่ใช้งานอยู่ได้สูงสุด 7 เครื่อง</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>คืนเงินแล้ว</value>
+  </data>
+  <data name="Remove device" xml:space="preserve">
+    <value>ลบอุปกรณ์</value>
+  </data>
+  <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
+    <value>การลบอุปกรณ์จะปล่อยช่องอุปกรณ์ 1 ช่องทันทีสำหรับคอมพิวเตอร์อีกเครื่อง ไฟล์และระบบปฏิบัติการของคุณบนพีซีที่ถูกลบจะไม่ถูกล็อกหรือถูกลบออกอย่างแน่นอน</value>
+  </data>
+  <data name="Rename device" xml:space="preserve">
+    <value>เปลี่ยนชื่ออุปกรณ์</value>
+  </data>
+  <data name="Save Name" xml:space="preserve">
+    <value>บันทึกชื่อ</value>
+  </data>
+  <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
+    <value>ดูคอมพิวเตอร์ทุกเครื่องที่ใช้งานร่วมกับใบอนุญาต AnduinOS 2 Pro ของคุณ ตั้งชื่อที่ชัดเจนให้แต่ละอุปกรณ์ หรือลบเครื่องที่ไม่ได้ใช้งานแล้วได้ทุกเมื่อ</value>
+  </data>
+  <data name="Show or hide full code" xml:space="preserve">
+    <value>แสดงหรือซ่อนโค้ดเต็ม</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="Switch view" xml:space="preserve">
+    <value>สลับมุมมอง</value>
+  </data>
+  <data name="Table View" xml:space="preserve">
+    <value>มุมมองตาราง</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>ใช้ได้ถึง</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>ใบอนุญาตใช้งาน (s)</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>วันที่ยังเหลืออยู่</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>สล็อตอุปกรณ์</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>เช่น สถานีทำงานสตูดิโอ, โน้ตบุ๊กทำงาน</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>ของ</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>สล็อตที่ว่างอยู่</value>
+  </data>
+
+</root>
