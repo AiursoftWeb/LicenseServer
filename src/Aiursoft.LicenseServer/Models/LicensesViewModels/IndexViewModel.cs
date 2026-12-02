@@ -15,6 +15,12 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public bool IsInitializing { get; set; }
 
+    public bool HashIndexLoaded { get; set; }
+
+    public int HashIndexCount { get; set; }
+
+    public long HashIndexMemoryBytes { get; set; }
+
     public int InStockCount { get; set; }
 
     public int IssuedCount { get; set; }

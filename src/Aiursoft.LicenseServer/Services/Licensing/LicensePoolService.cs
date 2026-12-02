@@ -17,6 +17,7 @@ public class LicensePoolService(
     IServiceScopeFactory scopeFactory,
     StorageRootPathProvider storageRootPathProvider,
     LicenseSigningService signingService,
+    LicenseHashIndexService hashIndex,
     IOptions<LicensePoolOptions> options,
     ILogger<LicensePoolService> logger) : ISingletonDependency
 {
@@ -48,7 +49,7 @@ public class LicensePoolService(
     public int GetEffectivePoolSize()
     {
         var configured = options.Value.PoolSize;
-        if (EntryExtends.IsInUnitTests() && configured >= 1_000_000)
+        if (EntryExtends.IsInUnitTests() && configured > 1_000)
         {
             return 100;
         }
@@ -58,6 +59,11 @@ public class LicensePoolService(
 
     public async Task<LicensePoolState?> GetPoolStateAsync(CancellationToken cancellationToken = default)
     {
+        if (hashIndex.TryGetCachedPoolState(out var cached) && cached is { Initiated: true })
+        {
+            return cached;
+        }
+
         using var scope = scopeFactory.CreateScope();
         var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
         return await db.LicensePoolStates.AsNoTracking().FirstOrDefaultAsync(s => s.Id == 1, cancellationToken);
@@ -92,6 +98,16 @@ public class LicensePoolService(
                 {
                     logger.LogInformation("License pool is initiated in database, rebuilding archive files on disk...");
                     await RebuildArchiveFilesFromDatabaseAsync(db, state, cancellationToken);
+                }
+                else if (!hashIndex.IsLoaded)
+                {
+                    var loaded = await hashIndex.TryLoadFromArchiveFileAsync(
+                        GetLicensesBinPath(), state, cancellationToken);
+                    if (!loaded)
+                    {
+                        logger.LogWarning("Rebuilding license archive files from database after hash index load failure...");
+                        await RebuildArchiveFilesFromDatabaseAsync(db, state, cancellationToken);
+                    }
                 }
 
                 return state;
@@ -160,6 +176,8 @@ public class LicensePoolService(
                 state.Initiated = true;
                 await db.SaveChangesAsync(cancellationToken);
 
+                hashIndex.LoadFromSortedHashes(generatedHashes, state);
+
                 sw.Stop();
                 logger.LogInformation(
                     "License pool initialization completed: {PoolSize} codes generated and archived in {ElapsedMs} ms (SHA-256: {Sha256}).",
@@ -207,6 +225,8 @@ public class LicensePoolService(
             state.ArchiveSignatureBase64 = archiveSig;
             await db.SaveChangesAsync(cancellationToken);
         }
+
+        hashIndex.LoadFromSortedHashes(sorted, state);
     }
 
     private static async Task ClearPartialLicenseCodesAsync(TemplateDbContext db, CancellationToken cancellationToken)

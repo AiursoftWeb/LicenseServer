@@ -33,7 +33,7 @@ public class LicenseServerTests : TestBase
     {
         await EnsurePoolReadyAsync();
 
-        // Check DB state
+        // Check DB state & in-memory hash index singleton
         string sampleCode;
         using (var scope = Server!.Services.CreateScope())
         {
@@ -44,6 +44,13 @@ public class LicenseServerTests : TestBase
             Assert.AreEqual(100, state.TotalCodes);
             Assert.AreEqual(100, await db.LicenseCodes.CountAsync());
             sampleCode = await db.LicenseCodes.Select(c => c.Code).FirstAsync();
+
+            var hashIndex = scope.ServiceProvider.GetRequiredService<LicenseHashIndexService>();
+            Assert.IsTrue(hashIndex.IsLoaded);
+            Assert.AreEqual(100, hashIndex.Count);
+            Assert.AreEqual(100 * sizeof(ulong), hashIndex.MemoryBytes);
+            Assert.IsTrue(hashIndex.ContainsCode(sampleCode));
+            Assert.IsFalse(hashIndex.ContainsCode("00000000000000000000"));
         }
 
         // Fetch /archive/licenses.bin
@@ -71,6 +78,28 @@ public class LicenseServerTests : TestBase
         var bogusHash = LicenseCodeFormatter.ComputeHash64(HashPrefix, "00000000000000000000");
         Assert.IsTrue(Array.BinarySearch(hashes, bogusHash) < 0, "Bogus code hash should not exist in licenses.bin.");
 
+        // Verify warm-boot reload from licenses.bin and self-healing on corrupt disk archive
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var poolService = scope.ServiceProvider.GetRequiredService<LicensePoolService>();
+            var hashIndex = scope.ServiceProvider.GetRequiredService<LicenseHashIndexService>();
+
+            hashIndex.Clear();
+            Assert.IsFalse(hashIndex.IsLoaded);
+            await poolService.EnsurePoolInitializedAsync();
+            Assert.IsTrue(hashIndex.IsLoaded);
+            Assert.AreEqual(100, hashIndex.Count);
+            Assert.IsTrue(hashIndex.ContainsCode(sampleCode));
+
+            // Corrupt licenses.bin on disk -> EnsurePoolInitializedAsync must detect SHA-256 mismatch and rebuild from DB
+            await File.WriteAllBytesAsync(poolService.GetLicensesBinPath(), [1, 2, 3, 4]);
+            hashIndex.Clear();
+            await poolService.EnsurePoolInitializedAsync();
+            Assert.IsTrue(hashIndex.IsLoaded);
+            Assert.AreEqual(100, hashIndex.Count);
+            Assert.IsTrue(hashIndex.ContainsCode(sampleCode));
+        }
+
         // Verify ETag 304 Not Modified
         using var conditionalReq = new HttpRequestMessage(HttpMethod.Get, "/archive/licenses.bin");
         conditionalReq.Headers.TryAddWithoutValidation("If-None-Match", etag);
@@ -95,6 +124,25 @@ public class LicenseServerTests : TestBase
     public async Task FullLicenseIssueActivateVerifyLimitsAndRevokeLifecycle()
     {
         await EnsurePoolReadyAsync();
+
+        // 0. Bogus syntactically valid code is fast-rejected by the in-memory hash index
+        var bogusPrecheck = await PostJsonAsync("/api/pro/precheck", new { code = "00000-00000-00000-00000", hw_fingerprint_hash = "hw-1" });
+        Assert.AreEqual(HttpStatusCode.OK, bogusPrecheck.StatusCode);
+        var bogusPrecheckJson = JObject.Parse(await bogusPrecheck.Content.ReadAsStringAsync());
+        Assert.IsFalse(bogusPrecheckJson["valid"]!.Value<bool>());
+        Assert.AreEqual(LicenseErrorCodes.InvalidCode, bogusPrecheckJson["error_code"]!.Value<string>());
+
+        var bogusActivate = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = "00000-00000-00000-00000",
+            hw_fingerprint_hash = "hw-1",
+            board_model_hash = "board-1",
+            motherboard_model = "ASUSTeK ProArt X870E",
+            hostname = "host-1"
+        });
+        Assert.AreEqual(HttpStatusCode.BadRequest, bogusActivate.StatusCode);
+        Assert.AreEqual(LicenseErrorCodes.InvalidCode,
+            JObject.Parse(await bogusActivate.Content.ReadAsStringAsync())["error_code"]!.Value<string>());
 
         // 1. InStock code cannot be activated or precheck-eligible
         string inStockCode;

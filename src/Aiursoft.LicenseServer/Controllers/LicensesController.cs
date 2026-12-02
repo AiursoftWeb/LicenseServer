@@ -19,6 +19,7 @@ public class LicensesController(
     IAuthorizationService authorizationService,
     TemplateDbContext db,
     LicensePoolService poolService,
+    LicenseHashIndexService hashIndex,
     LicenseManagementService licenseService) : Controller
 {
     [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
@@ -36,12 +37,16 @@ public class LicensesController(
         CancellationToken cancellationToken)
     {
         var poolState = await poolService.GetPoolStateAsync(cancellationToken);
-        var inStockCount = await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
         var issuedCount = await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.Issued, cancellationToken);
         var revokedOrRefundedCount = await db.LicenseCodes.CountAsync(
             c => c.Status == LicenseCodeStatus.Revoked || c.Status == LicenseCodeStatus.Refunded, cancellationToken);
+        var inStockCount = poolState is { Initiated: true }
+            ? Math.Max(0, poolState.TotalCodes - issuedCount - revokedOrRefundedCount)
+            : await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
         var activeDevicesCount = await db.LicenseActivations.CountAsync(a => a.IsActive, cancellationToken);
 
+        List<LicenseCode> licenses;
+        var skipQuery = false;
         var query = db.LicenseCodes
             .AsNoTracking()
             .Include(c => c.OwnerUser)
@@ -54,10 +59,22 @@ public class LicensesController(
             var trimmed = searchQuery.Trim();
             if (LicenseCodeFormatter.TryNormalize(trimmed, out var normalized))
             {
-                query = query.Where(c => c.Code == normalized);
+                if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
+                {
+                    skipQuery = true;
+                }
+                else
+                {
+                    query = query.Where(c => c.Code == normalized);
+                }
             }
             else
             {
+                // Avoid scanning 2M+ unissued InStock rows on free-text searches unless explicitly requested.
+                query = statusFilter.HasValue
+                    ? query.Where(c => c.Status == statusFilter.Value)
+                    : query.Where(c => c.Status != LicenseCodeStatus.InStock);
+
                 var upper = trimmed.ToUpperInvariant();
                 query = query.Where(c =>
                     c.Code.Contains(upper) ||
@@ -76,11 +93,13 @@ public class LicensesController(
             query = query.Where(c => c.Status != LicenseCodeStatus.InStock);
         }
 
-        var licenses = await query
-            .OrderByDescending(c => c.IssuedAtUtc)
-            .ThenBy(c => c.Id)
-            .Take(100)
-            .ToListAsync(cancellationToken);
+        licenses = skipQuery
+            ? []
+            : await query
+                .OrderByDescending(c => c.IssuedAtUtc)
+                .ThenBy(c => c.Id)
+                .Take(100)
+                .ToListAsync(cancellationToken);
 
         var canIssue = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
         var canManage = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanManageLicenseLimitsAndStatus)).Succeeded;
@@ -89,6 +108,9 @@ public class LicensesController(
         {
             PoolState = poolState,
             IsInitializing = poolService.IsInitializing,
+            HashIndexLoaded = hashIndex.IsLoaded,
+            HashIndexCount = hashIndex.Count,
+            HashIndexMemoryBytes = hashIndex.MemoryBytes,
             InStockCount = inStockCount,
             IssuedCount = issuedCount,
             RevokedOrRefundedCount = revokedOrRefundedCount,
