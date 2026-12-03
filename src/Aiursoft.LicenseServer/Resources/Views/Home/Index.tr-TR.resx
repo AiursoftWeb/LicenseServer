@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Uzun süreli görevler (örneğin e-postalar veya AI) için &quot;Fire-and-forget&quot; desteği, kuyruk yönetimi, paralel işlem ve iptal için bir GUI ile birlikte.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 Acil · 25 Standart / yıl</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>İnce taneli izin yönetimi için yerleşik bir Rol Tabanlı Erişim Kontrolü (RBAC) sistemi.</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template ile daha fazlasını başarın</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>Bir Kez Etkinleştir, Süresiz Çevrimdışı Kullanın</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>Bilgisayarlarınızı Etkinleştirin</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktif Cihazlar</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>Actuator sağlık uç noktaları yerleşik</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tüm bağımlılıklar otomatik olere kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>Tek Bir Yerde.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>Zaten bir AnduinOS 2 Pro aktivasyon kodunuz var mı?</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Yapay Zeka Çevirisi</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>Varsayılan SQLite veritabanı, yapılandırma gerekmez.</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>Sizin İçin Tasarlandı</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Herkes için tasarlandı, başlangıç seviyesinden uzmanlara kadar.</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Geliştirme &amp; Üretim</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>Geliştirme Sandbox VM</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps Uyumlu</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Zorunlu kalite kontrolü</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>AnduinOS 2 Pro kurulumu sırasında veya sistem ayarlarında kodunuzu girin—bilgisayarınız burada otomatik olarak görünür.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Entity Framework Core dahil</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>Pro&apos;yu Keşfet</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>SSS</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>Genel yapılandırma</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>Üç Kolay Adımda Başlayın</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Kolaylıkla dünya çapında olun, ekstra çaba harcamadan.</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Cihazlarıma Git</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Panele git</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon dahil</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Nasıl Çalışır</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Nasıl destek alabilirim?</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>K8s / Swarm Hazır</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>Her bilgisayarı etiketleyin, donanım değiştirdiğinizde boş slotları serbest bırakın ve resmi destek planınızı istediğiniz zaman kontrol edin.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Lint Kontrolü</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Yüksek Kod Kalitesini Koruyun</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>Cihazlarımı Yönet</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Yönetim Paneli</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Üçüncü taraf eklentiler gerekli</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>Arka plan hizmeti yok, masaüstünüzde filigran yok ve sürekli internet kontrolü yok. Bir kez etkinleştirildiğinde, AnduinOS 2 Pro makineniz kalıcı olarak hazır kalır — tamamen çevrimdışıyken bile.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Herhangi bir bulut sağlayıcısına bağımlılık yok. Her yerde, her zaman çalıştırılabilir.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>Sıkıcı uyarılar yok, kilitlenmeler yok ve sahip olduğunuz bilgisayarlarda tam kontrol.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>ORM ve Göçler</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Resmî Destek Dahil</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Çevrimdışı Kullanım Destekli</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Bir Tıkla Başlat</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>Paneli Aç</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Açık Kaynak</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimize edilmiş Docker &amp; K8s yapılandırması</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>Düzenleyin ve Resmi Destek Alın</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Kutudan çıktığı gibi</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>İzin keşfi ve senkronizasyonu</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>Kişisel Hesap Önizlemesi</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>Pint veya benzeri gerekli</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Geliştirme/üretim için önceden yapılandırılmış boru hatları</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Gizlilik Politikası</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Kalite Kapısı</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Belgeyi okuyun</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>Aktivasyon Kodunuzu Kullanın</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodunuzu kullanın, hesabınıza bağlı tüm bilgisayarları tek bakışta görüntüleyin, her PC&apos;ye tanıdık bir ad verin veya eski bir cihazı istediğiniz zaman kaldırın.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>İade Politikası</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Laravel Socialite yapılandırması gerektirir</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>Güvenle geçiş yapın</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>Giriş yapın ve 20 karakterlik etkinleştirme kodunuzu ekleyerek hesabınıza güvenle bağlayın.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>Bilgisayarlarınızı görüntülemek, yeni bir kod kullanmak ve resmi destek durumunuzu kontrol etmek için oturum açın.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Basit &amp; Kolay</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>Yolunuzu Engellemeyen Basit Lisanslama.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Tek Konteyner</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Kesin ve Tutulu Linting</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>Stüdyo İş İstasyonu</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>JetBrains Rider destekler, kolay kod stili düzeltmeleri için.</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>Terminus entegrasyonu mevcut</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Hizmet Şartları</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>MockMvc ile dilim testleri</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>Birleşik Kimlik</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>En Fazla 7 Aktif Bilgisayar</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>En Fazla 7 Aktif Cihaz</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>Kullanım</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>Onu SaaS&apos;ınız için bir temel, mobil uygulamanız için bir arka uç, bir kurumsal web sitesi veya kişisel bir blog olarak kullanın. Olanaklar sonsuzdur.</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>AnduinOS 2.x&apos;te masaüstü, dizüstü ve yedek bilgisayarlarınızda tek bir kişisel aktivasyon kodu kullanın. Bir bilgisayarı yükseltiyor veya emekliye mi ayırıyorsunuz? Buradan tek bir tıklamayla kaldırın ve yerini serbest bırakın.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>GitHub&apos;da Görüntüle</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>Dosyalarınızı, şifreli disklerinizi veya standart Linux araçlarınızı asla kilitlemeyiz. Aynı bilgisayara AnduinOS&apos;u yeniden yüklemek asla ek bir cihaz yuvası kullanmaz ve gizliliğiniz her zaman korunur.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory mevcut</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>İş ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Sonsuza Kadar Çevrimdışı Çalışır</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>Evet, Aiursoft Template MIT Lisansı altında tamamen ücretsiz ve açık kaynaklıdır. Kişisel ve ticari projelerinizde hiçbir ücret ödemeden kullanabilirsiniz.</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>.NET 10 SDK&apos;ye, npm&apos;ye ve Visual Studio veya JetBrains Rider gibi favori IDE&apos;nize ihtiyacınız olacak. Tüm kurulum kılavuzunu belgelerimizde bulabilirsiniz.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>AnduinOS Cihazlarınız,</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Dosyalarınız Her Zaman Sizin Kalır</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Şirketinizin kullanıcıları tekrar tekrar kayıt olmak zorunda kalmaz.</value>

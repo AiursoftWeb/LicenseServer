@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;Fire-and-forget&quot;-støtte til langvarende opgaver (som emails eller AI), med en brugergrænseflade til køstyring, parallell behandling og annullering.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 Højt prioritets · 25 Standard / år</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Et indbygget Role-Based Access Control (RBAC)-system til finjusteret tilladelseshåndtering.</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AI-drevne oversættelser</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Aktiveringskode</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktive</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktive enheder</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Alle dine AnduinOS 2 Pro-computere ét sted</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle afhængigheder registreres automatisk og er altid tilgængelige via konstruktor-injektion.</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS licenscenter</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Automatisk Mørk Tilstand</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Automatisk, AI-drevet oversættelse til 28 sprog.</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>Tilbage til forsiden</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Baggrundsjobbebehandling</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Indbygget brugeradministration</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Kommer med Docker-understøttelse til forenklet og konsistent implementering.</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Omfattende Dokumentation</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>Computere, der i øjeblikket er koblet til dine AnduinOS 2 Pro-licenser</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Konsistensvalidering</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>Skriv integreringstests uden problemer ved hjælp af hukommelsesbaserede databaser, midlertidige filsystemer, indbygget mockning og simulering af virkelige HTTP-anmodninger.</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>Indtast din 20-tegners AnduinOS 2 Pro aktiveringskode for at knytte den til din konto og administrere dine computere.</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Funktioner et indbygget filhåndteringsystem med automatisk avatarkomprimering og privatlivsbeskyttelse.</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>Hej Verden!</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>Her er et overblik over dine AnduinOS 2 Pro-enheder, aktiveringskoder og officielle supportplan.</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>Inkluderer 4 akutte og 25 standardanmodninger om officiel support hvert aktivt supportår.</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Inkluderer omfattende dokumentation og praktiske eksempler, så du kan komme i gang hurtigt.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integreret Filhåndtering</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>Læs om Pro</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Licenspool</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>Link et nyt AnduinOS 2 Pro-kode til din konto</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Administrer</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modeller valideres på både klient- og serversiden baseret på dataanmærkninger.</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Understøttelse af flere databaser</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>Mine enheder og licenser</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>Mine Pro-licenser</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>Ingen baggrundstjeneste og ingen vandmærke på skrivebordet — når den er aktiveret, er din PC klar, selv når du er offline.</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Ikke aktiv</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>Officiel support</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Officiel support inkluderet</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-integration</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Læs dokumentationen</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>Indløs aktiveringskode</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Indløs kode</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Indløs en aktiveringskode for at koble dine PC&apos;er.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsivt Design</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integrer problemfrit med enhver OpenID Connect-udbyder, med automatisk rolle-synkronisering.</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Log ind</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>Log ind for at fortsætte</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>Log ind for at se dine AnduinOS 2 Pro-computere, indløse aktiveringskoder og tjekke din officielle supportplan.</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>Log ind med din konto for at koble din aktiveringskode, se alle aktiverede desktops eller bærbare computere på ét blik, give dine maskiner pæne navne og frigøre pladser, når du opgraderer.</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Smarte konfigurations-overskrivninger</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Start et nyt projekt</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>Startes automatisk, når du aktiverer en Pro-licens.</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Støtter både miljøvariable og databasebaserede indstillinger, med automatisk prioritet til miljøvariable for smidige genoverwriter.</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Dette er et skabelonprojekt, hvor vi begynder rejsen...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Op til 7 aktive enheder</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>Brug én personlig kode på din desktop, din bærbar og dine hjemmekomputere, og skift hardware når som helst.</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Gyldig til</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>Se alle og administrer</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Velkommen</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>Velkommen tilbage,</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Hvorfor bruge Aiursoft Template?</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Fungerer offline for evigt</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>Dine enheder</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>dage tilbage</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>enhedspladser tilgængelige</value>
   </data>
 
 </root>

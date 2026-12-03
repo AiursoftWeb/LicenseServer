@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Suport „fire-and-forget” pentru sarcini de lungă durată (cum ar fi emailurile sau AI), cu o interfață grafică pentru gestionarea cozii, procesare paralelă și anulare.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 Urgente · 25 Standard / an</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Un sistem integrat de Control al Accesului Bazat pe Roluri (RBAC) pentru gestionarea granulară a permisiunilor.</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Traduceri alimentate de Inteligență Artificială</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Cod de activare</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Dispozitive active</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Toate computerele dvs. AnduinOS 2 Pro într-un singur loc</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Toate dependențele sunt înregistrate automat și sunt întotdeauna disponibile prin injectare în constructor.</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>Centrul de licențe AnduinOS</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Mod Întunecat Automat</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Traducere automată, alimentată de inteligență artificială, în 28 de limbi.</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>Înapoi la Acasă</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Procesare sarcini în fundal</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Gestionare Utilizatori Integrată</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulare</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Include suport pentru Docker pentru implementări simplificate și consistente.</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Documentație Cuprinzătoare</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>Calculatoare conectate în prezent la licențele dvs. AnduinOS 2 Pro</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validare de consistență</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>Scrieți ușor teste de integrare folosind baze de date în memorie, sisteme de fișiere temporare, mocking integrat și simulare a cererilor HTTP din lumea reală.</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>Introduceți codul de activare AnduinOS 2 Pro cu 20 de caractere pentru a-l asocia cu contul dvs. și a vă gestiona calculatoarele.</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirat</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Oferește un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarelor și protecție a confidențialității.</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>Salut Lume!</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>Iată o prezentare generală a dispozitivelor dvs. AnduinOS 2 Pro, a codurilor de activare și a planului oficial de asistență.</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>Include 4 cereri urgente și 25 de cereri standard de asistență oficială în fiecare an activ de asistență.</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Include documentație extinsă și exemple practice pentru a te pune rapid pe drum.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Gestionare Integrată a Fișierelor</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>Aflați mai multe despre Pro</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Pulă de licențe</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>Asociați un cod nou AnduinOS 2 Pro la contul dvs.</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Gestionează</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modelele sunt validate pe ambele părți, client și server, pe baza anotărilor de date.</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Suport pentru Multiple Baze de Date</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>Dispozitivele și licențele mele</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>Licențele mele Pro</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>Niciun serviciu în fundal și nicio filigran pe desktop – odată activat, PC-ul tău rămâne gata de utilizare chiar și offline.</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Inactiv</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>Suport oficial</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Suport oficial inclus</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integrare OpenID Connect</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Citește documentația</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>Redeemire codul de activare</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Redeem Code</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Rambasați un cod de activare pentru a vă conecta PC-urile.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsiv</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integrați-vă fără probleme cu orice furnizor OpenID Connect, cu sincronizare automată a rolurilor.</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>Autentificați-vă pentru a continua</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>Autenticați-vă pentru a vă vizualiza calculatoarele AnduinOS 2 Pro, a activa codurile de activare și a vă verifica planul oficial de suport.</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>Conectați-vă cu contul dvs. pentru a asocia codul de activare, a vedea fiecare desktop sau laptop activat într-o singură privire, a da dispozitivelor nume prietenoase și a elibera locuri oricând faceți o actualizare.</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Supravățuiri inteligente de configurare</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Începeți un proiect nou</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>Se activează automat când activați o licență Pro.</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Suportă atât variabilele de mediu, cât și setările stocate în baza de date, cu prioritate automată acordată variabilelor de mediu pentru suprascrieri fără efort.</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Acesta este un proiect tip, de unde începem călătoria...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Până la 7 dispozitive active</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>Folosiți un singur cod personal pe calculatorul desktop, laptop și pe mașinile de acasă, și schimbați hardware-ul oricând.</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Valabil până la</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>Vezi tot &amp; Gestionează</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Bun venit</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>Bine ai revenit,</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>De ce să folosești Șablonul Aiursoft?</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Funcționează offline pentru totdeauna</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>Dispozitivele dvs.</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>zile rămase</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>sloturi de dispozitive disponibile</value>
   </data>
 
 </root>
