@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="25 Standard / yr" xml:space="preserve">
+    <value>25 standardnih / god.</value>
+  </data>
+  <data name="4 Urgent / yr" xml:space="preserve">
+    <value>4 hitna / god.</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Akcije</value>
+  </data>
+  <data name="Activated" xml:space="preserve">
+    <value>Aktivirano</value>
+  </data>
+  <data name="Activated Computers" xml:space="preserve">
+    <value>Aktivirana računala</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>aktivna</value>
+  </data>
+  <data name="Added" xml:space="preserve">
+    <value>Dodano</value>
+  </data>
+  <data name="Are you sure you want to remove" xml:space="preserve">
+    <value>Jeste li sigurni da želite ukloniti</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="Card View" xml:space="preserve">
+    <value>Prikaz kartica</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopirano</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Kopiraj aktivacijski kod</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Uređaj</value>
+  </data>
+  <data name="Device Name" xml:space="preserve">
+    <value>Naziv uređaja</value>
+  </data>
+  <data name="Device Usage" xml:space="preserve">
+    <value>Korištenje uređaja</value>
+  </data>
+  <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
+    <value>Unesite ovaj aktivacijski kod tijekom postavljanja AnduinOS 2 Pro ili u postavkama sustava. Vaše računalo će se ovdje automatski prikazati.</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Explore AnduinOS Pro" xml:space="preserve">
+    <value>Istražite AnduinOS Pro</value>
+  </data>
+  <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
+    <value>Ovojoj računaloj dodijelite prepoznatljivo ime kako biste je lako prepoznali.</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>Hardver</value>
+  </data>
+  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
+    <value>Imate li AnduinOS 2 Pro aktivacijski kod? Dodajte ga ovdje kako biste pratili sva svoja aktivirana računala i prednosti službene podrške.</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Neaktivno</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
+    <value>Uključuje 4 hitna i 25 standardnih službenih zahtjeva za podršku po aktivnoj godini podrške nakon otkupnje Pro licence.</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>Zadnje aktivirano</value>
+  </data>
+  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
+    <value>Povežite aktivacijski kod AnduinOS 2 Pro sa svojim računom kako biste upravljali svojim uređajima i pregledali status svoje službene podrške.</value>
+  </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>Moji uređaji i licence</value>
+  </data>
+  <data name="No Licenses Linked Yet" xml:space="preserve">
+    <value>Još nema povezanih licenci</value>
+  </data>
+  <data name="Not Active Yet" xml:space="preserve">
+    <value>Još nije aktivno</value>
+  </data>
+  <data name="Official Support Plan" xml:space="preserve">
+    <value>Službeni plan podrške</value>
+  </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Spremno za vaš prvi računar</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>Upotrijebite aktivacijski kod</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Iskoristi kod</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>Iskoristite aktivacijski kod za AnduinOS 2 Pro kako biste otključali do 7 aktivnih mjesta za uređaje.</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Vraćeno</value>
+  </data>
+  <data name="Remove device" xml:space="preserve">
+    <value>Ukloni uređaj</value>
+  </data>
+  <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
+    <value>Uklanjanjem uređaja odmah se oslobađa 1 slot za uređaj za drugi računalnik. Vaši datoteke i operativni sustav na uklonjenom PC-u nikada neće biti zaključani ili obrisani.</value>
+  </data>
+  <data name="Rename device" xml:space="preserve">
+    <value>Preimenuj uređaj</value>
+  </data>
+  <data name="Save Name" xml:space="preserve">
+    <value>Spremi ime</value>
+  </data>
+  <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
+    <value>Pogledajte svaki računalnik aktiviran s vašim AnduinOS 2 Pro licencama, dodijelite svakom uređaju jasan naziv ili u bilo kojem trenutku uklonite povučene strojeve.</value>
+  </data>
+  <data name="Show or hide full code" xml:space="preserve">
+    <value>Prikaži ili sakrij cijeli kod</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Switch view" xml:space="preserve">
+    <value>Promijeni prikaz</value>
+  </data>
+  <data name="Table View" xml:space="preserve">
+    <value>Prikaz tablice</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Vrijedi do</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>aktivna licenca(e)</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>preostalih dana</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>mjesto za uređaj</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>npr., Radna stanica za studio, Radni laptop</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>od</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>dostupna mjesta</value>
+  </data>
+
+</root>

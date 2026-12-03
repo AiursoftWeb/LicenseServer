@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Akcije</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Aktivacijski kod</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktivna uređaja</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>Svi izdani / opozvani</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>SHA-256 arhive</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>Dostupno za izdavanje</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>Kopiraj SHA-256</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Kopiraj aktivacijski kod</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>Kopiraj kod</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Detalji</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>Kvota uređaja</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtriraj</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>Generiranje poola u pozadini.</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>Poklon</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>Na zalihi</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>Inicijalizacija...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Interno</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>Izdaj aktivacijski kod</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>Izdaj sljedeći kod</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Izdano</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>Izdano</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>Izdane licence</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Licenčni bazen</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>Rok trajanja</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>Upravljajte unaprijed generiranim aktivacijskim kodovima za AnduinOS 2 Pro, izdajte licence i pregledajte Ed25519 potpisne artefakte.</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>Novi aktivacijski kod je izdan</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>Nema pronađenih odgovarajućih licenci.</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>Narudžba / Razlog</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>Vlasnik / Primatelj</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Zauzeto</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>Pool &amp; RAM indeks</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>Javni artefakti</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Spremno</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>Razlog ili napomena za reviziju</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Vraćeno</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Poništi</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Opozvana</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>Opozvana / Vraćena</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>Pretraži kod, ID narudžbe, primatelja, razlog ili vlasnika...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>Ključ za potpisivanje (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Testiraj provjeru / aktivaciju</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Provjeri i testiraj</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>Prikaži detalje</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>Web-mjesto</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>koda</value>
+  </data>
+
+</root>

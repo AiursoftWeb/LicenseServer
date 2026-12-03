@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;Fire-and-forget&quot; podrška za duge zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 hitna · 25 standardna / god.</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Ugrađeni sustav za upravljanje pristupom temeljen na ulogama (RBAC) za fino zrnato upravljanje dopustama.</value>
   </data>
@@ -36,6 +39,18 @@
   <data name="AI Readable" xml:space="preserve">
     <value>Čitljivo za AI</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>Aktivirajte jednom, koristite offline zauvijek</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>Aktivirajte svoje računale</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktivna uređaja</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>Ugrađene točke za provjeru stanja aktuatora</value>
   </data>
@@ -48,8 +63,17 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Sve ovisnosti se automatski registriaju i uvijek su dostupne putem injekcije konstruktorom.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>Sve na jednom mjestu.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>Već imate aktivacijski kod za AnduinOS 2 Pro?</value>
+  </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Prijevodi pomoću umjetne inteligencije</value>
@@ -201,6 +225,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>Zadano SQLite podaci, bez potrebe za konfiguracijom.</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>Dizajnirano oko vas</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Dizajnirano za sve, od početnika do stručnjaka.</value>
   </data>
@@ -209,6 +236,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>VM za razvoj</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps nativno</value>
@@ -246,6 +276,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Prisilna kontrola kvalitete</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u postavkama sustava — vaš PC se ovdje prikazuje automatski.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Poduzećki C#</value>
   </data>
@@ -260,6 +293,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Entity Framework Core uključen</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>Istražite Pro</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>FAQ</value>
@@ -321,6 +357,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>Općenita konfiguracija</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>Počnite u tri jednostavna koraka</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -332,6 +371,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Idite globalno bez dodatnog truda.</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Idi na Moje uređaji</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Idi na nadzornu ploču</value>
@@ -359,6 +401,9 @@
   </data>
   <data name="Horizon + Task Scheduling" xml:space="preserve">
     <value>Horizon + Task Scheduling</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Kako radi</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Kako mogu dobiti podršku?</value>
@@ -414,6 +459,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>K8s / Swarm spremno</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>Označite svaki PC, oslobodite slobodna mjesta kada god mijenjate hardver i provjerite svoj službeni plan podrške bilo kada.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Provjera koda</value>
   </data>
@@ -425,6 +473,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Očuvajte visoku kvalitetu koda</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>Upravljaj mojim uređajima</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Upravljačka ploča</value>
@@ -477,8 +528,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Potrebni su dodaci trećih strana</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>Nema pozadinske usluge, nema vodeni žig na radnoj površini i nema stalnih provjera interneta. Nakon aktivacije, vaš uređaj s AnduinOS 2 Pro ostaje trajno spreman — čak i potpuno bez interneta.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Bez ovisnosti o bilo kojem pružatelju cloud usluga. Pokrenite bilo gdje, bilo kada.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>Bez natravnjivanja, bez zaključavanja i puna kontrola nad računalima koja su vaša.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -486,11 +543,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>ORM i migracije</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Uključen službeni podrška</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Radi u offline načinu</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Pokretanje jednim klikom</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>Otvori nadzornu ploču</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Otvoreni izvor</value>
@@ -501,11 +564,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimizirana Docker i K8s konfiguracija</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>Organizirajte i dobijte službenu podršku</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Ugrađeno</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Otkrivanje i sinhronizacija dopuštenja</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>Pregled osobnog računa</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>Pint ili slično potrebno</value>
@@ -522,6 +591,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Unaprijed konfigurirani pipelineovi za dev/prod</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Politika privatnosti</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Kontrola kvalitete</value>
   </data>
@@ -533,6 +605,15 @@
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC ovlaštenje</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>Iskoristite kod za aktivaciju</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>Iskoristite svoju aktivacijsku kod za AnduinOS 2 Pro, pregledajte sve računale povezane s vašim računom na jednom mjestu, dodijelite svakom računalu prijateljsko ime ili u bilo kojem trenutku uklonite starije uređaje.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>Politika povrata</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Zahtijeva Laravel Socialite konfiguraciju</value>
@@ -555,8 +636,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>Pomaknite se s povjerenjem</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>Prijavite se i dodajte svoj aktivacijski kod od 20 znakova kako biste ga sigurno povezali s vašim računom.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>Prijavite se za pregled svojih računala, otkup novog koda i provjeru statusa službene podrške.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Jednostavno i lako</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>Jednostavno licenciranje koje ne smeta.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Jedini kontejner</value>
@@ -603,6 +693,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Jako dosljedno lintiranje</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>Radna stanica studija</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Podržava JetBrains Rider za jednostavne ispravke stilova koda.</value>
   </data>
@@ -614,6 +707,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>Terminus integracija dostupna</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Uvjeti korištenja</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>Test slices s MockMvc-om</value>
@@ -648,11 +744,23 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>Ujednačeni identitet</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>Do 7 aktivnih računala</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Do 7 aktivnih uređaja</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>Korištenje</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>Koristite jedan osobni aktivacijski kod na svom desktopu, prijenosniku i rezervnim računalima s AnduinOS 2.x. Nadograđujete ili izbacujete računalo? Ovdje ga uklonite jednim klikom kako biste oslobodili svoje mjesto.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Pogledaj na GitHubu</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>Nikada ne zaključavamo vaše datoteke, šifrirane diskove niti standardne Linux alate. Ponovna instalacija AnduinOS-a na istom računalu nikada ne zauzima dodatni slot uređaja, a vaša privatnost uvijek je poštovana.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory dostupan</value>
@@ -666,6 +774,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>Radni ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Radi offline zauvijek</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>Da, Aiursoft Template je potpuno besplatan i otvorenog koda pod MIT licencom. Možete ga koristiti za osobne i komercijalne projekte bez ikakvih troškova.</value>
   </data>
@@ -674,6 +788,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Zat će vam trebati .NET 10 SDK, npm i vaš omiljeni IDE, poput Visual Studia ili JetBrains Ridera. Cjeloviti vodič za postavljanje možete pronaći u našoj dokumentaciji.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>Vaši AnduinOS uređaji,</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Vaši datoteki uvijek ostaju vaše</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Vaši poduzetnički korisnici ne moraju se ponovno registrirati.</value>
