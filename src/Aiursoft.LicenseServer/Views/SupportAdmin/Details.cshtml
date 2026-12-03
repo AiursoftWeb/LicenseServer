@@ -1,0 +1,344 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.FileStorage
+@using Aiursoft.LicenseServer.Services.Licensing
+@using Aiursoft.LicenseServer.Services.Support
+@model Aiursoft.LicenseServer.Models.SupportAdminViewModels.DetailsViewModel
+@inject StorageService StorageService
+
+@{
+    var sevBadge = Model.Ticket.AlertCenterLevel switch
+    {
+        SupportTicket.Sev1 => "bg-danger",
+        SupportTicket.Sev2 => "bg-warning text-dark",
+        _ => "bg-info text-dark"
+    };
+    var statusBadge = Model.Ticket.Status switch
+    {
+        SupportTicketStatus.Open => "bg-danger-subtle text-danger",
+        SupportTicketStatus.InProgress => "bg-info-subtle text-info",
+        SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
+        SupportTicketStatus.Resolved => "bg-success-subtle text-success",
+        SupportTicketStatus.Closed => "bg-secondary-subtle text-secondary",
+        _ => "bg-secondary-subtle text-secondary"
+    };
+}
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+            <span class="badge bg-dark font-monospace">@Model.Ticket.TicketNumber</span>
+            @if (Model.Ticket.Priority == SupportTicketPriority.Urgent)
+            {
+                <span class="badge bg-danger">@Localizer["Urgent"]</span>
+            }
+            else
+            {
+                <span class="badge bg-primary-subtle text-primary">@Localizer["Standard"]</span>
+            }
+            <span class="badge @sevBadge text-uppercase">@Model.Ticket.AlertCenterLevel</span>
+            @if (Model.Ticket.IsEscalated)
+            {
+                <span class="badge bg-dark">@Localizer["Escalated"]</span>
+            }
+            <span class="badge @statusBadge">@Model.Ticket.Status</span>
+        </div>
+        <h3 class="mb-0 fw-semibold">@Model.Ticket.Subject</h3>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Queue"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-4">
+    <div class="col-12 col-lg-8">
+        <div class="d-flex flex-column gap-3 mb-4">
+            @foreach (var msg in Model.AllMessages)
+            {
+                var cardBorder = msg.IsInternalNote
+                    ? "border-warning bg-warning-subtle"
+                    : msg.IsFromStaff
+                        ? "border-primary"
+                        : "";
+                <div class="card mb-0 @cardBorder">
+                    <div class="card-header py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="fw-semibold">@msg.AuthorDisplayNameSnapshot</span>
+                            @if (msg.IsInternalNote)
+                            {
+                                <span class="badge bg-warning text-dark">
+                                    <i class="align-middle me-1" data-lucide="lock" style="width: 12px; height: 12px;"></i>
+                                    @Localizer["Internal Note"]
+                                </span>
+                            }
+                            else if (msg.IsFromStaff)
+                            {
+                                <span class="badge bg-primary">@Localizer["Staff Reply"]</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary">@Localizer["Customer"]</span>
+                            }
+                        </div>
+                        <span class="small text-muted" data-utc-time="@msg.CreatedAtUtc.ToHtmlDateTime()"></span>
+                    </div>
+                    <div class="card-body">
+                        <div style="white-space: pre-wrap;">@msg.Content</div>
+                        @if (!string.IsNullOrWhiteSpace(msg.AttachmentPath))
+                        {
+                            var downloadUrl = StorageService.RelativePathToInternetUrl(msg.AttachmentPath, Context, isVault: true);
+                            <div class="mt-3 pt-2 border-top">
+                                <a href="@downloadUrl" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary">
+                                    <i class="align-middle me-1" data-lucide="paperclip"></i>
+                                    @(msg.AttachmentFileName ?? Localizer["Download Attachment"].Value)
+                                </a>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+
+        @if (Model.CanManage)
+        {
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Respond or Add Internal Note"]</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Reply" asp-route-id="@Model.Ticket.Id" method="post">
+                        <div class="mb-3">
+                            <label asp-for="ReplyContent" class="form-label fw-medium"></label>
+                            <textarea asp-for="ReplyContent" class="form-control" rows="6" maxlength="8000" required placeholder="@Localizer["Write your response to the customer or an internal staff note..."]"></textarea>
+                        </div>
+
+                        <div class="row g-3 mb-3 align-items-center">
+                            <div class="col-12 col-md-6">
+                                <div class="form-check">
+                                    <input asp-for="IsInternalNote" class="form-check-input" />
+                                    <label asp-for="IsInternalNote" class="form-check-label fw-medium"></label>
+                                </div>
+                                <div class="form-text">
+                                    @Localizer["Internal notes are hidden from the customer and do NOT pause the SLA escalation timer."]
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label asp-for="TargetStatus" class="form-label small fw-medium mb-1"></label>
+                                <select asp-for="TargetStatus" class="form-select">
+                                    <option value="@((int)SupportTicketStatus.WaitingForCustomer)">@Localizer["Waiting for Customer (Recommended)"]</option>
+                                    <option value="@((int)SupportTicketStatus.InProgress)">@Localizer["In Progress"]</option>
+                                    <option value="@((int)SupportTicketStatus.Resolved)">@Localizer["Resolved"]</option>
+                                    <option value="@((int)SupportTicketStatus.Closed)">@Localizer["Closed"]</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="AttachmentPath" class="form-label fw-medium"></label>
+                            <vc:file-upload asp-for="@Model.AttachmentPath"
+                                            subfolder="@SupportTicketService.AttachmentSubfolder"
+                                            is-vault="true"
+                                            allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
+                                            max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="send"></i> @Localizer["Post Message"]
+                        </button>
+                    </form>
+                </div>
+            </div>
+        }
+    </div>
+
+    <div class="col-12 col-lg-4 d-flex flex-column gap-3">
+        @if (Model.CanManage)
+        {
+            <div class="card mb-0">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Workflow Controls"]</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="UpdateStatus" asp-route-id="@Model.Ticket.Id" method="post" class="mb-3">
+                        <label class="form-label small fw-medium">@Localizer["Status"]</label>
+                        <div class="input-group">
+                            <select name="status" class="form-select">
+                                @foreach (var status in Enum.GetValues<SupportTicketStatus>())
+                                {
+                                    <option value="@((int)status)" selected="@(Model.Ticket.Status == status)">@status</option>
+                                }
+                            </select>
+                            <button type="submit" class="btn btn-outline-primary">@Localizer["Update"]</button>
+                        </div>
+                    </form>
+
+                    <form asp-action="Assign" asp-route-id="@Model.Ticket.Id" method="post">
+                        <label class="form-label small fw-medium">@Localizer["Assigned Engineer"]</label>
+                        <div class="input-group">
+                            <select name="assigneeUserId" class="form-select">
+                                <option value="">@Localizer["Unassigned"]</option>
+                                @foreach (var staff in Model.StaffCandidates)
+                                {
+                                    <option value="@staff.Id" selected="@(Model.Ticket.AssignedToUserId == staff.Id)">
+                                        @staff.DisplayName (@staff.Email)
+                                    </option>
+                                }
+                            </select>
+                            <button type="submit" class="btn btn-outline-primary">@Localizer["Assign"]</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        }
+
+        <div class="card mb-0">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["SLA & AlertCenter"]</h5>
+            </div>
+            <div class="card-body small">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Current Severity"]</span>
+                    <span class="badge @sevBadge text-uppercase">@Model.Ticket.AlertCenterLevel</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Escalation Rule"]</span>
+                    <span class="fw-medium">
+                        @SupportTicket.GetInitialSeverity(Model.Ticket.Priority) &rarr; @SupportTicket.GetEscalatedSeverity(Model.Ticket.Priority) (@Model.EscalationHours.ToString("0.#")h)
+                    </span>
+                </div>
+                @if (Model.Ticket.AwaitingSupportSinceUtc.HasValue && Model.Ticket.Status == SupportTicketStatus.Open)
+                {
+                    var elapsed = DateTime.UtcNow - Model.Ticket.AwaitingSupportSinceUtc.Value;
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["Awaiting Since"]</span>
+                        <span class="@(elapsed.TotalHours >= Model.EscalationHours ? "text-danger fw-semibold" : "")"
+                              data-utc-time="@Model.Ticket.AwaitingSupportSinceUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                @if (Model.Ticket.EscalatedAtUtc.HasValue)
+                {
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["Escalated At"]</span>
+                        <span class="text-danger fw-medium" data-utc-time="@Model.Ticket.EscalatedAtUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                @if (Model.Ticket.FirstAgentReplyAtUtc.HasValue)
+                {
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["First Staff Reply"]</span>
+                        <span data-utc-time="@Model.Ticket.FirstAgentReplyAtUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                <hr />
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="text-muted">@Localizer["AlertCenter Incident"]</span>
+                    @if (Model.Ticket.AlertCenterIncidentId.HasValue)
+                    {
+                        if (!string.IsNullOrWhiteSpace(Model.AlertCenterIncidentUrl))
+                        {
+                            <a href="@Model.AlertCenterIncidentUrl" target="_blank" rel="noopener noreferrer" class="font-monospace">
+                                @Model.Ticket.AlertCenterIncidentId.Value.ToString()[..8]...
+                                <i class="align-middle" data-lucide="external-link" style="width: 12px; height: 12px;"></i>
+                            </a>
+                        }
+                        else
+                        {
+                            <span class="font-monospace">@Model.Ticket.AlertCenterIncidentId.Value.ToString()[..8]...</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-muted">@Localizer["Not synced"]</span>
+                    }
+                </div>
+                @if (Model.Ticket.AlertCenterLastSyncedAtUtc.HasValue)
+                {
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["Last Synced"]</span>
+                        <span data-utc-time="@Model.Ticket.AlertCenterLastSyncedAtUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.AlertCenterLastError))
+                {
+                    <div class="alert alert-danger py-2 px-2 mt-2 mb-2 small">
+                        <strong>@Localizer["Last Error"]:</strong> @Model.Ticket.AlertCenterLastError
+                    </div>
+                }
+                @if (Model.CanManage && Model.AlertCenterConfigured)
+                {
+                    <form asp-action="RetryAlertCenterSync" asp-route-id="@Model.Ticket.Id" method="post" class="mt-2">
+                        <button type="submit" class="btn btn-sm btn-outline-secondary w-100">
+                            <i class="align-middle me-1" data-lucide="refresh-cw"></i> @Localizer["Sync with AlertCenter"]
+                        </button>
+                    </form>
+                }
+            </div>
+        </div>
+
+        <div class="card mb-0">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Customer & Device"]</h5>
+            </div>
+            <div class="card-body small">
+                <div class="mb-2">
+                    <div class="text-muted">@Localizer["Customer"]</div>
+                    <div class="fw-semibold">@(Model.Ticket.User?.DisplayName ?? Model.Ticket.UserId)</div>
+                    @if (!string.IsNullOrWhiteSpace(Model.Ticket.User?.Email))
+                    {
+                        <div class="text-muted">@Model.Ticket.User.Email</div>
+                    }
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Urgent Quota Used"]</span>
+                    <span class="fw-medium">@Model.CustomerQuota.UrgentUsed / @Model.CustomerQuota.UrgentLimit</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Standard Quota Used"]</span>
+                    <span class="fw-medium">@Model.CustomerQuota.StandardUsed / @Model.CustomerQuota.StandardLimit</span>
+                </div>
+                @if (Model.Ticket.LicenseActivation != null)
+                {
+                    <hr />
+                    <div class="mb-1 text-muted">@Localizer["Related Device"]</div>
+                    <div class="fw-semibold">@DevicePresentationHelper.GetDisplayName(Model.Ticket.LicenseActivation)</div>
+                    <div class="text-muted">@DevicePresentationHelper.GetHardwareSummary(Model.Ticket.LicenseActivation)</div>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.SystemVersion))
+                {
+                    <div class="mt-2">
+                        <span class="text-muted">@Localizer["System Version"]:</span>
+                        <span class="fw-medium">@Model.Ticket.SystemVersion</span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/node_modules/dropify/dist/css/dropify.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/styles/uploader.css" asp-append-version="true" />
+}
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
+}

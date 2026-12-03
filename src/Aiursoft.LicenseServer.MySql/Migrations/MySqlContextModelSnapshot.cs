@@ -286,6 +286,160 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.ToTable("LicensePoolStates");
                 });
 
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<Guid?>("AlertCenterIncidentId")
+                        .HasColumnType("char(36)");
+
+                    b.Property<string>("AlertCenterLastError")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime?>("AlertCenterLastSyncedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("AlertCenterLevel")
+                        .IsRequired()
+                        .HasMaxLength(16)
+                        .HasColumnType("varchar(16)");
+
+                    b.Property<Guid?>("AlertCenterReportId")
+                        .HasColumnType("char(36)");
+
+                    b.Property<string>("AssignedToUserId")
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.Property<DateTime?>("AwaitingSupportSinceUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("ClosedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("EscalatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("FirstAgentReplyAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<bool>("IsEscalated")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int?>("LicenseActivationId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Priority")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("ResolvedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Subject")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("varchar(200)");
+
+                    b.Property<DateTime>("SupportYearStartUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("SystemVersion")
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<string>("TicketNumber")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("varchar(32)");
+
+                    b.Property<DateTime>("UpdatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AlertCenterIncidentId");
+
+                    b.HasIndex("AssignedToUserId");
+
+                    b.HasIndex("LicenseActivationId");
+
+                    b.HasIndex("TicketNumber")
+                        .IsUnique();
+
+                    b.HasIndex("Status", "IsEscalated", "AwaitingSupportSinceUtc");
+
+                    b.HasIndex("UserId", "SupportYearStartUtc", "Priority");
+
+                    b.ToTable("SupportTickets");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicketMessage", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("AttachmentFileName")
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("AttachmentPath")
+                        .HasMaxLength(300)
+                        .HasColumnType("varchar(300)");
+
+                    b.Property<string>("AuthorDisplayNameSnapshot")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("AuthorUserId")
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.Property<string>("Content")
+                        .IsRequired()
+                        .HasMaxLength(8000)
+                        .HasColumnType("varchar(8000)");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<bool>("IsFromStaff")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<bool>("IsInternalNote")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int>("SupportTicketId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("AuthorUserId");
+
+                    b.HasIndex("SupportTicketId", "CreatedAtUtc");
+
+                    b.ToTable("SupportTicketMessages");
+                });
+
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.User", b =>
                 {
                     b.Property<string>("Id")
@@ -541,6 +695,49 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Navigation("OwnerUser");
                 });
 
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>
+                {
+                    b.HasOne("Aiursoft.LicenseServer.Entities.User", "AssignedToUser")
+                        .WithMany()
+                        .HasForeignKey("AssignedToUserId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("Aiursoft.LicenseServer.Entities.LicenseActivation", "LicenseActivation")
+                        .WithMany()
+                        .HasForeignKey("LicenseActivationId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("Aiursoft.LicenseServer.Entities.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("AssignedToUser");
+
+                    b.Navigation("LicenseActivation");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicketMessage", b =>
+                {
+                    b.HasOne("Aiursoft.LicenseServer.Entities.User", "AuthorUser")
+                        .WithMany()
+                        .HasForeignKey("AuthorUserId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("Aiursoft.LicenseServer.Entities.SupportTicket", "SupportTicket")
+                        .WithMany("Messages")
+                        .HasForeignKey("SupportTicketId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("AuthorUser");
+
+                    b.Navigation("SupportTicket");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
                 {
                     b.HasOne("Microsoft.AspNetCore.Identity.IdentityRole", null)
@@ -597,6 +794,11 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Navigation("Activations");
 
                     b.Navigation("AuditLogs");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>
+                {
+                    b.Navigation("Messages");
                 });
 #pragma warning restore 612, 618
         }

@@ -1,0 +1,159 @@
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Licensing
+@using Aiursoft.LicenseServer.Services.Support
+@model Aiursoft.LicenseServer.Models.MySupportViewModels.CreateViewModel
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["New Support Ticket"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Describe the issue you are facing and optionally attach logs or screenshots."]
+        </p>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Tickets"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (!Model.Quota.HasActiveSupport)
+{
+    <div class="alert alert-warning" role="alert">
+        <div class="alert-message">
+            <strong>@Localizer["Official Support Not Active"]:</strong>
+            @Localizer["You need an active AnduinOS 2 Pro support plan to submit new support tickets."]
+            <a asp-controller="MyLicenses" asp-action="Index" class="alert-link ms-1">@Localizer["Redeem a License"]</a>
+        </div>
+    </div>
+}
+else
+{
+    <div class="row g-4">
+        <div class="col-12 col-lg-8">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Ticket Details"]</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Create" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Subject" class="form-label fw-medium"></label>
+                            <input asp-for="Subject" class="form-control" maxlength="200" placeholder="@Localizer["Brief summary of your issue"]" required />
+                            <span asp-validation-for="Subject" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-12 col-md-6">
+                                <label asp-for="Priority" class="form-label fw-medium"></label>
+                                <select asp-for="Priority" class="form-select">
+                                    <option value="@((int)SupportTicketPriority.Standard)" disabled="@(Model.Quota.StandardRemaining <= 0)">
+                                        @Localizer["Standard"] (@Model.Quota.StandardRemaining / @Model.Quota.StandardLimit @Localizer["remaining"])
+                                    </option>
+                                    <option value="@((int)SupportTicketPriority.Urgent)" disabled="@(Model.Quota.UrgentRemaining <= 0)">
+                                        @Localizer["Urgent"] (@Model.Quota.UrgentRemaining / @Model.Quota.UrgentLimit @Localizer["remaining"])
+                                    </option>
+                                </select>
+                                <div class="form-text">
+                                    @Localizer["Urgent tickets are prioritized immediately and auto-escalate if unanswered within"] @Model.EscalationHours.ToString("0.#")h.
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label asp-for="LicenseActivationId" class="form-label fw-medium"></label>
+                                <select asp-for="LicenseActivationId" class="form-select">
+                                    <option value="">@Localizer["-- Not tied to a specific device --"]</option>
+                                    @foreach (var device in Model.Devices)
+                                    {
+                                        <option value="@device.Id">
+                                            @DevicePresentationHelper.GetDisplayName(device) (@DevicePresentationHelper.GetHardwareSummary(device))
+                                        </option>
+                                    }
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="SystemVersion" class="form-label fw-medium"></label>
+                            <input asp-for="SystemVersion" class="form-control" maxlength="128" placeholder="@Localizer["e.g., AnduinOS 2.0.0 Pro (Resolute)"]" />
+                            <span asp-validation-for="SystemVersion" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Content" class="form-label fw-medium"></label>
+                            <textarea asp-for="Content" class="form-control" rows="7" maxlength="8000" placeholder="@Localizer["Please describe what happened, steps to reproduce, and any error messages."]" required></textarea>
+                            <span asp-validation-for="Content" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="AttachmentPath" class="form-label fw-medium"></label>
+                            <vc:file-upload asp-for="@Model.AttachmentPath"
+                                            subfolder="@SupportTicketService.AttachmentSubfolder"
+                                            is-vault="true"
+                                            allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
+                                            max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>
+                            <div class="form-text">
+                                @Localizer["Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives."]
+                            </div>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="align-middle me-1" data-lucide="send"></i> @Localizer["Submit Ticket"]
+                            </button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["SLA & Annual Quota"]</h5>
+                </div>
+                <div class="card-body small">
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["Urgent Remaining"]</span>
+                        <span class="fw-semibold">@Model.Quota.UrgentRemaining / @Model.Quota.UrgentLimit</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="text-muted">@Localizer["Standard Remaining"]</span>
+                        <span class="fw-semibold">@Model.Quota.StandardRemaining / @Model.Quota.StandardLimit</span>
+                    </div>
+                    <hr />
+                    <p class="mb-2">
+                        <strong>@Localizer["Standard Ticket"]</strong>:
+                        @Localizer["Starts at Sev3 and automatically escalates to Sev2 if unhandled for"] @Model.EscalationHours.ToString("0.#")h.
+                    </p>
+                    <p class="mb-0">
+                        <strong>@Localizer["Urgent Ticket"]</strong>:
+                        @Localizer["Starts at Sev2 and automatically escalates to Sev1 if unhandled for"] @Model.EscalationHours.ToString("0.#")h.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/node_modules/dropify/dist/css/dropify.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/styles/uploader.css" asp-append-version="true" />
+}
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
+}

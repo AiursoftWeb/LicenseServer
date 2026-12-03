@@ -1,0 +1,190 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.FileStorage
+@using Aiursoft.LicenseServer.Services.Licensing
+@using Aiursoft.LicenseServer.Services.Support
+@model Aiursoft.LicenseServer.Models.MySupportViewModels.DetailsViewModel
+@inject StorageService StorageService
+
+@{
+    var statusBadge = Model.Ticket.Status switch
+    {
+        SupportTicketStatus.Open => "bg-danger-subtle text-danger",
+        SupportTicketStatus.InProgress => "bg-info-subtle text-info",
+        SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
+        SupportTicketStatus.Resolved => "bg-success-subtle text-success",
+        SupportTicketStatus.Closed => "bg-secondary-subtle text-secondary",
+        _ => "bg-secondary-subtle text-secondary"
+    };
+}
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+            <span class="badge bg-dark font-monospace">@Model.Ticket.TicketNumber</span>
+            @if (Model.Ticket.Priority == SupportTicketPriority.Urgent)
+            {
+                <span class="badge bg-danger">@Localizer["Urgent"]</span>
+            }
+            else
+            {
+                <span class="badge bg-primary-subtle text-primary">@Localizer["Standard"]</span>
+            }
+            <span class="badge @statusBadge">@Model.Ticket.Status</span>
+        </div>
+        <h3 class="mb-0 fw-semibold">@Model.Ticket.Subject</h3>
+    </div>
+    <div class="col-auto d-flex gap-2 flex-wrap">
+        @if (Model.Ticket.Status != SupportTicketStatus.Resolved && Model.Ticket.Status != SupportTicketStatus.Closed)
+        {
+            <form asp-action="MarkResolved" asp-route-id="@Model.Ticket.Id" method="post" class="d-inline">
+                <button type="submit" class="btn btn-outline-success">
+                    <i class="align-middle me-1" data-lucide="check-circle"></i> @Localizer["Mark as Resolved"]
+                </button>
+            </form>
+        }
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Tickets"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-4">
+    <div class="col-12 col-lg-8">
+        <div class="d-flex flex-column gap-3 mb-4">
+            @foreach (var msg in Model.PublicMessages)
+            {
+                <div class="card mb-0 @(msg.IsFromStaff ? "border-primary" : "")">
+                    <div class="card-header py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="fw-semibold">@msg.AuthorDisplayNameSnapshot</span>
+                            @if (msg.IsFromStaff)
+                            {
+                                <span class="badge bg-primary">@Localizer["Official Support"]</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary">@Localizer["You"]</span>
+                            }
+                        </div>
+                        <span class="small text-muted" data-utc-time="@msg.CreatedAtUtc.ToHtmlDateTime()"></span>
+                    </div>
+                    <div class="card-body">
+                        <div style="white-space: pre-wrap;">@msg.Content</div>
+                        @if (!string.IsNullOrWhiteSpace(msg.AttachmentPath))
+                        {
+                            var downloadUrl = StorageService.RelativePathToInternetUrl(msg.AttachmentPath, Context, isVault: true);
+                            <div class="mt-3 pt-2 border-top">
+                                <a href="@downloadUrl" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-secondary">
+                                    <i class="align-middle me-1" data-lucide="paperclip"></i>
+                                    @(msg.AttachmentFileName ?? Localizer["Download Attachment"].Value)
+                                </a>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+
+        @if (Model.Ticket.Status != SupportTicketStatus.Closed)
+        {
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">@Localizer["Add a Reply"]</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Reply" asp-route-id="@Model.Ticket.Id" method="post">
+                        <div class="mb-3">
+                            <label asp-for="ReplyContent" class="form-label fw-medium"></label>
+                            <textarea asp-for="ReplyContent" class="form-control" rows="5" maxlength="8000" required placeholder="@Localizer["Type your follow-up message..."]"></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="AttachmentPath" class="form-label fw-medium"></label>
+                            <vc:file-upload asp-for="@Model.AttachmentPath"
+                                            subfolder="@SupportTicketService.AttachmentSubfolder"
+                                            is-vault="true"
+                                            allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
+                                            max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="send"></i> @Localizer["Send Reply"]
+                        </button>
+                    </form>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-secondary" role="alert">
+                <div class="alert-message">@Localizer["This ticket has been closed. If you need further assistance, please open a new support ticket."]</div>
+            </div>
+        }
+    </div>
+
+    <div class="col-12 col-lg-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Ticket Information"]</h5>
+            </div>
+            <div class="card-body small">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Created"]</span>
+                    <span data-utc-time="@Model.Ticket.CreatedAtUtc.ToHtmlDateTime()"></span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Last Updated"]</span>
+                    <span data-utc-time="@Model.Ticket.UpdatedAtUtc.ToHtmlDateTime()"></span>
+                </div>
+                @if (Model.Ticket.LicenseActivation != null)
+                {
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["Device"]</span>
+                        <span class="fw-medium text-end">@DevicePresentationHelper.GetDisplayName(Model.Ticket.LicenseActivation)</span>
+                    </div>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.SystemVersion))
+                {
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted">@Localizer["System Version"]</span>
+                        <span class="fw-medium text-end">@Model.Ticket.SystemVersion</span>
+                    </div>
+                }
+                @if (Model.Ticket.AssignedToUser != null)
+                {
+                    <div class="d-flex justify-content-between mb-0">
+                        <span class="text-muted">@Localizer["Support Engineer"]</span>
+                        <span class="fw-medium">@Model.Ticket.AssignedToUser.DisplayName</span>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/node_modules/dropify/dist/css/dropify.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/styles/uploader.css" asp-append-version="true" />
+}
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
+}

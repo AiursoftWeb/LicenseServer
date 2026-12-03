@@ -1,0 +1,1123 @@
+using System.Security.Cryptography;
+using Aiursoft.AlertCenter.SDK.Models;
+using Aiursoft.LicenseServer.Configuration;
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.FileStorage;
+using Aiursoft.LicenseServer.Services.Licensing;
+using Aiursoft.Scanner.Abstractions;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json.Linq;
+
+namespace Aiursoft.LicenseServer.Services.Support;
+
+public sealed record SupportQuotaSummary(
+    bool HasActiveSupport,
+    DateTime? SupportExpiresAtUtc,
+    DateTime? CurrentYearStartUtc,
+    DateTime? CurrentYearEndUtc,
+    int UrgentUsed,
+    int UrgentLimit,
+    int StandardUsed,
+    int StandardLimit)
+{
+    public int UrgentRemaining => Math.Max(0, UrgentLimit - UrgentUsed);
+    public int StandardRemaining => Math.Max(0, StandardLimit - StandardUsed);
+}
+
+public sealed record SupportOperationResult(
+    bool Success,
+    string Message,
+    SupportTicket? Ticket = null);
+
+public sealed record SupportEscalationSweepResult(
+    int EscalatedCount,
+    int PendingIncidentCreationsSucceeded,
+    int PendingSeveritySyncsSucceeded,
+    int SyncFailureCount);
+
+public class SupportTicketService(
+    TemplateDbContext db,
+    StorageService storageService,
+    IAlertCenterSettingsProvider settingsProvider,
+    ISupportAlertCenterClient alertCenter,
+    ILogger<SupportTicketService> logger) : IScopedDependency
+{
+    public const string AttachmentSubfolder = "support-attachments";
+    public const string AllowedAttachmentExtensions = "png jpg jpeg webp gif txt log pdf zip tar gz xz json";
+    public const int MaxAttachmentSizeInMb = 25;
+    public const int AnnualUrgentQuota = 4;
+    public const int AnnualStandardQuota = 25;
+
+    private const string TicketCodeAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+    public static (bool HasActiveSupport, DateTime? SegmentStartUtc, DateTime? SegmentEndUtc, DateTime? CurrentYearStartUtc, DateTime? CurrentYearEndUtc)
+        ComputeSupportWindow(IEnumerable<LicenseCode> ownedCodes, DateTime nowUtc)
+    {
+        var validCodes = ownedCodes
+            .Where(c => c.Status == LicenseCodeStatus.Issued && c.SupportStartAtUtc.HasValue)
+            .OrderBy(c => c.SupportStartAtUtc!.Value)
+            .ToList();
+
+        if (validCodes.Count == 0)
+        {
+            return (false, null, null, null, null);
+        }
+
+        DateTime? segmentStart = null;
+        DateTime? segmentEnd = null;
+        foreach (var code in validCodes)
+        {
+            var start = code.SupportStartAtUtc!.Value;
+            if (segmentEnd.HasValue && segmentEnd.Value > start)
+            {
+                segmentEnd = segmentEnd.Value.AddYears(1);
+            }
+            else
+            {
+                segmentStart = start;
+                segmentEnd = start.AddYears(1);
+            }
+        }
+
+        if (!segmentStart.HasValue || !segmentEnd.HasValue || segmentEnd.Value <= nowUtc)
+        {
+            return (false, segmentStart, segmentEnd, null, null);
+        }
+
+        var yearStart = segmentStart.Value;
+        while (yearStart.AddYears(1) <= nowUtc && yearStart.AddYears(1) < segmentEnd.Value)
+        {
+            yearStart = yearStart.AddYears(1);
+        }
+
+        var yearEnd = yearStart.AddYears(1);
+        if (yearEnd > segmentEnd.Value)
+        {
+            yearEnd = segmentEnd.Value;
+        }
+
+        return (true, segmentStart, segmentEnd, yearStart, yearEnd);
+    }
+
+    public async Task<SupportQuotaSummary> CalculateSupportQuotaAsync(
+        string userId,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var now = nowUtc ?? DateTime.UtcNow;
+        var ownedCodes = await db.LicenseCodes
+            .AsNoTracking()
+            .Where(c => c.OwnerUserId == userId)
+            .ToListAsync(cancellationToken);
+
+        var (hasActive, _, segmentEnd, yearStart, yearEnd) = ComputeSupportWindow(ownedCodes, now);
+        if (!hasActive || !yearStart.HasValue || !yearEnd.HasValue)
+        {
+            return new SupportQuotaSummary(
+                HasActiveSupport: false,
+                SupportExpiresAtUtc: segmentEnd,
+                CurrentYearStartUtc: null,
+                CurrentYearEndUtc: null,
+                UrgentUsed: 0,
+                UrgentLimit: AnnualUrgentQuota,
+                StandardUsed: 0,
+                StandardLimit: AnnualStandardQuota);
+        }
+
+        var yearTickets = await db.SupportTickets
+            .AsNoTracking()
+            .Where(t => t.UserId == userId &&
+                        t.CreatedAtUtc >= yearStart.Value &&
+                        t.CreatedAtUtc < yearEnd.Value)
+            .Select(t => t.Priority)
+            .ToListAsync(cancellationToken);
+
+        var urgentUsed = yearTickets.Count(p => p == SupportTicketPriority.Urgent);
+        var standardUsed = yearTickets.Count(p => p == SupportTicketPriority.Standard);
+
+        return new SupportQuotaSummary(
+            HasActiveSupport: true,
+            SupportExpiresAtUtc: segmentEnd,
+            CurrentYearStartUtc: yearStart,
+            CurrentYearEndUtc: yearEnd,
+            UrgentUsed: urgentUsed,
+            UrgentLimit: AnnualUrgentQuota,
+            StandardUsed: standardUsed,
+            StandardLimit: AnnualStandardQuota);
+    }
+
+    public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage) ValidateAttachmentPath(string? rawAttachmentPath)
+    {
+        if (string.IsNullOrWhiteSpace(rawAttachmentPath))
+        {
+            return (true, null, null, null);
+        }
+
+        var trimmed = rawAttachmentPath.Trim().Replace('\\', '/');
+        if (!trimmed.StartsWith(AttachmentSubfolder + "/", StringComparison.Ordinal))
+        {
+            return (false, null, null, "Invalid attachment path.");
+        }
+
+        try
+        {
+            var physicalPath = storageService.GetVaultSubfolderFilePhysicalPath(trimmed, AttachmentSubfolder);
+            if (!File.Exists(physicalPath))
+            {
+                return (false, null, null, "The uploaded attachment could not be found. Please upload it again.");
+            }
+
+            var fileName = Path.GetFileName(trimmed);
+            if (fileName.Length > 256)
+            {
+                fileName = fileName[..256];
+            }
+
+            return (true, trimmed, fileName, null);
+        }
+        catch (ArgumentException)
+        {
+            return (false, null, null, "Invalid attachment path.");
+        }
+    }
+
+    public async Task<SupportOperationResult> CreateTicketAsync(
+        User customer,
+        string subject,
+        SupportTicketPriority priority,
+        string content,
+        int? licenseActivationId = null,
+        string? systemVersion = null,
+        string? attachmentPath = null,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var trimmedSubject = (subject ?? string.Empty).Trim();
+        var trimmedContent = (content ?? string.Empty).Trim();
+        if (string.IsNullOrWhiteSpace(trimmedSubject))
+        {
+            return new SupportOperationResult(false, "Subject is required.");
+        }
+
+        if (trimmedSubject.Length > 200)
+        {
+            return new SupportOperationResult(false, "Subject cannot exceed 200 characters.");
+        }
+
+        if (string.IsNullOrWhiteSpace(trimmedContent))
+        {
+            return new SupportOperationResult(false, "Problem description is required.");
+        }
+
+        if (trimmedContent.Length > 8000)
+        {
+            return new SupportOperationResult(false, "Description cannot exceed 8000 characters.");
+        }
+
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        if (!attachmentCheck.Valid)
+        {
+            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        var quota = await CalculateSupportQuotaAsync(customer.Id, now, cancellationToken);
+        if (!quota.HasActiveSupport || !quota.CurrentYearStartUtc.HasValue)
+        {
+            return new SupportOperationResult(
+                false,
+                "An active AnduinOS 2 Pro Official Support plan is required to submit support tickets.");
+        }
+
+        if (priority == SupportTicketPriority.Urgent && quota.UrgentRemaining <= 0)
+        {
+            return new SupportOperationResult(
+                false,
+                $"You have used all {quota.UrgentLimit} urgent support requests for your current support year.");
+        }
+
+        if (priority == SupportTicketPriority.Standard && quota.StandardRemaining <= 0)
+        {
+            return new SupportOperationResult(
+                false,
+                $"You have used all {quota.StandardLimit} standard support requests for your current support year.");
+        }
+
+        LicenseActivation? relatedDevice = null;
+        if (licenseActivationId.HasValue)
+        {
+            relatedDevice = await db.LicenseActivations
+                .AsNoTracking()
+                .Include(a => a.LicenseCode)
+                .FirstOrDefaultAsync(
+                    a => a.Id == licenseActivationId.Value && a.LicenseCode.OwnerUserId == customer.Id,
+                    cancellationToken);
+
+            if (relatedDevice == null)
+            {
+                return new SupportOperationResult(false, "The selected device was not found under your account.");
+            }
+        }
+
+        var initialSeverity = SupportTicket.GetInitialSeverity(priority);
+        var ticketNumber = await GenerateUniqueTicketNumberAsync(now, cancellationToken);
+        var displayName = ResolveDisplayName(customer);
+
+        var ticket = new SupportTicket
+        {
+            TicketNumber = ticketNumber,
+            UserId = customer.Id,
+            LicenseActivationId = relatedDevice?.Id,
+            Priority = priority,
+            Status = SupportTicketStatus.Open,
+            Subject = trimmedSubject,
+            SystemVersion = string.IsNullOrWhiteSpace(systemVersion) ? null : Truncate(systemVersion.Trim(), 128),
+            SupportYearStartUtc = quota.CurrentYearStartUtc.Value,
+            CreatedAtUtc = now,
+            UpdatedAtUtc = now,
+            AwaitingSupportSinceUtc = now,
+            AlertCenterLevel = initialSeverity,
+            IsEscalated = false,
+            AlertCenterReportId = Guid.NewGuid()
+        };
+
+        var initialMessage = new SupportTicketMessage
+        {
+            SupportTicket = ticket,
+            AuthorUserId = customer.Id,
+            AuthorDisplayNameSnapshot = displayName,
+            IsFromStaff = false,
+            IsInternalNote = false,
+            Content = trimmedContent,
+            AttachmentPath = attachmentCheck.NormalizedPath,
+            AttachmentFileName = attachmentCheck.FileName,
+            CreatedAtUtc = now
+        };
+
+        db.SupportTickets.Add(ticket);
+        db.SupportTicketMessages.Add(initialMessage);
+        await db.SaveChangesAsync(cancellationToken);
+
+        await TryCreateAlertCenterIncidentAsync(ticket, trimmedContent, customer, relatedDevice, now, cancellationToken);
+
+        return new SupportOperationResult(true, $"Support ticket {ticket.TicketNumber} has been created.", ticket);
+    }
+
+    public async Task<SupportOperationResult> AddCustomerReplyAsync(
+        int ticketId,
+        User customer,
+        string content,
+        string? attachmentPath = null,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var trimmedContent = (content ?? string.Empty).Trim();
+        if (string.IsNullOrWhiteSpace(trimmedContent))
+        {
+            return new SupportOperationResult(false, "Reply message cannot be empty.");
+        }
+
+        if (trimmedContent.Length > 8000)
+        {
+            return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.");
+        }
+
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        if (!attachmentCheck.Valid)
+        {
+            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);
+        }
+
+        var ticket = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .FirstOrDefaultAsync(t => t.Id == ticketId && t.UserId == customer.Id, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        if (ticket.Status == SupportTicketStatus.Closed)
+        {
+            return new SupportOperationResult(false, "This ticket is closed and cannot accept new replies.");
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        var displayName = ResolveDisplayName(customer);
+
+        db.SupportTicketMessages.Add(new SupportTicketMessage
+        {
+            SupportTicketId = ticket.Id,
+            AuthorUserId = customer.Id,
+            AuthorDisplayNameSnapshot = displayName,
+            IsFromStaff = false,
+            IsInternalNote = false,
+            Content = trimmedContent,
+            AttachmentPath = attachmentCheck.NormalizedPath,
+            AttachmentFileName = attachmentCheck.FileName,
+            CreatedAtUtc = now
+        });
+
+        ticket.Status = SupportTicketStatus.Open;
+        ticket.AwaitingSupportSinceUtc ??= now;
+        ticket.ResolvedAtUtc = null;
+        ticket.UpdatedAtUtc = now;
+
+        await db.SaveChangesAsync(cancellationToken);
+
+        await TrySyncCustomerReplyToAlertCenterAsync(ticket, displayName, trimmedContent, attachmentCheck.FileName, now, cancellationToken);
+
+        return new SupportOperationResult(true, "Your reply has been sent.", ticket);
+    }
+
+    public async Task<SupportOperationResult> ResolveByCustomerAsync(
+        int ticketId,
+        User customer,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var ticket = await db.SupportTickets
+            .FirstOrDefaultAsync(t => t.Id == ticketId && t.UserId == customer.Id, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        if (ticket.Status == SupportTicketStatus.Closed)
+        {
+            return new SupportOperationResult(false, "This ticket is already closed.");
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        ticket.Status = SupportTicketStatus.Resolved;
+        ticket.AwaitingSupportSinceUtc = null;
+        ticket.ResolvedAtUtc = now;
+        ticket.UpdatedAtUtc = now;
+
+        await db.SaveChangesAsync(cancellationToken);
+
+        await TrySyncStatusToAlertCenterAsync(
+            ticket,
+            SupportTicketStatus.Resolved,
+            $"Marked as resolved by customer {ResolveDisplayName(customer)}.",
+            now,
+            cancellationToken);
+
+        return new SupportOperationResult(true, "Ticket marked as resolved.", ticket);
+    }
+
+    public async Task<SupportOperationResult> AddStaffReplyAsync(
+        int ticketId,
+        User staffUser,
+        string content,
+        bool isInternalNote,
+        SupportTicketStatus? targetStatus = null,
+        string? attachmentPath = null,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var trimmedContent = (content ?? string.Empty).Trim();
+        if (string.IsNullOrWhiteSpace(trimmedContent))
+        {
+            return new SupportOperationResult(false, "Reply message cannot be empty.");
+        }
+
+        if (trimmedContent.Length > 8000)
+        {
+            return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.");
+        }
+
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        if (!attachmentCheck.Valid)
+        {
+            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);
+        }
+
+        var ticket = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .FirstOrDefaultAsync(t => t.Id == ticketId, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        var staffDisplayName = ResolveDisplayName(staffUser);
+
+        db.SupportTicketMessages.Add(new SupportTicketMessage
+        {
+            SupportTicketId = ticket.Id,
+            AuthorUserId = staffUser.Id,
+            AuthorDisplayNameSnapshot = staffDisplayName,
+            IsFromStaff = true,
+            IsInternalNote = isInternalNote,
+            Content = trimmedContent,
+            AttachmentPath = attachmentCheck.NormalizedPath,
+            AttachmentFileName = attachmentCheck.FileName,
+            CreatedAtUtc = now
+        });
+
+        ticket.UpdatedAtUtc = now;
+
+        if (!isInternalNote)
+        {
+            ticket.FirstAgentReplyAtUtc ??= now;
+            ticket.AssignedToUserId ??= staffUser.Id;
+
+            var nextStatus = targetStatus ?? SupportTicketStatus.WaitingForCustomer;
+            ApplyStatusTransition(ticket, nextStatus, now);
+        }
+
+        await db.SaveChangesAsync(cancellationToken);
+
+        await TrySyncStaffReplyToAlertCenterAsync(
+            ticket,
+            staffDisplayName,
+            trimmedContent,
+            isInternalNote,
+            attachmentCheck.FileName,
+            now,
+            cancellationToken);
+
+        return new SupportOperationResult(
+            true,
+            isInternalNote ? "Internal note added." : "Reply sent to customer.",
+            ticket);
+    }
+
+    public async Task<SupportOperationResult> UpdateTicketStatusAsync(
+        int ticketId,
+        SupportTicketStatus newStatus,
+        User staffUser,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var ticket = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .FirstOrDefaultAsync(t => t.Id == ticketId, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        ApplyStatusTransition(ticket, newStatus, now);
+        ticket.UpdatedAtUtc = now;
+
+        await db.SaveChangesAsync(cancellationToken);
+
+        await TrySyncStatusToAlertCenterAsync(
+            ticket,
+            newStatus,
+            $"Ticket status changed to {newStatus} by {ResolveDisplayName(staffUser)}.",
+            now,
+            cancellationToken);
+
+        return new SupportOperationResult(true, $"Ticket status updated to {newStatus}.", ticket);
+    }
+
+    public async Task<SupportOperationResult> AssignTicketAsync(
+        int ticketId,
+        string? assigneeUserId,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var ticket = await db.SupportTickets
+            .FirstOrDefaultAsync(t => t.Id == ticketId, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        if (!string.IsNullOrWhiteSpace(assigneeUserId))
+        {
+            var exists = await db.Users.AnyAsync(u => u.Id == assigneeUserId, cancellationToken);
+            if (!exists)
+            {
+                return new SupportOperationResult(false, "Selected staff user was not found.");
+            }
+
+            ticket.AssignedToUserId = assigneeUserId;
+        }
+        else
+        {
+            ticket.AssignedToUserId = null;
+        }
+
+        ticket.UpdatedAtUtc = nowUtc ?? DateTime.UtcNow;
+        await db.SaveChangesAsync(cancellationToken);
+
+        return new SupportOperationResult(true, "Ticket assignment updated.", ticket);
+    }
+
+    public async Task<SupportOperationResult> RetryAlertCenterSyncAsync(
+        int ticketId,
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        if (!await alertCenter.IsConfiguredAsync())
+        {
+            return new SupportOperationResult(false, "AlertCenter integration is not enabled or configured.");
+        }
+
+        var ticket = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .Include(t => t.Messages.OrderBy(m => m.CreatedAtUtc))
+            .FirstOrDefaultAsync(t => t.Id == ticketId, cancellationToken);
+
+        if (ticket == null)
+        {
+            return new SupportOperationResult(false, "Support ticket not found.");
+        }
+
+        var now = nowUtc ?? DateTime.UtcNow;
+        if (!ticket.AlertCenterIncidentId.HasValue)
+        {
+            var firstContent = ticket.Messages.FirstOrDefault()?.Content ?? ticket.Subject;
+            var created = await TryCreateAlertCenterIncidentAsync(
+                ticket,
+                firstContent,
+                ticket.User,
+                ticket.LicenseActivation,
+                now,
+                cancellationToken);
+
+            return created
+                ? new SupportOperationResult(true, "AlertCenter incident created and synced.", ticket)
+                : new SupportOperationResult(false, $"AlertCenter sync failed: {ticket.AlertCenterLastError}", ticket);
+        }
+
+        var synced = await TrySyncSeverityToAlertCenterAsync(
+            ticket,
+            $"Manual AlertCenter severity sync for ticket {ticket.TicketNumber} (level: {ticket.AlertCenterLevel}).",
+            now,
+            cancellationToken);
+
+        return synced
+            ? new SupportOperationResult(true, "AlertCenter incident synchronized.", ticket)
+            : new SupportOperationResult(false, $"AlertCenter sync failed: {ticket.AlertCenterLastError}", ticket);
+    }
+
+    /// <summary>
+    /// Periodic SLA sweep:
+    /// 1. Escalates open tickets waiting unhandled beyond the configured threshold (default 8h):
+    ///    - Standard: sev3 -> sev2
+    ///    - Urgent:   sev2 -> sev1
+    /// 2. Creates missing AlertCenter incidents for open/active tickets that failed initial sync.
+    /// 3. Retries severity sync for tickets whose last AlertCenter sync errored.
+    /// </summary>
+    public async Task<SupportEscalationSweepResult> ProcessEscalationsAndPendingSyncsAsync(
+        DateTime? nowUtc = null,
+        CancellationToken cancellationToken = default)
+    {
+        var now = nowUtc ?? DateTime.UtcNow;
+        var settings = await settingsProvider.GetAsync();
+        var threshold = settings.EscalationThreshold;
+        var cutoff = now - threshold;
+        var alertCenterConfigured = await alertCenter.IsConfiguredAsync();
+
+        var escalatedCount = 0;
+        var pendingCreated = 0;
+        var pendingSeveritySynced = 0;
+        var syncFailures = 0;
+
+        // 1. Escalate overdue open tickets (Standard sev3 -> sev2, Urgent sev2 -> sev1).
+        var overdueTickets = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .Where(t => t.Status == SupportTicketStatus.Open &&
+                        !t.IsEscalated &&
+                        t.AwaitingSupportSinceUtc.HasValue &&
+                        t.AwaitingSupportSinceUtc.Value <= cutoff)
+            .ToListAsync(cancellationToken);
+
+        foreach (var ticket in overdueTickets)
+        {
+            var previousLevel = ticket.AlertCenterLevel;
+            var targetLevel = SupportTicket.GetEscalatedSeverity(ticket.Priority);
+
+            ticket.AlertCenterLevel = targetLevel;
+            ticket.IsEscalated = true;
+            ticket.EscalatedAtUtc = now;
+            ticket.UpdatedAtUtc = now;
+            escalatedCount++;
+
+            await db.SaveChangesAsync(cancellationToken);
+
+            logger.LogWarning(
+                "Support ticket {TicketNumber} (Priority={Priority}) exceeded {Hours:N1}h SLA waiting since {WaitingSince:O}. Escalated {OldLevel} -> {NewLevel}.",
+                ticket.TicketNumber,
+                ticket.Priority,
+                threshold.TotalHours,
+                ticket.AwaitingSupportSinceUtc,
+                previousLevel,
+                targetLevel);
+
+            if (alertCenterConfigured && ticket.AlertCenterIncidentId.HasValue)
+            {
+                var reason =
+                    $"Support ticket {ticket.TicketNumber} ({ticket.Priority}) has been waiting unanswered for over {threshold.TotalHours:0.#} hours. Auto-escalating from {previousLevel} to {targetLevel}.";
+                var ok = await TrySyncSeverityToAlertCenterAsync(ticket, reason, now, cancellationToken);
+                if (!ok)
+                {
+                    syncFailures++;
+                }
+            }
+        }
+
+        if (!alertCenterConfigured)
+        {
+            return new SupportEscalationSweepResult(escalatedCount, pendingCreated, pendingSeveritySynced, syncFailures);
+        }
+
+        // 2. Retry creating missing AlertCenter incidents for non-closed/non-resolved tickets.
+        var missingIncidentTickets = await db.SupportTickets
+            .Include(t => t.User)
+            .Include(t => t.LicenseActivation)
+            .Include(t => t.Messages.OrderBy(m => m.CreatedAtUtc))
+            .Where(t => t.AlertCenterIncidentId == null &&
+                        t.Status != SupportTicketStatus.Resolved &&
+                        t.Status != SupportTicketStatus.Closed)
+            .ToListAsync(cancellationToken);
+
+        foreach (var ticket in missingIncidentTickets)
+        {
+            var firstContent = ticket.Messages.FirstOrDefault()?.Content ?? ticket.Subject;
+            var ok = await TryCreateAlertCenterIncidentAsync(
+                ticket,
+                firstContent,
+                ticket.User,
+                ticket.LicenseActivation,
+                now,
+                cancellationToken);
+
+            if (ok)
+            {
+                pendingCreated++;
+            }
+            else
+            {
+                syncFailures++;
+            }
+        }
+
+        // 3. Retry severity sync for open tickets that previously had a sync error.
+        var erroredTickets = await db.SupportTickets
+            .Where(t => t.AlertCenterIncidentId != null &&
+                        t.AlertCenterLastError != null &&
+                        t.Status == SupportTicketStatus.Open)
+            .ToListAsync(cancellationToken);
+
+        foreach (var ticket in erroredTickets)
+        {
+            var reason = $"Retrying AlertCenter severity sync for ticket {ticket.TicketNumber} to {ticket.AlertCenterLevel}.";
+            var ok = await TrySyncSeverityToAlertCenterAsync(ticket, reason, now, cancellationToken);
+            if (ok)
+            {
+                pendingSeveritySynced++;
+            }
+            else
+            {
+                syncFailures++;
+            }
+        }
+
+        return new SupportEscalationSweepResult(escalatedCount, pendingCreated, pendingSeveritySynced, syncFailures);
+    }
+
+    private static void ApplyStatusTransition(SupportTicket ticket, SupportTicketStatus newStatus, DateTime now)
+    {
+        ticket.Status = newStatus;
+        switch (newStatus)
+        {
+            case SupportTicketStatus.Open:
+                ticket.AwaitingSupportSinceUtc ??= now;
+                ticket.ResolvedAtUtc = null;
+                ticket.ClosedAtUtc = null;
+                break;
+            case SupportTicketStatus.InProgress:
+            case SupportTicketStatus.WaitingForCustomer:
+                ticket.AwaitingSupportSinceUtc = null;
+                ticket.ResolvedAtUtc = null;
+                ticket.ClosedAtUtc = null;
+                break;
+            case SupportTicketStatus.Resolved:
+                ticket.AwaitingSupportSinceUtc = null;
+                ticket.ResolvedAtUtc = now;
+                ticket.ClosedAtUtc = null;
+                break;
+            case SupportTicketStatus.Closed:
+                ticket.AwaitingSupportSinceUtc = null;
+                ticket.ResolvedAtUtc ??= now;
+                ticket.ClosedAtUtc = now;
+                break;
+        }
+    }
+
+    private async Task<bool> TryCreateAlertCenterIncidentAsync(
+        SupportTicket ticket,
+        string initialContent,
+        User? customer,
+        LicenseActivation? relatedDevice,
+        DateTime now,
+        CancellationToken cancellationToken)
+    {
+        if (!await alertCenter.IsConfiguredAsync())
+        {
+            return false;
+        }
+
+        try
+        {
+            ticket.AlertCenterReportId ??= Guid.NewGuid();
+            var investigateUrl = await alertCenter.BuildTicketInvestigateUrlAsync(ticket.Id);
+            var deviceLine = relatedDevice != null
+                ? DevicePresentationHelper.GetDisplayName(relatedDevice) + " (" + DevicePresentationHelper.GetHardwareSummary(relatedDevice) + ")"
+                : "Not specified";
+
+            var descriptionLines = new List<string>
+            {
+                $"**Ticket**: `{ticket.TicketNumber}`",
+                $"**Priority**: {ticket.Priority} (Initial severity: `{ticket.AlertCenterLevel}`)",
+                $"**Customer**: {ResolveDisplayName(customer)} ({customer?.Email ?? ticket.UserId})",
+                $"**Device**: {deviceLine}"
+            };
+            if (!string.IsNullOrWhiteSpace(ticket.SystemVersion))
+            {
+                descriptionLines.Add($"**System Version**: {ticket.SystemVersion}");
+            }
+
+            descriptionLines.Add(string.Empty);
+            descriptionLines.Add(initialContent);
+
+            var request = new CreateIncidentRequest
+            {
+                ReportId = ticket.AlertCenterReportId.Value,
+                Title = Truncate($"[{ticket.TicketNumber}] {ticket.Subject}", 200),
+                Content = Truncate(string.Join("\n", descriptionLines), 4000),
+                Level = ticket.AlertCenterLevel,
+                OccurredAtUtc = new DateTimeOffset(DateTime.SpecifyKind(ticket.CreatedAtUtc, DateTimeKind.Utc)),
+                InvestigateUrl = investigateUrl,
+                Metadata = new JObject
+                {
+                    ["source"] = "licenseserver",
+                    ["ticket_id"] = ticket.Id.ToString(),
+                    ["ticket_number"] = ticket.TicketNumber,
+                    ["priority"] = ticket.Priority.ToString().ToLowerInvariant()
+                },
+                Context = new JObject
+                {
+                    ["ticketId"] = ticket.Id,
+                    ["ticketNumber"] = ticket.TicketNumber,
+                    ["priority"] = ticket.Priority.ToString(),
+                    ["customerEmail"] = customer?.Email ?? string.Empty,
+                    ["customerName"] = ResolveDisplayName(customer),
+                    ["systemVersion"] = ticket.SystemVersion ?? string.Empty
+                }
+            };
+
+            var response = await alertCenter.CreateIncidentAsync(request);
+            ticket.AlertCenterIncidentId = response.IncidentId;
+            ticket.AlertCenterLastSyncedAtUtc = now;
+            ticket.AlertCenterLastError = null;
+            await db.SaveChangesAsync(cancellationToken);
+            return true;
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to create AlertCenter incident for support ticket {TicketNumber}.", ticket.TicketNumber);
+            ticket.AlertCenterLastError = Truncate(ex.Message, 500);
+            await db.SaveChangesAsync(cancellationToken);
+            return false;
+        }
+    }
+
+    private async Task TrySyncCustomerReplyToAlertCenterAsync(
+        SupportTicket ticket,
+        string customerDisplayName,
+        string content,
+        string? attachmentFileName,
+        DateTime now,
+        CancellationToken cancellationToken)
+    {
+        if (!await alertCenter.IsConfiguredAsync())
+        {
+            return;
+        }
+
+        if (!ticket.AlertCenterIncidentId.HasValue)
+        {
+            await TryCreateAlertCenterIncidentAsync(ticket, content, ticket.User, ticket.LicenseActivation, now, cancellationToken);
+            return;
+        }
+
+        try
+        {
+            var incidentId = ticket.AlertCenterIncidentId.Value;
+            var current = await alertCenter.GetIncidentAsync(incidentId);
+            if (!IsActiveAlertStatus(current.Incident.Status))
+            {
+                await alertCenter.ReopenAsync(incidentId, new ReopenIncidentRequest
+                {
+                    Version = current.Incident.Version,
+                    Reason = $"Customer {customerDisplayName} replied on ticket {ticket.TicketNumber}."
+                });
+            }
+
+            var markdown = $"**Customer Reply ({customerDisplayName})**:\n\n{content}";
+            if (!string.IsNullOrWhiteSpace(attachmentFileName))
+            {
+                markdown += $"\n\n*Attachment uploaded: `{attachmentFileName}`*";
+            }
+
+            await alertCenter.CreateCommentAsync(incidentId, new CreateIncidentCommentRequest
+            {
+                Markdown = Truncate(markdown, 4000)
+            });
+
+            ticket.AlertCenterLastSyncedAtUtc = now;
+            ticket.AlertCenterLastError = null;
+            await db.SaveChangesAsync(cancellationToken);
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to sync customer reply on ticket {TicketNumber} to AlertCenter.", ticket.TicketNumber);
+            ticket.AlertCenterLastError = Truncate(ex.Message, 500);
+            await db.SaveChangesAsync(cancellationToken);
+        }
+    }
+
+    private async Task TrySyncStaffReplyToAlertCenterAsync(
+        SupportTicket ticket,
+        string staffDisplayName,
+        string content,
+        bool isInternalNote,
+        string? attachmentFileName,
+        DateTime now,
+        CancellationToken cancellationToken)
+    {
+        if (!await alertCenter.IsConfiguredAsync() || !ticket.AlertCenterIncidentId.HasValue)
+        {
+            return;
+        }
+
+        try
+        {
+            var incidentId = ticket.AlertCenterIncidentId.Value;
+            var prefix = isInternalNote ? "Internal Note" : "Staff Reply";
+            var markdown = $"**{prefix} ({staffDisplayName})**:\n\n{content}";
+            if (!string.IsNullOrWhiteSpace(attachmentFileName))
+            {
+                markdown += $"\n\n*Attachment: `{attachmentFileName}`*";
+            }
+
+            await alertCenter.CreateCommentAsync(incidentId, new CreateIncidentCommentRequest
+            {
+                Markdown = Truncate(markdown, 4000)
+            });
+
+            if (!isInternalNote)
+            {
+                await SyncAlertCenterLifecycleStateAsync(
+                    incidentId,
+                    ticket.Status,
+                    $"Staff {staffDisplayName} replied to ticket {ticket.TicketNumber} (status: {ticket.Status}).");
+            }
+
+            ticket.AlertCenterLastSyncedAtUtc = now;
+            ticket.AlertCenterLastError = null;
+            await db.SaveChangesAsync(cancellationToken);
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to sync staff reply on ticket {TicketNumber} to AlertCenter.", ticket.TicketNumber);
+            ticket.AlertCenterLastError = Truncate(ex.Message, 500);
+            await db.SaveChangesAsync(cancellationToken);
+        }
+    }
+
+    private async Task TrySyncStatusToAlertCenterAsync(
+        SupportTicket ticket,
+        SupportTicketStatus newStatus,
+        string reason,
+        DateTime now,
+        CancellationToken cancellationToken)
+    {
+        if (!await alertCenter.IsConfiguredAsync() || !ticket.AlertCenterIncidentId.HasValue)
+        {
+            return;
+        }
+
+        try
+        {
+            await SyncAlertCenterLifecycleStateAsync(ticket.AlertCenterIncidentId.Value, newStatus, reason);
+            ticket.AlertCenterLastSyncedAtUtc = now;
+            ticket.AlertCenterLastError = null;
+            await db.SaveChangesAsync(cancellationToken);
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to sync ticket {TicketNumber} status {Status} to AlertCenter.", ticket.TicketNumber, newStatus);
+            ticket.AlertCenterLastError = Truncate(ex.Message, 500);
+            await db.SaveChangesAsync(cancellationToken);
+        }
+    }
+
+    private async Task<bool> TrySyncSeverityToAlertCenterAsync(
+        SupportTicket ticket,
+        string reason,
+        DateTime now,
+        CancellationToken cancellationToken)
+    {
+        if (!ticket.AlertCenterIncidentId.HasValue)
+        {
+            return false;
+        }
+
+        try
+        {
+            var incidentId = ticket.AlertCenterIncidentId.Value;
+            var current = await alertCenter.GetIncidentAsync(incidentId);
+
+            if (!IsActiveAlertStatus(current.Incident.Status))
+            {
+                await alertCenter.ReopenAsync(incidentId, new ReopenIncidentRequest
+                {
+                    Version = current.Incident.Version,
+                    Reason = Truncate(reason, 4000)
+                });
+                current = await alertCenter.GetIncidentAsync(incidentId);
+            }
+
+            if (!string.Equals(current.Incident.Level, ticket.AlertCenterLevel, StringComparison.OrdinalIgnoreCase))
+            {
+                await alertCenter.ChangeSeverityAsync(incidentId, new ChangeIncidentSeverityRequest
+                {
+                    Version = current.Incident.Version,
+                    Level = ticket.AlertCenterLevel,
+                    Reason = Truncate(reason, 4000)
+                });
+
+                await alertCenter.CreateCommentAsync(incidentId, new CreateIncidentCommentRequest
+                {
+                    Markdown = Truncate($"**SLA Escalation**: {reason}", 4000)
+                });
+            }
+
+            ticket.AlertCenterLastSyncedAtUtc = now;
+            ticket.AlertCenterLastError = null;
+            await db.SaveChangesAsync(cancellationToken);
+            return true;
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to sync severity {Level} for ticket {TicketNumber} to AlertCenter.", ticket.AlertCenterLevel, ticket.TicketNumber);
+            ticket.AlertCenterLastError = Truncate(ex.Message, 500);
+            await db.SaveChangesAsync(cancellationToken);
+            return false;
+        }
+    }
+
+    private async Task SyncAlertCenterLifecycleStateAsync(Guid incidentId, SupportTicketStatus status, string reason)
+    {
+        var current = await alertCenter.GetIncidentAsync(incidentId);
+        var remoteStatus = current.Incident.Status;
+
+        switch (status)
+        {
+            case SupportTicketStatus.Open:
+                if (!IsActiveAlertStatus(remoteStatus))
+                {
+                    await alertCenter.ReopenAsync(incidentId, new ReopenIncidentRequest
+                    {
+                        Version = current.Incident.Version,
+                        Reason = Truncate(reason, 4000)
+                    });
+                }
+                break;
+
+            case SupportTicketStatus.InProgress:
+            case SupportTicketStatus.WaitingForCustomer:
+                if (IsActiveAlertStatus(remoteStatus))
+                {
+                    await alertCenter.MitigateAsync(incidentId, new MitigateIncidentRequest
+                    {
+                        Version = current.Incident.Version,
+                        Reason = Truncate(reason, 4000)
+                    });
+                }
+                break;
+
+            case SupportTicketStatus.Resolved:
+            case SupportTicketStatus.Closed:
+                if (!IsResolvedAlertStatus(remoteStatus))
+                {
+                    await alertCenter.ResolveAsync(incidentId, new ResolveIncidentRequest
+                    {
+                        Version = current.Incident.Version,
+                        Reason = Truncate(reason, 4000)
+                    });
+                }
+                break;
+        }
+    }
+
+    private static bool IsActiveAlertStatus(string? status) =>
+        string.Equals(status, "Active", StringComparison.OrdinalIgnoreCase);
+
+    private static bool IsResolvedAlertStatus(string? status) =>
+        string.Equals(status, "Resolved", StringComparison.OrdinalIgnoreCase);
+
+    private async Task<string> GenerateUniqueTicketNumberAsync(DateTime nowUtc, CancellationToken cancellationToken)
+    {
+        var datePrefix = nowUtc.ToString("yyyyMMdd");
+        var suffix = new char[6];
+        for (var attempt = 0; attempt < 10; attempt++)
+        {
+            for (var i = 0; i < suffix.Length; i++)
+            {
+                suffix[i] = TicketCodeAlphabet[RandomNumberGenerator.GetInt32(TicketCodeAlphabet.Length)];
+            }
+
+            var candidate = $"SUP-{datePrefix}-{new string(suffix)}";
+            var exists = await db.SupportTickets.AnyAsync(t => t.TicketNumber == candidate, cancellationToken);
+            if (!exists)
+            {
+                return candidate;
+            }
+        }
+
+        return $"SUP-{datePrefix}-{Guid.NewGuid().ToString("N")[..6].ToUpperInvariant()}";
+    }
+
+    private static string ResolveDisplayName(User? user)
+    {
+        if (user == null)
+        {
+            return "Unknown User";
+        }
+
+        if (!string.IsNullOrWhiteSpace(user.DisplayName))
+        {
+            return user.DisplayName.Trim();
+        }
+
+        if (!string.IsNullOrWhiteSpace(user.Email))
+        {
+            return user.Email.Trim();
+        }
+
+        return user.UserName ?? user.Id;
+    }
+
+    private static string Truncate(string value, int maxLength) =>
+        value.Length <= maxLength ? value : value[..maxLength];
+}

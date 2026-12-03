@@ -1,0 +1,237 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Licensing
+@model Aiursoft.LicenseServer.Models.MySupportViewModels.IndexViewModel
+
+@{
+    var urgentPct = Model.Quota.UrgentLimit > 0
+        ? Math.Clamp((int)Math.Round(Model.Quota.UrgentUsed * 100.0 / Model.Quota.UrgentLimit), 0, 100)
+        : 0;
+    var standardPct = Model.Quota.StandardLimit > 0
+        ? Math.Clamp((int)Math.Round(Model.Quota.StandardUsed * 100.0 / Model.Quota.StandardLimit), 0, 100)
+        : 0;
+}
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["My Support Tickets"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team."]
+        </p>
+    </div>
+    <div class="col-auto d-flex gap-2 flex-wrap">
+        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["My Licenses"]
+        </a>
+        @if (Model.Quota.HasActiveSupport)
+        {
+            <a asp-action="Create" class="btn btn-primary shadow-sm">
+                <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Support Ticket"]
+            </a>
+        }
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-3 mb-4">
+    <div class="col-12 col-md-4 d-flex">
+        <div class="card w-100 mb-0">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                    <div>
+                        <div class="text-muted small mb-1">@Localizer["Official Support Status"]</div>
+                        @if (Model.Quota.HasActiveSupport)
+                        {
+                            <h4 class="mb-0 fw-semibold text-success">@Localizer["Active"]</h4>
+                        }
+                        else
+                        {
+                            <h4 class="mb-0 fw-semibold text-muted">@Localizer["Not Active"]</h4>
+                        }
+                    </div>
+                    <i class="text-primary" data-lucide="headphones"></i>
+                </div>
+                @if (Model.Quota.SupportExpiresAtUtc.HasValue)
+                {
+                    <div class="small text-muted">
+                        @Localizer["Valid through"]
+                        <span class="fw-medium" data-utc-time="@Model.Quota.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                else
+                {
+                    <div class="small text-muted">
+                        @Localizer["Redeem an AnduinOS 2 Pro license to activate official support."]
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 d-flex">
+        <div class="card w-100 mb-0">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                    <div class="text-muted small">@Localizer["Urgent Quota (Current Year)"]</div>
+                    <span class="fw-semibold">@Model.Quota.UrgentRemaining / @Model.Quota.UrgentLimit @Localizer["left"]</span>
+                </div>
+                <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar @(Model.Quota.UrgentRemaining == 0 ? "bg-danger" : "bg-warning")"
+                         role="progressbar"
+                         style="width: @urgentPct%;"
+                         aria-valuenow="@urgentPct"
+                         aria-valuemin="0"
+                         aria-valuemax="100"></div>
+                </div>
+                <div class="small text-muted">
+                    @Localizer["Auto-escalates to highest priority if unanswered for"] @Model.EscalationHours.ToString("0.#")h.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-4 d-flex">
+        <div class="card w-100 mb-0">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                    <div class="text-muted small">@Localizer["Standard Quota (Current Year)"]</div>
+                    <span class="fw-semibold">@Model.Quota.StandardRemaining / @Model.Quota.StandardLimit @Localizer["left"]</span>
+                </div>
+                <div class="progress mb-2" style="height: 8px;">
+                    <div class="progress-bar @(Model.Quota.StandardRemaining == 0 ? "bg-danger" : "bg-primary")"
+                         role="progressbar"
+                         style="width: @standardPct%;"
+                         aria-valuenow="@standardPct"
+                         aria-valuemin="0"
+                         aria-valuemax="100"></div>
+                </div>
+                <div class="small text-muted">
+                    @Localizer["Auto-escalates if unanswered for"] @Model.EscalationHours.ToString("0.#")h.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (!Model.Quota.HasActiveSupport && !Model.Tickets.Any())
+{
+    <div class="card">
+        <div class="card-body text-center py-5">
+            <i class="text-muted mb-3" data-lucide="shield-alert" style="width: 40px; height: 40px;"></i>
+            <h4 class="mb-2">@Localizer["Official Support Requires an Active Pro License"]</h4>
+            <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
+                @Localizer["Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year."]
+            </p>
+            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary">
+                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Go to My Licenses"]
+            </a>
+        </div>
+    </div>
+}
+else if (!Model.Tickets.Any())
+{
+    <div class="card">
+        <div class="card-body text-center py-5">
+            <i class="text-primary mb-3" data-lucide="message-square-plus" style="width: 40px; height: 40px;"></i>
+            <h4 class="mb-2">@Localizer["No Support Tickets Yet"]</h4>
+            <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
+                @Localizer["Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime."]
+            </p>
+            <a asp-action="Create" class="btn btn-primary">
+                <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Support Ticket"]
+            </a>
+        </div>
+    </div>
+}
+else
+{
+    <div class="card">
+        <div class="card-header">
+            <h5 class="card-title mb-0">@Localizer["Ticket History"]</h5>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>@Localizer["Ticket"]</th>
+                        <th>@Localizer["Subject"]</th>
+                        <th>@Localizer["Priority"]</th>
+                        <th>@Localizer["Status"]</th>
+                        <th>@Localizer["Device"]</th>
+                        <th>@Localizer["Last Updated"]</th>
+                        <th class="text-end">@Localizer["Action"]</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var ticket in Model.Tickets)
+                    {
+                        var statusBadge = ticket.Status switch
+                        {
+                            SupportTicketStatus.Open => "bg-danger-subtle text-danger",
+                            SupportTicketStatus.InProgress => "bg-info-subtle text-info",
+                            SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
+                            SupportTicketStatus.Resolved => "bg-success-subtle text-success",
+                            SupportTicketStatus.Closed => "bg-secondary-subtle text-secondary",
+                            _ => "bg-secondary-subtle text-secondary"
+                        };
+                        var statusLabel = ticket.Status switch
+                        {
+                            SupportTicketStatus.Open => Localizer["Open (Awaiting Support)"].Value,
+                            SupportTicketStatus.InProgress => Localizer["In Progress"].Value,
+                            SupportTicketStatus.WaitingForCustomer => Localizer["Waiting for Your Reply"].Value,
+                            SupportTicketStatus.Resolved => Localizer["Resolved"].Value,
+                            SupportTicketStatus.Closed => Localizer["Closed"].Value,
+                            _ => ticket.Status.ToString()
+                        };
+                        <tr>
+                            <td class="font-monospace small fw-semibold">@ticket.TicketNumber</td>
+                            <td>
+                                <a asp-action="Details" asp-route-id="@ticket.Id" class="fw-semibold text-decoration-none">
+                                    @ticket.Subject
+                                </a>
+                            </td>
+                            <td>
+                                @if (ticket.Priority == SupportTicketPriority.Urgent)
+                                {
+                                    <span class="badge bg-danger">@Localizer["Urgent"]</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-primary-subtle text-primary">@Localizer["Standard"]</span>
+                                }
+                            </td>
+                            <td>
+                                <span class="badge @statusBadge">@statusLabel</span>
+                            </td>
+                            <td class="text-muted small">
+                                @(ticket.LicenseActivation != null ? DevicePresentationHelper.GetDisplayName(ticket.LicenseActivation) : "-")
+                            </td>
+                            <td class="text-muted small">
+                                <span data-utc-time="@ticket.UpdatedAtUtc.ToHtmlDateTime()"></span>
+                            </td>
+                            <td class="text-end">
+                                <a asp-action="Details" asp-route-id="@ticket.Id" class="btn btn-sm btn-outline-primary">
+                                    @Localizer["View"]
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}
