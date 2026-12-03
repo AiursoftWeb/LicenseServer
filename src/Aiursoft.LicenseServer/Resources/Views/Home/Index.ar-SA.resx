@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>دعم &quot;Fire-and-forget&quot; للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 عاجل · 25 قياسي / سنة</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>نظام مدمج للتحكم في الوصول القائم على الأدوار (RBAC) لإدارة دقيقة للصلاحيات.</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>احقق المزيد مع قالب Aiursoft</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>فعّل مرة واحدة، واستخدم دون اتصال إلى الأبد</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>فعّل أجهزة الحاسوب الخاصة بك</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>الأجهزة النشطة</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>واجهات نقاط نهاية صحة Actuator مدمجة</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>يتم تسجيل جميع التبعيات تلقائيًا وهي متاحة دائمًا عبر حقن المُنشئ.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>في مكان واحد.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>هل لديك بالفعل رمز تفعيل لـ AnduinOS 2 Pro؟</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>أندوين</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>الترجمة بالذكاء الاصطناعي</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>قاعدة بيانات SQLite افتراضية، لا حاجة إلى تهيئة</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>مصمَّم حولك</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>مصمم للجميع، من المبتدئين إلى الخبراء.</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>مطوّر وانتاج</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>آلة افتراضية لبيئة التطوير</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>مُصمم لبيئة DevOps</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>بوابة جودة مفروضة</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>أدخل الرمز أثناء إعداد AnduinOS 2 Pro أو في إعدادات النظام—سيظهر جهاز الكمبيوتر الخاص بك هنا تلقائيًا.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>C# المؤسسي</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>تضمين Entity Framework Core</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>استكشف Pro</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>الأسئلة الشائعة</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>إعداد عام</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>ابدأ في ثلاث خطوات سهلة</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>الانتقال إلى السوق العالمي دون بذل جهد إضافي.</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>الانتقال إلى أجهزتي</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>انتقل إلى لوحة التحكم</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon مضمن</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>كيف يعمل</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>كيف يمكنني الحصول على الدعم؟</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>جاهز لـ K8s / Swarm</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>ضع تسمية لكل حاسوب، وأطلق العنان للفراغات المتاحة كلما قمت بتبديل الأجهزة، وافحص خط دعمك الرسمي في أي وقت.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>فحص اللينت</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>الحفاظ على جودة الرمز العالي</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>إدارة أجهزتي</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>لوحة تحكم الإدارة</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>يتطلب إضافات من جهات خارجية</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>لا توجد خدمة في الخلفية، ولا علامة مائية على سطح المكتب، ولا فحوصات إنترنت مستمرة. بمجرد التفعيل، يبقى جهاز AnduinOS 2 Pro الخاص بك جاهزًا بشكل دائم — حتى عند عدم الاتصال بالإنترنت تمامًا.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>لا يعتمد على أي مزود سحابي. شغّل في أي مكان وفي أي وقت.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>لا إزعاج، لا قفل، وتحكم كامل في أجهزة الحاسوب التي تملكها.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>نموذج كائن العلائقي وهجرات قاعدة البيانات</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>يشمل دعمًا رسميًا</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>قادر على العمل دون اتصال</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>ابدأ بنقرة واحدة</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>افتح لوحة التحكم</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>مفتوح المصدر</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>تكوين Docker و K8s محسن</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>نظّم واحصل على الدعم الرسمي</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>جاهز للاستخدام فوراً</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>اكتشاف الصلاحيات ومزامنتها</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>معاينة الحساب الشخصي</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>يتطلب استخدام Pint أو أداة مماثلة</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>خطوط أنابيب مُعدّة مسبقًا للتطوير والإنتاج</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>بوابة الجودة</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>اقرأ المستند</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>استبدل رمز التفعيل الخاص بك</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>استبدل رمز تفعيل AnduinOS 2 Pro الخاص بك، وشاهد جميع الحواسيب المرتبطة بحسابك في لمحة واحدة، أو امنح كل جهاز حاسوب اسمًا وديًا، أو احذف جهازًا قديمًا في أي وقت.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>سياسة الاسترداد</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>يتطلب إعداد Laravel Socialite</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>انقل بثقة</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>سجّل الدخول وأضف رمز التفعيل المكوّن من 20 حرفًا لربطه بأمان بحسابك.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>سجّل الدخول لعرض أجهزتك، واستبدال رمز جديد، والتحقق من حالة الدعم الرسمي الخاص بك.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>بسيط وسهل</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>ترخيص بسيط لا يعيق عملك.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>حاوية واحدة</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>تصحيح صارم ومتزامن</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>محطة عمل الاستوديو</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>يدعم JetBrains Rider لتصحيح أنماط الكود بسهولة.</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>توفر تكامل Terminus</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>شروط الخدمة</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>اختبار شرائح الاختبار باستخدام MockMvc</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>هوية موحدة</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>حتى 7 أجهزة حاسوب نشطة</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>حتى 7 أجهزة نشطة</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>الاستخدام</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>استخدمه كأساس لخدماتك السحابية (SaaS)، أو كخلفية لتطبيقك المحمول، أو كموقع مؤسسي، أو مدونة شخصية. الإمكانيات لا حدود لها.</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>استخدم رمز تفعيل شخصيًا واحدًا على جهازك المكتبي وجهازك المحمول وأجهزة الحاسوب الاحتياطية في AnduinOS 2.x. هل تخطط لترقية حاسوب أو الاستغناء عنه؟ قم بإزالته من هنا بنقرة واحدة لتحرير مكانه.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>عرض على جيثب</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>لا نقفل ملفاتك أو أقراصك المشفرة أو أدوات لينكس القياسية أبدًا. إعادة تثبيت AnduinOS على نفس جهاز الكمبيوتر لا تستخدم أبدًا فتحة جهاز إضافية، ويتم احترام خصوصيتك دائمًا.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory متاح</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>وين/لين/ماك</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>تفكيد العمل</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>يعمل دون اتصال إلى الأبد</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>نعم، قالب Aiursoft مجاني تمامًا ومفتوح المصدر تحت رخصة MIT. يمكنك استخدامه في المشاريع الشخصية والتجارية دون أي تكلفة.</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>ستحتاج إلى .NET 10 SDK و npm وبيئة التطوير المتكاملة المفضلة لديك، مثل Visual Studio أو JetBrains Rider. يمكنك العثور على دليل الإعداد الكامل في وثائقنا.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>أجهزتك AnduinOS،</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>ملفاتك تبقى ملكك دائمًا</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>لا يحتاج مستخدمو المؤسسة إلى التسجيل بشكل متكرر.</value>

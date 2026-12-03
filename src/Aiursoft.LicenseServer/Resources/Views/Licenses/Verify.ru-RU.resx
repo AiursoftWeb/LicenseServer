@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activate &amp; Sign (Ed25519)" xml:space="preserve">
+    <value>Активировать и подписать (Ed25519)</value>
+  </data>
+  <data name="Activation Result" xml:space="preserve">
+    <value>Результат активации</value>
+  </data>
+  <data name="Administrative workbench for testing license precheck, online Ed25519 activation, and signed license envelope verification." xml:space="preserve">
+    <value>Административная консоль для тестирования предварительной проверки лицензии, онлайн-активации Ed25519 и проверки подписанной лицензионной оболочки.</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Назад к пулу</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Пул лицензий</value>
+  </data>
+  <data name="Precheck &amp; Online Activation" xml:space="preserve">
+    <value>Предварительная проверка и онлайн-активация</value>
+  </data>
+  <data name="Precheck (Read-Only)" xml:space="preserve">
+    <value>Предварительная проверка (только чтение)</value>
+  </data>
+  <data name="Precheck Result" xml:space="preserve">
+    <value>Результат предварительной проверки</value>
+  </data>
+  <data name="Simulates /api/pro/precheck and /api/pro/activate" xml:space="preserve">
+    <value>Эмулирует /api/pro/precheck и /api/pro/activate</value>
+  </data>
+  <data name="Validates Base64 payload and Ed25519 detached signature" xml:space="preserve">
+    <value>Проверяет Base64-нагрузку и отсоединённую подпись Ed25519</value>
+  </data>
+  <data name="Verify &amp; Activate Playground" xml:space="preserve">
+    <value>Проверка и активация песочницы</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Проверка и тестирование</value>
+  </data>
+  <data name="Verify Ed25519 Signature" xml:space="preserve">
+    <value>Проверить подпись Ed25519</value>
+  </data>
+  <data name="Verify Signed License Envelope (Ed25519)" xml:space="preserve">
+    <value>Проверка подписанной лицензионной оболочки (Ed25519)</value>
+  </data>
+
+</root>
