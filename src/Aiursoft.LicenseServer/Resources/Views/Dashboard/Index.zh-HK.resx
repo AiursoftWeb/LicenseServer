@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「即發即忘」支援長時間執行的任務（例如電郵或人工智慧），具備用於佇列管理、平行處理及取消的圖形使用者介面。</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 項緊急 · 25 項標準 / 年</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>內置基於角色嘅存取控制（RBAC）系統，用於精細化權限管理。</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>人工智能翻譯</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>啟用碼</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>啟用裝置</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>所有 AnduinOS 2 Pro 電腦一覽無遺</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS 授權中心</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>自動深色模式</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動、由人工智能驅動的翻譯，支援 28 種語言。</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>返回首頁</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>內建用戶管理</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>內建 Docker 支援，簡化並確保部署的一致性。</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>完整說明文件</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>目前與您的 AnduinOS 2 Pro 授權連結的電腦</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>一致性驗證</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>輕鬆編寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬功能，以及真實世界的 HTTP 請求模擬。</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>輸入您的 20 位 AnduinOS 2 Pro 啟用碼，將其與您的帳戶連結並管理您的電腦。</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>具備內建檔案管理系統，支援自動頭像壓縮及私隱保護。</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>你好世界！</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>以下係你嘅 AnduinOS 2 Pro 裝置、啟用碼同官方支援計劃概況。</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>每個支援年度內包含 4 次緊急及 25 次標準官方支援請求。</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>包含詳盡嘅說明文件同埋實用例子，助你快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>了解 Pro</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>授權池</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>將新的 AnduinOS 2 Pro 代碼連結至您的帳戶</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>管理</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>模型會根據資料註解，在客戶端及伺服器端同時進行驗證。</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>多種數據庫支援</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>我的裝置及授權</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>我的 Pro 授權</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>無背景服務，無桌面浮水印——一旦啟用，您的電腦即使離線也隨時待命。</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>未啟用</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>官方支援</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>官方支援已包含</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 整合</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>閱讀文件</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>兌換啟用碼</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>兌換代碼</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>輸入激活碼以連結您的電腦。</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>自適應設計</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>無縫整合任何 OpenID Connect 供應商，並自動同步角色權限。</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>登入</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>登入以繼續</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>登入以查看你嘅 AnduinOS 2 Pro 電腦、兌換啟用碼，以及檢查你嘅官方支援計劃。</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>登入帳戶以連結啟用碼，一覽所有已啟用的桌面電腦或手提電腦，為裝置設定易記名稱，並隨時升級以釋放授權位元。</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能設定覆蓋</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>啟用 Pro 授權後會自動開始。</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>支援環境變數及資料庫支援的設定，並自動優先使用環境變數以實現無縫覆蓋。</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>這是一個模板項目，我們在此展開探索之旅...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>最多 7 台活躍裝置</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>使用一個個人代碼，適用於您的桌面電腦、筆記型電腦及家用設備，並可隨時更換硬體。</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>有效期至</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>查看全部及管理</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>歡迎</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>歡迎回來，</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>點解要使用 Aiursoft 模板？</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>離線永久可用</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>你的裝置</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>日</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>可用裝置插槽</value>
   </data>
 
 </root>

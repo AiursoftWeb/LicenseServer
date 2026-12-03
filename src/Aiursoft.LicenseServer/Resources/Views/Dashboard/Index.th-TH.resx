@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>การสนับสนุนแบบ &quot;Fire-and-forget&quot; สำหรับงานที่ใช้เวลานาน (เช่น อีเมลหรือปัญญาประดิษฐ์) พร้อมด้วยอินเทอร์เฟซกราฟิกสำหรับการจัดการคิว การประมวลผลแบบขนาน และการยกเลิก</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 ด่วน · 25 มาตรฐาน / ปี</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>ระบบควบคุมการเข้าถึงตามบทบาท (RBAC) ในตัว สำหรับการจัดการสิทธิ์แบบละเอียด</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>การแปลด้วยพลังปัญญาประดิษฐ์</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>รหัสเปิดใช้งาน</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>อุปกรณ์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>คอมพิวเตอร์ AnduinOS 2 Pro ทั้งหมดของคุณในที่เดียว</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>การอ้างอิงทั้งหมดจะถูกลงทะเบียนโดยอัตโนมัติและพร้อมใช้งานเสมอผ่านการฉีดคอนสตรัคเตอร์</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS ศูนย์รวมใบอนุญาต</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>โหมดมืดอัตโนมัติ</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>การแปลอัตโนมัติแบบขับเคลื่อนด้วยปัญญาประดิษฐ์ สำหรับ 28 ภาษา</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>กลับสู่หน้าแรก</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>การประมวลผลงานหลังบ้าน</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>การจัดการผู้ใช้ในตัว</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ยกเลิก</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>มาพร้อมการรองรับ Docker สำหรับการจัดส่งที่ง่ายและสอดคล้องกัน</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>เอกสารประกอบที่ครอบคลุม</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>คอมพิวเตอร์ที่เชื่อมโยงกับใบอนุญาต AnduinOS 2 Pro ของคุณในปัจจุบัน</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>การตรวจสอบความสอดคล้อง</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>เขียนการทดสอบการผสานรวมได้อย่างง่ายดาย โดยใช้ฐานข้อมูลในหน่วยความจำ ระบบไฟล์ชั่วคราว การจำลองแบบที่มีอยู่ในตัว และการจำลองการร้องขอ HTTP แบบจริงในโลกแห่งความเป็นจริง</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>ป้อนรหัสเปิดใช้งาน AnduinOS 2 Pro แบบ 20 ตัวอักษรของคุณเพื่อเชื่อมโยงกับบัญชีของคุณและจัดการคอมพิวเตอร์ของคุณ</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>มีระบบจัดการไฟล์ภายในพร้อมการบีบอัดภาพประจำตัวอัตโนมัติและป้องกันความเป็นส่วนตัว</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>สวัสดีชาวโลก!</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>นี่คือภาพรวมของอุปกรณ์ AnduinOS 2 Pro รหัสเปิดใช้งาน และแผนการสนับสนุนทางการของคุณ</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>รวมถึงคำขอรับการสนับสนุนอย่างเป็นทางการแบบด่วน 4 รายการ และแบบมาตรฐาน 25 รายการ ตลอดช่วงปีการสนับสนุนที่ใช้งานอยู่แต่ละปี</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>ประกอบด้วยเอกสารประกอบที่ครอบคลุมและตัวอย่างเชิงปฏิบัติเพื่อช่วยให้คุณเริ่มต้นได้อย่างรวดเร็ว</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>การจัดการไฟล์แบบบูรณาการ</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>เรียนรู้เกี่ยวกับ Pro</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>พูลใบอนุญาต</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>เชื่อมต่อรหัส AnduinOS 2 Pro ใหม่เข้ากับบัญชีของคุณ</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>จัดการ</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>โมเดลจะได้รับการตรวจสอบความถูกต้องทั้งในด้านไคลเอนต์และเซิร์ฟเวอร์ตามการตั้งค่าข้อมูล</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>รองรับหลายฐานข้อมูล</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>อุปกรณ์และใบอนุญาตของฉัน</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>ใบอนุญาต Pro ของฉัน</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>ไม่มีบริการเบื้องหลังและไม่มีลายน้ำบนเดสก์ท็อป—เมื่อเปิดใช้งานแล้ว PC ของคุณพร้อมใช้งานแม้ในขณะออฟไลน์</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>ไม่ใช้งาน</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>การสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>มาพร้อมการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>การผสานรวม OpenID Connect</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>อ่านเอกสาร</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>แลกใช้รหัสเปิดใช้งาน</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>ใช้รหัส</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>ใช้รหัสเปิดใช้งานเพื่อเชื่อมต่อคอมพิวเตอร์ของคุณ</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>การออกแบบที่ตอบสนอง</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>ผสานรวมได้อย่างราบรื่นกับผู้ให้บริการ OpenID Connect ใดก็ได้ พร้อมการซิงโครไนซ์บทบาทอัตโนมัติ</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>เข้าสู่ระบบ</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>เข้าสู่ระบบเพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>เข้าสู่ระบบเพื่อแสดงคอมพิวเตอร์ AnduinOS 2 Pro ของคุณ ปลดล็อกโค้ดกระตุ้น และตรวจสอบแผนสนับสนุนอย่างเป็นทางการของคุณ</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>เข้าสู่ระบบด้วยบัญชีของคุณเพื่อเชื่อมต่อรหัสเปิดใช้งาน ดูเดสก์ท็อปหรือแล็ปท็อปที่เปิดใช้งานทั้งหมดในมุมมองเดียว ตั้งชื่อเครื่องของคุณให้เป็นมิตร และปล่อยสล็อตเมื่อใดก็ตามที่คุณอัปเกรด</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>การแทนที่การตั้งค่าอัจฉริยะ</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>เริ่มต้นโปรเจกต์ใหม่</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>เริ่มใช้งานโดยอัตโนมัติเมื่อคุณเปิดใช้งานใบอนุญาต Pro</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>รองรับตัวแปรสภาพแวดล้อมและตั้งค่าที่เก็บไว้ในฐานข้อมูลทั้งสองแบบ โดยให้ลำดับความสำคัญอัตโนมัติแก่ตัวแปรสภาพแวดล้อมเพื่อให้สามารถแทนที่ได้อย่างราบรื่น</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>นี่คือโปรเจกต์เทมเพลต ซึ่งเป็นจุดเริ่มต้นของการเดินทางของเรา...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>อุปกรณ์ที่ใช้งานพร้อมกันได้สูงสุด 7 เครื่อง</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>ใช้รหัสส่วนตัวเพียงรหัสเดียวบนคอมพิวเตอร์ตั้งโต๊ะ โน้ตบุ๊ก และเครื่องคอมพิวเตอร์ที่บ้าน และเปลี่ยนฮาร์ดแวร์ได้ตลอดเวลา</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>มีผลจนถึง</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>ดูทั้งหมด &amp; จัดการ</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>ยินดีต้อนรับ</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>ยินดีต้อนรับกลับ,</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>ทำไมต้องใช้ Aiursoft Template?</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>ทำงานออฟไลน์ได้ตลอดไป</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>อุปกรณ์ของคุณ</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>วันคงเหลือ</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>ช่องอุปกรณ์พร้อมใช้งาน</value>
   </data>
 
 </root>

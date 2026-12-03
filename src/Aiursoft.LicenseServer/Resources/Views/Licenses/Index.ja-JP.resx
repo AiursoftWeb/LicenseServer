@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>アクティベーションコード</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>アクティブデバイス</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>発行済み / 失効済みすべて</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>アーカイブ SHA-256</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>発行可能</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>チャネル</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>SHA-256をコピー</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>アクティベーションコードをコピー</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>コードをコピー</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>デバイス割当数</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>フィルタ</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>プールをバックグラウンドで生成中。</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>ギフト</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>在庫</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>初期化中...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>社内</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>アクティベーションコードを発行</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>次のコードを発行</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>発行済み</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>発行日時</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>発行済みライセンス</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>ライセンスプール</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>期間</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>事前に生成された AnduinOS 2 Pro のアクティベーションコードを管理し、ライセンスを発行して、Ed25519 署名成果物を確認します。</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>新しいアクティベーションコードが発行されました</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>該当するライセンスが見つかりません。</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>注文 / 理由</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>所有者 / 受取人</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>保留中</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>プール &amp; RAMインデックス</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>公開アーティファクト</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>準備完了</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>理由または監査メモ</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>返金済み</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>失効</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>失効 / 返金</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>コード、注文ID、受信者、理由、または所有者を検索...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>署名キー (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>検証 / 有効化のテスト</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>検証 &amp; テスト</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>詳細を見る</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>ウェブサイト</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>コード</value>
+  </data>
+
+</root>

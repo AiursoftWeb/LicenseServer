@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Hỗ trợ kiểu &quot;Fire-and-forget&quot; cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng đồ họa (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 Cấp bách · 25 Tiêu chuẩn / năm</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Hệ thống Kiểm soát Truy cập Dựa trên Vai trò (RBAC) được tích hợp sẵn để quản lý quyền chi tiết.</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Đạt được nhiều hơn với Aiursoft Template</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>Kích hoạt một lần, sử dụng ngoại tuyến mãi mãi</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>Kích hoạt máy tính của bạn</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Thiết bị đang hoạt động</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>Các điểm cuối sức khỏe của Actuator được tích hợp sẵn</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tất cả các dependency đều được tự động đăng ký và luôn sẵn sàng thông qua constructor injection.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>Tất cả trong một nơi.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>Bạn đã có mã kích hoạt AnduinOS 2 Pro?</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Dịch thuật Trí tuệ nhân tạo</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>Cơ sở dữ liệu SQLite mặc định, không cần cấu hình</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>Được Thiết Kế Quanh Bạn</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Thiết kế dành cho mọi người, từ người mới bắt đầu đến chuyên gia.</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>Máy ảo Sandbox phát triển</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>Phù hợp với DevOps</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Rào cản chất lượng được thực thi</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>Nhập mã của bạn trong quá trình cài đặt AnduinOS 2 Pro hoặc trong cài đặt hệ thống—máy tính của bạn sẽ tự động xuất hiện tại đây.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Đã bao gồm Entity Framework Core</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>Khám phá Pro</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Câu hỏi thường gặp</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>Cấu hình chung</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>Bắt đầu chỉ với ba bước đơn giản</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Mở rộng toàn cầu mà không cần thêm nỗ lực</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Đi tới Thiết bị của tôi</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Truy cập bảng điều khiển</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>Đã bao gồm Horizon</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Cách hoạt động</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Làm thế nào để tôi nhận được hỗ trợ?</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>Sẵn sàng cho K8s / Swarm</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>Đặt nhãn cho từng PC, giải phóng các khe trống mỗi khi bạn thay đổi phần cứng, và kiểm tra gói hỗ trợ chính thức của bạn bất cứ lúc nào.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Kiểm tra Lint</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Duy trì chất lượng mã nguồn cao</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>Quản lý thiết bị của tôi</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Bảng Điều Khiển Quản Lý</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Cần các plugin bên thứ ba</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>Không có dịch vụ nền, không có dòng chữ mờ trên màn hình nền và không có kiểm tra kết nối Internet liên tục. Sau khi kích hoạt, máy AnduinOS 2 Pro của bạn sẽ luôn sẵn sàng vĩnh viễn — ngay cả khi hoàn toàn ngoại tuyến.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Không phụ thuộc vào nhà cung cấp dịch vụ đám mây nào. Chạy ở bất kỳ đâu, bất kỳ lúc nào.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>Không có thông báo phiền phức, không bị khóa, và quyền kiểm soát hoàn toàn trên các máy tính bạn sở hữu.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>ORM &amp; Di chuyển dữ liệu</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Bao gồm Hỗ trợ Chính thức</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Khả năng hoạt động ngoại tuyến</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Một Click Bắt Đầu</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>Mở Bảng điều khiển</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Cấu hình Docker &amp; K8s được tối ưu hóa</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>Tổ chức &amp; Nhận Hỗ Trợ Chính Thức</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Sẵn sàng sử dụng ngay</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Phát hiện và đồng bộ quyền</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>Xem trước tài khoản cá nhân</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>Cần Pint hoặc tương tự</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Quy trình đã cấu hình sẵn cho môi trường phát triển/sản xuất</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Chính sách quyền riêng tư</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Cổng chất lượng</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Đọc tài liệu</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>Đổi mã kích hoạt của bạn</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>Đổi mã kích hoạt AnduinOS 2 Pro của bạn, xem tất cả các máy tính liên kết với tài khoản của bạn một cách tổng quan, đặt tên thân thiện cho từng PC hoặc xóa một máy cũ bất cứ lúc nào.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>Chính sách hoàn tiền</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Yêu cầu cấu hình Laravel Socialite</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>Chuyển đổi với sự tự tin</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>Đăng nhập và thêm mã kích hoạt 20 ký tự của bạn để liên kết an toàn với tài khoản của bạn.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>Đăng nhập để xem máy tính của bạn, đổi mã mới và kiểm tra trạng thái hỗ trợ chính thức của bạn.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Đơn giản &amp; Dễ dàng</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>Lăng xê đơn giản, không gây phiền hà.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Một Container</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Kiểm tra mã nguồn nghiêm ngặt và nhất quán</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>Máy trạm Studio</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Hỗ trợ JetBrains Rider để dễ dàng sửa lỗi định dạng mã nguồn.</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>Hỗ trợ tích hợp Terminus</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Điều khoản dịch vụ</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>Kiểm tra các slice bằng MockMvc</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>Đăng nhập thống nhất</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>Tối đa 7 máy tính hoạt động</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Tối đa 7 thiết bị hoạt động</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>Cách sử dụng</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>Hãy sử dụng nó làm nền tảng cho SaaS của bạn, backend cho ứng dụng di động, trang web doanh nghiệp, hoặc blog cá nhân. Các khả năng là vô tận.</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>Sử dụng một mã kích hoạt cá nhân duy nhất cho máy để bàn, laptop và các PC dự phòng của bạn trên AnduinOS 2.x. Nâng cấp hoặc ngừng sử dụng một máy tính? Xóa nó ở đây chỉ với một lần nhấp để giải phóng chỗ trống.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Xem trên GitHub</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>Chúng tôi không bao giờ khóa tệp tin, ổ đĩa mã hóa hay các công cụ Linux tiêu chuẩn của bạn. Cài đặt lại AnduinOS trên cùng một PC không bao giờ sử dụng thêm khe thiết bị, và quyền riêng tư của bạn luôn được tôn trọng.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory có sẵn</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>Work ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Hoạt động ngoại tuyến mãi mãi</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>Vâng, Aiursoft Template hoàn toàn miễn phí và mã nguồn mở theo Giấy phép MIT. Bạn có thể sử dụng nó cho các dự án cá nhân và thương mại mà không mất bất kỳ chi phí nào.</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Bạn sẽ cần .NET 10 SDK, npm và IDE yêu thích của bạn, như Visual Studio hoặc JetBrains Rider. Bạn có thể tìm thấy hướng dẫn thiết lập đầy đủ trong tài liệu của chúng tôi.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>Thiết bị AnduinOS của bạn,</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Tệp của bạn luôn thuộc về bạn</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Người dùng doanh nghiệp của bạn không cần đăng ký lặp lại.</value>

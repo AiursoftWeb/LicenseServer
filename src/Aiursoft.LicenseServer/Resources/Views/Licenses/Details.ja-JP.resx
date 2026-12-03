@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>アクティブデバイス</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>操作者</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>このライセンスで現在アクティブなすべてのデバイスを削除済みとしてマークしてもよろしいですか？この操作は監査ログに記録されます。</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>監査ログ</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>監査理由</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>プールに戻る</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>バインド済みデバイス</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>バインド済み所有者</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>アクティベーションコードをコピー</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>フィンガープリントハッシュをコピー</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>デバイス</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>エディション</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>外部注文ID</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>ハードウェアフィンガープリントハッシュ</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>在庫あり</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>発行理由</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>発行済み</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>発行元</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>最終アクティベーション</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>最終IP</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>ライセンス概要とクォータ</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>ライセンスプール</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>生涯別ハードウェア</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>マザーボード</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>デバイスアクティベーションの記録はありません。</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>受領者メモ</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>返金済み</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>削除済み</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>アクティブデバイスをリセット</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>すべてのアクティブデバイスをリセット</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>失効済み</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>変更を保存</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>ステータスと制限の管理</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>サポート期間</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>テスト検証 / 有効化</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>時間</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>合計</value>
+  </data>
+
+</root>

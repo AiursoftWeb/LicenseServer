@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>長期実行タスク（メールやAIなど）に対する「ファイア・アンド・フォーゲット」サポート。キュー管理、並列処理、キャンセルに対応するGUIを備えています。</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>緊急4件 · 標準25件 / 年</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>きめ細かい権限管理のための組み込みロールベースアクセス制御(RBAC)システム。</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AIによる翻訳</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>アクティベーションコード</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>アクティブ</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>アクティブデバイス</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>AnduinOS 2 Proのすべてのコンピューターを一元管理</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>すべての依存関係は自動的に登録され、コンストラクタインジェクションを通じて常に利用可能です。</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS ライセンスセンター</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>自動ダークモード</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動、AI駆動の28言語への翻訳</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>ホームに戻る</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>組み込みユーザー管理</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Docker対応を備えており、シンプルで一貫性のあるデプロイを実現します。</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>包括的なドキュメント</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>AnduinOS 2 Pro ライセンスに現在リンクされているコンピューター</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>整合性検証</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>メモリ内データベース、一時ファイルシステム、組み込みモック、そして現実世界のHTTPリクエストシミュレーションを使用して、ストレスフリーで統合テストを記述できます。</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>AnduinOS 2 Pro の20文字のアクティベーションコードを入力して、アカウントにリンクし、コンピューターを管理してください。</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>自動アバターの圧縮とプライバシー保護機能を備えた内蔵ファイル管理システムを搭載しています。</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>こんにちは、世界！</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>AnduinOS 2 Pro のデバイス、アクティベーションコード、公式サポートプランの概要です。</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>各サポート有効期間中に、緊急サポートリクエスト4件と標準サポートリクエスト25件を含む公式サポートを提供します。</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>豊富なドキュメントと実用的なサンプルが含まれており、素早く使い始めることができます。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>統合ファイル管理</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>Proについて学ぶ</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>ライセンスプール</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>新しいAnduinOS 2 Proコードをアカウントにリンクします</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>管理</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>モデルはデータ注釈に基づいて、クライアントおよびサーバーの両方で検証されます。</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>複数データベースサポート</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>デバイスとライセンス</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>マイProライセンス</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>バックグラウンドサービスもデスクトップ上のウォーターマークもありません。一度アクティベーションすれば、オフラインでもPCは常に使用可能な状態を維持します。</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>無効</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>公式サポート</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>公式サポート付き</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect連携</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>ドキュメントを読む</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>アクティベーションコードを適用</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>コードを redeem</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>アクティベーションコードを入力してPCをリンクしてください。</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>あらゆるOpenID Connectプロバイダーとシームレスに統合し、ロールの自動同期を実現します。</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>続行するにはログインしてください</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>サインインして、AnduinOS 2 Pro のコンピューター、アクティベーションコードの引き換え、および公式サポートプランを確認してください。</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>アカウントにサインインして、アクティベーションコードを紐付け、すべてのアクティベーション済みのデスクトップやラップトップを一目で確認し、マシンにわかりやすい名前を付け、アップグレード時にスロットを解放できます。</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>スマート設定オーバーライド</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>Proライセンスを有効化すると自動的に開始されます。</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>環境変数とデータベースバックエンド設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>最大7台のアクティブデバイス</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>1つのパーソナルコードでデスクトップ、ラップトップ、家庭用マシンをすべてカバー。ハードウェアの交換もいつでも自由に行えます。</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>有効期限</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>すべて表示して管理</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>ようこそ</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>おかえりなさい、</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Aiursoftテンプレートを使用する理由</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>オフラインでも永久に動作</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>お使いのデバイス</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>日残</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>利用可能なデバイススロット</value>
   </data>
 
 </root>
