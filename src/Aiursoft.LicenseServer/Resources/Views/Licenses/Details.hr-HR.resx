@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Akcija</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Akcije</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktivna uređaja</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>Akter</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>Jeste li sigurni da želite označiti sva trenutno aktivna uređaja na ovoj licenci kao uklonjena? Ova akcija se bilježi u dnevniku revizije.</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>Dnevnik revizije</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>Razlog revizije</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Natrag na Pool</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>Povezani uređaji</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>Vezani vlasnik</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Kopiraj aktivacijski kod</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>Kopiraj otisak prstiju</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>Detalji</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Uređaj</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>Izdanje</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>Vanjska ID narudžbe</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>Hardverski otisak prstiju (Hash)</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>Na zalihi</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>Razlog izdavanja</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Izdano</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>Izdano od</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>Posljednje aktivirano</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Zadnja IP adresa</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Licenca</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>Pregled licence i kvote</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Licenčni bazen</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>Životni jedinstveni hardver</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Matična ploča</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>Nema zabilježenih aktivacija uređaja.</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>Napomena primatelju</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Vraćeno</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Ukloni</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>Uklonjeno</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>Poništi aktivna uređaja</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>Poništi sva aktivna uređaja</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Opozvan</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Spremi promjene</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>Stanje</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>Upravljanje statusom i ograničenjima</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>Razdoblje podrške</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Testiraj provjeru / aktivaciju</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Vrijeme</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Ukupno</value>
+  </data>
+
+</root>

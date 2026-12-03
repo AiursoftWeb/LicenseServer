@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Tuki pitkäkestoisille tehtäville (esimerkiksi sähköposteille tai AI:lle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 kiireellistä · 25 normaalia / v</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Sisäänrakennettu roolipohjainen käyttöoikeusjärjestelmä (RBAC) hienojakoista käyttöoikeudenhallintaa varten.</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Saavuta enemmän Aiursoft Templatella</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>Aktivoi kerran, käytä verkottomana ikuisesti</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>Aktivoi tietokoneesi</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktiiviset laitteet</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>Actuatorin terveydentilan päätepisteet sisäänrakennettuna</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Kaikki riippuvuudet rekisteröidään automaattisesti ja ne ovat aina saatavilla konstruktorin kautta tapahtuvan injektoinnin välityksellä.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>Yksi paikka.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>Onko sinulla jo AnduinOS 2 Pro -aktivointikoodi?</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Tekoälykäännös</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>Oletus SQLite-tietokanta, ei konfigurointia tarvita</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>Suunniteltu sinua varten</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Suunniteltu kaikille, aloittelijoista asiantuntijoihin.</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>Kehityksen hiekkalaatikkovirtuaalikone</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps-ystävällinen</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Pakotettu laadunvalvontaraja</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>Syötä koodisi AnduinOS 2 Pro -asennuksen aikana tai järjestelmän asetuksissa — tietokoneesi näkyy täällä automaattisesti.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Entity Framework Core mukana</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>Tutustu Pro-pakettiin</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>UKK</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>Yleinen konfiguraatio</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>Aloita kolmessa helpossa vaiheessa</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Mene globaaliin ilman lisäpainauteen.</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Siirry laitteisiini</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Siirry kojelautaan</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon mukana</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Näin se toimii</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Miten saan tukea?</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>K8s / Swarm -valmis</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>Tunnista jokainen tietokone, vapauta paikkoja aina kun vaihdat laitteistoa ja tarkista virallinen tukisuunnitelmasi milloin tahansa.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Lint-tarkistus</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Ylläpidä korkeaa koodin laatua</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>Hallitse laitteitani</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Hallintataulu</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Vaatii kolmansien osapuolten lisäosia</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>Ei taustapalvelua, ei vesileimaa työpöydälläsi ja ei jatkuvia internet-yhteyden tarkistuksia. Kun aktivaatio on suoritettu, AnduinOS 2 Pro -laitteesi pysyy valmiina pysyvästi – jopa täysin offline-tilassa.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Ei riippuvuutta mihinkään pilviliittymään. Suorita missä tahansa, milloin tahansa.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>Ei häiritseviä ilmoituksia, ei lukituksia ja täysi hallinta omistamiisi tietokoneisiin.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>ORM ja migraatiot</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Virallinen tuki sisältyy</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Offline-kelpoisuus</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Yksi napsautus käynnistää</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>Avaa kojelauta</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Avoin lähdekoodi</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimoitu Docker &amp; K8s-konfiguraatio</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>Järjestele ja hanki virallinen tuki</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Valmiina käytettävä</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Oikeuksien havaitseminen ja synkronointi</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>Henkilökohtaisen tilin esikatselu</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>Pint tai vastaava tarvitaan</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Ennalta määritellyt putket kehitys- ja tuotantoympäristöihin</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Tietosuojaseloste</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Laatuportti</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Lue dokumentti</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>Lunasta aktivoimiskoodisi</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>Lunasta AnduinOS 2 Pro -aktivointikoodisi, näe kaikki tilisiin liitetyt tietokoneet yhdellä vilkaisulla, anna jokaiselle tietokoneelle ystävällinen nimi tai poista vanha laite milloin vain.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>Palautusehdot</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Vaatii Laravel Socialite -konfiguraation</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>Siirry luottavasti</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>Kirjaudu sisään ja lisää 20 merkin aktivointikoodi yhdistääksesi sen turvallisesti tilisi kanssa.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>Kirjaudu sisään nähdäksesi tietokoneesi, lunastaaksesi uuden koodin ja tarkattaaksesi virallisen tukitilasi.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Yksinkertainen &amp; helppo</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>Yksinkertainen lisenssinanto, joka ei haittaa</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Yksi säiliö</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Vahvasti yhtenäinen linting</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>Studiosi työpöytä</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Tukee JetBrains Rideria helppoa koodin tyylin korjauksia varten.</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>Terminus-integraatio saatavilla</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Käyttöehdot</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>Testaa osia MockMvc:lla</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>Yhdenmukainen tunnistus</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>Enintään 7 aktiivista tietokonetta</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Enintään 7 aktiivista laitetta</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>Käyttö</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>Käytä sitä perustana SaaS-palvelullesi, mobiilisovelluksesi taustajärjestelmänä, yrityssivustona tai henkilökohtaisena blogina. Mahdollisuudet ovat rajattomat.</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>Käytä yhtä henkilökohtaista aktivoimiskoodia työpöydätietokoneessasi, kannettavassasi ja varatietokoneissasi AnduinOS 2.x:ssä. Päivititkö tai poistitko tietokoneen käytöstä? Poista se täällä yhdellä napsautuksella vapauttaaksesi sen paikan.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Näytä GitHubissa</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>Emme koskaan lukitse tiedostoja, salattuja levyjä tai tavallisia Linux-työkaluja. AnduinOSin uudelleenasennus samaan tietokoneeseen ei koskaan käytä ylimääräistä laitteen paikkaa, ja yksityisyytesi kunnioitetaan aina.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory saatavilla</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>Työ ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Toimii verkottomana ikuisesti</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>Kyllä, Aiursoft Template on täysin ilmainen ja avoin lähdekoodi MIT-lisenssin alla. Voit käyttää sitä henkilökohtaisiin ja kaupallisiin projekteihin ilman mitään kustannuksia.</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Tarvitset .NET 10 SDK:n, npm:n ja suosikki-IDE:si, kuten Visual Studion tai JetBrains Riderin. Löydät täydellisen asennusoppaan dokumentaatiostamme.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>Sinun AnduinOS-laitteesi,</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Tiedostosi pysyvät aina sinun</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Yrityksen käyttäjien ei tarvitse rekisteröityä uudelleen.</value>

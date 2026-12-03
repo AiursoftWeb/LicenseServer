@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Toiminnot</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Aktivoimiskoodi</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktiiviset laitteet</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>Kaikki myönnetty / kumottu</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>Arkiston SHA-256</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>Saatavilla myönnettäväksi</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Kanava</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>Kopioi SHA-256</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Kopioi aktivointikoodi</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>Kopioi koodi</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Tiedot</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>Laitemääräraha</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Suodata</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>Poolia generoidaan taustalla.</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>Lahja</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>Varastossa</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>Alustetaan...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Sisäinen</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>Luo aktivointikoodi</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>Lähetä seuraava koodi</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Julkaistu</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>Myönnetty</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>Myönnettyjä lisenssejä</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Lisenssipooli</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>Elinkaari</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>Hallitse ennalta luotuja AnduinOS 2 Pro -aktivointikoodeja, myönnä lisenssejä ja tarkista Ed25519-aluerakenteet.</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>Uusi aktivointikoodi myönnetty</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>Vastaavia lisenssejä ei löytynyt.</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>Tilaus / Syy</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>Omistaja / Vastaanottaja</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Odottaa</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>Pool &amp; RAM -indeksi</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>Julkiset artefaktit</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>Syy tai tilintarkastusmuistiinpano</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Palautettu</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Nollaa</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Kumotut</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>Kumotut / Palautetut</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>Hae koodi, tilaus-ID, vastaanottaja, syy tai omistaja...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>Alkansanaväline (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Testaa vahvistusta / aktivoi</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Vahvista ja testaa</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>Näytä tiedot</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>Verkkosivusto</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>koodit</value>
+  </data>
+
+</root>

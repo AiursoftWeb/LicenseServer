@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>क्रिया</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>कार्रवाएँ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>सक्रिय डिवाइस</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>कार्यकर्ता</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>क्या आप वाकई चाहते हैं कि इस लाइसेंस पर सभी वर्तमान में सक्रिय डिवाइसों को हटाए गए के रूप में चिह्नित किया जाए? यह क्रिया ऑडिट लॉग में दर्ज की जाती है।</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>ऑडिट लॉग</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>ऑडिट कारण</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>पूल पर वापस जाएँ</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>बंधित डिवाइस</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>बद्ध मालिक</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>सक्रियण कोड कॉपी करें</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>फिंगरप्रिंट हैश कॉपी करें</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>विवरण</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>डिवाइस</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>संस्करण</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>बाह्य ऑर्डर आईडी</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>हार्डवेयर फिंगरप्रिंट हैश</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>स्टॉक में</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>जारी करने का कारण</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>जारी किया गया</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>जारी करने वाला</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>अंतिम सक्रिय</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>अंतिम IP</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>लाइसेंस</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>लाइसेंस अवलोकन और कोटा</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>लाइसेंस पूल</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>आजीवन अलग हार्डवेयर</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>मादरबोर्ड</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>कोई डिवाइस सक्रियकरण दर्ज नहीं।</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>प्राप्तकर्ता टिप्पणी</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>प्रतिभूति प्राप्त</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>हटाएँ</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>हटाया गया</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>सक्रिय डिवाइस रीसेट करें</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>सभी सक्रिय डिवाइस रीसेट करें</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>रद्द</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>परिवर्तन सहेजें</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>स्थिति</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>स्थिति और सीमा नियंत्रण</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>सपोर्ट विंडो</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>परीक्षण सत्यापित करें / सक्रिय करें</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>समय</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>कुल</value>
+  </data>
+
+</root>

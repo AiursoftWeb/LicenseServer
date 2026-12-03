@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Podrška tipa &quot;pošalji i zaboravi&quot; za dugotrajne zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 hitna · 25 standardna / god.</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Ugrađeni sustav za upravljanje pristupom na temelju uloga (RBAC) za fino grančano upravljanje dopuštenjima.</value>
   </data>
@@ -36,8 +39,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Prijevodi pogonjeni umjetnom inteligencijom</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Kod aktivacije</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Aktivna uređaja</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Svi vaši AnduinOS 2 Pro računalni uređaji na jednom mjestu</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Sve ovisnosti se automatski registriraju i uvijek su dostupne putem injekcije konstruktora.</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>Centar licenci za AnduinOS</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Automatski tamni način</value>
@@ -51,17 +72,26 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>Automatska, AI-pogonjena prijevoda na 28 jezika.</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>Natrag na početnu</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Obrada pozadinskih zadataka</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ugrađeno upravljanje korisnicima</value>
   </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Dolazi s podrškom za Docker za pojednostavljeno i dosljedno razmještavanje.</value>
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Sveobuhvatna dokumentacija</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>Računala trenutačno povezana s vašim AnduinOS 2 Pro licencama</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validacija konzistentnosti</value>
@@ -81,6 +111,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>Lako pišite integracijske testove koristeći baze podataka u memoriji, privremene datotečke sustave, ugrađeno mockiranje i simulaciju stvarnih HTTP zahtjeva.</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>Unesite svoj aktivacijski kod AnduinOS 2 Pro od 20 znakova kako biste ga povezali s vašim računom i upravljali svojim računalima.</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Uključuje ugrađeni sustav za upravljanje datotekama s automatskom kompresijom avatarâ i zaštitom privatnosti.</value>
   </data>
@@ -90,17 +126,53 @@
   <data name="Hello World!" xml:space="preserve">
     <value>Hello World!</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>Evo pregleda vaših uređaja AnduinOS 2 Pro, aktivacijskih kodova i službenog plana podrške.</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>Uključuje 4 hitna i 25 standardnih službenih zahtjeva za podršku tijekom svake aktivne godine podrške.</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Uključuje opsežnu dokumentaciju i praktične primjere kako biste brzo započeli.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integrirano upravljanje datotekama</value>
   </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>Saznajte više o Pro</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Licenčni bazen</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>Povežite novi AnduinOS 2 Pro kod na svoj račun</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Upravljaj</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modeli se validiraju na obje strane, klijentskoj i poslužiteljskoj, na temelju anotacija podataka.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>Podrška za više pružatelja baza podataka</value>
+  </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>Moje uređaji i licence</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>Moje Pro licence</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>Nema pozadinske usluge niti vodeni žig na radnoj površini — nakon aktiviranja, vaš PC ostaje spreman čak i bez interneta.</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Nije aktivno</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>Službena podrška</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Uključen službeni podrška</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integracija OpenID Connecta</value>
@@ -110,6 +182,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Pročitaj dokumentaciju</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>Iskoristi aktivacijski kod</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Iskoristi kod</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Upotrijebite aktivacijski kod za povezivanje svojih PC-ova.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Odgovorni dizajn</value>
@@ -123,6 +204,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Besprijekorno se integrirajte s bilo kojim OpenID Connect pružateljem, s automatskom sinkronizacijom uloga.</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Prijavi se</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>Prijavite se za nastavak</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>Prijavite se za pregled svojih računala AnduinOS 2 Pro, otkup aktivacijskih kodova i provjeru službenog plana podrške.</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>Prijavite se na svoj račun da biste povezali svoj aktivacijski kod, pregledali sve aktivirane stolne ili prijenosne računala na jednom mjestu, dodijelili svojim uređajima korisna imena i oslobodili mjesta kad god nadogradite.</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Pametna nadgradnja postavki</value>
   </data>
@@ -131,6 +224,9 @@
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Pokreni novi projekt</value>
+  </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>Pokreće se automatski kada aktivirate Pro licencu.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Podržava i varijable okruženja i postavke temeljene na bazi podataka, s automatskom prednošću za varijable okruženja radi besprijekornog preuzimanja.</value>
@@ -141,11 +237,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Ovo je predložak projekta, gdje počinjemo putovanje...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>Do 7 aktivnih uređaja</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>Koristite jedan osobni kod na svojim stolnim računalima, prijenosnicima i kućnim uređajima te mijenjajte hardver bilo kada.</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Valjdo do</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>Prikaži sve i upravljaj</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Dobrodošli</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>Dobrodošli natrag,</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Zašto koristiti Aiursoft predložak?</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Radi bez interneta zauvijek</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>Vaša uređaja</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>dana preostalo</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>dostupnih slotova uređaja</value>
   </data>
 
 </root>

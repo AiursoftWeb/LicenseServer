@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activate &amp; Sign (Ed25519)" xml:space="preserve">
+    <value>Aktivoi &amp; allekirjoita (Ed25519)</value>
+  </data>
+  <data name="Activation Result" xml:space="preserve">
+    <value>Aktivoinnin tulos</value>
+  </data>
+  <data name="Administrative workbench for testing license precheck, online Ed25519 activation, and signed license envelope verification." xml:space="preserve">
+    <value>Hallinnollinen työkalu lisenssien esitarkistuksen, online-Ed25519-aktivoinnin ja allekirjoitetun lisenssikapselintarkistuksen testaamiseen.</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Takaisin pooliin</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Lisenssipooli</value>
+  </data>
+  <data name="Precheck &amp; Online Activation" xml:space="preserve">
+    <value>Ennakkotarkistus &amp; Online-aktivointi</value>
+  </data>
+  <data name="Precheck (Read-Only)" xml:space="preserve">
+    <value>Ennakkotarkistus (vain luku)</value>
+  </data>
+  <data name="Precheck Result" xml:space="preserve">
+    <value>Ennakkotarkistuksen tulos</value>
+  </data>
+  <data name="Simulates /api/pro/precheck and /api/pro/activate" xml:space="preserve">
+    <value>Simuloi /api/pro/precheck ja /api/pro/activate</value>
+  </data>
+  <data name="Validates Base64 payload and Ed25519 detached signature" xml:space="preserve">
+    <value>Vahvistaa Base64-payloadin ja Ed25519-irrotetun allekirjoituksen</value>
+  </data>
+  <data name="Verify &amp; Activate Playground" xml:space="preserve">
+    <value>Varmista ja aktivoi -työtila</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Varmista ja testaa</value>
+  </data>
+  <data name="Verify Ed25519 Signature" xml:space="preserve">
+    <value>Vahvista Ed25519-allekirjoitus</value>
+  </data>
+  <data name="Verify Signed License Envelope (Ed25519)" xml:space="preserve">
+    <value>Vahvista allekirjoitettu lisenssipaketti (Ed25519)</value>
+  </data>
+
+</root>

@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;फायर-एंड-फॉरगेट&quot; समर्थन लंबे समय तक चलने वाले कार्यों (जैसे ईमेल या एआई) के लिए, जिसमें कतार प्रबंधन, समानांतर प्रसंस्करण और रद्द करने के लिए एक GUI शामिल है।</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 अत्यावश्यक · 25 मानक / वर्ष</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>सूक्ष्म अनुमति प्रबंधन के लिए एक अंतर्निहित भूमिका-आधारित पहुँच नियंत्रण (RBAC) प्रणाली।</value>
   </data>
@@ -39,8 +42,26 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AI-संचालित अनुवाद</value>
   </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>एक्टिवेशन कोड</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>सक्रिय डिवाइस</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>आपके सभी AnduinOS 2 Pro कंप्यूटर एक ही जगह पर</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>सभी निर्भरताएँ स्वचालित रूप से पंजीकृत होती हैं और कंस्ट्रक्टर इंजेक्शन के माध्यम से हमेशा उपलब्ध रहती हैं।</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS लाइसेंस केंद्र</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>स्वचालित डार्क मोड</value>
@@ -57,11 +78,17 @@
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>स्वचालित, एआई-चालित 28 भाषाओं में अनुवाद।</value>
   </data>
+  <data name="Back to Home" xml:space="preserve">
+    <value>होम पर वापस जाएँ</value>
+  </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>बैकग्राउंड जॉब प्रोसेसिंग</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>अंतर्निहित उपयोगकर्ता प्रबंधन</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>डॉकर समर्थन के साथ आता है सरल और समान डेप्लॉयमेंट के लिए।</value>
@@ -71,6 +98,9 @@
   </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>विस्तृत दस्तावेज़ीकरण</value>
+  </data>
+  <data name="Computers currently linked to your AnduinOS 2 Pro licenses" xml:space="preserve">
+    <value>आपके AnduinOS 2 Pro लाइसेंसों से वर्तमान में जुड़े कंप्यूटर</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>सुसंगतता प्रमाणीकरण</value>
@@ -96,6 +126,12 @@
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>आसानी से इंटीग्रेशन टेस्ट लिखें, इन-मेमोरी डेटाबेस, अस्थायी फाइल सिस्टम, बिल्ट-इन मॉकिंग, और वास्तविक दुनिया के HTTP रिक्वेस्ट सिमुलेशन का उपयोग करके।</value>
   </data>
+  <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and manage your computers." xml:space="preserve">
+    <value>अपने 20-अक्षरों वाले AnduinOS 2 Pro सक्रियण कोड को दर्ज करें ताकि इसे अपने खाते से जोड़ा जा सके और आपके कंप्यूटरों का प्रबंधन किया जा सके।</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>समाप्त</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>एक स्वचालित अवतार संपीड़न और गोपनीयता सुरक्षा के साथ एक एम्बेडेड फ़ाइल प्रबंधन प्रणाली के साथ सुविधा प्रदान करता है।</value>
   </data>
@@ -108,11 +144,29 @@
   <data name="Hello World!" xml:space="preserve">
     <value>नमस्ते दुनिया!</value>
   </data>
+  <data name="Here is an overview of your AnduinOS 2 Pro devices, activation codes, and official support plan." xml:space="preserve">
+    <value>यहाँ आपके AnduinOS 2 Pro डिवाइस, एक्टिवेशन कोड और आधिकारिक सपोर्ट प्लान का एक अवलोकन है।</value>
+  </data>
+  <data name="Includes 4 urgent and 25 standard official support requests during each active support year." xml:space="preserve">
+    <value>प्रत्येक सक्रिय समर्थन वर्ष के दौरान 4 अत्यवस्थ और 25 मानक आधिकारिक समर्थन अनुरोध शामिल हैं।</value>
+  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>विस्तृत दस्तावेज़ीकरण और व्यावहारिक उदाहरण शामिल हैं ताकि आप जल्दी से शुरुआत कर सकें।</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>एकीकृत फ़ाइल प्रबंधन</value>
+  </data>
+  <data name="Learn About Pro" xml:space="preserve">
+    <value>Pro के बारे में जानें</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>लाइसेंस पूल</value>
+  </data>
+  <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
+    <value>अपने खाते से एक नया AnduinOS 2 Pro कोड लिंक करें</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>प्रबंधित करें</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>मॉडल्स को डेटा एनोटेशन्स के आधार पर क्लाइंट और सर्वर दोनों तरफ वैधता के लिए जांचा जाता है।</value>
@@ -123,6 +177,24 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>एकाधिक डेटाबेस समर्थन</value>
   </data>
+  <data name="My Devices &amp; Licenses" xml:space="preserve">
+    <value>मेरे डिवाइस और लाइसेंस</value>
+  </data>
+  <data name="My Pro Licenses" xml:space="preserve">
+    <value>मेरे प्रो लाइसेंस</value>
+  </data>
+  <data name="No background service and no desktop watermark—once activated, your PC stays ready even offline." xml:space="preserve">
+    <value>कोई बैकग्राउंड सर्विस नहीं और कोई डेस्कटॉप वॉटरमार्क नहीं—एक बार सक्रिय होने के बाद, आपका पीसी ऑफ़लाइन रहने पर भी तैयार रहता है।</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>सक्रिय नहीं</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>आधिकारिक समर्थन</value>
+  </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>आधिकारिक समर्थन शामिल</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>ओपनआईडी कनेक्ट एकीकरण</value>
   </data>
@@ -131,6 +203,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>दस्तावेज़ पढ़ें</value>
+  </data>
+  <data name="Redeem Activation Code" xml:space="preserve">
+    <value>एक्टिवेशन कोड रिडीम करें</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>कोड रिडीम करें</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>अपने पीसी को जोड़ने के लिए एक एक्टिवेशन कोड का उपयोग करें।</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>उत्तरदायी डिज़ाइन</value>
@@ -144,6 +225,18 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>किसी भी OpenID Connect प्रदाता के साथ सहज एकीकरण, स्वचालित भूमिका सिंक्रनाइज़ेशन के साथ।</value>
   </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>साइन इन करें</value>
+  </data>
+  <data name="Sign In to Continue" xml:space="preserve">
+    <value>जारी रखने के लिए साइन इन करें</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
+    <value>अपने AnduinOS 2 Pro कंप्यूटर देखने, सक्रियण कोड का भुगतान करने और अपने आधिकारिक सहायता योजना की जांच करने के लिए साइन इन करें।</value>
+  </data>
+  <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
+    <value>अपने खाते से साइन इन करें ताकि आप अपना एक्टिवेशन कोड लिंक कर सकें, एक नज़र में हर सक्रिय डेस्कटॉप या लैपटॉप देख सकें, अपने मशीनों को सुंदर नाम दे सकें, और जब भी आप अपग्रेड करें तब स्लॉट खाली कर सकें।</value>
+  </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>स्मार्ट कॉन्फ़िगरेशन ओवरराइड्स</value>
   </data>
@@ -156,6 +249,9 @@
   <data name="Start a new project" xml:space="preserve">
     <value>नया प्रोजेक्ट शुरू करें</value>
   </data>
+  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
+    <value>जब आप Pro लाइसेंस सक्रिय करते हैं, तो यह स्वतः प्रारंभ होता है।</value>
+  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>पर्यावरण चर के साथ-साथ डेटाबेस-आधारित सेटिंग्स का समर्थन करता है, जहां पर्यावरण चर को बिना किसी दिक्कत के ओवरराइड करने के लिए स्वचालित प्राथमिकता दी जाती है।</value>
   </data>
@@ -165,11 +261,38 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>यह एक टेम्पलेट प्रोजेक्ट है, जहाँ से हम अपनी यात्रा शुरू करते हैं...</value>
   </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>अधिकतम 7 सक्रिय डिवाइस</value>
+  </data>
+  <data name="Use one personal code across your desktop, laptop, and home machines, and swap hardware anytime." xml:space="preserve">
+    <value>अपनी डेस्कटॉप, लैपटॉप और होम मशीनों में एक ही व्यक्तिगत कोड का उपयोग करें, और कभी भी हार्डवेयर बदलें।</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>मान्य तक</value>
+  </data>
+  <data name="View All &amp; Manage" xml:space="preserve">
+    <value>सभी देखें और प्रबंधित करें</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>स्वागत है</value>
   </data>
+  <data name="Welcome back," xml:space="preserve">
+    <value>वापसी पर स्वागत है,</value>
+  </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Aiursoft टेम्पलेट क्यों उपयोग करें?</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>हमेशा ऑफ़लाइन काम करता है</value>
+  </data>
+  <data name="Your Devices" xml:space="preserve">
+    <value>आपके डिवाइस</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>दिन शेष</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>उपकरण स्लॉट उपलब्ध</value>
   </data>
 
 </root>
