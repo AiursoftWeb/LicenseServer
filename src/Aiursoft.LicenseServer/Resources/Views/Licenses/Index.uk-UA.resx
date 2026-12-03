@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Дії</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Код активації</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Активні пристрої</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>Всі видані / відкликані</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>Архів SHA-256</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>Доступні для видачі</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>Копіювати SHA-256</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Копіювати код активації</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>Скопіювати код</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Деталі</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>Ліміт пристроїв</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Фільтр</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>Генерація пулу у фоновому режимі.</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>Подарунок</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>На складі</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>Ініціалізація...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Внутрішній</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>Видати код активації</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>Видати наступний код</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Видалий</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>Дата видачі</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>Випущені ліцензії</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Пул ліцензій</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>Термін дії</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>Керуйте попередньо згенерованими кодами активації AnduinOS 2 Pro, видавайте ліцензії та перевіряйте артефакти підпису Ed25519.</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>Випущено новий код активації</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>Відповідних ліцензій не знайдено.</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>Замовлення / Причина</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>Власник / Отримувач</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Очікується</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>Пул та індекс RAM</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>Публічні артефакти</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>Причина або примітка для аудиту</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Повернуто</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Скинути</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Анульовані</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>Анульовані / Повернуті</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>Пошук коду, ID замовлення, отримувача, причини або власника...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>Ключ підпису (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Перевірити / Активувати</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Перевірка та тестування</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>Переглянути деталі</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>коди</value>
+  </data>
+
+</root>

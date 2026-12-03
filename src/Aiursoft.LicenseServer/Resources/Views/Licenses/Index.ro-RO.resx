@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Acțiuni</value>
+  </data>
+  <data name="Activation Code" xml:space="preserve">
+    <value>Cod de activare</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Dispozitive active</value>
+  </data>
+  <data name="All Issued / Revoked" xml:space="preserve">
+    <value>Toate Emise / Revocate</value>
+  </data>
+  <data name="Amazon" xml:space="preserve">
+    <value>Amazon</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
+    <value>SHA-256 arhivă</value>
+  </data>
+  <data name="Available to issue" xml:space="preserve">
+    <value>Disponibil de emis</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulare</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="Copy SHA-256" xml:space="preserve">
+    <value>Copiază SHA-256</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Copiază codul de activare</value>
+  </data>
+  <data name="Copy code" xml:space="preserve">
+    <value>Copiază codul</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Detalii</value>
+  </data>
+  <data name="Device Quota" xml:space="preserve">
+    <value>Cota dispozitiv</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtru</value>
+  </data>
+  <data name="Generating pool in background." xml:space="preserve">
+    <value>Se generează pool în fundal.</value>
+  </data>
+  <data name="Gift" xml:space="preserve">
+    <value>Cadou</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>În stoc</value>
+  </data>
+  <data name="Initializing..." xml:space="preserve">
+    <value>Se inițializează...</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
+  <data name="Issue Activation Code" xml:space="preserve">
+    <value>Emitere cod de activare</value>
+  </data>
+  <data name="Issue Next Code" xml:space="preserve">
+    <value>Emită codul următor</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Emitent</value>
+  </data>
+  <data name="Issued At" xml:space="preserve">
+    <value>Emitat la</value>
+  </data>
+  <data name="Issued Licenses" xml:space="preserve">
+    <value>Licențe emise</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Piscină de licențe</value>
+  </data>
+  <data name="Lifetime" xml:space="preserve">
+    <value>Durata de viață</value>
+  </data>
+  <data name="Manage pre-generated AnduinOS 2 Pro activation codes, issue licenses, and inspect Ed25519 signing artifacts." xml:space="preserve">
+    <value>Gestiona codurile de activare pre-generate pentru AnduinOS 2 Pro, emite licențe și inspectează artefactele de semnare Ed25519.</value>
+  </data>
+  <data name="New Activation Code Issued" xml:space="preserve">
+    <value>Cod nou de activare emis</value>
+  </data>
+  <data name="No matching licenses found." xml:space="preserve">
+    <value>Nu s-au găsit licențe corespunzătoare.</value>
+  </data>
+  <data name="Order / Reason" xml:space="preserve">
+    <value>Comandă / Motiv</value>
+  </data>
+  <data name="Owner / Recipient" xml:space="preserve">
+    <value>Deținător / Beneficiar</value>
+  </data>
+  <data name="Paddle" xml:space="preserve">
+    <value>Paddle</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>În așteptare</value>
+  </data>
+  <data name="Pool &amp; RAM Index" xml:space="preserve">
+    <value>Piscină &amp; index RAM</value>
+  </data>
+  <data name="Public Artifacts" xml:space="preserve">
+    <value>Artefactele publice</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Gata</value>
+  </data>
+  <data name="Reason or audit note" xml:space="preserve">
+    <value>Motiv sau notă de audit</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Rambursat</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Resetează</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Revocate</value>
+  </data>
+  <data name="Revoked / Refunded" xml:space="preserve">
+    <value>Revocate / Rambursate</value>
+  </data>
+  <data name="Search code, order ID, recipient, reason, or owner..." xml:space="preserve">
+    <value>Caută cod, ID comandă, destinatar, motiv sau deținutor...</value>
+  </data>
+  <data name="Signing Key (Ed25519)" xml:space="preserve">
+    <value>Cheie de semnare (Ed25519)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="Taobao" xml:space="preserve">
+    <value>Taobao</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Testează verificare / activare</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Verificare &amp; Testare</value>
+  </data>
+  <data name="View Details" xml:space="preserve">
+    <value>Vezi detalii</value>
+  </data>
+  <data name="Website" xml:space="preserve">
+    <value>Site web</value>
+  </data>
+  <data name="codes" xml:space="preserve">
+    <value>coduri</value>
+  </data>
+
+</root>

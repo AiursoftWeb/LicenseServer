@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Підтримка &quot;Fire-and-forget&quot; для довготривалих завдань (наприклад, електронні листи або штучний інтелект), із графічним інтерфейсом для управління чергою, паралельною обробкою та відміною.</value>
   </data>
+  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+    <value>4 термінові · 25 стандартні / р</value>
+  </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Вбудована система контролю доступу на основі ролей (RBAC) для деталізованого управління дозволами.</value>
   </data>
@@ -48,6 +51,18 @@
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Досягайте більшого з Aiursoft Template</value>
   </data>
+  <data name="Activate Once, Use Offline Forever" xml:space="preserve">
+    <value>Активуйте один раз, користуйтеся офлайн назавжди</value>
+  </data>
+  <data name="Activate Your Computers" xml:space="preserve">
+    <value>Активуйте свої комп&apos;ютери</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активні</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Активні пристрої</value>
+  </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
     <value>Вбудовані кінцеві точки здоров&apos;я актуатора</value>
   </data>
@@ -63,11 +78,20 @@
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Усі залежності автоматично реєструються та завжди доступні через ін&apos;єкцію конструктора.</value>
   </data>
+  <data name="All in One Place." xml:space="preserve">
+    <value>Усе в одному місці.</value>
+  </data>
+  <data name="Already have an AnduinOS 2 Pro activation code?" xml:space="preserve">
+    <value>У вас уже є код активації AnduinOS 2 Pro?</value>
+  </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Штучний інтелект переклад</value>
@@ -243,6 +267,9 @@
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
     <value>База даних SQLite за замовчуванням, налаштування не потрібні.</value>
   </data>
+  <data name="Designed Around You" xml:space="preserve">
+    <value>Створено для вас</value>
+  </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Розроблено для всіх — від початківців до професіоналів.</value>
   </data>
@@ -251,6 +278,9 @@
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
+  </data>
+  <data name="Dev Sandbox VM" xml:space="preserve">
+    <value>Віртуальна машина Dev Sandbox</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps-орієнтований</value>
@@ -294,6 +324,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Обов&apos;язковий контроль якості</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically." xml:space="preserve">
+    <value>Введіть свій код під час встановлення AnduinOS 2 Pro або в налаштуваннях системи — ваш комп’ютер з’явиться тут автоматично.</value>
+  </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
   </data>
@@ -308,6 +341,9 @@
   </data>
   <data name="Entity Framework Core included" xml:space="preserve">
     <value>Entity Framework Core включено</value>
+  </data>
+  <data name="Explore Pro" xml:space="preserve">
+    <value>Ознайомтеся з Pro</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Часті питання</value>
@@ -375,6 +411,9 @@
   <data name="Generic configuration" xml:space="preserve">
     <value>Загальна конфігурація</value>
   </data>
+  <data name="Get Started in Three Easy Steps" xml:space="preserve">
+    <value>Почніть роботу у три прості кроки</value>
+  </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
   </data>
@@ -386,6 +425,9 @@
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Перейдіть на світовий ринок без додаткових зусиль.</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Перейти до Моїх пристроїв</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Перейти до панелі керування</value>
@@ -425,6 +467,9 @@
   </data>
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon включено</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Як це працює</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Як я можу отримати підтримку?</value>
@@ -480,6 +525,9 @@
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>Готовність до K8s / Swarm</value>
   </data>
+  <data name="Label each PC, free slots whenever you switch hardware, and check your official support plan anytime." xml:space="preserve">
+    <value>Помічайте кожний ПК, звільніть слоти, коли змінюєте обладнання, і перевіряйте свій офіційний план підтримки будь-коли.</value>
+  </data>
   <data name="Lint Check" xml:space="preserve">
     <value>Перевірка лінтів</value>
   </data>
@@ -491,6 +539,9 @@
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Підтримуйте високу якість коду</value>
+  </data>
+  <data name="Manage My Devices" xml:space="preserve">
+    <value>Керувати моїми пристроями</value>
   </data>
   <data name="Management Dashboard" xml:space="preserve">
     <value>Панель управління</value>
@@ -561,8 +612,14 @@
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Потрібні плагіни сторонніх розробників</value>
   </data>
+  <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
+    <value>Жодного фонових служб, жодного водяного знака на робочому столі та жодних постійних перевірок підключення до інтернету. Після активації ваш пристрій з AnduinOS 2 Pro залишається готовим до роботи назавжди — навіть повністю офлайн.</value>
+  </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Немає залежності від постачальника хмарних послуг. Запускайте в будь-якому місці, в будь-який час.</value>
+  </data>
+  <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
+    <value>Без нагадувань, без блокувань і повний контроль над вашими комп&apos;ютерами.</value>
   </data>
   <data name="OIDC &amp; SSO" xml:space="preserve">
     <value>OIDC &amp; SSO</value>
@@ -570,11 +627,17 @@
   <data name="ORM &amp; Migrations" xml:space="preserve">
     <value>ORM та міграції</value>
   </data>
+  <data name="Official Support Included" xml:space="preserve">
+    <value>Офіційна підтримка включена</value>
+  </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Підтримка офлайн-режиму</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Один клік для початку</value>
+  </data>
+  <data name="Open Dashboard" xml:space="preserve">
+    <value>Відкрити панель керування</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Відкритий код</value>
@@ -585,11 +648,17 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Оптимізована конфігурація Docker та K8s</value>
   </data>
+  <data name="Organize &amp; Get Official Support" xml:space="preserve">
+    <value>Організуйте та отримайте офіційну підтримку</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Вбудовано</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Виявлення та синхронізація дозволів</value>
+  </data>
+  <data name="Personal Account Preview" xml:space="preserve">
+    <value>Перегляд особистого облікового запису</value>
   </data>
   <data name="Pint or similar needed" xml:space="preserve">
     <value>Потрібен Pint або аналогічний інструмент</value>
@@ -606,6 +675,9 @@
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Заблаговідні конвеєри для dev/prod</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Політика конфіденційності</value>
+  </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Якість</value>
   </data>
@@ -620,6 +692,15 @@
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Прочитати документацію</value>
+  </data>
+  <data name="Redeem Your Activation Code" xml:space="preserve">
+    <value>Активуйте свій код активації</value>
+  </data>
+  <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
+    <value>Активуйте код активації AnduinOS 2 Pro, переглядайте всі комп&apos;ютери, пов&apos;язані з вашим обліковим записом, давайте кожному ПК зрозумілу назву або в будь-який час видаліть стару машину.</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>Політика повернення коштів</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Потребує налаштування Laravel Socialite</value>
@@ -648,8 +729,17 @@
   <data name="Shift with confidence" xml:space="preserve">
     <value>Переміщуйтесь із впевненістю</value>
   </data>
+  <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
+    <value>Увійдіть і додайте свій 20-символьний код активації, щоб безпечно прив&apos;язати його до вашого облікового запису.</value>
+  </data>
+  <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
+    <value>Увійдіть, щоб переглянути свої комп&apos;ютери, активувати новий код та перевірити статус офіційної підтримки.</value>
+  </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Просто та легко</value>
+  </data>
+  <data name="Simple Licensing That Stays Out of Your Way." xml:space="preserve">
+    <value>Просте ліцензування, яке не заважає вам працювати.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
     <value>Single Container</value>
@@ -699,6 +789,9 @@
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Сильна й узгоджена перевірка коду</value>
   </data>
+  <data name="Studio Workstation" xml:space="preserve">
+    <value>Студійна робоча станція</value>
+  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Підтримує JetBrains Rider для легких виправлень стилю коду.</value>
   </data>
@@ -713,6 +806,9 @@
   </data>
   <data name="Terminus integration available" xml:space="preserve">
     <value>Інтеграція з Terminus доступна</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Умови надання послуг</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
     <value>Тестування фрагментів за допомогою MockMvc</value>
@@ -756,14 +852,26 @@
   <data name="Unified Identity" xml:space="preserve">
     <value>Єдиний ідентифікатор</value>
   </data>
+  <data name="Up to 7 Active Computers" xml:space="preserve">
+    <value>До 7 активних комп&apos;ютерів</value>
+  </data>
+  <data name="Up to 7 Active Devices" xml:space="preserve">
+    <value>До 7 активних пристроїв</value>
+  </data>
   <data name="Usage" xml:space="preserve">
     <value>Використання</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>Використовуйте його як основу для вашого SaaS, бекенд для вашого мобільного додатку, корпоративний веб-сайт або особистий блог. Можливості нескінченні.</value>
   </data>
+  <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
+    <value>Використовуйте один особистий код активації для вашого настільного ПК, ноутбука та запасних комп&apos;ютерів під AnduinOS 2.x. Оновлюєте або виводите з експлуатації комп&apos;ютер? Видаліть його тут одним кліком, щоб звільнити його слот.</value>
+  </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Переглянути на GitHub</value>
+  </data>
+  <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
+    <value>Ми ніколи не блокуємо ваші файли, зашифровані диски чи стандартні інструменти Linux. Повторна встановлення AnduinOS на тому ж ПК ніколи не використовує додатковий слот пристрою, і вашу приватність завжди поважають.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>Доступний WebApplicationFactory</value>
@@ -786,6 +894,12 @@
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
   </data>
+  <data name="Work ThinkPad" xml:space="preserve">
+    <value>Робочий ThinkPad</value>
+  </data>
+  <data name="Works Offline Forever" xml:space="preserve">
+    <value>Працює офлайн назавжди</value>
+  </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
     <value>Так, Aiursoft Template є повністю безкоштовним та відкритим програмним забезпеченням з ліцензією MIT. Ви можете використовувати його для особистих та комерційних проектів без будь-якої плати.</value>
   </data>
@@ -794,6 +908,12 @@
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Вам знадобиться .NET 10 SDK, npm та ваше улюблене середовище розробки, наприклад Visual Studio або JetBrains Rider. Повний посібник із налаштування ви знайдете в нашій документації.</value>
+  </data>
+  <data name="Your AnduinOS Devices," xml:space="preserve">
+    <value>Ваші пристрої AnduinOS,</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Ваші файли завжди ваші</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Ваші користувачі підприємства не мають повторно реєструватися.</value>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Дія</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Дії</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активні</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Активні пристрої</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>Виконавець</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>Ви впевнені, що хочете позначити всі поточні активні пристрої за цією ліцензією як видалені? Ця дія буде записана в журнал аудиту.</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>Журнал аудиту</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>Причина аудиту</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Повернутися до пулу</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>Прив&apos;язані пристрої</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>Прив&apos;язаний власник</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Скопіювати код активації</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>Копіювати хеш відбитка</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>Деталі</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Пристрій</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>Видання</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>Зовнішній ID замовлення</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>Хеш апаратного відбитка</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>На складі</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>Причина видачі</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Видано</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>Видано</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>Остання активація</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Останній IP</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Ліцензія</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>Огляд ліцензії та квоти</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Пул ліцензій</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>Унікальне апаратне забезпечення за все життя</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Материнська плата</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>Не записано активацій пристроїв.</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>Примітка отримувача</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Повернуто</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>Видалено</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>Скинути активні пристрої</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>Скинути всі активні пристрої</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Анульовано</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Зберегти зміни</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>Керування статусом і обмеженнями</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>Період підтримки</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Перевірити / Активувати</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Час</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Загалом</value>
+  </data>
+
+</root>
