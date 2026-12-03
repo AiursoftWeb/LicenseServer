@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activate &amp; Sign (Ed25519)" xml:space="preserve">
+    <value>Attiva e firma (Ed25519)</value>
+  </data>
+  <data name="Activation Result" xml:space="preserve">
+    <value>Risultato dell&apos;attivazione</value>
+  </data>
+  <data name="Administrative workbench for testing license precheck, online Ed25519 activation, and signed license envelope verification." xml:space="preserve">
+    <value>Banca di lavoro amministrativa per il test della preverifica della licenza, dell&apos;attivazione online Ed25519 e della verifica della busta della licenza firmata.</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Torna al pool</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Pool di licenze</value>
+  </data>
+  <data name="Precheck &amp; Online Activation" xml:space="preserve">
+    <value>Precontrollo e attivazione online</value>
+  </data>
+  <data name="Precheck (Read-Only)" xml:space="preserve">
+    <value>Precontrollo (Sola lettura)</value>
+  </data>
+  <data name="Precheck Result" xml:space="preserve">
+    <value>Risultato del precontrollo</value>
+  </data>
+  <data name="Simulates /api/pro/precheck and /api/pro/activate" xml:space="preserve">
+    <value>Simula /api/pro/precheck e /api/pro/activate</value>
+  </data>
+  <data name="Validates Base64 payload and Ed25519 detached signature" xml:space="preserve">
+    <value>Convalida il payload Base64 e la firma distaccata Ed25519</value>
+  </data>
+  <data name="Verify &amp; Activate Playground" xml:space="preserve">
+    <value>Verifica e attiva l&apos;area di lavoro</value>
+  </data>
+  <data name="Verify &amp; Test" xml:space="preserve">
+    <value>Verifica e test</value>
+  </data>
+  <data name="Verify Ed25519 Signature" xml:space="preserve">
+    <value>Verifica firma Ed25519</value>
+  </data>
+  <data name="Verify Signed License Envelope (Ed25519)" xml:space="preserve">
+    <value>Verifica busta di licenza firmata (Ed25519)</value>
+  </data>
+
+</root>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Ação</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Ações</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ativo</value>
+  </data>
+  <data name="Active Devices" xml:space="preserve">
+    <value>Dispositivos Ativos</value>
+  </data>
+  <data name="Actor" xml:space="preserve">
+    <value>Autor</value>
+  </data>
+  <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
+    <value>Tem certeza de que deseja marcar todos os dispositivos atualmente ativos nesta licença como removidos? Esta ação é registrada no log de auditoria.</value>
+  </data>
+  <data name="Audit Log" xml:space="preserve">
+    <value>Log de Auditoria</value>
+  </data>
+  <data name="Audit reason" xml:space="preserve">
+    <value>Motivo da auditoria</value>
+  </data>
+  <data name="Back to Pool" xml:space="preserve">
+    <value>Voltar para o Pool</value>
+  </data>
+  <data name="Bound Devices" xml:space="preserve">
+    <value>Dispositivos Vinculados</value>
+  </data>
+  <data name="Bound Owner" xml:space="preserve">
+    <value>Proprietário Vinculado</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Copy activation code" xml:space="preserve">
+    <value>Copiar código de ativação</value>
+  </data>
+  <data name="Copy fingerprint hash" xml:space="preserve">
+    <value>Copiar hash de impressão digital</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>Detalhe</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Dispositivo</value>
+  </data>
+  <data name="Edition" xml:space="preserve">
+    <value>Edição</value>
+  </data>
+  <data name="External Order ID" xml:space="preserve">
+    <value>ID do Pedido Externo</value>
+  </data>
+  <data name="Hardware Fingerprint Hash" xml:space="preserve">
+    <value>Hash da Impressão Digital de Hardware</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>Em Estoque</value>
+  </data>
+  <data name="Issue Reason" xml:space="preserve">
+    <value>Motivo da Emissão</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Emitida</value>
+  </data>
+  <data name="Issued By" xml:space="preserve">
+    <value>Emitido Por</value>
+  </data>
+  <data name="Last Activated" xml:space="preserve">
+    <value>Última Ativação</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Último IP</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Licença</value>
+  </data>
+  <data name="License Overview &amp; Quotas" xml:space="preserve">
+    <value>Visão Geral da Licença e Cotas</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Pool de Licenças</value>
+  </data>
+  <data name="Lifetime Distinct Hardware" xml:space="preserve">
+    <value>Hardware Distinto Vitalício</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Placa-mãe</value>
+  </data>
+  <data name="No device activations recorded." xml:space="preserve">
+    <value>Nenhuma ativação de dispositivo registrada.</value>
+  </data>
+  <data name="Recipient Note" xml:space="preserve">
+    <value>Nota do destinatário</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Reembolsado</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Remover</value>
+  </data>
+  <data name="Removed" xml:space="preserve">
+    <value>Removido</value>
+  </data>
+  <data name="Reset Active Devices" xml:space="preserve">
+    <value>Redefinir Dispositivos Ativos</value>
+  </data>
+  <data name="Reset All Active Devices" xml:space="preserve">
+    <value>Redefinir Todos os Dispositivos Ativos</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Revogado</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Salvar Alterações</value>
+  </data>
+  <data name="State" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Status &amp; Limits Control" xml:space="preserve">
+    <value>Controle de Status e Limites</value>
+  </data>
+  <data name="Support Window" xml:space="preserve">
+    <value>Período de Suporte</value>
+  </data>
+  <data name="Test Verify / Activate" xml:space="preserve">
+    <value>Testar Verificação / Ativação</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Tempo</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+
+</root>
