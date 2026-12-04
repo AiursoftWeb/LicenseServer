@@ -75,7 +75,13 @@ public class AppPermissions
                 localizer["Allows issuing or gifting activation codes from the license pool."]),
             new(AppPermissionNames.CanManageLicenseLimitsAndStatus,
                 localizer["Manage License Limits and Status"],
-                localizer["Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices."])
+                localizer["Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices."]),
+            new(AppPermissionNames.CanReadSupportTickets,
+                localizer["Read Support Tickets"],
+                localizer["Allows viewing all customer support tickets, internal notes, and AlertCenter sync status."]),
+            new(AppPermissionNames.CanManageSupportTickets,
+                localizer["Manage Support Tickets"],
+                localizer["Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter."])
         ];
         return allPermission;
     }

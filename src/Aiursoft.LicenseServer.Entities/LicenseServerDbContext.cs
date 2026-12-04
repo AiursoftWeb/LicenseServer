@@ -13,6 +13,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<LicenseCode> LicenseCodes => Set<LicenseCode>();
     public DbSet<LicenseActivation> LicenseActivations => Set<LicenseActivation>();
     public DbSet<LicenseAuditLog> LicenseAuditLogs => Set<LicenseAuditLog>();
+    public DbSet<SupportTicket> SupportTickets => Set<SupportTicket>();
+    public DbSet<SupportTicketMessage> SupportTicketMessages => Set<SupportTicketMessage>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -60,6 +62,44 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .HasOne(l => l.ActorUser)
             .WithMany()
             .HasForeignKey(l => l.ActorUserId)
+            .OnDelete(DeleteBehavior.SetNull);
+
+        builder.Entity<SupportTicket>()
+            .HasIndex(t => t.TicketNumber)
+            .IsUnique();
+        builder.Entity<SupportTicket>()
+            .HasIndex(t => new { t.UserId, t.SupportYearStartUtc, t.Priority });
+        builder.Entity<SupportTicket>()
+            .HasIndex(t => new { t.Status, t.IsEscalated, t.AwaitingSupportSinceUtc });
+        builder.Entity<SupportTicket>()
+            .HasIndex(t => t.AlertCenterIncidentId);
+        builder.Entity<SupportTicket>()
+            .HasOne(t => t.User)
+            .WithMany()
+            .HasForeignKey(t => t.UserId)
+            .OnDelete(DeleteBehavior.Cascade);
+        builder.Entity<SupportTicket>()
+            .HasOne(t => t.AssignedToUser)
+            .WithMany()
+            .HasForeignKey(t => t.AssignedToUserId)
+            .OnDelete(DeleteBehavior.SetNull);
+        builder.Entity<SupportTicket>()
+            .HasOne(t => t.LicenseActivation)
+            .WithMany()
+            .HasForeignKey(t => t.LicenseActivationId)
+            .OnDelete(DeleteBehavior.SetNull);
+
+        builder.Entity<SupportTicketMessage>()
+            .HasIndex(m => new { m.SupportTicketId, m.CreatedAtUtc });
+        builder.Entity<SupportTicketMessage>()
+            .HasOne(m => m.SupportTicket)
+            .WithMany(t => t.Messages)
+            .HasForeignKey(m => m.SupportTicketId)
+            .OnDelete(DeleteBehavior.Cascade);
+        builder.Entity<SupportTicketMessage>()
+            .HasOne(m => m.AuthorUser)
+            .WithMany()
+            .HasForeignKey(m => m.AuthorUserId)
             .OnDelete(DeleteBehavior.SetNull);
     }
 

@@ -13,6 +13,13 @@ public class SettingsMap
     public const string DummyNumber = "DummyNumber";
     public const string DummyChoice = "DummyChoice";
 
+    // Customer Support & AlertCenter Integration
+    public const string AlertCenterEnabled = "AlertCenter_Enabled";
+    public const string AlertCenterEndpoint = "AlertCenter_Endpoint";
+    public const string AlertCenterApiKey = "AlertCenter_ApiKey";
+    public const string AlertCenterPublicBaseUrl = "AlertCenter_PublicBaseUrl";
+    public const string SupportEscalationHours = "Support_EscalationHours";
+
     public class FakeLocalizer
     {
         public string this[string name] => name;
@@ -93,6 +100,46 @@ public class SettingsMap
                 { "A", "Option A" },
                 { "B", "Option B" }
             }
+        },
+        new GlobalSettingDefinition
+        {
+            Key = AlertCenterEnabled,
+            Name = Localizer["AlertCenter Integration Enabled"],
+            Description = Localizer["Automatically create, escalate, and update AlertCenter incidents for customer support tickets."],
+            Type = SettingType.Bool,
+            DefaultValue = "False"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = AlertCenterEndpoint,
+            Name = Localizer["AlertCenter Endpoint"],
+            Description = Localizer["Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = AlertCenterApiKey,
+            Name = Localizer["AlertCenter API Key"],
+            Description = Localizer["Application API key issued by AlertCenter for this service."],
+            Type = SettingType.Secret,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = AlertCenterPublicBaseUrl,
+            Name = Localizer["License Server Public Base URL"],
+            Description = Localizer["Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SupportEscalationHours,
+            Name = Localizer["Support SLA Escalation Hours"],
+            Description = Localizer["Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -> sev2, Urgent: sev2 -> sev1). Default is 8."],
+            Type = SettingType.Number,
+            DefaultValue = "8"
         }
     };
 }

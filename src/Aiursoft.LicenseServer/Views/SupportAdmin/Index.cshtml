@@ -1,0 +1,235 @@
+@using System.Globalization
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@model Aiursoft.LicenseServer.Models.SupportAdminViewModels.IndexViewModel
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["Support Queue"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter."]
+        </p>
+    </div>
+    <div class="col-auto d-flex align-items-center gap-2">
+        @if (Model.AlertCenterConfigured)
+        {
+            <span class="badge bg-success-subtle text-success px-3 py-2">
+                <i class="align-middle me-1" data-lucide="bell-ring" style="width: 14px; height: 14px;"></i>
+                @Localizer["AlertCenter Connected"]
+            </span>
+        }
+        else
+        {
+            <a asp-controller="GlobalSettings" asp-action="Index" class="btn btn-sm btn-outline-warning">
+                <i class="align-middle me-1" data-lucide="alert-triangle"></i>
+                @Localizer["Configure AlertCenter"]
+            </a>
+        }
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Open (Awaiting Support)"]</div>
+                <h3 class="mb-0 fw-semibold @(Model.OpenCount > 0 ? "text-danger" : "")">@Model.OpenCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["SLA Escalated"] (&ge;@Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h)</div>
+                <h3 class="mb-0 fw-semibold @(Model.EscalatedCount > 0 ? "text-danger" : "")">@Model.EscalatedCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Active Urgent"]</div>
+                <h3 class="mb-0 fw-semibold @(Model.UrgentOpenCount > 0 ? "text-warning" : "")">@Model.UrgentOpenCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Waiting for Customer"]</div>
+                <h3 class="mb-0 fw-semibold">@Model.WaitingCustomerCount</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" class="row g-2 align-items-end">
+            <div class="col-12 col-md-4">
+                <label class="form-label small text-muted mb-1">@Localizer["Search"]</label>
+                <input type="text" name="searchQuery" value="@Model.SearchQuery" class="form-control" placeholder="@Localizer["Ticket #, subject, customer name or email"]" />
+            </div>
+            <div class="col-6 col-md-2">
+                <label class="form-label small text-muted mb-1">@Localizer["Status"]</label>
+                <select name="statusFilter" class="form-select">
+                    <option value="">@Localizer["All Statuses"]</option>
+                    @foreach (var status in Enum.GetValues<SupportTicketStatus>())
+                    {
+                        <option value="@((int)status)" selected="@(Model.StatusFilter == status)">@status</option>
+                    }
+                </select>
+            </div>
+            <div class="col-6 col-md-2">
+                <label class="form-label small text-muted mb-1">@Localizer["Priority"]</label>
+                <select name="priorityFilter" class="form-select">
+                    <option value="">@Localizer["All Priorities"]</option>
+                    <option value="@((int)SupportTicketPriority.Urgent)" selected="@(Model.PriorityFilter == SupportTicketPriority.Urgent)">@Localizer["Urgent"]</option>
+                    <option value="@((int)SupportTicketPriority.Standard)" selected="@(Model.PriorityFilter == SupportTicketPriority.Standard)">@Localizer["Standard"]</option>
+                </select>
+            </div>
+            <div class="col-12 col-md-2">
+                <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" id="escalatedOnly" name="escalatedOnly" value="true" checked="@Model.EscalatedOnly" />
+                    <label class="form-check-label small" for="escalatedOnly">@Localizer["Escalated only"]</label>
+                </div>
+            </div>
+            <div class="col-12 col-md-2 d-flex gap-2">
+                <button type="submit" class="btn btn-primary w-100">@Localizer["Filter"]</button>
+                <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Reset"]</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="card">
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead>
+                <tr>
+                    <th>@Localizer["Ticket"]</th>
+                    <th>@Localizer["Subject & Customer"]</th>
+                    <th>@Localizer["Priority / Sev"]</th>
+                    <th>@Localizer["Status"]</th>
+                    <th>@Localizer["Waiting / SLA"]</th>
+                    <th>@Localizer["Assignee"]</th>
+                    <th class="text-end">@Localizer["Action"]</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.Tickets.Any())
+                {
+                    <tr>
+                        <td colspan="7" class="text-center text-muted py-5">
+                            @Localizer["No support tickets match the current filters."]
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var ticket in Model.Tickets)
+                    {
+                        var sevBadge = ticket.AlertCenterLevel switch
+                        {
+                            SupportTicket.Sev1 => "bg-danger",
+                            SupportTicket.Sev2 => "bg-warning text-dark",
+                            _ => "bg-info text-dark"
+                        };
+                        var statusBadge = ticket.Status switch
+                        {
+                            SupportTicketStatus.Open => "bg-danger-subtle text-danger",
+                            SupportTicketStatus.InProgress => "bg-info-subtle text-info",
+                            SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
+                            SupportTicketStatus.Resolved => "bg-success-subtle text-success",
+                                                _ => "bg-secondary-subtle text-secondary"
+                        };
+                        <tr>
+                            <td class="font-monospace small fw-semibold">
+                                @ticket.TicketNumber
+                                @if (!string.IsNullOrWhiteSpace(ticket.AlertCenterLastError))
+                                {
+                                    <div>
+                                        <span class="badge bg-danger-subtle text-danger" title="@ticket.AlertCenterLastError">
+                                            @Localizer["Sync Error"]
+                                        </span>
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                <a asp-action="Details" asp-route-id="@ticket.Id" class="fw-semibold text-decoration-none d-block">
+                                    @ticket.Subject
+                                </a>
+                                <span class="small text-muted">
+                                    @(ticket.User?.DisplayName ?? ticket.UserId)
+                                    @if (!string.IsNullOrWhiteSpace(ticket.User?.Email))
+                                    {
+                                        <span>(&lt;@ticket.User.Email&gt;)</span>
+                                    }
+                                </span>
+                            </td>
+                            <td>
+                                <div class="d-flex flex-wrap gap-1">
+                                    @if (ticket.Priority == SupportTicketPriority.Urgent)
+                                    {
+                                        <span class="badge bg-danger">@Localizer["Urgent"]</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-primary-subtle text-primary">@Localizer["Standard"]</span>
+                                    }
+                                    <span class="badge @sevBadge text-uppercase">@ticket.AlertCenterLevel</span>
+                                    @if (ticket.IsEscalated)
+                                    {
+                                        <span class="badge bg-dark">@Localizer["Escalated"]</span>
+                                    }
+                                </div>
+                            </td>
+                            <td>
+                                <span class="badge @statusBadge">@ticket.Status</span>
+                            </td>
+                            <td class="small">
+                                @if (ticket.Status == SupportTicketStatus.Open && ticket.AwaitingSupportSinceUtc.HasValue)
+                                {
+                                    var elapsed = DateTime.UtcNow - ticket.AwaitingSupportSinceUtc.Value;
+                                    <div class="@(elapsed.TotalHours >= Model.EscalationHours ? "text-danger fw-semibold" : "text-muted")">
+                                        @Localizer["Waiting"] @(Math.Max(0, elapsed.TotalHours).ToString("0.0", CultureInfo.InvariantCulture))h
+                                    </div>
+                                    <div class="text-muted">
+                                        <span data-utc-time="@ticket.AwaitingSupportSinceUtc.Value.ToHtmlDateTime()"></span>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">-</span>
+                                }
+                            </td>
+                            <td class="small text-muted">
+                                @(ticket.AssignedToUser?.DisplayName ?? Localizer["Unassigned"].Value)
+                            </td>
+                            <td class="text-end">
+                                <a asp-action="Details" asp-route-id="@ticket.Id" class="btn btn-sm btn-outline-primary">
+                                    @Localizer["Manage"]
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -142,9 +142,12 @@
                             @Localizer["Valid through"]
                             <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
                         </span>
-                        <div class="d-flex gap-1">
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
                             <span class="badge bg-primary-subtle text-primary">@Localizer["4 Urgent / yr"]</span>
                             <span class="badge bg-secondary-subtle text-secondary">@Localizer["25 Standard / yr"]</span>
+                            <a asp-controller="MySupport" asp-action="Index" class="btn btn-sm btn-outline-primary py-0 px-2">
+                                <i class="align-middle me-1" data-lucide="message-square" style="width: 13px; height: 13px;"></i>@Localizer["Support Tickets"]
+                            </a>
                         </div>
                     </div>
                 }

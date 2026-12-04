@@ -1,3 +1,4 @@
+using Aiursoft.AiurProtocol;
 using Aiursoft.CSTools.Tools;
 using Aiursoft.Canon.TaskQueue;
 using Aiursoft.Canon.BackgroundJobs;
@@ -11,6 +12,7 @@ using Aiursoft.LicenseServer.MySql;
 using Aiursoft.LicenseServer.Services.Authentication;
 using Aiursoft.LicenseServer.Services.BackgroundJobs;
 using Aiursoft.LicenseServer.Services.Licensing;
+using Aiursoft.LicenseServer.Services.Support;
 using Aiursoft.LicenseServer.Sqlite;
 using Aiursoft.UiStack.Layout;
 using Aiursoft.UiStack.Navigation;
@@ -54,7 +56,10 @@ public class Startup : IWebStartup
         // Services
         services.AddMemoryCache();
         services.AddHttpClient();
+        services.AddAiurProtocolClient();
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
+        services.AddScoped<IAlertCenterSettingsProvider, AlertCenterSettingsProvider>();
+        services.AddScoped<ISupportAlertCenterClient, SupportAlertCenterClient>();
         services.AddSingleton<NavigationState<Startup>>();
         services.AddHostedService<LicensePoolStartupService>();
 
@@ -65,12 +70,17 @@ public class Startup : IWebStartup
         // Background jobs
         services.RegisterBackgroundJob<DummyJob>();
         var orphanAvatarCleanupJob = services.RegisterBackgroundJob<OrphanAvatarCleanupJob>();
+        var supportTicketEscalationJob = services.RegisterBackgroundJob<SupportTicketEscalationJob>();
 
         // Scheduled tasks (attach a schedule to any registered background job)
         services.RegisterScheduledTask(
             registration: orphanAvatarCleanupJob,
             period:     TimeSpan.FromHours(6),
             startDelay: TimeSpan.FromMinutes(5));
+        services.RegisterScheduledTask(
+            registration: supportTicketEscalationJob,
+            period:     TimeSpan.FromMinutes(5),
+            startDelay: TimeSpan.FromMinutes(1));
 
         // Controllers and localization
         services.AddControllersWithViews()

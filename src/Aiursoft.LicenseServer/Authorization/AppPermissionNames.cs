@@ -31,4 +31,8 @@ public static class AppPermissionNames
     public const string CanReadAllLicenses = nameof(CanReadAllLicenses);
     public const string CanIssueLicenses = nameof(CanIssueLicenses);
     public const string CanManageLicenseLimitsAndStatus = nameof(CanManageLicenseLimitsAndStatus);
+
+    // Support Tickets
+    public const string CanReadSupportTickets = nameof(CanReadSupportTickets);
+    public const string CanManageSupportTickets = nameof(CanManageSupportTickets);
 }
