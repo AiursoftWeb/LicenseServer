@@ -1,3 +1,4 @@
+@using System.Globalization
 @using Aiursoft.WebTools
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.FileStorage
@@ -19,7 +20,6 @@
         SupportTicketStatus.InProgress => "bg-info-subtle text-info",
         SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
         SupportTicketStatus.Resolved => "bg-success-subtle text-success",
-        SupportTicketStatus.Closed => "bg-secondary-subtle text-secondary",
         _ => "bg-secondary-subtle text-secondary"
     };
 }
@@ -220,7 +220,7 @@
                 <div class="d-flex justify-content-between mb-2">
                     <span class="text-muted">@Localizer["Escalation Rule"]</span>
                     <span class="fw-medium">
-                        @SupportTicket.GetInitialSeverity(Model.Ticket.Priority) &rarr; @SupportTicket.GetEscalatedSeverity(Model.Ticket.Priority) (@Model.EscalationHours.ToString("0.#")h)
+                        @SupportTicket.GetInitialSeverity(Model.Ticket.Priority) &rarr; @SupportTicket.GetEscalatedSeverity(Model.Ticket.Priority) (@Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h)
                     </span>
                 </div>
                 @if (Model.Ticket.AwaitingSupportSinceUtc.HasValue && Model.Ticket.Status == SupportTicketStatus.Open)

@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Security.Cryptography;
 using Aiursoft.AlertCenter.SDK.Models;
 using Aiursoft.LicenseServer.Configuration;
@@ -192,8 +193,8 @@ public class SupportTicketService(
         DateTime? nowUtc = null,
         CancellationToken cancellationToken = default)
     {
-        var trimmedSubject = (subject ?? string.Empty).Trim();
-        var trimmedContent = (content ?? string.Empty).Trim();
+        var trimmedSubject = subject.Trim();
+        var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedSubject))
         {
             return new SupportOperationResult(false, "Subject is required.");
@@ -311,7 +312,7 @@ public class SupportTicketService(
         DateTime? nowUtc = null,
         CancellationToken cancellationToken = default)
     {
-        var trimmedContent = (content ?? string.Empty).Trim();
+        var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedContent))
         {
             return new SupportOperationResult(false, "Reply message cannot be empty.");
@@ -418,7 +419,7 @@ public class SupportTicketService(
         DateTime? nowUtc = null,
         CancellationToken cancellationToken = default)
     {
-        var trimmedContent = (content ?? string.Empty).Trim();
+        var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedContent))
         {
             return new SupportOperationResult(false, "Reply message cannot be empty.");
@@ -1078,7 +1079,7 @@ public class SupportTicketService(
 
     private async Task<string> GenerateUniqueTicketNumberAsync(DateTime nowUtc, CancellationToken cancellationToken)
     {
-        var datePrefix = nowUtc.ToString("yyyyMMdd");
+        var datePrefix = nowUtc.ToString("yyyyMMdd", CultureInfo.InvariantCulture);
         var suffix = new char[6];
         for (var attempt = 0; attempt < 10; attempt++)
         {

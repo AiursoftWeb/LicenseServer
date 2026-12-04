@@ -267,6 +267,8 @@ public class SupportTicketTests : TestBase
         Assert.AreEqual(SupportTicket.Sev2, incident.Level);
         Assert.HasCount(1, fakeAlert.SeverityChanges);
         Assert.AreEqual(SupportTicket.Sev2, fakeAlert.SeverityChanges[0].Level);
+        CollectionAssert.AreEqual(new[] { SupportTicket.Sev3, SupportTicket.Sev2 }, incident.SeverityHistory);
+        Assert.IsTrue(incident.Comments.Any(c => c.Contains("SLA Escalation", StringComparison.Ordinal)));
 
         // 24h later: capped at sev2 (never escalates to sev1).
         var sweepLater = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(24));
@@ -396,6 +398,14 @@ public class SupportTicketTests : TestBase
         var sweep8h = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(28).AddMinutes(5));
         Assert.AreEqual(1, sweep8h.EscalatedCount);
         Assert.AreEqual(SupportTicket.Sev2, fakeAlert.Incidents[incidentId].Level);
+        CollectionAssert.Contains(fakeAlert.MitigatedIds, incidentId);
+        CollectionAssert.Contains(fakeAlert.ReopenedIds, incidentId);
+
+        // Customer marks ticket resolved -> AlertCenter incident resolves cleanly.
+        var resolveRes = await service.ResolveByCustomerAsync(ticketId, customer, nowUtc: t0.AddHours(29));
+        Assert.IsTrue(resolveRes.Success);
+        Assert.AreEqual("Resolved", fakeAlert.Incidents[incidentId].Status);
+        CollectionAssert.Contains(fakeAlert.ResolvedIds, incidentId);
     }
 
     [TestMethod]

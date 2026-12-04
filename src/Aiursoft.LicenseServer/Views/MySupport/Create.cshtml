@@ -1,3 +1,4 @@
+@using System.Globalization
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.Licensing
 @using Aiursoft.LicenseServer.Services.Support
@@ -65,7 +66,7 @@ else
                                     </option>
                                 </select>
                                 <div class="form-text">
-                                    @Localizer["Urgent tickets are prioritized immediately and auto-escalate if unanswered within"] @Model.EscalationHours.ToString("0.#")h.
+                                    @Localizer["Urgent tickets are prioritized immediately and auto-escalate if unanswered within"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
                                 </div>
                             </div>
 
@@ -135,11 +136,11 @@ else
                     <hr />
                     <p class="mb-2">
                         <strong>@Localizer["Standard Ticket"]</strong>:
-                        @Localizer["Starts at Sev3 and automatically escalates to Sev2 if unhandled for"] @Model.EscalationHours.ToString("0.#")h.
+                        @Localizer["Starts at Sev3 and automatically escalates to Sev2 if unhandled for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
                     </p>
                     <p class="mb-0">
                         <strong>@Localizer["Urgent Ticket"]</strong>:
-                        @Localizer["Starts at Sev2 and automatically escalates to Sev1 if unhandled for"] @Model.EscalationHours.ToString("0.#")h.
+                        @Localizer["Starts at Sev2 and automatically escalates to Sev1 if unhandled for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
                     </p>
                 </div>
             </div>

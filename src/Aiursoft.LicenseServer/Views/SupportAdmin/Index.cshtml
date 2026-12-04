@@ -1,3 +1,4 @@
+@using System.Globalization
 @using Aiursoft.WebTools
 @using Aiursoft.LicenseServer.Entities
 @model Aiursoft.LicenseServer.Models.SupportAdminViewModels.IndexViewModel
@@ -54,7 +55,7 @@
     <div class="col-6 col-xl-3">
         <div class="card mb-0">
             <div class="card-body">
-                <div class="text-muted small mb-1">@Localizer["SLA Escalated"] (&ge;@Model.EscalationHours.ToString("0.#")h)</div>
+                <div class="text-muted small mb-1">@Localizer["SLA Escalated"] (&ge;@Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h)</div>
                 <h3 class="mb-0 fw-semibold @(Model.EscalatedCount > 0 ? "text-danger" : "")">@Model.EscalatedCount</h3>
             </div>
         </div>
@@ -155,8 +156,7 @@
                             SupportTicketStatus.InProgress => "bg-info-subtle text-info",
                             SupportTicketStatus.WaitingForCustomer => "bg-warning-subtle text-warning",
                             SupportTicketStatus.Resolved => "bg-success-subtle text-success",
-                            SupportTicketStatus.Closed => "bg-secondary-subtle text-secondary",
-                            _ => "bg-secondary-subtle text-secondary"
+                                                _ => "bg-secondary-subtle text-secondary"
                         };
                         <tr>
                             <td class="font-monospace small fw-semibold">
@@ -207,7 +207,7 @@
                                 {
                                     var elapsed = DateTime.UtcNow - ticket.AwaitingSupportSinceUtc.Value;
                                     <div class="@(elapsed.TotalHours >= Model.EscalationHours ? "text-danger fw-semibold" : "text-muted")">
-                                        @Localizer["Waiting"] @(Math.Max(0, elapsed.TotalHours).ToString("0.0"))h
+                                        @Localizer["Waiting"] @(Math.Max(0, elapsed.TotalHours).ToString("0.0", CultureInfo.InvariantCulture))h
                                     </div>
                                     <div class="text-muted">
                                         <span data-utc-time="@ticket.AwaitingSupportSinceUtc.Value.ToHtmlDateTime()"></span>
