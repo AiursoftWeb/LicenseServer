@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Un număr dummy pentru testare.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>Cheia API AlertCenter</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>Endpoint AlertCenter</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>Integrare AlertCenter activată</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Permite utilizatorului să-și ajusteze nickname-ul</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Permite utilizatorilor să-și ajusteze nickname-ul în pagina de gestionare a profilului.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>Cheia API a aplicației emisă de AlertCenter pentru acest serviciu.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>Creați, escalați și actualizați automat incidente în AlertCenter pentru biletele de asistență pentru clienți.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>URL de bază al serverului AlertCenter (de ex., https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL pagină principală marcă</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>Număr dummy</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>Ore pe care un bilet de suport le poate aștepta fără răspuns înainte de a-și escalada automat severitatea (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Valoarea implicită este 8.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Număr ICP</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>URL public de bază al serverului de licențe</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo Proiect</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Numele proiectului</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>URL de bază publică al acestui server de licențe (de ex., https://license.anduinos.com), utilizată pentru a genera linkuri directe către bilete în incidentele AlertCenter.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>Ore de escaladare SLA pentru suport</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Numărul de înregistrare ICP pentru utilizatorii din China continentală. Lăsați gol pentru a ascunde.</value>

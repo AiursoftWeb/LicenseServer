@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Staat aanpassing van gebruikersgegevens zoals e-mailadres en rollen toe, en kan ook gebruikerswachtwoorden opnieuw instellen.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Staat het beantwoorden van klantondersteuningstickets, toevoegen van interne notities, toewijzen van agents, wijzigen van ticketstatus en synchroniseren met AlertCenter toe.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Staat het permanent verwijderen van rollen toe.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Staat het permanent verwijderen van gebruikersaccounts toe.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Staat het weergeven van alle klantondersteunings-tickets, interne notities en de AlertCenter-synchronisatiestatus toe.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Staats het bekijken en wijzigen van globale toepassingsinstellingen toe.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Beheer licentiegrenzen en -status</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Beheer supporttickets</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Alle licenties lezen</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Rollen lezen</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Supporttickets lezen</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Gebruikers lezen</value>

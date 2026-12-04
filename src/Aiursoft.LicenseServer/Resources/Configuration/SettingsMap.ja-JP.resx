@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>テスト用のダミー番号です。</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>AlertCenter APIキー</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>AlertCenter エンドポイント</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>AlertCenter 連携を有効にする</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>ユーザーがニックネームを変更できるようにする</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>プロフィール管理ページでユーザーがニックネームを調整できるようにする。</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>このサービス用に AlertCenter によって発行されたアプリケーション API キー。</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>カスタマーサポートチケットに対して、AlertCenter のインシデントを自動的に作成、エスカレーション、および更新します。</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>AlertCenter サーバーのベース URL（例：https://alert.aiursoft.com）。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>ブランド ホーム URL</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>ダミー番号</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>サポートチケットが応答なしのまま自動的に重大度がエスカレートするまでの待機時間（標準: sev3 -&gt; sev2、緊急: sev2 -&gt; sev1）。デフォルトは8です。</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP番号</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>ライセンスサーバーのパブリックベースURL</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>プロジェクトロゴ</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>プロジェクト名</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>このライセンスサーバーの公開ベースURL（例: https://license.anduinos.com）。AlertCenterのインシデント内でチケットへの直接リンクを生成するために使用されます。</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>サポート SLA エスカレーション時間</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>中国本土ユーザー向けのICPライセンス番号。空欄のままにすると非表示になります。</value>

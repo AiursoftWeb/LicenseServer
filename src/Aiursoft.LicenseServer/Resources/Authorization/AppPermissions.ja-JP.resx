@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>ユーザーのメールアドレスやロールなどの詳細情報の変更を許可し、ユーザーのパスワードをリセットすることもできます。</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>顧客サポートチケットへの返信、内部メモの追加、エージェントの割り当て、チケットステータスの変更、AlertCenterとの同期を許可します。</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>ロールの完全な削除を許可します。</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>ユーザーアカウントの完全削除を許可します。</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>すべてのカスタマーサポートチケット、内部メモ、およびAlertCenterの同期状態を表示できます。</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>グローバルなアプリケーション設定の表示および編集を許可します。</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>ライセンス制限とステータスの管理</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>サポートチケットの管理</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>すべてのライセンスを表示</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>ロールの閲覧</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>サポートチケットの閲覧</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>ユーザーの閲覧</value>

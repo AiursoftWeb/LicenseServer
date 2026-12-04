@@ -90,6 +90,12 @@ public class ViewModelArgsInjector(
         _ = localizer["License Management"];
         _ = localizer["License Details"];
         _ = localizer["Verify Activation Code"];
+        _ = localizer["Manage Support Ticket"];
+        _ = localizer["My Support Tickets"];
+        _ = localizer["New Support Ticket"];
+        _ = localizer["Support"];
+        _ = localizer["Support Queue"];
+        _ = localizer["Support Ticket Details"];
     }
 
     public void InjectSimple(

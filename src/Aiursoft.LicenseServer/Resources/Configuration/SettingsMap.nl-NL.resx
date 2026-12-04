@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Een dummygetal voor testdoeleinden.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>AlertCenter API-sleutel</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>AlertCenter-eindpunt</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>AlertCenter-integratie ingeschakeld</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Gebruiker toestaan om bijnaam aan te passen</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Gebruikers toestaan om hun bijnaam aan te passen op de pagina voor profielbeheer.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>Applicatie-API-sleutel uitgegeven door AlertCenter voor deze service.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>Maak automatisch AlertCenter-incidenten aan, escaleer en werk ze bij voor klantenservice-tickets.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>Basis-URL van de AlertCenter-server (bijv. https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Brand Home URL</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>Standaardnummer</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>Uren dat een ondersteuningsticket mag wachten zonder antwoord voordat de ernst automatisch wordt geëscaleerd (Standaard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Standaardwaarde is 8.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP-nummer</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>Openbare basis-URL van de licentieserver</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projectlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projectnaam</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>Openbare basis-URL van deze License Server (bijv. https://license.anduinos.com), gebruikt om directe ticketlinks te genereren binnen AlertCenter-incidenten.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>Ondersteunings-SLA-escalatie-uren</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Het ICP-licentienummer voor gebruikers uit het Chinese vasteland. Leeg laten om te verbergen.</value>

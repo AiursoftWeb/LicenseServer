@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>AlertCenter 事件</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>分配</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>指派的工程师</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>等待始于</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>返回队列</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>当前严重级别</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>客户</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>客户与设备</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>下载附件</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>已升级</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>升级时间</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>升级规则</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>首次客服回复</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>处理中</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>内部备注</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>内部备注对客户不可见，且不会暂停 SLA 升级计时器。</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>上次错误</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>上次同步</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>未同步</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>发布消息</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>相关设备</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>已解决</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>回复或添加内部备注</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA 与 AlertCenter</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>工作人员回复</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>标准配额已用</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>与 AlertCenter 同步</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>系统版本</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未分配</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>紧急</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>紧急配额已用</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>等待客户（推荐）</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>工作流控制</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>请在此输入回复客户的内容或内部员工备注...</value>
+  </data>
+
+</root>

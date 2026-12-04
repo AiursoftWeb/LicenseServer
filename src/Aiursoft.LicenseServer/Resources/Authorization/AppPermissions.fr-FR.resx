@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Permet de modifier les détails de l&apos;utilisateur tels que l&apos;e-mail et les rôles, et peut également réinitialiser les mots de passe des utilisateurs.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Permet de répondre aux tickets de support client, d&apos;ajouter des notes internes, d&apos;assigner des agents, de modifier le statut des tickets et de synchroniser avec AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permet la suppression définitive des rôles.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Permet la suppression définitive des comptes utilisateurs.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Permet de consulter tous les tickets d&apos;assistance client, les notes internes et l&apos;état de synchronisation d&apos;AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Permet de visualiser et de modifier les paramètres globaux de l&apos;application.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Gérer les limites et le statut des licences</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Gérer les tickets de support</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Lire toutes les licences</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lire les rôles</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Lire les tickets de support</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Lire les utilisateurs</value>

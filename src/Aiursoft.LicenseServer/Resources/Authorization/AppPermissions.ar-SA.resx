@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>يسمح بتعديل تفاصيل المستخدم مثل البريد الإلكتروني والأدوار، ويمكن أيضًا إعادة تعيين كلمات مرور المستخدمين.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>يسمح بالرد على تذاكر دعم العملاء، وإضافة ملاحظات داخلية، وتعيين الوكلاء، وتغيير حالة التذكرة، والمزامنة مع AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>يسمح بالحذف الدائم للأدوار.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>يسمح بالحذف الدائم لحسابات المستخدمين.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>يتيح عرض جميع تذاكر دعم العملاء والملاحظات الداخلية وحالة مزامنة AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>يُمكّن من عرض الإعدادات العامة للتطبيق وتعديلها.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>إدارة حدود التراخيص وحالتها</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>إدارة تذاكر الدعم</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>قراءة جميع التراخيص</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>قراءة الأدوار</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>قراءة تذاكر الدعم</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>قراءة المستخدمين</value>

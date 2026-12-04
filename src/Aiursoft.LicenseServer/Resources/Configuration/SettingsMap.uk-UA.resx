@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Псевдонімне число для тестування.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>Ключ API AlertCenter</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>Endpoint AlertCenter</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>Увімкнено інтеграцію з AlertCenter</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Дозволити користувачеві змінювати прізвисько</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Дозволити користувачам змінювати свій прізвисько на сторінці керування профілем.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>Ключ API додатку, виданий AlertCenter для цієї служби.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>Автоматично створюйте, ескалуйте та оновлюйте інциденти AlertCenter для квитків підтримки клієнтів.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>Базовий URL сервера AlertCenter (наприклад, https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL домашньої сторінки бренду</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>Псевдонім</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>Години, протягом яких тикет підтримки може залишатися без відповіді перед автоматичним підвищенням рівня критичності (Стандартний: sev3 -&gt; sev2, Терміновий: sev2 -&gt; sev1). Типове значення — 8.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Номер ICP</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>Публічна базова URL ліцензійного сервера</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Логотип проекту</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Назва проекту</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>Публічна базова URL цього сервера ліцензування (напр., https://license.anduinos.com), що використовується для генерації прямих посилань на тикети всередині інцидентів AlertCenter.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>Години ескалації SLA підтримки</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Номер ліцензії ICP для користувачів материкового Китаю. Залиште порожнім, щоб приховати.</value>

@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Permite a modificação de detalhes do usuário, como e-mail e funções, e também pode redefinir senhas de usuário.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Permite responder a chamados de suporte ao cliente, adicionar notas internas, atribuir agentes, alterar o status do chamado e sincronizar com o AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permite a exclusão permanente de funções.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Permite a exclusão permanente de contas de usuário.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Permite visualizar todos os tickets de suporte ao cliente, notas internas e o status de sincronização do AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Permite visualizar e modificar as configurações globais da aplicação.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Gerenciar Limites e Status de Licenças</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Gerenciar Chamados de Suporte</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Ler Todas as Licenças</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ler Funções</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Ler Chamados de Suporte</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Ler Usuários</value>

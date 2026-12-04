@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Omogućuje izmjenu korisničkih podataka poput e-pošte i uloga, te omogućuje i ponovno postavljanje korisničkih lozinki.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Omogućuje odgovaranje na korisničke upitnice, dodavanje internih bilješki, dodjelu agenata, promjenu statusa upitnice i sinkronizaciju s AlertCenterom.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Omogućuje trajno brisanje uloga.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Omogućuje trajno brisanje korisničkih računa.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Omogućuje pregled svih korisničkih zahtjeva za podršku, internih bilješki i statusa sinkronizacije s AlertCentrom.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Upravljanje ograničenjima i statusom licenci</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Upravljanje podrškim zahtjevima</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Pregled svih licenci</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Čitanje uloga</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Pregled podupornih zapisa</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Čitanje korisnika</value>
