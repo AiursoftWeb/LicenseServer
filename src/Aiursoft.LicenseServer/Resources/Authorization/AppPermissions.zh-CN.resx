@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>允许修改用户详细信息（如邮箱和角色），并可重置用户密码。</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>允许回复客户支持工单、添加内部备注、分配客服人员、更改工单状态以及与 AlertCenter 同步。</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>允许永久删除角色。</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>允许永久删除用户账户。</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>允许查看所有客户支持工单、内部备注以及 AlertCenter 同步状态。</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>允许查看和修改全局应用设置。</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>管理许可证限制和状态</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>管理支持工单</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>读取所有许可证</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>查看角色</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>查看支持工单</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>查看用户</value>

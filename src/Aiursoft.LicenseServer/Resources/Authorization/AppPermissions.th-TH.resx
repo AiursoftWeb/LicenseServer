@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>อนุญาตให้แก้ไขรายละเอียดผู้ใช้ เช่น อีเมลและบทบาท และยังสามารถรีเซ็ตรหัสผ่านของผู้ใช้ได้</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>อนุญาตให้ตอบกลับตั๋วสนับสนุนลูกค้า เพิ่มบันทึกภายใน มอบหมายตัวแทน เปลี่ยนสถานะตั๋ว และซิงค์กับ AlertCenter</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>อนุญาตให้ลบบทบาทออกอย่างถาวร</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>อนุญาตให้ลบบัญชีผู้ใช้อย่างถาวร</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>อนุญาตให้ดูตั๋วการสนับสนุนลูกค้าทั้งหมด หมายเหตุภายใน และสถานะการซิงค์กับ AlertCenter</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>อนุญาตให้ดูและแก้ไขการตั้งค่าแอปพลิเคชันระดับโลก</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>จัดการขีดจำกัดและสถานะใบอนุญาต</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>จัดการตั๋วสนับสนุน</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>อ่านไลเซ่นส์ทั้งหมด</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>อ่านบทบาท</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>อ่านตั๋วสนับสนุน</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>อ่านข้อมูลผู้ใช้</value>

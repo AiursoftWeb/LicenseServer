@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Cho phép sửa đổi thông tin chi tiết của người dùng như email và vai trò, đồng thời có thể đặt lại mật khẩu người dùng.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Cho phép trả lời các vé hỗ trợ khách hàng, thêm ghi chú nội bộ, gán nhân viên, thay đổi trạng thái vé và đồng bộ hóa với AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Cho phép xóa vĩnh viễn các vai trò.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Cho phép xóa vĩnh viễn tài khoản người dùng.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Cho phép xem tất cả các vé hỗ trợ khách hàng, ghi chú nội bộ và trạng thái đồng bộ hóa AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Cho phép xem và chỉnh sửa cài đặt toàn cục của ứng dụng.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Quản lý giới hạn và trạng thái giấy phép</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Quản lý Phiếu hỗ trợ</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Đọc Tất Cả Giấy Phép</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Xem Vai trò</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Đọc Phiếu Hỗ Trợ</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Đọc Người Dùng</value>

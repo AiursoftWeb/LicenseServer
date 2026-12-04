@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Kullanıcı detaylarını (e-posta ve roller gibi) değiştirmeye izin verir ve ayrıca kullanıcı şifrelerini sıfırlayabilir.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Müşteri destek biletlerine yanıt verme, iç not ekleme, temsilci atama, bilet durumunu değiştirme ve AlertCenter ile senkronizasyon izni verir.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Rollerin kalıcı olarak silinmesine izin verir.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Kullanıcı hesaplarının kalıcı olarak silinmesine izin verir.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Tüm müşteri destek biletleri, dahili notlar ve AlertCenter senkronizasyon durumunu görüntülemeye izin verir.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Genel uygulama ayarlarını görüntüleme ve değiştirme izni verir.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Lisans Sınırlarını ve Durumunu Yönet</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Destek Biletlerini Yönet</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Tüm Lisansları Oku</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Rolleri Oku</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Destek Biletlerini Oku</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Kullanıcıları Oku</value>

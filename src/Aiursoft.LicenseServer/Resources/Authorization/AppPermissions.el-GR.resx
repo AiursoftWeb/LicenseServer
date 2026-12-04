@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Επιτρέπει την τροποποίηση λεπτομερειών χρήστη, όπως ηλεκτρονικό ταχυδρομείο και ρόλους, και μπορεί επίσης να επαναφέρει κωδικούς πρόσβασης χρηστών.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Επιτρέπει την απάντηση σε αιτήματα υποστήριξης πελατών, την προσθήκη εσωτερικών σημειώσεων, την ανάθεση πρακτόρων, την αλλαγή κατάστασης αιτήματος και τη συγχρονισμός με το AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Επιτρέπει την μόνιμη διαγραφή ρόλων.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Επιτρέπει τη μόνιμη διαγραφή των λογαριασμών χρηστών.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Επιτρέπει την προβολή όλων των εγγράφων υποστήριξης πελατών, των εσωτερικών σημειώσεων και της κατάστασης συγχρονισμού του AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Επιτρέπει την προβολή και την τροποποίηση των γενικών ρυθμίσεων της εφαρμογής.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Διαχείριση Ορίων και Κατάστασης Αδειών</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Διαχείριση Ενημερωτικών Δελτίων Υποστήριξης</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Ανάγνωση Όλων των Αδειών</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Ανάγνωση Δελτίων Υποστήριξης</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Ανάγνωση Χρηστών</value>

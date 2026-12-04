@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Ermöglicht die Änderung von Benutzerdetails wie E-Mail und Rollen und kann auch Benutzerpasswörter zurücksetzen.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Ermöglicht das Antworten auf Kundensupport-Tickets, das Hinzufügen interner Notizen, die Zuweisung von Agenten, die Änderung des Ticketstatus und die Synchronisierung mit AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Ermöglicht das dauerhafte Löschen von Rollen.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Ermöglicht das dauerhafte Löschen von Benutzerkonten.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Ermöglicht das Anzeigen aller Kundensupport-Tickets, interner Notizen und des AlertCenter-Synchronisationsstatus.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Erlaubt das Anzeigen und Ändern von globalen Anwendungseinstellungen.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Lizenzlimits und -status verwalten</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Support-Tickets verwalten</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Alle Lizenzen lesen</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Rollen lesen</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Support-Tickets lesen</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Benutzer lesen</value>

@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>परीक्षण के लिए एक डमी संख्या।</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>AlertCenter API कुंजी</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>AlertCenter एंडपॉइंट</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>AlertCenter एकीकरण सक्षम</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>उपयोगकर्ता नाम समायोजित करने की अनुमति दें</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>प्रोफ़ाइल प्रबंधन पृष्ठ पर उपयोगकर्ताओं को अपना निकनेम समायोजित करने की अनुमति दें।</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>इस सेवा के लिए AlertCenter द्वारा जारी किया गया एप्लिकेशन API की</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>ग्राहक सहायता टिकट के लिए AlertCenter घटनाओं को स्वतः बनाएं, एस्केलेट करें और अपडेट करें।</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>AlertCenter सर्वर का बेस URL (उदाहरण के लिए, https://alert.aiursoft.com)।</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>ब्रांड होम URL</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>डमी नंबर</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>घंटे, जिनके लिए एक सपोर्ट टिकट बिना जवाब के प्रतीक्षा कर सकता है, इससे पहले कि गंभीरता स्वतः बढ़ जाए (मानक: sev3 -&gt; sev2, आपातकालीन: sev2 -&gt; sev1)। डिफ़ॉल्ट 8 है।</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP संख्या</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>लाइसेंस सर्वर पब्लिक बेस URL</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>प्रोजेक्ट लोगो</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>प्रोजेक्ट नाम</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>इस लाइसेंस सर्वर का सार्वजनिक बेस URL (उदाहरण के लिए, https://license.anduinos.com) AlertCenter घटनाओं के अंदर प्रत्यक्ष टिकट लिंक बनाने के लिए उपयोग किया जाता है।</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>सपोर्ट SLA एस्केलेशन घंटे</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>चीन मुख्यभूमि के उपयोगकर्ताओं के लिए ICP लाइसेंस संख्या। छिपाने के लिए खाली छोड़ दें।</value>

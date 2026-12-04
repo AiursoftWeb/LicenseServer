@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Memungkinkan modifikasi detail pengguna seperti email dan peran, serta dapat mengatur ulang kata sandi pengguna.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Memungkinkan membalas tiket dukungan pelanggan, menambahkan catatan internal, menugaskan agen, mengubah status tiket, dan sinkronisasi dengan AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Memungkinkan penghapusan permanen peran.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Memungkinkan penghapusan permanen akun pengguna.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Mengizinkan melihat semua tiket dukungan pelanggan, catatan internal, dan status sinkronisasi AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Memungkinkan melihat dan mengubah pengaturan aplikasi global.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Kelola Batas dan Status Lisensi</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Kelola Tiket Dukungan</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Baca Semua Lisensi</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lihat Peran</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Baca Tiket Dukungan</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Membaca Pengguna</value>

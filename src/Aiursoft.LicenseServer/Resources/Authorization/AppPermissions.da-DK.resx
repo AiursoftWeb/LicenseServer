@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Tillader ændring af brugeroplysninger som e-mail og roller, og kan også nulstille brugeradgangskoder.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Giver mulighed for at svare på kundestøttehenvendelser, tilføje interne noter, tildele agenter, ændre henvendelsens status og synkronisere med AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Tillader den permanente sletning af roller.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Giver mulighed for den permanente sletning af brugerkonti.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Giver adgang til at se alle kundestøtte-sager, interne noter og AlertCenter-synkroniseringsstatus.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Tillader visning og ændring af globale applikationsindstillinger.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Administrér licensgrænser og status</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Administrér supporttickets</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Læs alle licenser</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Læs Roller</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Læs supporttickets</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Læs brugere</value>

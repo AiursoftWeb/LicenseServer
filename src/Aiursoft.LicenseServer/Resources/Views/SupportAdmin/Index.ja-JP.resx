@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>対応中（緊急）</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter 接続済み</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>すべての優先度</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>すべてのステータス</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>担当者</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>AlertCenter を設定</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>エスカレーション済み</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>エスカレーション済みのみ</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>絞り込み</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>管理</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>AnduinOS 2 Proの顧客チケットを管理し、SLAのエスカレーションを監視、AlertCenterとインシデントを同期します。</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>現在のフィルター条件に一致するサポートチケットがありません。</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>オープン（サポート待ち）</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>優先度</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>優先度 / 重大度</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>SLAエスカレーション</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>件名と顧客</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>サポートキュー</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>同期エラー</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>チケット</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>チケット番号、件名、顧客名またはメールアドレス</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>未割り当て</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>保留中</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>待機中 / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>顧客対応待ち</value>
+  </data>
+
+</root>

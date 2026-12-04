@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Разрешает изменение данных пользователя, таких как email и роли, а также позволяет сбрасывать пароли пользователей.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Позволяет отвечать на обращения клиентов в службу поддержки, добавлять внутренние заметки, назначать агентов, изменять статус обращения и синхронизировать с AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Разрешает окончательное удаление ролей.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Разрешает окончательное удаление учетных записей пользователей.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Позволяет просматривать все обращения в службу поддержки, внутренние заметки и статус синхронизации AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Позволяет просматривать и изменять глобальные параметры приложения.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Управление лимитами и статусом лицензий</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Управление службами поддержки</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Просмотр всех лицензий</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Просмотр ролей</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Просмотр тикетов поддержки</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Просмотр пользователей</value>

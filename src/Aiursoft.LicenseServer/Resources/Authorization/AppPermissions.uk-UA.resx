@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Дозволяє змінювати дані користувача, такі як електронна пошта та ролі, а також скидати паролі користувачів.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Дозволяє відповідати на запити клієнтської підтримки, додавати внутрішні примітки, призначати агентів, змінювати статус запитів та синхронізуватися з AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Дозволяє остаточне видалення ролей.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Дозволяє остаточне видалення облікових записів користувачів.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Дозволяє переглядати всі тикети підтримки клієнтів, внутрішні нотатки та статус синхронізації AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Дозволяє переглядати та змінювати глобальні налаштування додатку.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Керування лімітами та статусом ліцензій</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Керувати службовими тикетами</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Читати всі ліцензії</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Перегляд ролей</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Читання службових квитків</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Перегляд користувачів</value>

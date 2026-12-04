@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Permite modificarea detaliilor utilizatorului, cum ar fi adresa de e-mail și rolurile, și poate, de asemenea, să reseteze parolele utilizatorilor.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Permite răspunsul la biletele de asistență pentru clienți, adăugarea de note interne, atribuirea agenților, modificarea stării biletului și sincronizarea cu AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permite ștergerea permanentă a rolurilor.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Permite ștergerea permanentă a conturilor de utilizator.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Permite vizualizarea tuturor biletelor de suport pentru clienți, a notelor interne și a stării de sincronizare AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Permite vizualizarea și modificarea setărilor globale ale aplicației.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Gestionează limitele și statusul licențelor</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Gestionează tichetele de asistență</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Citește toate licențele</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Citește Roluri</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Citire tichete de asistență</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Citește Utilizatori</value>

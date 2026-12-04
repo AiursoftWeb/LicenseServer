@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>테스트용 가짜 번호입니다.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>AlertCenter API 키</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>AlertCenter 엔드포인트</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>AlertCenter 통합 사용</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>사용자 닉네임 조정 허용</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>프로필 관리 페이지에서 사용자가 닉네임을 수정할 수 있도록 허용합니다.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>이 서비스에 대해 AlertCenter에서 발급한 애플리케이션 API 키입니다.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>고객 지원 티켓에 대해 AlertCenter 사건을 자동으로 생성, 에스컬레이션 및 업데이트합니다.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>AlertCenter 서버의 기본 URL(예: https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>브랜드 홈 URL</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>임시 번호</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>지원 티켓이 응답 없이 대기할 수 있는 시간(시간 단위)으로, 이 시간을 초과하면 심각도가 자동으로 상승합니다(표준: sev3 -&gt; sev2, 긴급: sev2 -&gt; sev1). 기본값은 8입니다.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP 번호</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>라이선스 서버 공개 기본 URL</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>프로젝트 로고</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>프로젝트 이름</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>이 License Server의 공개 기본 URL(예: https://license.anduinos.com)로, AlertCenter 인시던트 내에서 티켓 직접 링크를 생성하는 데 사용됩니다.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>지원 SLA 에스컬레이션 시간</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>중국 대륙 사용자를 위한 ICP 라이선스 번호. 비워두면 숨깁니다.</value>

@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Tillåter ändring av användardetaljer som e-post och roller, och kan också återställa användarlösenord.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Tillåter att svara på kundsupportärenden, lägga till interna anteckningar, tilldela agenter, ändra ärendestatus och synkronisera med AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Tillåter permanent borttagning av roller.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Tillåter permanent borttagning av användarkonton.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Tillåter visning av alla kundsupportärenden, interna anteckningar och AlertCenter-synkstatus.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Tillåter visning och ändring av globala programinställningar.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Hantera licensgränser och status</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Hantera supportärenden</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Läs alla licenser</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Läs roller</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Läs supportärenden</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Läs användare</value>

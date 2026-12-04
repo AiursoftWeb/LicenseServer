@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Sallii käyttäjätietojen, kuten sähköpostiosoitteen ja roolien, muokkaamisen sekä käyttäjien salasanojen nollaamisen.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Sallii vastata asiakastuen lippuihin, lisätä sisäisiä muistiinpanoja, osoittaa agentteja, muuttaa lipun tilaa ja synkronoida AlertCenterin kanssa.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Sallii roolien pysyvän poistamisen.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Sallii käyttäjätilien pysyvän poistamisen.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Salli kaikkien asiakastuen lipputen, sisäisten muistiinpanojen ja AlertCenterin synkronisaation tilan katselu.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Salli näytön ja muokkaus yleiset sovelluksen asetukset.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Hallitse lisenssirajoja ja -tilaa</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Hallitse tukilippuja</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Lue kaikki lisenssit</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lue roolit</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Lue tukiliput</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Lue käyttäjiä</value>

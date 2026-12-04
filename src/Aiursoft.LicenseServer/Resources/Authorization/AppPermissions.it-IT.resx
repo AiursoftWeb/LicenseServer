@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Consente la modifica dei dettagli utente come email e ruoli, e può anche reimpostare le password degli utenti.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Consente di rispondere alle richieste di assistenza clienti, aggiungere note interne, assegnare agenti, modificare lo stato della richiesta e sincronizzare con AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Consente l&apos;eliminazione permanente dei ruoli.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Consente l&apos;eliminazione permanente degli account utente.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Consente la visualizzazione di tutti i ticket di supporto clienti, delle note interne e dello stato di sincronizzazione di AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Consente di visualizzare e modificare le impostazioni globali dell&apos;applicazione.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Gestisci limiti e stato della licenza</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Gestisci ticket di supporto</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Lettura di tutte le licenze</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Leggere i ruoli</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Lettura ticket di supporto</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Leggere Utenti</value>

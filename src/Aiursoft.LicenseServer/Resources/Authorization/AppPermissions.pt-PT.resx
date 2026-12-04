@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Permite a modificação de detalhes do utilizador, como email e funções, e também pode redefinir palavras-passe de utilizadores.</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>Permite responder a tickets de suporte ao cliente, adicionar notas internas, atribuir agentes, alterar o estado do ticket e sincronizar com o AlertCenter.</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permite a eliminação permanente de funções.</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>Permite a eliminação permanente de contas de utilizador.</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>Permite visualizar todos os bilhetes de suporte ao cliente, notas internas e o estado de sincronização do AlertCenter.</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Permite visualizar e modificar as configurações globais da aplicação.</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>Gerir Limites e Estado das Licenças</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>Gerir Bilhetes de Suporte</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>Ler Todas as Licenças</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ler Funções</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>Ler Bilhetes de Suporte</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>Ler Utilizadores</value>

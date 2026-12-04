@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Một số giả mạo để kiểm thử.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>Khóa API của AlertCenter</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>Điểm cuối AlertCenter</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>Bật tích hợp AlertCenter</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Cho phép người dùng chỉnh sửa biệt danh</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Cho phép người dùng điều chỉnh biệt danh của họ trên trang quản lý hồ sơ.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>Khóa API ứng dụng do AlertCenter phát hành cho dịch vụ này.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>Tự động tạo, leo thang và cập nhật sự cố AlertCenter cho các vé hỗ trợ khách hàng.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>URL cơ sở của máy chủ AlertCenter (ví dụ: https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL trang chủ thương hiệu</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>Số giả mạo</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>Số giờ một vé hỗ trợ có thể chờ không được phản hồi trước khi tự động nâng mức độ nghiêm trọng (Tiêu chuẩn: sev3 -&gt; sev2, Khẩn cấp: sev2 -&gt; sev1). Mặc định là 8.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Số đăng ký ICP</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>URL gốc công khai của Máy chủ Giấy phép</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo dự án</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Tên dự án</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>URL cơ sở công khai của máy chủ cấp phép này (ví dụ: https://license.anduinos.com) được sử dụng để tạo các liên kết trực tiếp đến ticket trong các sự kiện của AlertCenter.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>Giờ leo thang SLA hỗ trợ</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>Số giấy phép ICP cho người dùng tại Trung Quốc đại lục. Để trống để ẩn.</value>

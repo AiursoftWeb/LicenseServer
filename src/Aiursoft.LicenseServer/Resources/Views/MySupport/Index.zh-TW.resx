@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>啟用中</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>若未回覆，將自動升級</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>若未回覆，將自動升級為最高優先級</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>已關閉</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>目前配額週期結束</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>裝置</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>前往我的授權</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>處理中</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>最後更新</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>我的授權</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>我的支援工單</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>需要 AnduinOS 2 Pro 安裝、啟用、硬體相容性或疑難排解方面的協助嗎？隨時開啟工單。</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>新增支援工單</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>尚無支援工單</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>未啟用</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>官方支援需要有效的 Pro 授權</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>官方支援狀態</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>已開啟（等待支援）</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>優先順序</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>兌換 AnduinOS 2 Pro 啟用碼，以解鎖每個支援年度內 4 張緊急及 25 張標準官方支援工單。</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>兌換 AnduinOS 2 Pro 授權以啟用官方支援。</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>已解決</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>標準配額（本年度）</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>主旨</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>提交正式的 AnduinOS 2 Pro 支援請求、上傳診斷記錄，並追蹤我們工程團隊的回應。</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>工單</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>工單歷史</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>緊急配額（本年度）</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>有效期限至</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>等待您的回覆</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>剩餘</value>
+  </data>
+
+</root>

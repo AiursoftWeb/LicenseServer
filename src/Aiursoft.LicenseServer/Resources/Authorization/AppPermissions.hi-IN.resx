@@ -42,11 +42,17 @@
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>उपयोगकर्ता के विवरण जैसे ईमेल और भूमिकाओं में संशोधन की अनुमति देता है, और उपयोगकर्ता के पासवर्ड को रीसेट भी कर सकता है।</value>
   </data>
+  <data name="Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter." xml:space="preserve">
+    <value>ग्राहक सहायता टिकटों का उत्तर देने, आंतरिक नोट्स जोड़ने, एजेंटों को असाइन करने, टिकट स्थिति बदलने और AlertCenter के साथ सिंक करने की अनुमति देता है।</value>
+  </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>भूमिकाओं को स्थायी रूप से हटाने की अनुमति देता है।</value>
   </data>
   <data name="Allows the permanent deletion of user accounts." xml:space="preserve">
     <value>उपयोगकर्ता खातों को स्थायी रूप से हटाने की अनुमति देता है।</value>
+  </data>
+  <data name="Allows viewing all customer support tickets, internal notes, and AlertCenter sync status." xml:space="preserve">
+    <value>सभी ग्राहक सहायता टिकट, आंतरिक नोट्स और AlertCenter सिंक स्थिति देखने की अनुमति देता है।</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>सभी अनुप्रयोग सेटिंग्स को देखने और संशोधित करने की अनुमति देता है।</value>
@@ -99,6 +105,9 @@
   <data name="Manage License Limits and Status" xml:space="preserve">
     <value>लाइसेंस सीमाओं और स्थिति का प्रबंधन</value>
   </data>
+  <data name="Manage Support Tickets" xml:space="preserve">
+    <value>सहायता टिकट प्रबंधित करें</value>
+  </data>
   <data name="Read All Licenses" xml:space="preserve">
     <value>सभी लाइसेंस पढ़ें</value>
   </data>
@@ -107,6 +116,9 @@
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>भूमिकाएँ पढ़ें</value>
+  </data>
+  <data name="Read Support Tickets" xml:space="preserve">
+    <value>सपोर्ट टिकट देखें</value>
   </data>
   <data name="Read Users" xml:space="preserve">
     <value>उपयोगकर्ताओं को पढ़ें</value>

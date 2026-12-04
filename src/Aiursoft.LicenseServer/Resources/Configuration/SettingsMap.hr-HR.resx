@@ -27,11 +27,29 @@
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Lažni broj za testiranje.</value>
   </data>
+  <data name="AlertCenter API Key" xml:space="preserve">
+    <value>AlertCenter API ključ</value>
+  </data>
+  <data name="AlertCenter Endpoint" xml:space="preserve">
+    <value>AlertCenter Endpoint</value>
+  </data>
+  <data name="AlertCenter Integration Enabled" xml:space="preserve">
+    <value>Omogućena integracija s AlertCentrom</value>
+  </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Dozvoli korisniku promjenu nadimka</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Dozvoli korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
+  </data>
+  <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
+    <value>API ključ aplikacije izdan od strane AlertCentra za ovu uslugu.</value>
+  </data>
+  <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
+    <value>Automatski kreirajte, eskalirajte i ažurirajte incidente u AlertCenteru za zahtjeve za podršku korisnika.</value>
+  </data>
+  <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
+    <value>Osnovni URL AlertCenter poslužitelja (npr. https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>Početna URL adresa brenda</value>
@@ -45,14 +63,26 @@
   <data name="Dummy Number" xml:space="preserve">
     <value>Lažni broj</value>
   </data>
+  <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
+    <value>Broj sati koje zahtjev za podršku može čekati bez odgovora prije automatskog povišenja razine ozbiljnosti (Standardno: sev3 -&gt; sev2, Hitno: sev2 -&gt; sev1). Zadano je 8.</value>
+  </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP broj</value>
+  </data>
+  <data name="License Server Public Base URL" xml:space="preserve">
+    <value>Javna osnovna URL adresa poslužitelja licenci</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logotip projekta</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Naziv projekta</value>
+  </data>
+  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>Javna osnovna URL adresa ovog poslužitelja licenci (npr. https://license.anduinos.com) koja se koristi za generiranje izravnih poveznica na prijavu unutar AlertCenter događaja.</value>
+  </data>
+  <data name="Support SLA Escalation Hours" xml:space="preserve">
+    <value>Satni sati za eskalaciju SLA</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
     <value>ICP broj licence za korisnike u kontinentalnoj Kini. Ostavite prazno za sakrivanje.</value>
