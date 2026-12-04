@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Akcja</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>Aktywne pilne</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter Połączony</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>Wszystkie priorytety</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Wszystkie statusy</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>Przypisany do</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>Skonfiguruj AlertCenter</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Eskalowane</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>Tylko eskalowane</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtruj</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Zarządzaj</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>Zarządzaj zgłoszeniami klientów AnduinOS 2 Pro, monitoruj eskalacje SLA i synchronizuj incydenty z AlertCenter.</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>Brak zgłoszeń wsparcia pasujących do bieżących filtrów.</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Otwarte (oczekujące na wsparcie)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Priorytet</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>Priorytet / Sev</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Resetuj</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>Eskalacja SLA</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Szukaj</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>Temat i klient</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>Kolejka wsparcia</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>Błąd synchronizacji</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Bilet</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>Numer biletu, temat, nazwisko klienta lub e-mail</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Nierozdzielony</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Pilne</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>Oczekiwanie</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>Oczekiwanie / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Oczekiwanie na klienta</value>
+  </data>
+
+</root>

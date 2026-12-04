@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Add a Reply" xml:space="preserve">
+    <value>เพิ่มการตอบกลับ</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>กลับไปยังตั๋ว</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างแล้ว</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>อุปกรณ์</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>ดาวน์โหลดไฟล์แนบ</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>อัปเดตล่าสุด</value>
+  </data>
+  <data name="Mark as Resolved" xml:space="preserve">
+    <value>ทำเครื่องหมายว่าแก้ไขแล้ว</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>การสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Send Reply" xml:space="preserve">
+    <value>ส่งคำตอบ</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>มาตรฐาน</value>
+  </data>
+  <data name="Support Engineer" xml:space="preserve">
+    <value>วิศวกรสนับสนุน</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>เวอร์ชันระบบ</value>
+  </data>
+  <data name="This ticket has been closed. If you need further assistance, please open a new support ticket." xml:space="preserve">
+    <value>ใบงานนี้ปิดแล้ว หากคุณต้องการความช่วยเหลือเพิ่มเติม กรุณาเปิดใบงานสนับสนุนใหม่</value>
+  </data>
+  <data name="Ticket Information" xml:space="preserve">
+    <value>ข้อมูลตั๋ว</value>
+  </data>
+  <data name="Type your follow-up message..." xml:space="preserve">
+    <value>พิมพ์ข้อความติดตามผลของคุณ...</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>เร่งด่วน</value>
+  </data>
+  <data name="You" xml:space="preserve">
+    <value>คุณ</value>
+  </data>
+
+</root>

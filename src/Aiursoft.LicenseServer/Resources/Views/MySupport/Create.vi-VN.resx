@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- Không gắn với thiết bị cụ thể --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Quay lại danh sách yêu cầu hỗ trợ</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Tóm tắt ngắn gọn về vấn đề của bạn</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Mô tả vấn đề bạn đang gặp phải và có thể đính kèm nhật ký hoặc ảnh chụp màn hình.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Vé hỗ trợ mới</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Hỗ trợ chính thức không hoạt động</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Vui lòng mô tả những gì đã xảy ra, các bước để tái hiện vấn đề và bất kỳ thông báo lỗi nào.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Tải lên kho lưu trữ riêng được mã hóa (tối đa 25 MB). Hỗ trợ: ảnh chụp màn hình, nhật ký, pdf, tệp nén zip/tar.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Đổi giấy phép</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA &amp; Hạn mức hàng năm</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Tiêu chuẩn</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Tiêu chuẩn còn lại</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Yêu cầu tiêu chuẩn</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Bắt đầu ở Sev2 và tự động nâng cấp lên Sev1 nếu không được xử lý trong</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Bắt đầu ở Sev3 và tự động nâng cấp lên Sev2 nếu không được xử lý trong</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Gửi yêu cầu hỗ trợ</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Chi tiết yêu cầu hỗ trợ</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Khẩn cấp</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Còn lại (Khẩn cấp)</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Vé khẩn cấp</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Vé khẩn cấp được ưu tiên ngay lập tức và tự động nâng cấp nếu không được trả lời trong</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Bạn cần một gói hỗ trợ AnduinOS 2 Pro đang hoạt động để gửi các yêu cầu hỗ trợ mới.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>vd., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>còn lại</value>
+  </data>
+
+</root>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Akcja</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktywny</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>Automatycznie eskaluje, jeśli brak odpowiedzi przez</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>Automatycznie eskaluje do najwyższego priorytetu, jeśli nie zostanie odpowiedziane w ciągu</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Zamknięte</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>Bieżący cykl limitu kończy się</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Urządzenie</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>Przejdź do Moich licencji</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>W toku</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>Ostatnia aktualizacja</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Moje licencje</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>Moje zgłoszenia supportowe</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>Potrzebujesz pomocy w instalacji, aktywacji, kompatybilności sprzętowej lub rozwiązywaniu problemów z AnduinOS 2 Pro? Otwórz zgłoszenie w dowolnym momencie.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Nowy zgłoszenie wsparcia</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>Brak zgłoszeń wsparcia</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Nieaktywna</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>Oficjalne wsparcie wymaga aktywnej licencji Pro</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>Status oficjalnego wsparcia</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Otwarty (oczekuje na wsparcie)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Priorytet</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Wymień kod aktywacji AnduinOS 2 Pro, aby odblokować 4 pilne i 25 standardowych oficjalnych zgłoszeń wsparcia w każdym roku wsparcia.</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>Wymień licencję AnduinOS 2 Pro, aby aktywować oficjalne wsparcie.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Rozwiązany</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>Standardowy limit (bieżący rok)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Temat</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>Składaj oficjalne zgłoszenia wsparcia AnduinOS 2 Pro, przesyłaj dzienniki diagnostyczne i śledź odpowiedzi od naszego zespołu inżynieryjnego.</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Zgłoszenie</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>Historia zgłoszeń</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Pilne</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>Pilna kwota (bieżący rok)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Ważne do</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>Pokaż</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Oczekiwanie na Twoją odpowiedź</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>pozostało</value>
+  </data>
+
+</root>

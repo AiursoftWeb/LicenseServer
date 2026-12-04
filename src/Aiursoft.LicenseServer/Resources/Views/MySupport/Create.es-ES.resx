@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- No vinculado a un dispositivo específico --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Volver a los tickets</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Breve resumen de su problema</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Describa el problema que está experimentando y, opcionalmente, adjunte registros o capturas de pantalla.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Nuevo ticket de soporte</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Soporte oficial no activo</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Describa lo que ocurrió, los pasos para reproducirlo y cualquier mensaje de error.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Carga en bóveda privada cifrada (hasta 25 MB). Formatos admitidos: capturas de pantalla, registros, pdf, archivos zip/tar.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Canjear una licencia</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA y cuota anual</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Estándar</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Estándar restante</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Ticket estándar</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Comienza en Sev2 y escala automáticamente a Sev1 si no se gestiona durante</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Comienza en Sev3 y escala automáticamente a Sev2 si no se gestiona durante</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Enviar ticket</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Detalles del ticket</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Urgente</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Urgentes restantes</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Ticket urgente</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Los tickets urgentes se priorizan de inmediato y se escalan automáticamente si no se responden en</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Necesita un plan de soporte de AnduinOS 2 Pro activo para enviar nuevos tickets de soporte.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>p. ej., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>restantes</value>
+  </data>
+
+</root>

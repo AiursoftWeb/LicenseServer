@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>เร่งด่วนที่เปิดอยู่</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter เชื่อมต่อแล้ว</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>ระดับความสำคัญทั้งหมด</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>สถานะทั้งหมด</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>ผู้รับผิดชอบ</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>กำหนดค่า AlertCenter</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>ยกระดับแล้ว</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>เฉพาะที่ทวีความรุนแรง</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>กรอง</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>จัดการ</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>จัดการใบคำขอของลูกค้า AnduinOS 2 Pro ตรวจสอบการยกระดับ SLA และซิงค์เหตุการณ์กับ AlertCenter</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>ไม่มีใบงานสนับสนุนที่ตรงกับตัวกรองปัจจุบัน</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>เปิด (รอการสนับสนุน)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>ความสำคัญ</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>ระดับความสำคัญ / Sev</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>รีเซ็ต</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>SLA ที่ยกระดับ</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>ค้นหา</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>มาตรฐาน</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>หัวข้อ &amp; ลูกค้า</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>คิวการสนับสนุน</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>ข้อผิดพลาดในการซิงค์</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>ตั๋ว</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>หมายเลขใบแจ้งปัญหา หัวข้อ ชื่อลูกค้า หรืออีเมล</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>ยังไม่ได้กำหนด</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>ด่วน</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>กำลังรอ</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>รอ / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>รอข้อมูลจากลูกค้า</value>
+  </data>
+
+</root>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>AlertCenter 사고</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>지정</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>지정된 엔지니어</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>대기 시작</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>큐로 돌아가기</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>종료됨</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>현재 심각도</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>고객</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>고객 및 장치</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>첨부 파일 다운로드</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>에스컬레이션됨</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>에스컬레이션 시각</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>에스컬레이션 규칙</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>최초 직원 응답</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>진행 중</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>내부 메모</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>내부 메모는 고객에게 표시되지 않으며 SLA 에스컬레이션 타이머를 일시 중지하지 않습니다.</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>마지막 오류</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>마지막 동기화</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>동기화되지 않음</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>메시지 게시</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>관련 장치</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>해결됨</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>답변 또는 내부 메모 추가</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA &amp; AlertCenter</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>직원 답변</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>표준</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>표준 할당량 사용</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>AlertCenter와 동기화</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>시스템 버전</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>미할당</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>긴급</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>긴급 할당량 사용</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>고객 대기 중 (권장)</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>워크플로우 제어</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>고객에게 답변하거나 내부 직원 노트를 작성하세요...</value>
+  </data>
+
+</root>

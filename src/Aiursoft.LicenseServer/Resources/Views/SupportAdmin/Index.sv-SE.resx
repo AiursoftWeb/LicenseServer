@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Åtgärd</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>Aktivt akut</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter ansluten</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>Alla prioriteter</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Alla statusar</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>Ansvarig</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>Konfigurera AlertCenter</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Escalerad</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>Endast eskalerade</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrera</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Hantera</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>Hantera kundärenden för AnduinOS 2 Pro, övervaka SLA-escaleringsprocesser och synkronisera incidenter med AlertCenter.</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>Inga supportärenden matchar de aktuella filtren.</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Öppna (Väntar på support)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritet</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>Prioritet / Allvarlighetsgrad</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Återställ</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>SLA-escalerad</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>Ämne &amp; Kund</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>Stöd-kö</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>Synkfel</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Ticket</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>Ticket #, ämne, kundnamn eller e-post</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Otilldelad</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Akut</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>Väntar</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>Väntar / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Väntar på kund</value>
+  </data>
+
+</root>

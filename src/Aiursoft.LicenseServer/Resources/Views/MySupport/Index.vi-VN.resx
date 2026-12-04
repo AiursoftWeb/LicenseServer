@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>Tự động nâng cấp nếu không được trả lời trong</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>Tự động nâng lên mức ưu tiên cao nhất nếu không được phản hồi trong</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Đã đóng</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>Chu kỳ hạn mức hiện tại kết thúc</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Thiết bị</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>Đến Giấy phép của tôi</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Đang xử lý</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>Cập nhật lần cuối</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Giấy phép của tôi</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>Yêu cầu hỗ trợ của tôi</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>Cần hỗ trợ cài đặt, kích hoạt, tương thích phần cứng hoặc khắc phục sự cố cho AnduinOS 2 Pro? Hãy mở một yêu cầu hỗ trợ bất cứ lúc nào.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Phiếu hỗ trợ mới</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>Chưa Có Vé Hỗ Trợ Nào</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Không hoạt động</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>Hỗ trợ chính thức yêu cầu giấy phép Pro đang hoạt động</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>Trạng thái hỗ trợ chính thức</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Mở (Chờ Hỗ Trợ)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Mức ưu tiên</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Đổi mã kích hoạt AnduinOS 2 Pro để mở khóa 4 yêu cầu hỗ trợ khẩn cấp và 25 yêu cầu hỗ trợ tiêu chuẩn chính thức mỗi năm hỗ trợ.</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>Đổi giấy phép AnduinOS 2 Pro để kích hoạt hỗ trợ chính thức.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Đã giải quyết</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Tiêu chuẩn</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>Hạn mức tiêu chuẩn (Năm hiện tại)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Chủ đề</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>Gửi yêu cầu hỗ trợ chính thức cho AnduinOS 2 Pro, tải lên nhật ký chẩn đoán và theo dõi phản hồi từ đội ngũ kỹ thuật của chúng tôi.</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Yêu cầu</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>Lịch sử yêu cầu hỗ trợ</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Khẩn cấp</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>Hạn mức khẩn cấp (Năm hiện tại)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Hiệu lực đến</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>Xem</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Đang chờ phản hồi của bạn</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>còn lại</value>
+  </data>
+
+</root>
