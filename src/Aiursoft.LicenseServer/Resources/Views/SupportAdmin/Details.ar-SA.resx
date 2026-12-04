@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>حادث AlertCenter</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>تعيين</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>المهندس المسؤول</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>بانتظار منذ</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>العودة إلى قائمة الانتظار</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>مغلق</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>الشدة الحالية</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>العميل</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>العميل والجهاز</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>تحميل المرفق</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>مُصعَّد</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>تم التصعيد في</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>قاعدة التصعيد</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>أول رد من الموظف</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>قيد التنفيذ</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>ملاحظة داخلية</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>الملاحظات الداخلية مخفية عن العميل ولا توقف مؤقت تصعيد اتفاقية مستوى الخدمة (SLA).</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>آخر خطأ</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>آخر مزامنة</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>غير متزامن</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>إرسال الرسالة</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>الجهاز المرتبط</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>تم الحل</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>الرد أو إضافة ملاحظة داخلية</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA &amp; مركز التنبيهات</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>رد الموظف</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>قياسي</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>الحصة القياسية المستخدمة</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>مزامنة مع AlertCenter</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>إصدار النظام</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>غير مسند</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>عاجل</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>الحد المخصص للاستخدام العاجل</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>بانتظار العميل (موصى به)</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>التحكم في سير العمل</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>اكتب ردك على العميل أو ملاحظة داخلية للموظفين...</value>
+  </data>
+
+</root>

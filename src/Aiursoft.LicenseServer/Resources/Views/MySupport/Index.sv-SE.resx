@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Åtgärd</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>Autoskaleras om den inte besvaras inom</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>Uppgraderas automatiskt till högsta prioritet om den inte besvaras inom</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Stängd</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>Aktuella kvotcykeln avslutas</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Enhet</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>Gå till Mina licenser</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Pågår</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>Senast uppdaterad</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Mina licenser</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>Mina supportärenden</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>Behöver du hjälp med installation, aktivering, hårdvarukompatibilitet eller felsökning av AnduinOS 2 Pro? Öppna en supportärenden när som helst.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Ny supportärende</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>Inga supportärenden ännu</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Ej aktiv</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>Officiell support kräver ett aktivt Pro-licens</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>Officiell supportstatus</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Öppen (Väntar på support)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritet</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Lösen in ett AnduinOS 2 Pro-aktiveringskod för att låsa upp 4 akuta och 25 standard officiella supportärenden per supportår.</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>Lösen in en AnduinOS 2 Pro-licens för att aktivera officiellt support.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Återställd</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>Standardkvot (innevarande år)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Ämne</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>Skicka in officiella supportbegäran för AnduinOS 2 Pro, ladda upp diagnostiska loggar och följ svaren från vårt ingeniörs team.</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Ticket</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>Tickethistorik</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Akut</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>Akut kvot (aktuellt år)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Giltig till</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Väntar på ditt svar</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>kvar</value>
+  </data>
+
+</root>

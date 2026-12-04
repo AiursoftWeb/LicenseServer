@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>จะยกระดับอัตโนมัติหากไม่ได้รับคำตอบภายใน</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>อัปเกรดเป็นลำดับความสำคัญสูงสุดอัตโนมัติหากไม่ได้รับการตอบกลับภายใน</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>ปิดแล้ว</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>รอบควอต้าปัจจุบันสิ้นสุด</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>อุปกรณ์</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>ไปที่ใบอนุญาตของฉัน</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>กำลังดำเนินการ</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>อัปเดตล่าสุด</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>ใบอนุญาตของฉัน</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>ใบคำขอสนับสนุนของฉัน</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>ต้องการความช่วยเหลือในการติดตั้ง การเปิดใช้งาน ความเข้ากันได้ของฮาร์ดแวร์ หรือการแก้ปัญหาของ AnduinOS 2 Pro หรือไม่? เปิดใบคำขอรับความช่วยเหลือได้ทุกเมื่อ</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>ใบคำขอสนับสนุนใหม่</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>ยังไม่มีตั๋วสนับสนุน</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>ไม่ใช้งาน</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>การสนับสนุนอย่างเป็นทางการต้องมีการใช้งานใบอนุญาต Pro ที่ยังใช้งานอยู่</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>สถานะการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>เปิด (รอการสนับสนุน)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>ความสำคัญ</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>ใช้รหัสเปิดใช้งาน AnduinOS 2 Pro เพื่อปลดล็อกตั๋วสนับสนุนทางการด่วน 4 รายการ และตั๋วสนับสนุนทางการมาตรฐาน 25 รายการต่อปีสนับสนุน</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>ใช้สิทธิ์ AnduinOS 2 Pro เพื่อเปิดใช้งานการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>ได้รับการแก้ไขแล้ว</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>มาตรฐาน</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>โควตามาตรฐาน (ปีปัจจุบัน)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>หัวข้อ</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>ส่งคำขอรับความช่วยเหลืออย่างเป็นทางการสำหรับ AnduinOS 2 Pro อัปโหลดบันทึกการวินิจฉัย และติดตามคำตอบจากทีมวิศวกรรมของเรา</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>ใบสั่ง</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>ประวัติใบคำขอ</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>เร่งด่วน</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>โควต้าเร่งด่วน (ปีนี้)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>มีผลจนถึง</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>ดู</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>รอการตอบกลับของคุณ</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>คงเหลือ</value>
+  </data>
+
+</root>

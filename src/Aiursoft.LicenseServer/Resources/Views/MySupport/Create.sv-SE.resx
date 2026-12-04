@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- Inte bunden till en specifik enhet --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Tillbaka till ärenden</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Kort sammanfattning av ditt problem</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Beskriv problemet du har och bifoga gärna loggar eller skärmdumpar.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Nytt supportärende</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Officiell support inte aktiv</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Beskriv vad som hände, stegen för att återskapa felet och eventuella felmeddelanden.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Privat uppladdning till krypterat vault (upp till 25 MB). Stödda format: skärmdumpar, loggar, pdf, zip/tar-arkiv.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Lösen in en licens</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA &amp; årlig kvot</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Standard återstående</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Standardärende</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Startar på Sev2 och eskalerar automatiskt till Sev1 om den inte hanteras inom</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Startar på Sev3 och eskalerar automatiskt till Sev2 om den inte hanteras inom</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Skicka ärende</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Ticketdetaljer</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Akut</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Akut kvarvarande</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Akut ärende</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Akuta ärenden prioriteras omedelbart och eskaleras automatiskt om de inte besvaras inom</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Du behöver ett aktivt AnduinOS 2 Pro-stödabonnemang för att skicka in nya stödärenden.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>t.ex. AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>återstående</value>
+  </data>
+
+</root>

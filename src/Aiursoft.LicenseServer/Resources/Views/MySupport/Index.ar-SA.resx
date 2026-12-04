@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>الإجراء</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>تصعيد تلقائي إذا لم تتم الإجابة خلال</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>يتصاعد تلقائيًا إلى أعلى أولوية إذا لم يُجب خلال</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>مغلق</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>ينتهي دورة الحصة الحالية</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>الجهاز</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>الانتقال إلى رخصي</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>قيد التنفيذ</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>آخر تحديث</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>رخصي</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>تذاكر الدعم الخاصة بي</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>هل تحتاج إلى مساعدة في تثبيت AnduinOS 2 Pro أو تفعيله أو توافق الأجهزة أو استكشاف الأخطاء وإصلاحها؟ افتح تذكرة في أي وقت.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>تذكرة دعم جديدة</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>لا توجد تذاكر دعم بعد</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>غير نشط</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>الدعم الرسمي يتطلب ترخيص Pro نشط</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>حالة الدعم الرسمي</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>مفتوح (بانتظار الدعم)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>الأولوية</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>استبدل رمز تفعيل AnduinOS 2 Pro لفتح 4 تذاكر دعم رسمية عاجلة و25 تذكرة دعم رسمية قياسية لكل سنة دعم.</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>استبدل ترخيص AnduinOS 2 Pro لتفعيل الدعم الرسمي.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>تم الحل</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>قياسي</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>الحصة القياسية (السنة الحالية)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>الموضوع</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>قدّم طلبات دعم رسمية لـ AnduinOS 2 Pro، وارفع سجلات التشخيص، وتابع ردود فريقنا الهندسي.</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>تذكرة</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>سجل التذاكر</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>عاجل</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>الحصة العاجلة (السنة الحالية)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>صالح حتى</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>عرض</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>بانتظار ردك</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>متبقٍ</value>
+  </data>
+
+</root>

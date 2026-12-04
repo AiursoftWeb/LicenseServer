@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>Incident AlertCenter</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>Affecter</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>Technicien affecté</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>En attente depuis</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>Retour à la file d&apos;attente</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Fermé</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>Gravité actuelle</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>Client</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>Client et appareil</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>Télécharger la pièce jointe</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Escaladé</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>Échappement à</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>Règle d&apos;escalade</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>Première réponse du personnel</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>En cours</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>Note interne</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>Les notes internes sont masquées au client et ne mettent PAS en pause le minuteur d&apos;escalade SLA.</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>Dernière erreur</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>Dernière synchronisation</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>Non synchronisé</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>Envoyer le message</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>Appareil associé</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Résolu</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>Répondre ou ajouter une note interne</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA &amp; AlertCenter</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>Réponse du personnel</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>Quota standard utilisée</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>Synchroniser avec AlertCenter</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>Version du système</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Non affecté</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Mettre à jour</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Urgent</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>Quota urgente utilisée</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>En attente du client (Recommandé)</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>Contrôles du flux de travail</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>Rédigez votre réponse au client ou une note interne au personnel...</value>
+  </data>
+
+</root>
