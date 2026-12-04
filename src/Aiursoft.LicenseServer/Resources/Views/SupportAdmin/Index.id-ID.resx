@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Aksi</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>Aktif Mendesak</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter Terhubung</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>Semua Prioritas</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Semua Status</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>Penugasan</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>Konfigurasi AlertCenter</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Terkait Eskalasi</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>Hanya yang ditingkatkan</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Kelola</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>Kelola tiket pelanggan AnduinOS 2 Pro, pantau eskalasi SLA, dan sinkronkan insiden dengan AlertCenter.</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>Tidak ada tiket dukungan yang cocok dengan filter saat ini.</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Terbuka (Menunggu Dukungan)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritas</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>Prioritas / Sev</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Atur Ulang</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>SLA Eskalasi</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standar</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>Subjek &amp; Pelanggan</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>Antrean Dukungan</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>Kesalahan Sinkronisasi</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Tiket</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>Nomor tiket, subjek, nama pelanggan atau email</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Tidak Ditugaskan</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Mendesak</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>Menunggu</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>Menunggu / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Menunggu Pelanggan</value>
+  </data>
+
+</root>

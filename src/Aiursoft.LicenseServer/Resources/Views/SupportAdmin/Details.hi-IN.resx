@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>AlertCenter घटना</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>सौंपें</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>निर्दिष्ट इंजीनियर</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>प्रतीक्षा से</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>कतार पर वापस जाएँ</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>बंद</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>वर्तमान गंभीरता</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>ग्राहक</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>ग्राहक और डिवाइस</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>संलग्नक डाउनलोड करें</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>एस्केलेटेड</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>एस्केलेटेड होना</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>एस्केलेशन नियम</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>प्रथम स्टाफ प्रतिक्रिया</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>प्रगति पर</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>आंतरिक नोट</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>आंतरिक नोट्स ग्राहक से छिपे होते हैं और SLA एस्केलेशन टाइमर को रोकते नहीं हैं।</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>अंतिम त्रुटि</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>अंतिम सिंक</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>सिंक नहीं हुआ</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>संदेश पोस्ट करें</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>संबंधित डिवाइस</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>समाधान हुआ</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>जवाब दें या आंतरिक नोट जोड़ें</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA &amp; अलर्ट सेंटर</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>स्टाफ जवाब</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>मानक</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>मानक कोटा उपयोग किया गया</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>स्थिति</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>AlertCenter के साथ सिंक करें</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>सिस्टम संस्करण</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>अनुदिष्ट</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>अपडेट करें</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>अविलंब</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>अत्यावश्यक कोटा उपयोग किया गया</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>ग्राहक का प्रतीक्षा (अनुशंसित)</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>कार्यप्रवाह नियंत्रण</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>ग्राहक को अपना उत्तर लिखें या एक आंतरिक स्टाफ नोट...</value>
+  </data>
+
+</root>

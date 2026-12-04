@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- Ne asociat cu un dispozitiv specific --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Înapoi la bilete</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Rezumat scurt al problemei dvs.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulare</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Descrieți problema cu care vă confruntați și atașați, opțional, jurnale sau capturi de ecran.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Bilet de suport nou</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Suportul oficial nu este activ</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Vă rugăm să descrieți ce s-a întâmplat, pașii pentru reproducere și orice mesaje de eroare.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Încărcare în seif privat criptat (până la 25 MB). Formate acceptate: capturi de ecran, jurnale, PDF, arhive zip/tar.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Redeamează o licență</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA și cota anuală</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Standard Rămas</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Bilet standard</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Începe la Sev2 și se escalează automat la Sev1 dacă nu este tratat în</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Începe la Sev3 și se escalează automat la Sev2 dacă nu este gestionat timp de</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Trimite tichet</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Detalii bilet</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Urgent</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Urgente rămas</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Tichet urgent</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Tichetele urgente sunt prioritate imediată și se escalează automat dacă nu primesc răspuns în</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Aveți nevoie de un plan de suport AnduinOS 2 Pro activ pentru a trimite noi bilete de suport.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>de ex., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>rămase</value>
+  </data>
+
+</root>

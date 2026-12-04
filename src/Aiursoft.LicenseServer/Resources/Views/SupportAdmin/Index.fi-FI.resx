@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Toimenpide</value>
+  </data>
+  <data name="Active Urgent" xml:space="preserve">
+    <value>Aktiivinen kiireellinen</value>
+  </data>
+  <data name="AlertCenter Connected" xml:space="preserve">
+    <value>AlertCenter yhdistetty</value>
+  </data>
+  <data name="All Priorities" xml:space="preserve">
+    <value>Kaikki prioriteetit</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Kaikki tilat</value>
+  </data>
+  <data name="Assignee" xml:space="preserve">
+    <value>Vastuuhenkilö</value>
+  </data>
+  <data name="Configure AlertCenter" xml:space="preserve">
+    <value>Määritä AlertCenter</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Eskaloitu</value>
+  </data>
+  <data name="Escalated only" xml:space="preserve">
+    <value>Vain eskaloitu</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Suodata</value>
+  </data>
+  <data name="Manage" xml:space="preserve">
+    <value>Hallinnoi</value>
+  </data>
+  <data name="Manage AnduinOS 2 Pro customer tickets, monitor SLA escalation, and synchronize incidents with AlertCenter." xml:space="preserve">
+    <value>Hallinnoi AnduinOS 2 Pro -asiakkaiden liput, seuraa SLA-astumista ja synkronoi tapaukset AlertCenterin kanssa.</value>
+  </data>
+  <data name="No support tickets match the current filters." xml:space="preserve">
+    <value>Yhtään tukikorttia ei vastaa nykyisiä suodattimia.</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Auki (odottaa tukea)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioriteetti</value>
+  </data>
+  <data name="Priority / Sev" xml:space="preserve">
+    <value>Prioriteetti / Sev</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Nollaa</value>
+  </data>
+  <data name="SLA Escalated" xml:space="preserve">
+    <value>SLA-escalointi</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Haku</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Tavallinen</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="Subject &amp; Customer" xml:space="preserve">
+    <value>Aihe &amp; Asiakas</value>
+  </data>
+  <data name="Support Queue" xml:space="preserve">
+    <value>Tukijono</value>
+  </data>
+  <data name="Sync Error" xml:space="preserve">
+    <value>Synkronointivirhe</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Lipukas</value>
+  </data>
+  <data name="Ticket #, subject, customer name or email" xml:space="preserve">
+    <value>Lippu #, otsikko, asiakkaan nimi tai sähköposti</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ei osoitetta</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Kiireellinen</value>
+  </data>
+  <data name="Waiting" xml:space="preserve">
+    <value>Odottaa</value>
+  </data>
+  <data name="Waiting / SLA" xml:space="preserve">
+    <value>Odotus / SLA</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Odottaa asiakasta</value>
+  </data>
+
+</root>

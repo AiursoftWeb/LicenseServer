@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Aksi</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>Dinaikkan otomatis jika tidak dijawab selama</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>Dinaikkan otomatis ke prioritas tertinggi jika tidak dijawab dalam</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Tertutup</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>Siklus kuota saat ini berakhir</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Perangkat</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>Buka Lisensi Saya</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Sedang Diproses</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>Terakhir Diperbarui</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Lisensi Saya</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>Tiket Dukungan Saya</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>Perlu bantuan dengan instalasi, aktivasi, kompatibilitas perangkat keras, atau pemecahan masalah AnduinOS 2 Pro? Buka tiket kapan saja.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Tiket Dukungan Baru</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>Belum Ada Tiket Dukungan</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Tidak Aktif</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>Dukungan Resmi Membutuhkan Lisensi Pro Aktif</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>Status Dukungan Resmi</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Dibuka (Menunggu Dukungan)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>Prioritas</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Tukarkan kode aktivasi AnduinOS 2 Pro untuk membuka 4 tiket dukungan resmi mendesak dan 25 tiket dukungan resmi standar per tahun dukungan.</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>Tukarkan lisensi AnduinOS 2 Pro untuk mengaktifkan dukungan resmi.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standar</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>Kuota Standar (Tahun Berjalan)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subjek</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>Ajukan permintaan dukungan resmi AnduinOS 2 Pro, unggah log diagnostik, dan lacak respons dari tim teknik kami.</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>Tiket</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>Riwayat Tiket</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Mendesak</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>Kuota Mendesak (Tahun Berjalan)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>Berlaku hingga</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>Lihat</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Menunggu Balasan Anda</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>sisa</value>
+  </data>
+
+</root>

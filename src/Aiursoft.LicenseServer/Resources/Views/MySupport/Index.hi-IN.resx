@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>कार्रवाई</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>सक्रिय</value>
+  </data>
+  <data name="Auto-escalates if unanswered for" xml:space="preserve">
+    <value>अनुत्तरित रहने पर स्वतः-एस्केलेट होता है</value>
+  </data>
+  <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
+    <value>अनुत्तरित होने पर अपने-आप सर्वोच्च प्राथमिकता में बढ़ जाता है</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>बंद</value>
+  </data>
+  <data name="Current quota cycle ends" xml:space="preserve">
+    <value>वर्तमान कोटा चक्र समाप्त होता है</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>डिवाइस</value>
+  </data>
+  <data name="Go to My Licenses" xml:space="preserve">
+    <value>मेरी लाइसेंस पर जाएँ</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>प्रगति पर</value>
+  </data>
+  <data name="Last Updated" xml:space="preserve">
+    <value>अंतिम अपडेट</value>
+  </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>मेरे लाइसेंस</value>
+  </data>
+  <data name="My Support Tickets" xml:space="preserve">
+    <value>मेरी सपोर्ट टिकट</value>
+  </data>
+  <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
+    <value>AnduinOS 2 Pro की इंस्टॉलेशन, एक्टिवेशन, हार्डवेयर संगतता या ट्राबलशूटिंग में मदद चाहिए? किसी भी समय एक टिकट खोलें।</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>नया सपोर्ट टिकट</value>
+  </data>
+  <data name="No Support Tickets Yet" xml:space="preserve">
+    <value>अभी तक कोई सपोर्ट टिकट नहीं</value>
+  </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>सक्रिय नहीं</value>
+  </data>
+  <data name="Official Support Requires an Active Pro License" xml:space="preserve">
+    <value>आधिकारिक सहायता के लिए सक्रिय प्रो लाइसेंस आवश्यक है</value>
+  </data>
+  <data name="Official Support Status" xml:space="preserve">
+    <value>आधिकारिक समर्थन स्थिति</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>खुला (सहायता का प्रतीक्षा में)</value>
+  </data>
+  <data name="Priority" xml:space="preserve">
+    <value>प्राथमिकता</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>4 अर्जेंट और 25 मानक आधिकारिक सपोर्ट टिकट प्रति सपोर्ट वर्ष अनलॉक करने के लिए AnduinOS 2 Pro सक्रियण कोड का उपयोग करें।</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro license to activate official support." xml:space="preserve">
+    <value>आधिकारिक सहायता को सक्रिय करने के लिए AnduinOS 2 Pro लाइसेंस का उपयोग करें।</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>समाधान हुआ</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>मानक</value>
+  </data>
+  <data name="Standard Quota (Current Year)" xml:space="preserve">
+    <value>मानक कोटा (वर्तमान वर्ष)</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>स्थिति</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>विषय</value>
+  </data>
+  <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
+    <value>आधिकारिक AnduinOS 2 Pro सहायता अनुरोध जमा करें, निदान लॉग अपलोड करें और हमारी इंजीनियरिंग टीम के प्रतिक्रियाओं को ट्रैक करें।</value>
+  </data>
+  <data name="Ticket" xml:space="preserve">
+    <value>टिकट</value>
+  </data>
+  <data name="Ticket History" xml:space="preserve">
+    <value>टिकेट इतिहास</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>तत्काल</value>
+  </data>
+  <data name="Urgent Quota (Current Year)" xml:space="preserve">
+    <value>अतिआवश्यक कोटा (वर्तमान वर्ष)</value>
+  </data>
+  <data name="Valid through" xml:space="preserve">
+    <value>मान्य है</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>देखें</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>आपके उत्तर का इंतज़ार है</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>बचे</value>
+  </data>
+
+</root>
