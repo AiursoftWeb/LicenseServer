@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- Tidak terikat pada perangkat tertentu --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Kembali ke Tiket</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Ringkasan singkat masalah Anda</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Jelaskan masalah yang Anda hadapi dan secara opsional lampirkan log atau tangkapan layar.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Tiket Dukungan Baru</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Dukungan Resmi Tidak Aktif</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Silakan jelaskan apa yang terjadi, langkah-langkah untuk mereproduksi, dan pesan kesalahan apa pun.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Unggah brankas terenkripsi privat (maks. 25 MB). Didukung: tangkapan layar, log, pdf, arsip zip/tar.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Tukarkan Lisensi</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA &amp; Kuota Tahunan</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standar</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Sisa Standar</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Tiket Standar</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Dimulai pada Sev2 dan secara otomatis meningkat menjadi Sev1 jika tidak ditangani selama</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Dimulai pada Sev3 dan secara otomatis meningkat ke Sev2 jika tidak ditangani selama</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Kirim Tiket</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Detail Tiket</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Mendesak</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Sisa Mendesak</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Tiket Mendesak</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Tiket mendesak diprioritaskan segera dan otomatis ditingkatkan jika tidak dijawab dalam</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Anda memerlukan rencana dukungan AnduinOS 2 Pro yang aktif untuk mengirim tiket dukungan baru.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>mis., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>tersisa</value>
+  </data>
+
+</root>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
+    <value>AlertCenter-hændelse</value>
+  </data>
+  <data name="Assign" xml:space="preserve">
+    <value>Tildel</value>
+  </data>
+  <data name="Assigned Engineer" xml:space="preserve">
+    <value>Tildelt ingeniør</value>
+  </data>
+  <data name="Awaiting Since" xml:space="preserve">
+    <value>Venter siden</value>
+  </data>
+  <data name="Back to Queue" xml:space="preserve">
+    <value>Tilbage til køen</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Lukket</value>
+  </data>
+  <data name="Current Severity" xml:space="preserve">
+    <value>Aktuel alvor</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>Kunde</value>
+  </data>
+  <data name="Customer &amp; Device" xml:space="preserve">
+    <value>Kunde &amp; enhed</value>
+  </data>
+  <data name="Download Attachment" xml:space="preserve">
+    <value>Download vedhæftet fil</value>
+  </data>
+  <data name="Escalated" xml:space="preserve">
+    <value>Eskaleret</value>
+  </data>
+  <data name="Escalated At" xml:space="preserve">
+    <value>Escalationstidspunkt</value>
+  </data>
+  <data name="Escalation Rule" xml:space="preserve">
+    <value>Escalationsregel</value>
+  </data>
+  <data name="First Staff Reply" xml:space="preserve">
+    <value>Første medarbejderbesvarelse</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>I gang</value>
+  </data>
+  <data name="Internal Note" xml:space="preserve">
+    <value>Intern notat</value>
+  </data>
+  <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
+    <value>Interne notater er skjult for kunden og pauser IKKE SLA-eskaleringstimeren.</value>
+  </data>
+  <data name="Last Error" xml:space="preserve">
+    <value>Seneste fejl</value>
+  </data>
+  <data name="Last Synced" xml:space="preserve">
+    <value>Senst synkroniseret</value>
+  </data>
+  <data name="Not synced" xml:space="preserve">
+    <value>Ikke synkroniseret</value>
+  </data>
+  <data name="Post Message" xml:space="preserve">
+    <value>Send besked</value>
+  </data>
+  <data name="Related Device" xml:space="preserve">
+    <value>Relateret enhed</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Løst</value>
+  </data>
+  <data name="Respond or Add Internal Note" xml:space="preserve">
+    <value>Svar eller tilføj intern note</value>
+  </data>
+  <data name="SLA &amp; AlertCenter" xml:space="preserve">
+    <value>SLA &amp; AlertCenter</value>
+  </data>
+  <data name="Staff Reply" xml:space="preserve">
+    <value>Svars fra personale</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="Standard Quota Used" xml:space="preserve">
+    <value>Standardkvote brugt</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Sync with AlertCenter" xml:space="preserve">
+    <value>Synkronisér med AlertCenter</value>
+  </data>
+  <data name="System Version" xml:space="preserve">
+    <value>Systemversion</value>
+  </data>
+  <data name="Unassigned" xml:space="preserve">
+    <value>Ikke tildelt</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Opdater</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Hastig</value>
+  </data>
+  <data name="Urgent Quota Used" xml:space="preserve">
+    <value>Brugt akut kvote</value>
+  </data>
+  <data name="Waiting for Customer (Recommended)" xml:space="preserve">
+    <value>Venter på kunde (Anbefalet)</value>
+  </data>
+  <data name="Workflow Controls" xml:space="preserve">
+    <value>Workflow-kontroller</value>
+  </data>
+  <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
+    <value>Skriv dit svar til kunden eller en intern bemærkning...</value>
+  </data>
+
+</root>

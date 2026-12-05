@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="-- Not tied to a specific device --" xml:space="preserve">
+    <value>-- Belirli bir cihaza bağlı değil --</value>
+  </data>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Biletlere Dön</value>
+  </data>
+  <data name="Brief summary of your issue" xml:space="preserve">
+    <value>Sorununuzun kısa özeti</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
+    <value>Karşılaştığınız sorunu açıklayın ve isteğe bağlı olarak günlükleri veya ekran görüntülerini ekleyin.</value>
+  </data>
+  <data name="New Support Ticket" xml:space="preserve">
+    <value>Yeni Destek Bileti</value>
+  </data>
+  <data name="Official Support Not Active" xml:space="preserve">
+    <value>Resmî Destek Aktif Değil</value>
+  </data>
+  <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
+    <value>Lütfen ne olduğunu, yeniden üretme adımlarını ve varsa hata mesajlarını açıklayın.</value>
+  </data>
+  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
+    <value>Özel şifreli kasaya yükleme (en fazla 25 MB). Desteklenenler: ekran görüntüleri, günlükler, pdf, zip/tar arşivleri.</value>
+  </data>
+  <data name="Redeem a License" xml:space="preserve">
+    <value>Lisansı Kullan</value>
+  </data>
+  <data name="SLA &amp; Annual Quota" xml:space="preserve">
+    <value>SLA ve Yıllık Kota</value>
+  </data>
+  <data name="Standard" xml:space="preserve">
+    <value>Standart</value>
+  </data>
+  <data name="Standard Remaining" xml:space="preserve">
+    <value>Standart Kalan</value>
+  </data>
+  <data name="Standard Ticket" xml:space="preserve">
+    <value>Standart Bilet</value>
+  </data>
+  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
+    <value>Sev2 seviyesinde başlar ve bu süre boyunca işlenmezse otomatik olarak Sev1 seviyesine yükseltilir</value>
+  </data>
+  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
+    <value>Sev3 olarak başlar ve ... saat içinde ele alınmazsa otomatik olarak Sev2&apos;ye yükseltilir</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Bilet Gönder</value>
+  </data>
+  <data name="Ticket Details" xml:space="preserve">
+    <value>Bilet Detayları</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Acil</value>
+  </data>
+  <data name="Urgent Remaining" xml:space="preserve">
+    <value>Acil Kalan</value>
+  </data>
+  <data name="Urgent Ticket" xml:space="preserve">
+    <value>Acil Bilet</value>
+  </data>
+  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
+    <value>Acil biletler derhal önceliklendirilir ve yanıtlanmazsa otomatik olarak yükseltilir</value>
+  </data>
+  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
+    <value>Yeni destek biletleri göndermek için aktif bir AnduinOS 2 Pro destek planına ihtiyacınız var.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>ör., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>kalan</value>
+  </data>
+
+</root>
