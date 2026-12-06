@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Вы уверены, что хотите удалить</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>Купить AnduinOS 2 Pro (29 $)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Скопировать код активации</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Дата</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Устройство</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Включает 4 срочных и 25 стандартных официальных запросов поддержки за каждый активный год поддержки после активации лицензии Pro.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Счета-фактуры и чеки для заказов Paddle выдаются непосредственно Paddle в качестве продавца-посредника.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Последняя активация</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Официальный план поддержки</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Онлайн-оплата в настоящее время подключена к Paddle Sandbox для сквозного тестирования. Реальные средства не списываются, а тестовые заказы изолированы от производственных записей об оплате.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>История заказов</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Тестовый режим Paddle Sandbox</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Количество</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Готово к первому компьютеру</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Переименовать устройство</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>Сохранить имя</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Просматривайте все компьютеры, активированные с помощью ваших лицензий AnduinOS 2 Pro, присваивайте каждому устройству понятное имя или удаляйте вышедшие из эксплуатации машины в любое время.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Продавец</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Показать или скрыть полный код</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Табличный вид</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Всего</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Транзакция</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Действительно до</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>напр., рабочая станция студии, рабочий ноутбук</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>вкл. налог</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>of</value>

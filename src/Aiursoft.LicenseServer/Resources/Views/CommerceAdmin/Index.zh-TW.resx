@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>所有環境</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>所有狀態</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>金額</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>買家</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>商業與訂單</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>建立時間</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>收益</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>電子郵件待發送</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>電子郵件已發送</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>環境</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>篩選</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>已履行訂單</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>訪客結帳</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>檢視 Paddle 訂單、授權執行情況、退款撤銷、電子郵件傳送記錄，以及已驗證的 Webhook 日誌。</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>發票</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>授權</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>正式</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>需處理</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>尚未記錄任何訂單。</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>尚未收到 Webhook 通知。</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>備註</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>訂單狀態</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>訂單</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle 已停用</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Paddle 正式模式</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Paddle 沙箱模式</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>載入內容</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>接收時間</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>參考編號</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>已退款</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>已退款 / 部分退款</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>重新傳送電子郵件</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重設</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>重試履行</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>沙箱</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜尋</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>賣方</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>狀態與電子郵件</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>小計</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>供應商</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>稅金</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>交易</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>交易 ID、事件 ID、發票或電子郵件</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Webhook 事件</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook 收件箱（最新 100 筆）</value>
+  </data>
+
+</root>

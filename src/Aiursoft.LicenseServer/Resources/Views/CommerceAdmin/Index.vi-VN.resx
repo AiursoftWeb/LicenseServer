@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Tất cả môi trường</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Tất cả trạng thái</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Số tiền</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Người mua</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Thương mại &amp; Đơn hàng</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Đã tạo</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Doanh thu</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>Email đang chờ</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>Email đã gửi</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Môi trường</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Sự kiện</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Lọc</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Đơn hàng đã hoàn thành</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Thanh toán khách vãng lai</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Kiểm tra các đơn hàng Paddle, trạng thái cấp phép, việc thu hồi hoàn tiền, việc gửi email và các nhật ký webhook đã xác thực.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Hóa đơn</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Trực tiếp</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Cần Khôi Phục</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Chưa có đơn hàng nào được ghi nhận.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Chưa nhận được thông báo webhook nào.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Ghi chú</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Trạng thái đơn hàng</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Đơn hàng</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle đã bị vô hiệu hóa</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Chế độ Live của Paddle</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Chế độ Sandbox Paddle</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Nội dung tải</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Đã nhận</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Tham chiếu</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Đã hoàn tiền</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>Hoàn tiền / Một phần</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>Gửi lại Email</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Đặt lại</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Thử lại việc thực hiện</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Người bán</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Trạng thái &amp; Email</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Tạm tính</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Nhà cung cấp</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Thuế</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Giao dịch</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>Mã giao dịch, mã sự kiện, hóa đơn hoặc email</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Sự kiện Webhook</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Hộp thư Webhook (100 mới nhất)</value>
+  </data>
+
+</root>

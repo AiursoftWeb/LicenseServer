@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Todos los entornos</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Todos los estados</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Importe</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Comprador</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Comercio y pedidos</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Creado</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Ingresos</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>Correo electrónico pendiente</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>Correo enviado</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Entorno</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Evento</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrar</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Pedidos completados</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Compra de invitado</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Inspecciona los pedidos de Paddle, el estado de cumplimiento de licencias, las revocaciones de reembolsos, las entregas de correos electrónicos y los registros de webhooks verificados.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Factura</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Licencias</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>En vivo</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Requiere recuperación</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Aún no se han registrado pedidos.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Aún no se han recibido notificaciones webhook.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Nota</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Estado del pedido</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Pedidos</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle desactivado</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Modo en vivo de Paddle</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Modo sandbox de Paddle</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Carga útil</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Recibido</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Reembolsado</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>Reembolsado / Parcial</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>Reenviar correo electrónico</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Reintentar el cumplimiento</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Vendedor</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Estado y correo electrónico</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Subtotal</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Proveedor</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Impuesto</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Transacción</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>ID de transacción, ID de evento, factura o correo electrónico</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Eventos de webhook</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Bandeja de Webhooks (Últimos 100)</value>
+  </data>
+
+</root>
