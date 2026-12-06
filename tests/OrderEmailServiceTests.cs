@@ -25,7 +25,7 @@ public class OrderEmailServiceTests
     }
 
     [TestMethod]
-    public void BuildFulfillmentEmail_ForGuestSandboxOrder_IncludesCodeSandboxNoticeAndNoAccountGuidance()
+    public void BuildFulfillmentEmail_ForGuestSandboxOrder_IncludesCodeSandboxNoticeAndEssentialLinks()
     {
         var order = new CommerceOrder
         {
@@ -62,8 +62,9 @@ public class OrderEmailServiceTests
         Assert.Contains("ABCDE-12345-FGHIJ-67890", email.HtmlBody);
         Assert.Contains("txn_01guest_test", email.TextBody);
         Assert.Contains("INV-2026-999", email.HtmlBody);
-        Assert.Contains("No account required", email.HtmlBody);
-        Assert.Contains("Redeem Activation Code", email.HtmlBody);
+        Assert.Contains("https://docs.anduinos.com", email.HtmlBody);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses", email.HtmlBody);
+        Assert.DoesNotContain("Linked to your Aiursoft account", email.HtmlBody);
         Assert.Contains("Paddle", email.HtmlBody);
         Assert.Contains("AIURSOFT LIMITED", email.HtmlBody);
         Assert.Contains("https://paddle.net/", email.TextBody);
@@ -90,7 +91,7 @@ public class OrderEmailServiceTests
     }
 
     [TestMethod]
-    public void BuildFulfillmentEmail_ForLiveSignedInOrder_OmitsSandboxNoticeAndShowsLinkedAccountMessage()
+    public void BuildFulfillmentEmail_ForLiveSignedInOrder_OmitsSandboxNoticeAndShowsLinkedAccountRow()
     {
         var order = new CommerceOrder
         {
