@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>ชื่อแบรนด์</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>ชื่อที่แสดงถัดจากที่อยู่อีเมลของผู้ส่ง</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>ตัวเลือกจำลอง</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>หมายเลขตัวอย่าง</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>เปิดใช้งานระบบชำระเงิน Paddle Billing (Merchant of Record) และ webhook fulfillment สำหรับ AnduinOS 2 Pro</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>ชื่อโฮสต์ของเซิร์ฟเวอร์ SMTP ออกจาก (เช่น, mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>จำนวนชั่วโมงที่ใบงานสนับสนุน (support ticket) อาจรอโดยไม่มีผู้ตอบกลับก่อนจะยกระดับความรุนแรงโดยอัตโนมัติ (มาตรฐาน: sev3 -&gt; sev2, เร่งด่วน: sev2 -&gt; sev1) ค่าเริ่มต้นคือ 8</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>URL พื้นฐานสาธารณะของ License Server</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro Price ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>เปิดใช้งาน Paddle Checkout</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>โทเคนฝั่งไคลเอนต์ของ Paddle</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>สภาพแวดล้อม Paddle</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>Paddle Price ID สำหรับ AnduinOS 2 Pro การซื้อแบบครั้งเดียว (เช่น, pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle Server API Key</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook Secret Key</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>พอร์ตของเซิร์ฟเวอร์ SMTP สำหรับส่งอีเมล (โดยทั่วไปคือ 587 สำหรับ STARTTLS)</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>โลโก้โครงการ</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>ชื่อโปรเจกต์</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>โทเคนฝั่งไคลเอนต์ของ Paddle.js สาธารณะ (ขึ้นต้นด้วย test_ ใน Sandbox หรือ live_ ใน Live)</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>URL พื้นฐานสาธารณะของ License Server นี้ (เช่น https://license.anduinos.com) ที่ใช้เพื่อสร้างลิงก์ใบสั่งงานโดยตรงภายในเหตุการณ์ของ AlertCenter</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>เปิดใช้งานการส่งอีเมลผ่าน SMTP</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>ที่อยู่ผู้ส่ง SMTP</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>ชื่อแสดง From ของ SMTP</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>รหัสผ่าน SMTP</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP ต้องใช้ TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>โฮสต์เซิร์ฟเวอร์ SMTP</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>พอร์ตเซิร์ฟเวอร์ SMTP</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>ชื่อผู้ใช้ SMTP</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>รหัสผ่านลับสำหรับการตรวจสอบสิทธิ์ SMTP</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>คีย์ API ฝั่งเซิร์ฟเวอร์แบบลับที่ใช้ในการสืบค้นธุรกรรมและรายละเอียดลูกค้าของ Paddle</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>คีย์ลายเซ็นลับจากปลายทาง webhook ของ Paddle ที่ใช้สำหรับตรวจสอบส่วนหัว Paddle-Signature</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>เลือก Sandbox สำหรับทดสอบแบบครบวงจร (end-to-end) หรือ Live สำหรับชำระเงินในสภาพแวดล้อมการผลิตจริง รายการธุรกรรมใน Sandbox จะถูกแยกออกจากบันทึกในสภาพแวดล้อมการผลิตอย่างเด็ดขาด</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>ส่งอีเมลการส่งรหัสเปิดใช้งานแบบธุรกรรมไปยังผู้ซื้อหลังจากยืนยันการชำระเงินแล้ว</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>ที่อยู่อีเมลของผู้ส่งที่จะแสดงในอีเมลจัดส่งใบอนุญาตที่ส่งออก</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>ชั่วโมงการยกระดับ SLA การสนับสนุน</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>ชื่อโปรเจกต์ที่แสดงในหน้าแสดงผล</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>ใช้การเข้ารหัส STARTTLS / SSL เมื่อเชื่อมต่อเซิร์ฟเวอร์ SMTP</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>ชื่อผู้ใช้สำหรับตรวจสอบสิทธิ์ SMTP (เช่น service@aiursoft.com)</value>
   </data>
 
 </root>

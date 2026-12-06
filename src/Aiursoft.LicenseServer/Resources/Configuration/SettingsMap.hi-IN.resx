@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>ब्रांड नाम</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>प्रेषक ईमेल पता के आगे दिखाया जाने वाला प्रदर्शित नाम।</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>डमी चयन</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>डमी नंबर</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>AnduinOS 2 Pro के लिए Paddle Billing (Merchant of Record) चेकआउट और वेबहुक पूर्ति सक्षम करें।</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>आउटबाउंड SMTP सर्वर का होस्टनेम (उदाहरण के लिए, mail.aiursoft.com)।</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>घंटे, जिनके लिए एक सपोर्ट टिकट बिना जवाब के प्रतीक्षा कर सकता है, इससे पहले कि गंभीरता स्वतः बढ़ जाए (मानक: sev3 -&gt; sev2, आपातकालीन: sev2 -&gt; sev1)। डिफ़ॉल्ट 8 है।</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>लाइसेंस सर्वर पब्लिक बेस URL</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro मूल्य ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Paddle चेकआउट सक्षम</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Paddle क्लाइंट-साइड टोकन</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Paddle पर्यावरण</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>एंडुइनओएस 2 प्रो एक-बार खरीद के लिए पैडल मूल्य आईडी (उदा., pri_...)।</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle सर्वर API कुंजी</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook गुप्त कुंजी</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>आउटबाउंड SMTP सर्वर का पोर्ट (आमतौर पर STARTTLS के लिए 587).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>प्रोजेक्ट लोगो</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>प्रोजेक्ट नाम</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>सार्वजनिक Paddle.js क्लाइंट-साइड टोकन (Sandbox में test_ से और Live में live_ से शुरू होता है).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>इस लाइसेंस सर्वर का सार्वजनिक बेस URL (उदाहरण के लिए, https://license.anduinos.com) AlertCenter घटनाओं के अंदर प्रत्यक्ष टिकट लिंक बनाने के लिए उपयोग किया जाता है।</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>SMTP ईमेल डिलीवरी सक्षम</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP प्रेषक पता</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>SMTP प्रेषक प्रदर्शन नाम</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>SMTP पासवर्ड</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP TLS/SSL आवश्यक</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>SMTP सर्वर होस्ट</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>SMTP सर्वर पोर्ट</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>SMTP उपयोगकर्ता नाम</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>SMTP प्रमाणीकरण के लिए गुप्त पासवर्ड।</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>गुप्त सर्वर-साइड API कुंजी, जिसका उपयोग Paddle लेनदेन और ग्राहक विवरण पूछने के लिए किया जाता है।</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Paddle Webhook गंतव्य से प्राप्त गुप्त हस्ताक्षर कुंजी, जिसे Paddle-Signature हेडर की सत्यापित करने के लिए उपयोग किया जाता है।</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>एंड-टू-एंड टेस्टिंग के लिए Sandbox या वास्तविक प्रोडक्शन भुगतानों के लिए Live चुनें। Sandbox लेनदेन लाइव रिकॉर्डों से कठोर रूप से अलग होते हैं।</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>भुगतान सत्यापित होने के बाद खरीदारों को सौदेदार सक्रियण कोड वितरण ईमेल भेजें।</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>आउटगोइंग लाइसेंस डिलीवरी ईमेल पर दिखाई देने वाला प्रेषक ईमेल पता।</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>सपोर्ट SLA एस्केलेशन घंटे</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>फ्रंटएंड में प्रदर्शित प्रोजेक्ट का नाम।</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>SMTP सर्वर से कनेक्ट करने पर STARTTLS / SSL एन्क्रिप्शन का उपयोग करें।</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>SMTP प्रमाणीकरण के लिए उपयोगकर्ता नाम (उदाहरण के लिए, service@aiursoft.com).</value>
   </data>
 
 </root>

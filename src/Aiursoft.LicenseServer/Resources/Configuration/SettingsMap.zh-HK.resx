@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>品牌名稱</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>顯示喺寄件人電郵地址旁邊嘅顯示名稱。</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>測試選項</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>測試用數字</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>為 AnduinOS 2 Pro 啟用 Paddle Billing（Merchant of Record）結帳及 webhook 履行功能。</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>外發 SMTP 伺服器的主機名稱（例如：mail.aiursoft.com）。</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>支援工單在未獲回覆前可等待的小時數，屆時將自動提升嚴重程度（標準：sev3 -&gt; sev2，緊急：sev2 -&gt; sev1）。預設值為 8。</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>授權伺服器公開基礎 URL</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro 價格 ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>啟用 Paddle 結帳</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Paddle 客戶端 Token</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Paddle 環境</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>AnduinOS 2 Pro 一次性購買嘅 Paddle Price ID（例如：pri_...）。</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle 伺服器 API 金鑰</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook 密鑰</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>外發 SMTP 伺服器嘅端口（通常係 587 用於 STARTTLS）。</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>項目標誌</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>項目名稱</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>公開嘅 Paddle.js 客戶端 token（喺 Sandbox 環境會以 test_ 開頭，喺 Live 環境會以 live_ 開頭）。</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>此授權伺服器嘅公開基礎 URL（例如：https://license.anduinos.com），用於喺 AlertCenter 事故入面生成直接工單連結。</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>SMTP 電郵傳送已啟用</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP 寄件人地址</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>SMTP 寄件人顯示名稱</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>SMTP 密碼</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP 要求 TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>SMTP 伺服器主機</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>SMTP 伺服器連接埠</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>SMTP 使用者名稱</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>用於 SMTP 驗證的密碼。</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>用於查詢 Paddle 交易及客戶詳細資料的伺服器端秘密 API 金鑰。</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>來自 Paddle Webhook 目的地的秘密簽名金鑰，用於驗證 Paddle-Signature 標頭。</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>選擇 Sandbox 進行端到端測試，或選擇 Live 進行實際生產環境付款。Sandbox 交易與 Live 記錄嚴格隔離。</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>於付款驗證後向買家發送交易性激活碼電郵。</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>發出許可證派送電郵時顯示的寄件人電郵地址。</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>支援 SLA 升級時數</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>項目在前端顯示的名稱。</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>連接 SMTP 伺服器時使用 STARTTLS / SSL 加密。</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>用於 SMTP 驗證嘅用戶名（例如：service@aiursoft.com）。</value>
   </data>
 
 </root>

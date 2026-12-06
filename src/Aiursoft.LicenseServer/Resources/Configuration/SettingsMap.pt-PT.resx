@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>Nome da Marca</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>Nome de exibição apresentado junto do endereço de e-mail do remetente.</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>Escolha de Teste</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>Número de Teste</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Ativar o checkout e o cumprimento de webhooks do Paddle Billing (Merchant of Record) para o AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>Nome do host do servidor SMTP de saída (ex.: mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>Horas que um ticket de suporte pode ficar sem resposta antes de a gravidade ser automaticamente elevada (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). O valor predefinido é 8.</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>URL base pública do servidor de licenças</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>ID de Preço do Paddle AnduinOS 2 Pro</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Checkout Paddle Ativado</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Token do lado do cliente do Paddle</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Ambiente Paddle</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>ID de preço do Paddle para compra única do AnduinOS 2 Pro (ex.: pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Chave de API do Servidor Paddle</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Chave Segredo Webhook do Paddle</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>Porta do servidor SMTP de saída (geralmente 587 para STARTTLS).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logotipo do Projeto</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Nome do Projeto</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>Token público do Paddle.js para o lado do cliente (começa com test_ em Sandbox ou live_ em Live).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>URL base pública deste Servidor de Licenças (ex.: https://license.anduinos.com) utilizada para gerar ligações diretas para bilhetes dentro dos incidentes do AlertCenter.</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>Entrega de e-mail SMTP ativada</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>Endereço SMTP De</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>Nome de Exibição do Remetente SMTP</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>Palavra-passe SMTP</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP Exigir TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>Endereço do Servidor SMTP</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>Porta do Servidor SMTP</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>Nome de utilizador SMTP</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>Palavra-passe secreta para autenticação SMTP.</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Chave de API secreta do lado do servidor utilizada para consultar transações e detalhes de clientes do Paddle.</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Chave de assinatura secreta da origem de webhook do Paddle, utilizada para verificar os cabeçalhos Paddle-Signature.</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>Selecione Sandbox para testes de ponta a ponta ou Live para pagamentos reais em produção. As transações em Sandbox são estritamente isoladas dos registos em produção.</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>Enviar e-mails transacionais de entrega do código de ativação aos compradores após a verificação do pagamento.</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>Endereço de e-mail do remetente apresentado nos e-mails de entrega de licenças em saída.</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>Horas de Escalamento de SLA de Suporte</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>O nome do projeto apresentado na interface de utilizador.</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>Utilize a criptografia STARTTLS / SSL ao ligar-se ao servidor SMTP.</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>Nome de utilizador para autenticação SMTP (ex.: service@aiursoft.com).</value>
   </data>
 
 </root>

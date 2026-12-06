@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>Varumärke</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>Visningsnamn som visas intill avsändarens e-postadress.</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>Dummyval</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>Dummynummer</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Aktivera Paddle Billing (Merchant of Record) checkout och webhook-uppfyllnad för AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>Värdnamn för utgående SMTP-server (t.ex. mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>Timmar ett supportärende kan vänta obesvarat innan allvarlighetsgraden automatiskt eskalerar (Standard: sev3 -&gt; sev2, Akut: sev2 -&gt; sev1). Standardvärdet är 8.</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>Licensserver: offentlig bas-URL</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro Price ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Paddle Checkout aktiverat</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Paddle klient-sida token</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Paddle-miljö</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>Paddle Price ID för AnduinOS 2 Pro engångsköp (t.ex. pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle Server-API-nyckel</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook hemlig nyckel</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>Port för utgående SMTP-server (vanligtvis 587 för STARTTLS).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Projektlogotyp</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektnamn</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>Offentlig Paddle.js-klientsidetaljtoken (börjar med test_ i Sandbox eller live_ i Live).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>Offentlig grund-URL för denna licensserver (t.ex. https://license.anduinos.com) som används för att generera direkta biljettlänkar i AlertCenter-händelser.</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>SMTP e-postleverans aktiverad</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP avsändaradress</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>SMTP avsändarnamn</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>SMTP-lösenord</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP Kräver TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>SMTP-servervärd</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>SMTP-serverport</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>SMTP-användarnamn</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>Hemlig lösenord för SMTP-autentisering.</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Sekret serverbaserad API-nyckel som används för att hämta Paddle-transaktioner och kunddetaljer.</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Hemlig signeringssckl från Paddles webhook-destination som används för att verifiera Paddle-Signature-huvuden.</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>Välj Sandbox för end-to-end-testning eller Live för faktiska produktionsbetalningar. Sandbox-transaktioner är strikt isolerade från live-poster.</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>Skicka transaktionsbaserade e-postmeddelanden med aktiveringskoder till köpare efter att betalningen har verifierats.</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>Avsändar e-postadress som visas på utgående licensleveranse-post.</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>Support-SLA-escalationstid</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Projektets namn som visas i frontend</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>Använd STARTTLS / SSL-kryptering vid anslutning till SMTP-servern.</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>Användarnamn för SMTP-autentisering (t.ex. service@aiursoft.com).</value>
   </data>
 
 </root>
