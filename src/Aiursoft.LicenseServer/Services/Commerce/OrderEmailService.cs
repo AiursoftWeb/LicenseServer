@@ -155,6 +155,7 @@ public class OrderEmailService(
             ? supportExpiry.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + " UTC"
             : "1 year from purchase date";
         var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
+        const string docsUrl = "https://docs.anduinos.com";
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
 
         // Plain-text version
@@ -206,86 +207,131 @@ public class OrderEmailService(
         text.AppendLine($"  Merchant of Record: {order.SellerParty}");
         text.AppendLine($"  Product Supplier: {order.OurLegalEntity}");
         text.AppendLine();
+        text.AppendLine($"Installation Guide: {docsUrl}");
         text.AppendLine("Invoices & Refunds: Manage your invoice or request a refund/statutory withdrawal via the Paddle buyer portal at https://paddle.net/");
         text.AppendLine("Terms of Service: https://www.anduinos.com/terms.html | Refund Policy: https://www.anduinos.com/refund.html");
         text.AppendLine($"Keep this email for your records. Manage devices or open support tickets anytime at {myLicensesUrl}");
 
-        // HTML version
-        var html = new StringBuilder();
-        html.AppendLine("<!DOCTYPE html>");
-        html.AppendLine("<html lang=\"en\"><body style=\"margin:0;padding:24px;background-color:#f4f6f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1f2937;\">");
-        html.AppendLine("<div style=\"max-width:600px;margin:0 auto;background:#ffffff;border-radius:12px;border:1px solid #e5e7eb;overflow:hidden;\">");
+        // HTML version (table-based, email-client-proof design consistent with AlertCenter & DMS)
+        var headerBg = isSandbox ? "#f7c948" : "#175cd3";
+        var headerFg = isSandbox ? "#382600" : "#ffffff";
+        var headerTitle = isSandbox
+            ? "AnduinOS 2 Pro &middot; Sandbox Test Order"
+            : "AnduinOS 2 Pro &middot; License Issued";
+        var badgeBg = isSandbox ? "#fff3d6" : "#e7f4eb";
+        var badgeFg = isSandbox ? "#92400e" : "#15803d";
+        var badgeText = isSandbox ? "SANDBOX TEST &middot; NO CHARGE" : "PRO LICENSE &middot; LIFETIME OFFLINE";
+        var codeLabel = formattedCodes.Count == 1 ? "ACTIVATION CODE" : "ACTIVATION CODES";
+        var primaryCtaLabel = isBound ? "Manage Devices &amp; Support" : "Manage Devices / Redeem Code";
 
-        if (isSandbox)
+        var codeRows = new StringBuilder();
+        for (var i = 0; i < formattedCodes.Count; i++)
         {
-            html.AppendLine("<div style=\"background:#fef3c7;color:#92400e;padding:12px 24px;font-size:13px;font-weight:600;border-bottom:1px solid #fcd34d;\">SANDBOX TEST ORDER — No real money was charged.</div>");
+            var topPadding = i == 0 ? "6px" : "10px";
+            codeRows.AppendLine(
+                $"<div style=\"padding-top:{topPadding};font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:2px;color:#0f172a;overflow-wrap:anywhere;word-break:break-word;\">{Encode(formattedCodes[i])}</div>");
         }
 
-        html.AppendLine("<div style=\"background:#111827;color:#ffffff;padding:24px;\">");
-        html.AppendLine("<h1 style=\"margin:0;font-size:22px;font-weight:600;\">Your AnduinOS 2 Pro Activation Code</h1>");
-        html.AppendLine("<p style=\"margin:8px 0 0;color:#9ca3af;font-size:14px;\">Thank you for supporting AnduinOS! Your license is ready to use immediately.</p>");
-        html.AppendLine("</div>");
+        var sandboxNoticeHtml = isSandbox
+            ? "<p style=\"margin:0 0 18px;padding:10px 14px;background-color:#fffbeb;border:1px solid #fcd34d;border-radius:6px;font-size:13px;line-height:1.5;color:#92400e;\"><strong>SANDBOX TEST ORDER</strong> &mdash; No real money was charged.</p>"
+            : string.Empty;
 
-        html.AppendLine("<div style=\"padding:24px;\">");
-        html.AppendLine("<p style=\"margin:0 0 12px;font-size:14px;color:#4b5563;\">" +
-                        (formattedCodes.Count == 1
-                            ? "Enter the activation code below during AnduinOS 2 Pro setup or inside <strong>aosver</strong>:"
-                            : "Enter any of the activation codes below during AnduinOS 2 Pro setup or inside <strong>aosver</strong>:") +
-                        "</p>");
+        var accountGuidanceHtml = isBound
+            ? $"<strong>Linked to your Aiursoft account:</strong> This code is already saved in <a href=\"{Encode(myLicensesUrl)}\" style=\"color:#175cd3;text-decoration:underline;\">My Devices &amp; Licenses</a>, where you can manage your 7 active computers and open official support tickets."
+            : $"<strong>No account required to activate:</strong> Install and activate AnduinOS 2 Pro offline forever without registering. Whenever you want to manage your 7 active computers or submit official support tickets, sign in at <a href=\"{Encode(myLicensesUrl)}\" style=\"color:#175cd3;text-decoration:underline;\">licenses.anduinos.com/MyLicenses</a> and click <strong>Redeem Activation Code</strong>.";
 
-        foreach (var code in formattedCodes)
-        {
-            html.AppendLine($"<div style=\"background:#f3f4f6;border:1px solid #d1d5db;border-radius:8px;padding:16px;margin:0 0 12px;text-align:center;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:20px;font-weight:700;letter-spacing:1px;color:#111827;\">{WebUtility.HtmlEncode(code)}</div>");
-        }
-
-        html.AppendLine("<div style=\"background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:14px 16px;margin:16px 0;font-size:13px;color:#1e3a8a;\">");
-        if (isBound)
-        {
-            html.AppendLine($"<strong>Linked to your Aiursoft account:</strong> This code is already saved in <a href=\"{WebUtility.HtmlEncode(myLicensesUrl)}\" style=\"color:#1d4ed8;\">My Devices &amp; Licenses</a> where you can manage your 7 active devices and open official support tickets.");
-        }
-        else
-        {
-            html.AppendLine($"<strong>No account required to activate:</strong> You can install and activate AnduinOS 2 Pro offline forever without registering. If you later want to manage your 7 active devices or submit official support tickets, sign in at <a href=\"{WebUtility.HtmlEncode(myLicensesUrl)}\" style=\"color:#1d4ed8;\">licenses.anduinos.com/MyLicenses</a> and click <strong>Redeem Activation Code</strong>.");
-        }
-
-        html.AppendLine("</div>");
-
-        html.AppendLine("<h2 style=\"margin:20px 0 8px;font-size:15px;font-weight:600;color:#111827;\">Order Summary</h2>");
-        html.AppendLine("<table style=\"width:100%;border-collapse:collapse;font-size:13px;color:#374151;\">");
-        AppendRow(html, "Product", $"AnduinOS 2 Pro &times; {order.Quantity}", rawValue: true);
-        AppendRow(html, "Amount Paid", amountFormatted);
-        AppendRow(html, "Paddle Transaction ID", order.ProviderTransactionId);
+        var summaryRows = new StringBuilder();
+        AppendSummaryRow(summaryRows, "Product", $"AnduinOS 2 Pro &times; {order.Quantity}", rawValue: true);
+        AppendSummaryRow(summaryRows, "Amount Paid", amountFormatted);
+        AppendSummaryRow(summaryRows, "Paddle Transaction ID", order.ProviderTransactionId);
         if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
         {
-            AppendRow(html, "Invoice Number", order.ProviderInvoiceNumber);
+            AppendSummaryRow(summaryRows, "Invoice Number", order.ProviderInvoiceNumber);
         }
 
-        AppendRow(html, "Official Support Through", supportExpiryText);
-        AppendRow(html, "Merchant of Record", order.SellerParty);
-        AppendRow(html, "Product Supplier", order.OurLegalEntity);
-        html.AppendLine("</table>");
+        AppendSummaryRow(summaryRows, "Official Support Through", supportExpiryText);
+        AppendSummaryRow(summaryRows, "Merchant of Record", order.SellerParty);
+        AppendSummaryRow(summaryRows, "Product Supplier", order.OurLegalEntity);
 
-        html.AppendLine("<p style=\"margin:20px 0 8px;font-size:12px;color:#6b7280;\">Please keep this email in a safe place. Once activated online, AnduinOS 2 Pro continues working permanently even offline. Your files and encrypted disks always remain yours.</p>");
-        html.AppendLine("<p style=\"margin:0;font-size:12px;color:#6b7280;\">Manage invoices or refund/withdrawal requests via <a href=\"https://paddle.net/\" style=\"color:#2563eb;\">paddle.net</a> &middot; <a href=\"https://www.anduinos.com/terms.html\" style=\"color:#2563eb;\">Terms of Service</a> &middot; <a href=\"https://www.anduinos.com/refund.html\" style=\"color:#2563eb;\">Refund Policy</a></p>");
-        html.AppendLine("</div>");
-        html.AppendLine("</div>");
-        html.AppendLine("</body></html>");
+        var html = $$"""
+            <!doctype html>
+            <html lang="en">
+            <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+            <body style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,Helvetica,sans-serif;">
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f1f5f9;">
+            <tr><td align="center" style="padding:24px 12px;">
+            <table role="presentation" width="640" bgcolor="#ffffff" cellspacing="0" cellpadding="0" style="width:100%;max-width:640px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;">
+              <tr>
+                <td style="padding:20px 28px;background-color:{{headerBg}};border-radius:12px 12px 0 0;color:{{headerFg}};font-size:19px;font-weight:bold;letter-spacing:-0.01em;">
+                  {{headerTitle}}
+                </td>
+              </tr>
+              <tr>
+                <td bgcolor="#ffffff" style="padding:28px;background-color:#ffffff;color:#172b4d;">
+                  <span style="display:inline-block;padding:5px 11px;background-color:{{badgeBg}};border-radius:6px;color:{{badgeFg}};font-size:12px;font-weight:bold;letter-spacing:0.03em;">{{badgeText}}</span>
+                  <h1 style="margin:16px 0 10px;font-size:24px;line-height:1.35;color:#102a43;">Your AnduinOS 2 Pro Activation Code</h1>
+                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">Thank you for supporting AnduinOS. Enter your code during AnduinOS 2 Pro setup or inside <strong>aosver</strong> &mdash; once activated online, your PC stays activated permanently even completely offline.</p>
+                  {{sandboxNoticeHtml}}
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 22px;background-color:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #175cd3;border-radius:8px;">
+                    <tr>
+                      <td style="padding:18px 20px;">
+                        <div style="font-size:11px;font-weight:bold;letter-spacing:0.08em;color:#526579;">{{codeLabel}}</div>
+                        {{codeRows}}
+                      </td>
+                    </tr>
+                  </table>
+                  <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 0 22px;">
+                    <tr>
+                      <td bgcolor="#175cd3" style="border-radius:6px;">
+                        <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;border:1px solid #175cd3;padding:12px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">{{primaryCtaLabel}}</a>
+                      </td>
+                      <td style="padding-left:12px;">
+                        <a href="{{Encode(docsUrl)}}" style="display:inline-block;border:1px solid #cbd5e1;padding:12px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">Installation Guide</a>
+                      </td>
+                    </tr>
+                  </table>
+                  <div style="padding:15px 18px;background-color:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:13px;line-height:1.65;color:#334155;">
+                    {{accountGuidanceHtml}}
+                  </div>
+                  <h2 style="margin:26px 0 10px;font-size:14px;line-height:1.5;color:#102a43;">Order Summary</h2>
+                  <table width="100%" cellspacing="0" cellpadding="0" style="width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6;">
+                    {{summaryRows}}
+                  </table>
+                  <p style="margin:22px 0 0;font-size:12px;line-height:1.6;color:#526579;">If the button does not work, open this link:<br>
+                    <a href="{{Encode(myLicensesUrl)}}" style="color:#175cd3;overflow-wrap:anywhere;word-break:break-all;">{{Encode(myLicensesUrl)}}</a>
+                  </p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:18px 28px;background-color:#f8fafc;border-top:1px solid #e2e8f0;border-radius:0 0 12px 12px;font-size:12px;line-height:1.7;color:#526579;">
+                  <p style="margin:0 0 6px;">Keep this email in a safe place. Each license covers up to 7 active computers on AnduinOS 2.x with zero telemetry and zero desktop watermarks.</p>
+                  <p style="margin:0;">Invoices &amp; refunds via <a href="https://paddle.net/" style="color:#175cd3;text-decoration:underline;">paddle.net</a> &middot; <a href="https://www.anduinos.com/terms.html" style="color:#175cd3;text-decoration:underline;">Terms of Service</a> &middot; <a href="https://www.anduinos.com/refund.html" style="color:#175cd3;text-decoration:underline;">Refund Policy</a></p>
+                </td>
+              </tr>
+            </table>
+            </td></tr>
+            </table>
+            </body>
+            </html>
+            """;
 
         return new EmailMessagePayload(
             ToAddress: order.CustomerEmail!.Trim(),
             Subject: subject,
             TextBody: text.ToString(),
-            HtmlBody: html.ToString());
+            HtmlBody: html);
     }
 
-    private static void AppendRow(StringBuilder html, string label, string value, bool rawValue = false)
+    private static void AppendSummaryRow(StringBuilder html, string label, string value, bool rawValue = false)
     {
-        var encodedValue = rawValue ? value : WebUtility.HtmlEncode(value);
+        var encodedValue = rawValue ? value : Encode(value);
         html.AppendLine("<tr>");
-        html.AppendLine($"<td style=\"padding:6px 0;color:#6b7280;border-bottom:1px solid #f3f4f6;\">{WebUtility.HtmlEncode(label)}</td>");
-        html.AppendLine($"<td style=\"padding:6px 0;text-align:right;font-weight:500;border-bottom:1px solid #f3f4f6;\">{encodedValue}</td>");
+        html.AppendLine($"<th scope=\"row\" style=\"width:38%;padding:10px 12px;text-align:left;vertical-align:top;background-color:#f1f5f9;color:#334155;border:1px solid #e2e8f0;font-weight:600;overflow-wrap:anywhere;word-break:break-word;\">{Encode(label)}</th>");
+        html.AppendLine($"<td style=\"padding:10px 12px;vertical-align:top;background-color:#ffffff;color:#102a43;border:1px solid #e2e8f0;overflow-wrap:anywhere;word-break:break-word;\">{encodedValue}</td>");
         html.AppendLine("</tr>");
     }
+
+    private static string Encode(string value) => WebUtility.HtmlEncode(value);
 
     private static string Truncate(string value, int maxLength)
     {
