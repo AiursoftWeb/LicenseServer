@@ -14,7 +14,27 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public List<LicenseCode> Licenses { get; set; } = [];
 
+    public List<CommerceOrder> Orders { get; set; } = [];
+
     public AccountSupportSummary SupportSummary { get; set; } = new(false, null, 0);
+
+    public bool PaddleCheckoutEnabled { get; set; }
+
+    public bool PaddleIsSandbox { get; set; }
+
+    public string PaddleEnvironmentName { get; set; } = "Sandbox";
+
+    public string? PaddleClientToken { get; set; }
+
+    public string? PaddleProPriceId { get; set; }
+
+    public string? CurrentUserId { get; set; }
+
+    public string? CurrentUserBindToken { get; set; }
+
+    public string? CurrentUserEmail { get; set; }
+
+    public bool AutoOpenCheckout { get; set; }
 
     [Display(Name = "Activation Code")]
     [MaxLength(64)]

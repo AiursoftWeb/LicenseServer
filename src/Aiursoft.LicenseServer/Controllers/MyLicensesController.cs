@@ -1,6 +1,9 @@
+using Aiursoft.LicenseServer.Authorization;
+using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.MyLicensesViewModels;
 using Aiursoft.LicenseServer.Services;
+using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
@@ -15,8 +18,10 @@ namespace Aiursoft.LicenseServer.Controllers;
 [LimitPerMin]
 public class MyLicensesController(
     UserManager<User> userManager,
+    IAuthorizationService authorizationService,
     TemplateDbContext db,
-    LicenseManagementService licenseService) : Controller
+    LicenseManagementService licenseService,
+    IPaddleSettingsProvider paddleSettingsProvider) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -26,7 +31,7 @@ public class MyLicensesController(
         CascadedLinksOrder = 2,
         LinkText = "My Devices & Licenses",
         LinkOrder = 1)]
-    public async Task<IActionResult> Index(CancellationToken cancellationToken)
+    public async Task<IActionResult> Index(bool buy = false, CancellationToken cancellationToken = default)
     {
         var user = await userManager.GetUserAsync(User);
         if (user == null)
@@ -41,14 +46,81 @@ public class MyLicensesController(
             .OrderByDescending(c => c.BoundAtUtc)
             .ToListAsync(cancellationToken);
 
+        var orders = await db.CommerceOrders
+            .AsNoTracking()
+            .Include(o => o.LicenseCodes)
+            .Where(o => o.UserId == user.Id)
+            .OrderByDescending(o => o.CreatedAtUtc)
+            .Take(50)
+            .ToListAsync(cancellationToken);
+
+        var paddle = await paddleSettingsProvider.GetAsync();
+        var canUseSandboxCheckout = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var checkoutEnabled = paddle.IsCheckoutConfigured && (!paddle.IsSandbox || canUseSandboxCheckout);
+        var bindToken = checkoutEnabled
+            ? PaddleWebhookService.ComputeUserBindToken(user.Id, paddle.WebhookSecret)
+            : null;
+
         var model = new IndexViewModel
         {
             Licenses = licenses,
+            Orders = orders,
             SupportSummary = LicenseManagementService.CalculateUnifiedSupportSummary(licenses),
+            PaddleCheckoutEnabled = checkoutEnabled,
+            PaddleIsSandbox = paddle.IsSandbox,
+            PaddleEnvironmentName = paddle.EnvironmentName,
+            PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
+            PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
+            CurrentUserId = checkoutEnabled ? user.Id : null,
+            CurrentUserBindToken = bindToken,
+            CurrentUserEmail = user.Email,
+            AutoOpenCheckout = buy && checkoutEnabled,
             StatusMessage = TempData["StatusMessage"] as string,
             ErrorMessage = TempData["ErrorMessage"] as string
         };
         return this.StackView(model);
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> OrderStatus(string? transactionId, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Unauthorized();
+        }
+
+        if (string.IsNullOrWhiteSpace(transactionId))
+        {
+            return BadRequest(new { found = false });
+        }
+
+        var trimmed = transactionId.Trim();
+        var order = await db.CommerceOrders
+            .AsNoTracking()
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(
+                o => o.UserId == user.Id && o.ProviderTransactionId == trimmed,
+                cancellationToken);
+
+        if (order == null)
+        {
+            return Json(new
+            {
+                found = false,
+                fulfilled = false,
+                status = "Pending",
+                licenseCount = 0
+            });
+        }
+
+        return Json(new
+        {
+            found = true,
+            fulfilled = order.Status == CommerceOrderStatus.Fulfilled,
+            status = order.Status.ToString(),
+            licenseCount = order.LicenseCodes.Count
+        });
     }
 
     [HttpPost]

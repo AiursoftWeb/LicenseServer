@@ -1,0 +1,374 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Commerce
+@using Aiursoft.LicenseServer.Services.Licensing
+@model Aiursoft.LicenseServer.Models.CommerceAdminViewModels.IndexViewModel
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["Commerce & Orders"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs."]
+        </p>
+    </div>
+    <div class="col-auto d-flex align-items-center gap-2 flex-wrap">
+        @if (!Model.PaddleSettings.Enabled)
+        {
+            <span class="badge bg-secondary-subtle text-secondary px-3 py-2">@Localizer["Paddle Disabled"]</span>
+        }
+        else if (Model.PaddleSettings.IsSandbox)
+        {
+            <span class="badge bg-warning text-dark px-3 py-2">
+                <i class="align-middle me-1" data-lucide="flask-conical" style="width: 14px; height: 14px;"></i>
+                @Localizer["Paddle Sandbox Mode"]
+            </span>
+        }
+        else
+        {
+            <span class="badge bg-success-subtle text-success px-3 py-2">
+                <i class="align-middle me-1" data-lucide="check-circle" style="width: 14px; height: 14px;"></i>
+                @Localizer["Paddle Live Mode"]
+            </span>
+        }
+        <a asp-controller="GlobalSettings" asp-action="Index" class="btn btn-sm btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="settings" style="width: 14px; height: 14px;"></i>
+            @Localizer["Settings"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+{
+    <div class="alert alert-success alert-dismissible" role="alert">
+        <div class="alert-message">@Model.StatusMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Fulfilled Orders"]</div>
+                <h3 class="mb-0 fw-semibold text-success">@Model.FulfilledOrdersCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Needs Recovery"]</div>
+                <h3 class="mb-0 fw-semibold @(Model.FailedOrdersCount > 0 ? "text-danger" : "")">@Model.FailedOrdersCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Refunded / Partial"]</div>
+                <h3 class="mb-0 fw-semibold">@Model.RefundedOrdersCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Webhook Events"]</div>
+                <h3 class="mb-0 fw-semibold">@Model.WebhookEventsCount</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" class="row g-2 align-items-end">
+            <div class="col-12 col-md-4">
+                <label class="form-label small text-muted mb-1">@Localizer["Search"]</label>
+                <input type="text" name="searchQuery" value="@Model.SearchQuery" class="form-control" placeholder="@Localizer["Transaction ID, event ID, invoice, or email"]" />
+            </div>
+            <div class="col-6 col-md-3">
+                <label class="form-label small text-muted mb-1">@Localizer["Environment"]</label>
+                <select name="environmentFilter" class="form-select">
+                    <option value="">@Localizer["All Environments"]</option>
+                    <option value="@((int)CommerceEnvironment.Sandbox)" selected="@(Model.EnvironmentFilter == CommerceEnvironment.Sandbox)">@Localizer["Sandbox"]</option>
+                    <option value="@((int)CommerceEnvironment.Live)" selected="@(Model.EnvironmentFilter == CommerceEnvironment.Live)">@Localizer["Live"]</option>
+                </select>
+            </div>
+            <div class="col-6 col-md-3">
+                <label class="form-label small text-muted mb-1">@Localizer["Order Status"]</label>
+                <select name="statusFilter" class="form-select">
+                    <option value="">@Localizer["All Statuses"]</option>
+                    @foreach (var status in Enum.GetValues<CommerceOrderStatus>())
+                    {
+                        <option value="@((int)status)" selected="@(Model.StatusFilter == status)">@status</option>
+                    }
+                </select>
+            </div>
+            <div class="col-12 col-md-2 d-flex gap-2">
+                <button type="submit" class="btn btn-primary w-100">@Localizer["Filter"]</button>
+                <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Reset"]</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-header py-3">
+        <h5 class="card-title mb-0">@Localizer["Orders"]</h5>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead>
+                <tr>
+                    <th>@Localizer["Transaction"]</th>
+                    <th>@Localizer["Entities"]</th>
+                    <th>@Localizer["Buyer"]</th>
+                    <th>@Localizer["Amount"]</th>
+                    <th>@Localizer["Status & Email"]</th>
+                    <th>@Localizer["Licenses"]</th>
+                    <th>@Localizer["Created"]</th>
+                    <th class="text-end">@Localizer["Actions"]</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.Orders.Any())
+                {
+                    <tr>
+                        <td colspan="8" class="text-center text-muted py-4">@Localizer["No orders recorded yet."]</td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var order in Model.Orders)
+                    {
+                        var statusBadge = order.Status switch
+                        {
+                            CommerceOrderStatus.Fulfilled => "bg-success-subtle text-success",
+                            CommerceOrderStatus.Refunded => "bg-secondary-subtle text-secondary",
+                            CommerceOrderStatus.PartiallyRefunded => "bg-warning-subtle text-warning",
+                            CommerceOrderStatus.FulfillmentFailed => "bg-danger-subtle text-danger",
+                            _ => "bg-info-subtle text-info"
+                        };
+                        var canRetry = Model.CanIssueLicenses &&
+                            (order.Status == CommerceOrderStatus.FulfillmentFailed || order.Status == CommerceOrderStatus.Paid);
+                        var canResendEmail = Model.CanIssueLicenses &&
+                            (order.Status == CommerceOrderStatus.Fulfilled || order.Status == CommerceOrderStatus.PartiallyRefunded) &&
+                            !string.IsNullOrWhiteSpace(order.CustomerEmail);
+                        <tr>
+                            <td>
+                                <div class="font-monospace small fw-medium">@order.ProviderTransactionId</div>
+                                <div class="d-flex flex-wrap gap-1 mt-1">
+                                    @if (order.Environment == CommerceEnvironment.Sandbox)
+                                    {
+                                        <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success-subtle text-success">@Localizer["Live"]</span>
+                                    }
+                                    <span class="badge bg-light text-dark border">@order.ChannelAccount</span>
+                                </div>
+                                @if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
+                                {
+                                    <div class="small text-muted mt-1">@Localizer["Invoice"]: @order.ProviderInvoiceNumber</div>
+                                }
+                            </td>
+                            <td class="small">
+                                <div><span class="text-muted">@Localizer["Seller"]:</span> @order.SellerParty</div>
+                                <div><span class="text-muted">@Localizer["Supplier"]:</span> @order.OurLegalEntity</div>
+                            </td>
+                            <td class="small">
+                                @if (order.User != null)
+                                {
+                                    <div class="fw-medium">@order.User.DisplayName</div>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-info-subtle text-info mb-1">@Localizer["Guest Checkout"]</span>
+                                }
+                                <div class="text-muted">@(order.CustomerEmail ?? order.User?.Email ?? "-")</div>
+                                @if (!string.IsNullOrWhiteSpace(order.BillingCountry))
+                                {
+                                    <span class="badge bg-light text-dark border">@order.BillingCountry</span>
+                                }
+                            </td>
+                            <td class="small">
+                                <div class="fw-semibold">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode) &times; @order.Quantity</div>
+                                <div class="text-muted">
+                                    @Localizer["Sub"]: @CurrencyFormatter.FormatMinorAmount(order.SubtotalMinor, order.CurrencyCode)
+                                    @if (order.TaxMinor > 0)
+                                    {
+                                        <span>&middot; @Localizer["Tax"]: @CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</span>
+                                    }
+                                </div>
+                                @if (order.EarningsMinor.HasValue)
+                                {
+                                    <div class="text-muted">
+                                        @Localizer["Earnings"]: @CurrencyFormatter.FormatMinorAmount(order.EarningsMinor.Value, order.CurrencyCode)
+                                    </div>
+                                }
+                                @if (order.RefundedMinor > 0)
+                                {
+                                    <div class="text-danger">
+                                        @Localizer["Refunded"]: @CurrencyFormatter.FormatMinorAmount(order.RefundedMinor, order.CurrencyCode)
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                <span class="badge @statusBadge">@order.Status</span>
+                                <div class="mt-1">
+                                    @if (order.DeliveryEmailSentAtUtc.HasValue)
+                                    {
+                                        <span class="badge bg-success-subtle text-success">@Localizer["Email Sent"]</span>
+                                    }
+                                    else if (!string.IsNullOrWhiteSpace(order.DeliveryEmailError))
+                                    {
+                                        <span class="badge bg-warning-subtle text-warning" title="@order.DeliveryEmailError">@Localizer["Email Pending"]</span>
+                                        <div class="small text-muted mt-1" style="max-width: 240px;">@order.DeliveryEmailError</div>
+                                    }
+                                </div>
+                                @if (!string.IsNullOrWhiteSpace(order.FulfillmentError))
+                                {
+                                    <div class="small text-danger mt-1" style="max-width: 240px;">@order.FulfillmentError</div>
+                                }
+                            </td>
+                            <td>
+                                @if (!order.LicenseCodes.Any())
+                                {
+                                    <span class="text-muted small">-</span>
+                                }
+                                else
+                                {
+                                    <div class="d-flex flex-column gap-1">
+                                        @foreach (var license in order.LicenseCodes)
+                                        {
+                                            <a asp-controller="Licenses" asp-action="Details" asp-route-id="@license.Id" class="font-monospace small text-decoration-none">
+                                                @LicenseCodeFormatter.FormatMasked(license.Code)
+                                                <span class="badge bg-light text-dark border ms-1">@license.Status</span>
+                                            </a>
+                                        }
+                                    </div>
+                                }
+                            </td>
+                            <td class="text-muted small">
+                                <span data-utc-time="@order.CreatedAtUtc.ToHtmlDateTime()"></span>
+                            </td>
+                            <td class="text-end">
+                                <div class="d-inline-flex gap-1 flex-wrap justify-content-end">
+                                    @if (canRetry)
+                                    {
+                                        <form asp-action="RetryFulfillment" asp-route-id="@order.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-sm btn-outline-primary">
+                                                @Localizer["Retry Fulfillment"]
+                                            </button>
+                                        </form>
+                                    }
+                                    @if (canResendEmail)
+                                    {
+                                        <form asp-action="ResendEmail" asp-route-id="@order.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-sm btn-outline-secondary">
+                                                @Localizer["Resend Email"]
+                                            </button>
+                                        </form>
+                                    }
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header py-3">
+        <h5 class="card-title mb-0">@Localizer["Webhook Inbox (Latest 100)"]</h5>
+    </div>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+            <thead>
+                <tr>
+                    <th>@Localizer["Event"]</th>
+                    <th>@Localizer["Reference"]</th>
+                    <th>@Localizer["Status"]</th>
+                    <th>@Localizer["Note"]</th>
+                    <th>@Localizer["Received"]</th>
+                    <th class="text-end">@Localizer["Payload"]</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (!Model.WebhookEvents.Any())
+                {
+                    <tr>
+                        <td colspan="6" class="text-center text-muted py-4">@Localizer["No webhook notifications received yet."]</td>
+                    </tr>
+                }
+                else
+                {
+                    @foreach (var evt in Model.WebhookEvents)
+                    {
+                        var evtBadge = evt.Status switch
+                        {
+                            WebhookEventStatus.Processed => "bg-success-subtle text-success",
+                            WebhookEventStatus.Ignored => "bg-secondary-subtle text-secondary",
+                            WebhookEventStatus.Failed => "bg-danger-subtle text-danger",
+                            _ => "bg-info-subtle text-info"
+                        };
+                        <tr>
+                            <td>
+                                <div class="fw-medium small">@evt.EventType</div>
+                                <div class="font-monospace small text-muted">@evt.EventId</div>
+                                @if (evt.Environment == CommerceEnvironment.Sandbox)
+                                {
+                                    <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success-subtle text-success">@Localizer["Live"]</span>
+                                }
+                            </td>
+                            <td class="font-monospace small">
+                                @if (!string.IsNullOrWhiteSpace(evt.ProviderTransactionId))
+                                {
+                                    <div>@evt.ProviderTransactionId</div>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(evt.ProviderAdjustmentId))
+                                {
+                                    <div class="text-muted">@evt.ProviderAdjustmentId</div>
+                                }
+                            </td>
+                            <td><span class="badge @evtBadge">@evt.Status</span></td>
+                            <td class="small text-muted" style="max-width: 340px;">@(evt.ProcessingNote ?? "-")</td>
+                            <td class="small text-muted">
+                                <span data-utc-time="@evt.ReceivedAtUtc.ToHtmlDateTime()"></span>
+                            </td>
+                            <td class="text-end">
+                                <button type="button"
+                                        class="btn btn-sm btn-outline-secondary"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#webhook-payload-@evt.Id"
+                                        aria-expanded="false">
+                                    @Localizer["JSON"]
+                                </button>
+                            </td>
+                        </tr>
+                        <tr class="collapse" id="webhook-payload-@evt.Id">
+                            <td colspan="6" class="bg-light">
+                                <pre class="mb-0 small font-monospace" style="max-height: 260px; overflow: auto; white-space: pre-wrap;">@evt.RawPayload</pre>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,5 +1,6 @@
 @using Aiursoft.WebTools
 @using Aiursoft.LicenseServer.Entities
+@using Aiursoft.LicenseServer.Services.Commerce
 @using Aiursoft.LicenseServer.Services.Licensing
 @model Aiursoft.LicenseServer.Models.MyLicensesViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
@@ -9,6 +10,11 @@
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section scripts {
     <script src="~/scripts/license-portal.js" defer></script>
+    @if (Model.PaddleCheckoutEnabled)
+    {
+        <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
+        <script src="~/scripts/paddle-checkout.js" defer></script>
+    }
 }
 
 @{
@@ -23,6 +29,21 @@
     var supportProgressPct = Model.SupportSummary.HasActiveSupport
         ? Math.Clamp((int)Math.Round(remainingDays * 100.0 / 365.0), 4, 100)
         : 0;
+}
+
+@if (Model.PaddleCheckoutEnabled)
+{
+    <div id="paddleCheckoutConfig"
+         class="d-none"
+         data-paddle-token="@Model.PaddleClientToken"
+         data-paddle-price-id="@Model.PaddleProPriceId"
+         data-paddle-environment="@Model.PaddleEnvironmentName"
+         data-paddle-user-id="@Model.CurrentUserId"
+         data-paddle-user-bind-token="@Model.CurrentUserBindToken"
+         data-paddle-email="@Model.CurrentUserEmail"
+         data-paddle-status-url="@Url.Action("OrderStatus", "MyLicenses")"
+         data-paddle-auto-open="@(Model.AutoOpenCheckout ? "true" : "false")">
+    </div>
 }
 
 <div class="row mb-4 align-items-center g-3">
@@ -44,9 +65,38 @@
                 </button>
             </div>
         }
+        @if (Model.PaddleCheckoutEnabled)
+        {
+            <button type="button" class="btn btn-success shadow-sm" data-paddle-buy-btn>
+                <i class="align-middle me-1" data-lucide="shopping-cart"></i>
+                @Localizer["Buy AnduinOS 2 Pro ($29)"]
+                @if (Model.PaddleIsSandbox)
+                {
+                    <span class="badge bg-warning text-dark ms-1">@Localizer["Sandbox"]</span>
+                }
+            </button>
+        }
         <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
             <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
         </button>
+    </div>
+</div>
+
+@if (Model.PaddleCheckoutEnabled && Model.PaddleIsSandbox)
+{
+    <div class="alert alert-warning d-flex align-items-center gap-2 mb-4" role="alert">
+        <i data-lucide="flask-conical" class="flex-shrink-0"></i>
+        <div class="alert-message mb-0">
+            <strong>@Localizer["Paddle Sandbox Test Mode"]</strong>:
+            @Localizer["Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records."]
+        </div>
+    </div>
+}
+
+<div id="paddleFulfillmentBanner" class="alert alert-info d-none mb-4" role="status">
+    <div class="d-flex align-items-center gap-2">
+        <div id="paddleFulfillmentSpinner" class="spinner-border spinner-border-sm flex-shrink-0" role="status" aria-hidden="true"></div>
+        <div id="paddleFulfillmentMessage" class="alert-message mb-0"></div>
     </div>
 </div>
 
@@ -162,7 +212,7 @@
 
 @if (!Model.Licenses.Any())
 {
-    <div class="card lp-card">
+    <div class="card lp-card mb-4">
         <div class="card-body text-center py-5 px-4">
             <div class="lp-empty-icon mb-3">
                 <i data-lucide="key-round"></i>
@@ -172,6 +222,12 @@
                 @Localizer["Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits."]
             </p>
             <div class="d-flex justify-content-center gap-2 flex-wrap">
+                @if (Model.PaddleCheckoutEnabled)
+                {
+                    <button type="button" class="btn btn-success btn-lg px-4" data-paddle-buy-btn>
+                        <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro ($29)"]
+                    </button>
+                }
                 <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
                     <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
                 </button>
@@ -440,6 +496,73 @@ else
             </div>
         </div>
     }
+}
+
+@if (Model.Orders.Any())
+{
+    <div class="card lp-card mb-4">
+        <div class="card-header py-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <div>
+                <h5 class="card-title mb-0">@Localizer["Order History"]</h5>
+                <div class="text-muted small">@Localizer["Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record."]</div>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>@Localizer["Transaction"]</th>
+                        <th>@Localizer["Seller"]</th>
+                        <th>@Localizer["Quantity"]</th>
+                        <th>@Localizer["Total"]</th>
+                        <th>@Localizer["Status"]</th>
+                        <th>@Localizer["Date"]</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var order in Model.Orders)
+                    {
+                        var statusBadge = order.Status switch
+                        {
+                            CommerceOrderStatus.Fulfilled => "bg-success-subtle text-success",
+                            CommerceOrderStatus.Refunded => "bg-secondary-subtle text-secondary",
+                            CommerceOrderStatus.PartiallyRefunded => "bg-warning-subtle text-warning",
+                            CommerceOrderStatus.FulfillmentFailed => "bg-danger-subtle text-danger",
+                            _ => "bg-info-subtle text-info"
+                        };
+                        <tr>
+                            <td>
+                                <div class="font-monospace small">@order.ProviderTransactionId</div>
+                                @if (order.Environment == CommerceEnvironment.Sandbox)
+                                {
+                                    <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                }
+                                @if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
+                                {
+                                    <span class="small text-muted ms-1">#@order.ProviderInvoiceNumber</span>
+                                }
+                            </td>
+                            <td class="small">@order.SellerParty</td>
+                            <td>@order.Quantity</td>
+                            <td>
+                                <div class="fw-medium">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode)</div>
+                                @if (order.TaxMinor > 0)
+                                {
+                                    <div class="small text-muted">@Localizer["incl. tax"] @CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</div>
+                                }
+                            </td>
+                            <td>
+                                <span class="badge @statusBadge">@order.Status</span>
+                            </td>
+                            <td class="text-muted small">
+                                <span data-utc-time="@order.CreatedAtUtc.ToHtmlDateTime()"></span>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
 }
 
 <!-- Redeem Activation Code Modal -->

@@ -60,6 +60,8 @@ public class LicenseManagementService(
     LicenseHashIndexService hashIndex,
     LicenseSigningService signingService) : IScopedDependency
 {
+    private static readonly SemaphoreSlim IssueLock = new(1, 1);
+
     public async Task<LicenseCode> IssueNextCodeAsync(
         LicenseIssueChannel channel,
         string? issuedByUserId,
@@ -70,6 +72,7 @@ public class LicenseManagementService(
         int? maxActiveDevices = null,
         int? maxLifetimeDevices = null,
         string? ipAddress = null,
+        int? commerceOrderId = null,
         CancellationToken cancellationToken = default)
     {
         var state = await poolService.EnsurePoolInitializedAsync(cancellationToken);
@@ -78,57 +81,66 @@ public class LicenseManagementService(
             throw new InvalidOperationException("License pool is not initiated yet.");
         }
 
-        var nextCode = await db.LicenseCodes
-            .OrderBy(c => c.Id)
-            .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken)
-            ?? throw new InvalidOperationException("No available activation codes left in stock.");
-
-        var now = DateTime.UtcNow;
-        nextCode.Status = LicenseCodeStatus.Issued;
-        nextCode.Channel = channel == LicenseIssueChannel.None ? LicenseIssueChannel.Internal : channel;
-        nextCode.IssuedAtUtc = now;
-        nextCode.IssuedByUserId = issuedByUserId;
-        nextCode.RecipientNote = string.IsNullOrWhiteSpace(recipientNote) ? null : recipientNote.Trim();
-        nextCode.ExternalOrderId = string.IsNullOrWhiteSpace(externalOrderId) ? null : externalOrderId.Trim();
-        nextCode.IssueReason = string.IsNullOrWhiteSpace(issueReason) ? null : issueReason.Trim();
-
-        if (maxActiveDevices is > 0)
+        await IssueLock.WaitAsync(cancellationToken);
+        try
         {
-            nextCode.MaxActiveDevices = maxActiveDevices.Value;
+            var nextCode = await db.LicenseCodes
+                .OrderBy(c => c.Id)
+                .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken)
+                ?? throw new InvalidOperationException("No available activation codes left in stock.");
+
+            var now = DateTime.UtcNow;
+            nextCode.Status = LicenseCodeStatus.Issued;
+            nextCode.Channel = channel == LicenseIssueChannel.None ? LicenseIssueChannel.Internal : channel;
+            nextCode.IssuedAtUtc = now;
+            nextCode.IssuedByUserId = issuedByUserId;
+            nextCode.RecipientNote = string.IsNullOrWhiteSpace(recipientNote) ? null : recipientNote.Trim();
+            nextCode.ExternalOrderId = string.IsNullOrWhiteSpace(externalOrderId) ? null : externalOrderId.Trim();
+            nextCode.CommerceOrderId = commerceOrderId;
+            nextCode.IssueReason = string.IsNullOrWhiteSpace(issueReason) ? null : issueReason.Trim();
+
+            if (maxActiveDevices is > 0)
+            {
+                nextCode.MaxActiveDevices = maxActiveDevices.Value;
+            }
+
+            if (maxLifetimeDevices is > 0)
+            {
+                nextCode.MaxLifetimeDevices = maxLifetimeDevices.Value;
+            }
+
+            if (!string.IsNullOrWhiteSpace(ownerUserId))
+            {
+                nextCode.OwnerUserId = ownerUserId;
+                nextCode.BoundAtUtc = now;
+            }
+
+            // Direct website / Paddle sales start 1-year official support on issuance.
+            // External channels (Taobao/Amazon) & Gifts start on first bind or first online activation.
+            if (nextCode.Channel is LicenseIssueChannel.Website or LicenseIssueChannel.Paddle ||
+                nextCode.BoundAtUtc.HasValue)
+            {
+                nextCode.SupportStartAtUtc = now;
+                nextCode.SupportExpiresAtUtc = now.AddYears(1);
+            }
+
+            db.LicenseAuditLogs.Add(new LicenseAuditLog
+            {
+                LicenseCodeId = nextCode.Id,
+                Action = "Issued",
+                ActorUserId = issuedByUserId,
+                Detail = $"Issued via {nextCode.Channel}. Order={nextCode.ExternalOrderId ?? "-"}, Recipient={nextCode.RecipientNote ?? "-"}, Reason={nextCode.IssueReason ?? "-"}",
+                IpAddress = ipAddress,
+                CreatedAtUtc = now
+            });
+
+            await db.SaveChangesAsync(cancellationToken);
+            return nextCode;
         }
-
-        if (maxLifetimeDevices is > 0)
+        finally
         {
-            nextCode.MaxLifetimeDevices = maxLifetimeDevices.Value;
+            IssueLock.Release();
         }
-
-        if (!string.IsNullOrWhiteSpace(ownerUserId))
-        {
-            nextCode.OwnerUserId = ownerUserId;
-            nextCode.BoundAtUtc = now;
-        }
-
-        // Direct website / Paddle sales start 1-year official support on issuance.
-        // External channels (Taobao/Amazon) & Gifts start on first bind or first online activation.
-        if (nextCode.Channel is LicenseIssueChannel.Website or LicenseIssueChannel.Paddle ||
-            nextCode.BoundAtUtc.HasValue)
-        {
-            nextCode.SupportStartAtUtc = now;
-            nextCode.SupportExpiresAtUtc = now.AddYears(1);
-        }
-
-        db.LicenseAuditLogs.Add(new LicenseAuditLog
-        {
-            LicenseCodeId = nextCode.Id,
-            Action = "Issued",
-            ActorUserId = issuedByUserId,
-            Detail = $"Issued via {nextCode.Channel}. Order={nextCode.ExternalOrderId ?? "-"}, Recipient={nextCode.RecipientNote ?? "-"}, Reason={nextCode.IssueReason ?? "-"}",
-            IpAddress = ipAddress,
-            CreatedAtUtc = now
-        });
-
-        await db.SaveChangesAsync(cancellationToken);
-        return nextCode;
     }
 
     public async Task<LicensePrecheckResult> PrecheckAsync(
@@ -209,7 +221,7 @@ public class LicenseManagementService(
         if (existing == null && lifetimeCount >= license.MaxLifetimeDevices)
         {
             return new LicensePrecheckResult(true, false, LicenseErrorCodes.LifetimeLimitReached,
-                "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
+                "This activation code has reached its lifetime hardware activation limit. Please contact leadership@aiursoft.com.",
                 activeCount, license.MaxActiveDevices, false, license.Id, suffix);
         }
 
@@ -325,7 +337,7 @@ public class LicenseManagementService(
                 if (lifetimeCount >= license.MaxLifetimeDevices)
                 {
                     return new LicenseActivateResult(false, LicenseErrorCodes.LifetimeLimitReached,
-                        "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
+                        "This activation code has reached its lifetime hardware activation limit. Please contact leadership@aiursoft.com.",
                         activeCount, license.MaxActiveDevices, license.Id, suffix);
                 }
 

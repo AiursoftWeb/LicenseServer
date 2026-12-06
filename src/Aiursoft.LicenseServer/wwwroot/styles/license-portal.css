@@ -304,3 +304,419 @@
     font-size: 1.1rem;
     text-transform: uppercase;
 }
+
+/* =========================================
+   AnduinOS 2 Pro — Flagship /Buy Showcase
+   ========================================= */
+
+.pro-buy-canvas {
+    background: linear-gradient(180deg, #f4f7fb 0%, #eef2f8 100%);
+    padding: 3rem 0 4rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-canvas {
+    background: linear-gradient(180deg, #0f1623 0%, #141c2c 100%);
+}
+
+.pro-buy-container {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.pro-buy-showcase {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 3.25rem 3.5rem 3rem;
+    box-shadow: 0 24px 64px rgba(15, 23, 42, 0.06), 0 2px 8px rgba(15, 23, 42, 0.03);
+    border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+[data-bs-theme="dark"] .pro-buy-showcase {
+    background: #1a2333;
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 28px 72px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 767.98px) {
+    .pro-buy-showcase {
+        padding: 2rem 1.5rem;
+        border-radius: 18px;
+    }
+}
+
+.pro-buy-eyebrow {
+    font-size: 1.45rem;
+    font-weight: 500;
+    color: #64748b;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin-bottom: 0.2rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-eyebrow {
+    color: #94a3b8;
+}
+
+.pro-buy-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #132238;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    margin-bottom: 1.15rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-title {
+    color: #f8fafc;
+}
+
+.pro-buy-lead {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: #334155;
+    max-width: 400px;
+    margin-bottom: 2rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-lead {
+    color: #cbd5e1;
+}
+
+.pro-buy-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+.pro-buy-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.pro-buy-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+.pro-buy-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.pro-buy-icon-blue {
+    background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+}
+
+.pro-buy-icon-violet {
+    background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+}
+
+.pro-buy-icon-emerald {
+    background: linear-gradient(135deg, #059669 0%, #14b8a6 100%);
+}
+
+.pro-buy-icon-sky {
+    background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+}
+
+.pro-buy-feature-text {
+    font-size: 0.94rem;
+    line-height: 1.5;
+    color: #475569;
+}
+
+.pro-buy-feature-text strong {
+    color: #132238;
+    font-weight: 600;
+}
+
+[data-bs-theme="dark"] .pro-buy-feature-text {
+    color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .pro-buy-feature-text strong {
+    color: #f1f5f9;
+}
+
+/* Sleek minimalist laptop hardware showcase */
+.pro-buy-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pro-buy-laptop {
+    width: 100%;
+    max-width: 500px;
+}
+
+.pro-buy-laptop-screen {
+    position: relative;
+    background: #0f172a;
+    border-radius: 16px 16px 6px 6px;
+    padding: 11px 11px 10px;
+    box-shadow: 0 22px 46px rgba(15, 23, 42, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+}
+
+.pro-buy-laptop-camera {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #334155;
+    margin: 0 auto 7px;
+}
+
+.pro-buy-laptop-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.pro-buy-laptop-base {
+    height: 13px;
+    width: 108%;
+    margin-left: -4%;
+    background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 65%, #94a3b8 100%);
+    border-radius: 3px 3px 14px 14px;
+    position: relative;
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16);
+}
+
+.pro-buy-laptop-base::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 72px;
+    height: 4px;
+    background: #94a3b8;
+    border-radius: 0 0 6px 6px;
+}
+
+[data-bs-theme="dark"] .pro-buy-laptop-base {
+    background: linear-gradient(180deg, #475569 0%, #334155 70%, #1e293b 100%);
+}
+
+.pro-buy-quote {
+    margin-top: 1.75rem;
+    background: #eef3f9;
+    color: #475569;
+    font-style: italic;
+    font-size: 0.92rem;
+    padding: 0.7rem 1.35rem;
+    border-radius: 999px;
+    text-align: center;
+}
+
+[data-bs-theme="dark"] .pro-buy-quote {
+    background: rgba(255, 255, 255, 0.06);
+    color: #cbd5e1;
+}
+
+/* 3 pastel highlight tiles */
+.pro-buy-tiles {
+    margin-top: 2.75rem;
+}
+
+.pro-buy-tile {
+    border-radius: 16px;
+    padding: 1.4rem 1.5rem;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pro-buy-tile:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.pro-buy-tile-rose {
+    background: #fdf2f4;
+}
+
+.pro-buy-tile-mint {
+    background: #edf9f5;
+}
+
+.pro-buy-tile-amber {
+    background: #fdf5ec;
+}
+
+[data-bs-theme="dark"] .pro-buy-tile-rose {
+    background: rgba(244, 63, 94, 0.12);
+}
+
+[data-bs-theme="dark"] .pro-buy-tile-mint {
+    background: rgba(16, 185, 129, 0.12);
+}
+
+[data-bs-theme="dark"] .pro-buy-tile-amber {
+    background: rgba(245, 158, 11, 0.12);
+}
+
+.pro-buy-tile-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+}
+
+.pro-buy-tile-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.pro-buy-tile-rose .pro-buy-tile-icon {
+    color: #e11d48;
+}
+
+.pro-buy-tile-mint .pro-buy-tile-icon {
+    color: #059669;
+}
+
+.pro-buy-tile-amber .pro-buy-tile-icon {
+    color: #d97706;
+}
+
+.pro-buy-tile-copy {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0;
+}
+
+.pro-buy-tile-copy strong {
+    color: #132238;
+    font-weight: 600;
+}
+
+[data-bs-theme="dark"] .pro-buy-tile-copy {
+    color: #cbd5e1;
+}
+
+[data-bs-theme="dark"] .pro-buy-tile-copy strong {
+    color: #f8fafc;
+}
+
+/* Bottom CTA row */
+.pro-buy-footer-cta {
+    margin-top: 2.75rem;
+    padding-top: 0.5rem;
+}
+
+.pro-buy-price-caption {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 0.65rem;
+}
+
+.pro-buy-price-caption strong {
+    color: #132238;
+    font-weight: 700;
+}
+
+[data-bs-theme="dark"] .pro-buy-price-caption {
+    color: #94a3b8;
+}
+
+[data-bs-theme="dark"] .pro-buy-price-caption strong {
+    color: #f8fafc;
+}
+
+.pro-buy-cta-btn {
+    background: linear-gradient(135deg, #16a8f5 0%, #0284c7 100%);
+    color: #ffffff;
+    border: 0;
+    border-radius: 12px;
+    padding: 0.85rem 2.25rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    box-shadow: 0 10px 24px rgba(2, 132, 199, 0.28);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.pro-buy-cta-btn:hover,
+.pro-buy-cta-btn:focus {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(2, 132, 199, 0.36);
+    filter: brightness(1.04);
+}
+
+.pro-buy-micro {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin-top: 0.65rem;
+}
+
+.pro-buy-secondary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #0284c7;
+    text-decoration: none;
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.pro-buy-secondary-link:hover {
+    color: #0369a1;
+    transform: translateX(2px);
+}
+
+.pro-buy-sandbox-pill {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+[data-bs-theme="dark"] .pro-buy-sandbox-pill {
+    background: rgba(59, 130, 246, 0.14);
+    color: #93c5fd;
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+.pro-buy-legal-footnote {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.pro-buy-legal-footnote a {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.pro-buy-legal-footnote a:hover {
+    color: #0284c7;
+    text-decoration: underline;
+}
