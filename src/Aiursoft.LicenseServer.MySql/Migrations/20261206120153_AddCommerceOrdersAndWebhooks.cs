@@ -160,6 +160,11 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                 table: "CommerceWebhookEvents",
                 column: "ProviderTransactionId");
 
+            // LicenseCodes holds ~2.1M pre-generated activation codes in production.
+            // CommerceOrderId was just added as NULL in this migration, so disabling
+            // foreign_key_checks for this session lets InnoDB attach the FK metadata
+            // INPLACE in milliseconds instead of rebuilding the entire table (COPY).
+            migrationBuilder.Sql("SET SESSION foreign_key_checks = 0;");
             migrationBuilder.AddForeignKey(
                 name: "FK_LicenseCodes_CommerceOrders_CommerceOrderId",
                 table: "LicenseCodes",
@@ -167,6 +172,7 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                 principalTable: "CommerceOrders",
                 principalColumn: "Id",
                 onDelete: ReferentialAction.SetNull);
+            migrationBuilder.Sql("SET SESSION foreign_key_checks = 1;");
         }
 
         /// <inheritdoc />

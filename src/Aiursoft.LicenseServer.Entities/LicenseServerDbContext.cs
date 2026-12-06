@@ -8,6 +8,8 @@ namespace Aiursoft.LicenseServer.Entities;
 [ExcludeFromCodeCoverage]
 public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbContext<User>(options), ICanMigrate
 {
+    public const int MigrationCommandTimeoutSeconds = 1800;
+
     public DbSet<GlobalSetting> GlobalSettings => Set<GlobalSetting>();
     public DbSet<LicensePoolState> LicensePoolStates => Set<LicensePoolState>();
     public DbSet<LicenseCode> LicenseCodes => Set<LicenseCode>();
@@ -133,8 +135,33 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .HasIndex(e => new { e.Environment, e.Status, e.ReceivedAtUtc });
     }
 
-    public virtual Task MigrateAsync(CancellationToken cancellationToken) =>
-        Database.MigrateAsync(cancellationToken);
+    public virtual async Task MigrateAsync(CancellationToken cancellationToken)
+    {
+        if (!Database.IsRelational())
+        {
+            await Database.MigrateAsync(cancellationToken);
+            return;
+        }
+
+        var previousTimeout = Database.GetCommandTimeout();
+        var timeoutOverridden = previousTimeout is null || MigrationCommandTimeoutSeconds > previousTimeout.Value;
+        if (timeoutOverridden)
+        {
+            Database.SetCommandTimeout(MigrationCommandTimeoutSeconds);
+        }
+
+        try
+        {
+            await Database.MigrateAsync(cancellationToken);
+        }
+        finally
+        {
+            if (timeoutOverridden)
+            {
+                Database.SetCommandTimeout(previousTimeout);
+            }
+        }
+    }
 
     public virtual Task<bool> CanConnectAsync() =>
         Database.CanConnectAsync();
