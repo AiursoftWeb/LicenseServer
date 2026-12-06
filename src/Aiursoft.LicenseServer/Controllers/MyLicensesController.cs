@@ -1,7 +1,9 @@
+using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.MyLicensesViewModels;
 using Aiursoft.LicenseServer.Services;
+using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
@@ -16,6 +18,7 @@ namespace Aiursoft.LicenseServer.Controllers;
 [LimitPerMin]
 public class MyLicensesController(
     UserManager<User> userManager,
+    IAuthorizationService authorizationService,
     TemplateDbContext db,
     LicenseManagementService licenseService,
     IPaddleSettingsProvider paddleSettingsProvider) : Controller
@@ -52,20 +55,26 @@ public class MyLicensesController(
             .ToListAsync(cancellationToken);
 
         var paddle = await paddleSettingsProvider.GetAsync();
+        var canUseSandboxCheckout = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var checkoutEnabled = paddle.IsCheckoutConfigured && (!paddle.IsSandbox || canUseSandboxCheckout);
+        var bindToken = checkoutEnabled
+            ? PaddleWebhookService.ComputeUserBindToken(user.Id, paddle.WebhookSecret)
+            : null;
 
         var model = new IndexViewModel
         {
             Licenses = licenses,
             Orders = orders,
             SupportSummary = LicenseManagementService.CalculateUnifiedSupportSummary(licenses),
-            PaddleCheckoutEnabled = paddle.IsCheckoutConfigured,
+            PaddleCheckoutEnabled = checkoutEnabled,
             PaddleIsSandbox = paddle.IsSandbox,
             PaddleEnvironmentName = paddle.EnvironmentName,
-            PaddleClientToken = paddle.IsCheckoutConfigured ? paddle.ClientToken : null,
-            PaddleProPriceId = paddle.IsCheckoutConfigured ? paddle.ProPriceId : null,
-            CurrentUserId = user.Id,
+            PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
+            PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
+            CurrentUserId = checkoutEnabled ? user.Id : null,
+            CurrentUserBindToken = bindToken,
             CurrentUserEmail = user.Email,
-            AutoOpenCheckout = buy && paddle.IsCheckoutConfigured,
+            AutoOpenCheckout = buy && checkoutEnabled,
             StatusMessage = TempData["StatusMessage"] as string,
             ErrorMessage = TempData["ErrorMessage"] as string
         };

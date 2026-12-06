@@ -70,6 +70,40 @@ public class PaddleWebhookService(
                CryptographicOperations.FixedTimeEquals(expectedBytes, actualBytes);
     }
 
+    public static string? ComputeUserBindToken(string? userId, string? secret)
+    {
+        if (string.IsNullOrWhiteSpace(userId) || string.IsNullOrWhiteSpace(secret))
+        {
+            return null;
+        }
+
+        var keyBytes = Encoding.UTF8.GetBytes(secret.Trim());
+        var payloadBytes = Encoding.UTF8.GetBytes($"user-bind:{userId.Trim()}");
+        var hashBytes = HMACSHA256.HashData(keyBytes, payloadBytes);
+        return Convert.ToHexStringLower(hashBytes);
+    }
+
+    public static bool VerifyUserBindToken(string? userId, string? candidateToken, string? secret)
+    {
+        if (string.IsNullOrWhiteSpace(userId) ||
+            string.IsNullOrWhiteSpace(candidateToken) ||
+            string.IsNullOrWhiteSpace(secret))
+        {
+            return false;
+        }
+
+        var expected = ComputeUserBindToken(userId, secret);
+        if (string.IsNullOrWhiteSpace(expected))
+        {
+            return false;
+        }
+
+        var expectedBytes = Encoding.UTF8.GetBytes(expected);
+        var actualBytes = Encoding.UTF8.GetBytes(candidateToken.Trim().ToLowerInvariant());
+        return expectedBytes.Length == actualBytes.Length &&
+               CryptographicOperations.FixedTimeEquals(expectedBytes, actualBytes);
+    }
+
     public async Task<PaddleWebhookProcessResult> ProcessWebhookAsync(
         string rawBody,
         PaddleSettings settings,
@@ -245,16 +279,7 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, $"Only Paid or FulfillmentFailed orders can be retried (current status: {order.Status}).");
         }
 
-        // Opportunistically bind if buyer registered an account with the same email; guest checkout still fulfills unbound.
-        if (string.IsNullOrWhiteSpace(order.UserId) && !string.IsNullOrWhiteSpace(order.CustomerEmail))
-        {
-            var matchedUser = await FindUserByEmailAsync(order.CustomerEmail, cancellationToken);
-            if (matchedUser != null)
-            {
-                order.UserId = matchedUser.Id;
-            }
-        }
-
+        // Keep guest orders unbound so buyers or gift recipients can choose which account redeems the code.
         var (fulfilled, note, _) = await FulfillOrderLicensesAsync(
             order,
             issuedByUserId: actorUserId,
@@ -373,20 +398,25 @@ public class PaddleWebhookService(
         }
 
         var customUserId = customData?["user_id"]?.Value<string>()?.Trim();
+        var customUserBindToken = customData?["user_bind_token"]?.Value<string>()?.Trim();
         User? buyerUser = null;
         if (!string.IsNullOrWhiteSpace(customUserId))
         {
-            buyerUser = await db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == customUserId, cancellationToken);
+            if (VerifyUserBindToken(customUserId, customUserBindToken, settings.WebhookSecret))
+            {
+                buyerUser = await db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == customUserId, cancellationToken);
+            }
+            else
+            {
+                logger.LogWarning(
+                    "Ignored unverified custom_data.user_id on Paddle transaction {TransactionId}; fulfilling as unbound guest order.",
+                    transactionId);
+            }
         }
 
         if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId))
         {
             customerEmail = await paddleApiClient.GetCustomerEmailAsync(settings, customerId, cancellationToken);
-        }
-
-        if (buyerUser == null && !string.IsNullOrWhiteSpace(customerEmail))
-        {
-            buyerUser = await FindUserByEmailAsync(customerEmail, cancellationToken);
         }
 
         if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(buyerUser?.Email))
@@ -770,19 +800,6 @@ public class PaddleWebhookService(
         return (WebhookEventStatus.Processed,
             $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
             order.Id);
-    }
-
-    private async Task<User?> FindUserByEmailAsync(string? email, CancellationToken cancellationToken)
-    {
-        if (string.IsNullOrWhiteSpace(email))
-        {
-            return null;
-        }
-
-        var normalized = email.Trim().ToUpperInvariant();
-        return await db.Users
-            .AsNoTracking()
-            .FirstOrDefaultAsync(u => u.NormalizedEmail == normalized, cancellationToken);
     }
 
     private static (int Quantity, string? PriceId) ExtractEligibleQuantityAndPrice(JObject data, string configuredProPriceId)

@@ -30,6 +30,8 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public string? CurrentUserId { get; set; }
 
+    public string? CurrentUserBindToken { get; set; }
+
     public string? CurrentUserEmail { get; set; }
 
     public bool AutoOpenCheckout { get; set; }

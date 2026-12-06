@@ -68,8 +68,14 @@ public class PaddleBillingTests : TestBase
         string? invoiceNumber = null,
         string? fee = null,
         string? earnings = null,
-        string? claimToken = null)
+        string? claimToken = null,
+        string? userBindToken = null,
+        bool includeValidUserBindToken = true)
     {
+        var effectiveBindToken = userBindToken ?? (includeValidUserBindToken && !string.IsNullOrWhiteSpace(userId)
+            ? PaddleWebhookService.ComputeUserBindToken(userId, TestWebhookSecret)
+            : null);
+
         return new
         {
             event_id = eventId,
@@ -86,6 +92,7 @@ public class PaddleBillingTests : TestBase
                 custom_data = new
                 {
                     user_id = userId,
+                    user_bind_token = effectiveBindToken,
                     customer_email = email,
                     environment,
                     claim_token = claimToken
@@ -172,6 +179,41 @@ public class PaddleBillingTests : TestBase
     }
 
     [TestMethod]
+    public async Task SandboxCheckout_IsRestrictedToLicenseAdmins_AndNeverExposedToPublic()
+    {
+        // 1. Anonymous visitor in Sandbox mode must NOT receive Sandbox client token / price ID or poll OrderStatus.
+        var anonBuyResp = await Http.GetAsync("/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, anonBuyResp.StatusCode);
+        var anonBuyHtml = await anonBuyResp.Content.ReadAsStringAsync();
+        Assert.DoesNotContain(TestClientToken, anonBuyHtml);
+        Assert.DoesNotContain(TestProPriceId, anonBuyHtml);
+        Assert.Contains("internal Sandbox verification", anonBuyHtml);
+
+        var anonCsrf = await GetAntiCsrfToken("/Buy");
+        var anonStatusResp = await PostGuestOrderStatusAsync(anonCsrf, "txn_any", "0123456789abcdef0123456789abcdef");
+        Assert.AreEqual(HttpStatusCode.Forbidden, anonStatusResp.StatusCode);
+
+        // 2. Regular signed-in user must also be blocked from Sandbox checkout on /Buy and /MyLicenses.
+        await RegisterAndLoginAsync();
+        var userMyLicensesResp = await Http.GetAsync("/MyLicenses");
+        Assert.AreEqual(HttpStatusCode.OK, userMyLicensesResp.StatusCode);
+        var userMyLicensesHtml = await userMyLicensesResp.Content.ReadAsStringAsync();
+        Assert.DoesNotContain(TestClientToken, userMyLicensesHtml);
+        Assert.DoesNotContain(TestProPriceId, userMyLicensesHtml);
+
+        // 3. Authorized license admin receives Sandbox checkout config + HMAC user bind token, never secrets.
+        await LoginAsAdmin();
+        var adminBuyResp = await Http.GetAsync("/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, adminBuyResp.StatusCode);
+        var adminBuyHtml = await adminBuyResp.Content.ReadAsStringAsync();
+        Assert.Contains(TestClientToken, adminBuyHtml);
+        Assert.Contains(TestProPriceId, adminBuyHtml);
+        Assert.Contains("Test Guest Checkout (Unbound)", adminBuyHtml);
+        Assert.DoesNotContain(TestApiKey, adminBuyHtml);
+        Assert.DoesNotContain(TestWebhookSecret, adminBuyHtml);
+    }
+
+    [TestMethod]
     public async Task FullLifecycle_CheckoutIdempotencyRepeatPurchaseAndRefundRevocation()
     {
         var (email, _) = await RegisterAndLoginAsync();
@@ -184,15 +226,25 @@ public class PaddleBillingTests : TestBase
             buyerUserId = user.Id;
         }
 
-        // 1. MyLicenses renders Sandbox banner + Buy button, never leaks API key or webhook secret.
-        var myLicensesResp = await Http.GetAsync("/MyLicenses");
-        Assert.AreEqual(HttpStatusCode.OK, myLicensesResp.StatusCode);
-        var myLicensesHtml = await myLicensesResp.Content.ReadAsStringAsync();
-        Assert.Contains(TestClientToken, myLicensesHtml);
-        Assert.Contains(TestProPriceId, myLicensesHtml);
-        Assert.Contains("Sandbox", myLicensesHtml);
-        Assert.DoesNotContain(TestApiKey, myLicensesHtml);
-        Assert.DoesNotContain(TestWebhookSecret, myLicensesHtml);
+        // 1. Admin /MyLicenses renders Sandbox banner + Buy button + user bind token, never leaks API key or webhook secret.
+        await LoginAsAdmin();
+        var adminMyLicensesResp = await Http.GetAsync("/MyLicenses");
+        Assert.AreEqual(HttpStatusCode.OK, adminMyLicensesResp.StatusCode);
+        var adminMyLicensesHtml = await adminMyLicensesResp.Content.ReadAsStringAsync();
+        Assert.Contains(TestClientToken, adminMyLicensesHtml);
+        Assert.Contains(TestProPriceId, adminMyLicensesHtml);
+        Assert.Contains("data-paddle-user-bind-token", adminMyLicensesHtml);
+        Assert.Contains("Sandbox", adminMyLicensesHtml);
+        Assert.DoesNotContain(TestApiKey, adminMyLicensesHtml);
+        Assert.DoesNotContain(TestWebhookSecret, adminMyLicensesHtml);
+
+        // Switch back to buyer account for buyer lifecycle assertions.
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/MyLicenses");
+        await PostForm("/Account/Login", new Dictionary<string, string>
+        {
+            { "EmailOrUserName", email },
+            { "Password", "Test-Password-123" }
+        }, tokenUrl: "/Account/Login");
 
         // 2. Non-paid lifecycle events must never issue licenses.
         var createdResp = await PostSignedWebhookAsync(
@@ -210,7 +262,7 @@ public class PaddleBillingTests : TestBase
             Assert.AreEqual(0, await db.CommerceOrders.CountAsync());
         }
 
-        // 3. transaction.paid fulfills exactly 1 license code bound to buyerUserId.
+        // 3. transaction.paid with verified user_bind_token fulfills exactly 1 license code bound to buyerUserId.
         var paidPayload = BuildTransactionEvent("evt_paid_1", "transaction.paid", "txn_life_1", "paid", buyerUserId, email);
         var paidResp = await PostSignedWebhookAsync(paidPayload);
         Assert.AreEqual(HttpStatusCode.OK, paidResp.StatusCode);
@@ -342,119 +394,51 @@ public class PaddleBillingTests : TestBase
     }
 
     [TestMethod]
-    public async Task GuestCheckout_AnonymousBuyImmediateRevealOptionalRedeemAndRefund_WorksEndToEnd()
+    public async Task ForgedUserId_AndAnonymousOrderWithExistingEmail_StayUnboundForManualRedeem()
     {
-        // 1. Anonymous visitor accesses /Buy without signing in; receives checkout config without secret leaks.
-        var buyResp = await Http.GetAsync("/Buy");
-        Assert.AreEqual(HttpStatusCode.OK, buyResp.StatusCode);
-        var buyHtml = await buyResp.Content.ReadAsStringAsync();
-        Assert.Contains(TestClientToken, buyHtml);
-        Assert.Contains(TestProPriceId, buyHtml);
-        Assert.Contains("No Account Required", buyHtml);
-        Assert.DoesNotContain(TestApiKey, buyHtml);
-        Assert.DoesNotContain(TestWebhookSecret, buyHtml);
+        var (existingEmail, _) = await RegisterAndLoginAsync();
+        string existingUserId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            existingUserId = (await db.Users.SingleAsync(u => u.Email == existingEmail)).Id;
+        }
 
-        var csrfToken = await GetAntiCsrfToken("/Buy");
-
-        // 2. Guest completes Paddle checkout with NO user_id and an unregistered email + random claim_token.
-        var guestEmail = $"guest-buyer-{Guid.NewGuid():N}@example.com";
-        var claimToken = $"{Guid.NewGuid():N}{Guid.NewGuid():N}";
-        var guestPaidResp = await PostSignedWebhookAsync(
+        // 1. Forged custom_data.user_id without a valid HMAC user_bind_token must NOT bind to victim's account.
+        var forgedResp = await PostSignedWebhookAsync(
             BuildTransactionEvent(
-                "evt_guest_paid_1",
+                "evt_forged_uid",
                 "transaction.completed",
-                "txn_guest_1",
+                "txn_forged_uid",
+                "completed",
+                userId: existingUserId,
+                email: "attacker@example.com",
+                includeValidUserBindToken: false));
+        Assert.AreEqual(HttpStatusCode.OK, forgedResp.StatusCode);
+
+        // 2. Anonymous guest checkout using an email that matches an existing account must remain unbound (gift-friendly).
+        var guestGiftResp = await PostSignedWebhookAsync(
+            BuildTransactionEvent(
+                "evt_guest_gift",
+                "transaction.completed",
+                "txn_guest_gift",
                 "completed",
                 userId: null,
-                email: guestEmail,
-                invoiceNumber: "INV-GUEST-001",
-                claimToken: claimToken));
-        Assert.AreEqual(HttpStatusCode.OK, guestPaidResp.StatusCode);
-
-        string issuedDisplayCode;
-        using (var scope = Server!.Services.CreateScope())
-        {
-            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
-            var order = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == "txn_guest_1");
-            Assert.AreEqual(CommerceOrderStatus.Fulfilled, order.Status);
-            Assert.IsNull(order.UserId);
-            Assert.AreEqual(guestEmail, order.CustomerEmail);
-            Assert.IsNotNull(order.ClaimTokenHash);
-            Assert.HasCount(1, order.LicenseCodes);
-
-            var license = order.LicenseCodes.Single();
-            Assert.AreEqual(LicenseCodeStatus.Issued, license.Status);
-            Assert.AreEqual(LicenseIssueChannel.Paddle, license.Channel);
-            Assert.IsNull(license.OwnerUserId);
-            Assert.IsNotNull(license.SupportStartAtUtc);
-            Assert.IsNotNull(license.SupportExpiresAtUtc);
-            Assert.IsGreaterThan(360, (license.SupportExpiresAtUtc.Value - DateTime.UtcNow).TotalDays);
-            issuedDisplayCode = LicenseCodeFormatter.FormatDisplay(license.Code);
-        }
-
-        // 3. Unauthorized callers with wrong/missing claimToken cannot view the guest's activation code.
-        var wrongClaimResp = await PostGuestOrderStatusAsync(csrfToken, "txn_guest_1", "wrong-claim-token-that-is-long-enough-123456");
-        Assert.AreEqual(HttpStatusCode.OK, wrongClaimResp.StatusCode);
-        var wrongClaimJson = JObject.Parse(await wrongClaimResp.Content.ReadAsStringAsync());
-        Assert.IsFalse(wrongClaimJson["found"]?.Value<bool>() ?? true);
-        Assert.IsEmpty(wrongClaimJson["codes"] as JArray ?? new JArray());
-
-        // 4. Guest browser with matching claimToken receives the exact activation code immediately!
-        var validClaimResp = await PostGuestOrderStatusAsync(csrfToken, "txn_guest_1", claimToken);
-        Assert.AreEqual(HttpStatusCode.OK, validClaimResp.StatusCode);
-        var validClaimJson = JObject.Parse(await validClaimResp.Content.ReadAsStringAsync());
-        Assert.IsTrue(validClaimJson["found"]?.Value<bool>() ?? false);
-        Assert.IsTrue(validClaimJson["fulfilled"]?.Value<bool>() ?? false);
-        Assert.IsFalse(validClaimJson["boundToAccount"]?.Value<bool>() ?? true);
-        Assert.AreEqual(guestEmail, validClaimJson["customerEmail"]?.Value<string>());
-        var returnedCodes = validClaimJson["codes"]?.Values<string>().ToList() ?? [];
-        Assert.HasCount(1, returnedCodes);
-        Assert.AreEqual(issuedDisplayCode, returnedCodes[0]);
-
-        // 5. Guest can immediately precheck the code with zero Aiursoft account!
-        using (var precheckReq = new HttpRequestMessage(HttpMethod.Post, "/api/pro/precheck"))
-        {
-            precheckReq.Content = new StringContent(
-                JsonConvert.SerializeObject(new { code = issuedDisplayCode }),
-                Encoding.UTF8,
-                "application/json");
-            var precheckResp = await Http.SendAsync(precheckReq);
-            Assert.AreEqual(HttpStatusCode.OK, precheckResp.StatusCode);
-            var precheckJson = JObject.Parse(await precheckResp.Content.ReadAsStringAsync());
-            Assert.IsTrue(precheckJson["valid"]?.Value<bool>() ?? false);
-            Assert.IsTrue(precheckJson["eligible"]?.Value<bool>() ?? false);
-        }
-
-        // 6. Later, guest optionally registers an Aiursoft account and Redeems the code to manage devices.
-        var (registeredEmail, _) = await RegisterAndLoginAsync();
-        var redeemResp = await PostForm(
-            "/MyLicenses/Redeem",
-            new Dictionary<string, string> { { "redeemCodeInput", issuedDisplayCode } },
-            tokenUrl: "/MyLicenses");
-        AssertRedirect(redeemResp, "/MyLicenses");
+                email: existingEmail));
+        Assert.AreEqual(HttpStatusCode.OK, guestGiftResp.StatusCode);
 
         using (var scope = Server!.Services.CreateScope())
         {
             var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
-            var user = await db.Users.SingleAsync(u => u.Email == registeredEmail);
-            var license = await db.LicenseCodes.SingleAsync(c => c.ExternalOrderId == "txn_guest_1");
-            Assert.AreEqual(user.Id, license.OwnerUserId);
-            Assert.IsNotNull(license.BoundAtUtc);
+            var forgedOrder = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == "txn_forged_uid");
+            Assert.IsNull(forgedOrder.UserId);
+            Assert.IsNull(forgedOrder.LicenseCodes.Single().OwnerUserId);
+
+            var giftOrder = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == "txn_guest_gift");
+            Assert.IsNull(giftOrder.UserId);
+            Assert.AreEqual(existingEmail, giftOrder.CustomerEmail);
+            Assert.IsNull(giftOrder.LicenseCodes.Single().OwnerUserId);
         }
-
-        // 7. Full refund revokes the guest's license even after Redeem, and /Buy/OrderStatus no longer returns active codes.
-        var refundResp = await PostSignedWebhookAsync(
-            BuildAdjustmentEvent("evt_guest_refund", "adjustment.updated", "adj_guest_1", "txn_guest_1", "refund", "full", "approved", 2900));
-        Assert.AreEqual(HttpStatusCode.OK, refundResp.StatusCode);
-
-        var postRefundCsrf = await GetAntiCsrfToken("/Buy");
-        var postRefundStatus = await PostGuestOrderStatusAsync(postRefundCsrf, "txn_guest_1", claimToken);
-        Assert.AreEqual(HttpStatusCode.OK, postRefundStatus.StatusCode);
-        var postRefundJson = JObject.Parse(await postRefundStatus.Content.ReadAsStringAsync());
-        Assert.IsTrue(postRefundJson["found"]?.Value<bool>() ?? false);
-        Assert.IsFalse(postRefundJson["fulfilled"]?.Value<bool>() ?? true);
-        Assert.AreEqual("Refunded", postRefundJson["status"]?.Value<string>());
-        Assert.IsEmpty(postRefundJson["codes"] as JArray ?? new JArray());
     }
 
     [TestMethod]
@@ -525,5 +509,208 @@ public class PaddleBillingTests : TestBase
             new Dictionary<string, string>(),
             tokenUrl: "/CommerceAdmin");
         AssertRedirect(resendResp, "/CommerceAdmin");
+    }
+
+    [TestMethod]
+    public async Task ConcurrentIssueNextCode_AlwaysIssuesDistinctCodes()
+    {
+        var issueTasks = Enumerable.Range(0, 8).Select(async i =>
+        {
+            using var scope = Server!.Services.CreateScope();
+            var svc = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var code = await svc.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Paddle,
+                issuedByUserId: null,
+                externalOrderId: $"txn_concurrent_{i}");
+            return code.Code;
+        }).ToArray();
+
+        var issuedCodes = await Task.WhenAll(issueTasks);
+        Assert.AreEqual(8, issuedCodes.Distinct().Count());
+    }
+}
+
+[TestClass]
+public class PaddleLiveCheckoutTests : TestBase
+{
+    private const string LiveWebhookSecret = "pdl_ntfset_live_secret_987654321";
+    private const string LiveApiKey = "pdl_live_apikey_secret_123456";
+    private const string LiveClientToken = "live_integration_client_token_xyz";
+    private const string LiveProPriceId = "pri_01live_pro_29usd";
+
+    protected override string[] ServerArguments =>
+    [
+        "GlobalSettings:Paddle_Enabled=True",
+        "GlobalSettings:Paddle_Environment=Live",
+        $"GlobalSettings:Paddle_ClientToken={LiveClientToken}",
+        $"GlobalSettings:Paddle_ApiKey={LiveApiKey}",
+        $"GlobalSettings:Paddle_WebhookSecret={LiveWebhookSecret}",
+        $"GlobalSettings:Paddle_ProPriceId={LiveProPriceId}"
+    ];
+
+    protected override async Task PrepareServerAsync(IHost server)
+    {
+        var poolService = server.Services.GetRequiredService<LicensePoolService>();
+        await poolService.EnsurePoolInitializedAsync();
+    }
+
+    private async Task<HttpResponseMessage> PostSignedLiveWebhookAsync(object payload)
+    {
+        var rawBody = JsonConvert.SerializeObject(payload);
+        var ts = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+        var signature = PaddleSignatureVerifier.ComputeSignatureHeader(rawBody, LiveWebhookSecret, ts);
+        using var request = new HttpRequestMessage(HttpMethod.Post, "/api/webhooks/paddle");
+        request.Content = new StringContent(rawBody, Encoding.UTF8, "application/json");
+        request.Headers.Add("Paddle-Signature", signature);
+        return await Http.SendAsync(request);
+    }
+
+    private async Task<HttpResponseMessage> PostGuestOrderStatusAsync(string csrfToken, string transactionId, string? claimToken)
+    {
+        using var request = new HttpRequestMessage(HttpMethod.Post, "/Buy/OrderStatus");
+        request.Headers.Add("RequestVerificationToken", csrfToken);
+        request.Content = new StringContent(
+            JsonConvert.SerializeObject(new { transactionId, claimToken }),
+            Encoding.UTF8,
+            "application/json");
+        return await Http.SendAsync(request);
+    }
+
+    [TestMethod]
+    public async Task LiveGuestCheckout_AnonymousBuyImmediateRevealOptionalRedeemAndRefund_WorksEndToEnd()
+    {
+        // 1. In Live mode, anonymous visitor accesses /Buy without signing in and gets checkout config without leaking secrets.
+        var buyResp = await Http.GetAsync("/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, buyResp.StatusCode);
+        var buyHtml = await buyResp.Content.ReadAsStringAsync();
+        Assert.Contains(LiveClientToken, buyHtml);
+        Assert.Contains(LiveProPriceId, buyHtml);
+        Assert.Contains("No Account Required", buyHtml);
+        Assert.DoesNotContain(LiveApiKey, buyHtml);
+        Assert.DoesNotContain(LiveWebhookSecret, buyHtml);
+
+        var csrfToken = await GetAntiCsrfToken("/Buy");
+
+        // 2. Guest completes Live Paddle checkout with NO user_id + random claim_token.
+        var guestEmail = $"guest-live-{Guid.NewGuid():N}@example.com";
+        var claimToken = $"{Guid.NewGuid():N}{Guid.NewGuid():N}";
+        var guestPaidResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = "evt_live_guest_1",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_live_guest_1",
+            data = new
+            {
+                id = "txn_live_guest_1",
+                status = "completed",
+                customer_id = "ctm_01liveguest",
+                currency_code = "USD",
+                invoice_number = "INV-LIVE-001",
+                custom_data = new
+                {
+                    customer_email = guestEmail,
+                    environment = "Live",
+                    claim_token = claimToken
+                },
+                items = new[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900",
+                        currency_code = "USD"
+                    }
+                },
+                address = new { country_code = "US" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, guestPaidResp.StatusCode);
+
+        string issuedDisplayCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var order = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == "txn_live_guest_1");
+            Assert.AreEqual(CommerceEnvironment.Live, order.Environment);
+            Assert.AreEqual(CommerceOrderStatus.Fulfilled, order.Status);
+            Assert.IsNull(order.UserId);
+            Assert.AreEqual(guestEmail, order.CustomerEmail);
+            Assert.HasCount(1, order.LicenseCodes);
+
+            var license = order.LicenseCodes.Single();
+            Assert.IsNull(license.OwnerUserId);
+            Assert.IsNotNull(license.SupportExpiresAtUtc);
+            issuedDisplayCode = LicenseCodeFormatter.FormatDisplay(license.Code);
+        }
+
+        // 3. Wrong claim_token returns hidden pending response.
+        var wrongClaimResp = await PostGuestOrderStatusAsync(csrfToken, "txn_live_guest_1", "wrong-claim-token-that-is-long-enough-123456");
+        Assert.AreEqual(HttpStatusCode.OK, wrongClaimResp.StatusCode);
+        var wrongClaimJson = JObject.Parse(await wrongClaimResp.Content.ReadAsStringAsync());
+        Assert.IsFalse(wrongClaimJson["found"]?.Value<bool>() ?? true);
+        Assert.IsEmpty(wrongClaimJson["codes"] as JArray ?? new JArray());
+
+        // 4. Matching claim_token immediately reveals the activation code to the guest browser.
+        var validClaimResp = await PostGuestOrderStatusAsync(csrfToken, "txn_live_guest_1", claimToken);
+        Assert.AreEqual(HttpStatusCode.OK, validClaimResp.StatusCode);
+        var validClaimJson = JObject.Parse(await validClaimResp.Content.ReadAsStringAsync());
+        Assert.IsTrue(validClaimJson["found"]?.Value<bool>() ?? false);
+        Assert.IsTrue(validClaimJson["fulfilled"]?.Value<bool>() ?? false);
+        Assert.IsFalse(validClaimJson["boundToAccount"]?.Value<bool>() ?? true);
+        Assert.AreEqual(issuedDisplayCode, validClaimJson["codes"]?[0]?.Value<string>());
+
+        // 5. Guest optionally signs up and Redeems the code to manage devices.
+        var (registeredEmail, _) = await RegisterAndLoginAsync();
+        var redeemResp = await PostForm(
+            "/MyLicenses/Redeem",
+            new Dictionary<string, string> { { "redeemCodeInput", issuedDisplayCode } },
+            tokenUrl: "/MyLicenses");
+        AssertRedirect(redeemResp, "/MyLicenses");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var user = await db.Users.SingleAsync(u => u.Email == registeredEmail);
+            var license = await db.LicenseCodes.SingleAsync(c => c.ExternalOrderId == "txn_live_guest_1");
+            Assert.AreEqual(user.Id, license.OwnerUserId);
+        }
+
+        // 6. Full refund revokes the guest's license even after Redeem.
+        var refundResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = "evt_live_guest_refund",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_live_guest_refund",
+            data = new
+            {
+                id = "adj_live_guest_1",
+                action = "refund",
+                type = "full",
+                transaction_id = "txn_live_guest_1",
+                status = "approved",
+                currency_code = "USD",
+                totals = new { subtotal = "2900", tax = "0", total = "2900", currency_code = "USD" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, refundResp.StatusCode);
+
+        var postRefundCsrf = await GetAntiCsrfToken("/Buy");
+        var postRefundStatus = await PostGuestOrderStatusAsync(postRefundCsrf, "txn_live_guest_1", claimToken);
+        Assert.AreEqual(HttpStatusCode.OK, postRefundStatus.StatusCode);
+        var postRefundJson = JObject.Parse(await postRefundStatus.Content.ReadAsStringAsync());
+        Assert.AreEqual("Refunded", postRefundJson["status"]?.Value<string>());
+        Assert.IsEmpty(postRefundJson["codes"] as JArray ?? new JArray());
     }
 }

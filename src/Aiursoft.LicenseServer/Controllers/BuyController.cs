@@ -1,4 +1,5 @@
 using System.Security.Cryptography;
+using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.BuyViewModels;
@@ -24,6 +25,7 @@ public sealed class GuestOrderStatusRequest
 [LimitPerMin]
 public class BuyController(
     UserManager<User> userManager,
+    IAuthorizationService authorizationService,
     TemplateDbContext db,
     IPaddleSettingsProvider paddleSettingsProvider) : Controller
 {
@@ -37,18 +39,28 @@ public class BuyController(
             currentUser = await userManager.GetUserAsync(User);
         }
 
+        var canUseSandboxCheckout = currentUser != null &&
+                                    (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var sandboxRestricted = paddle.IsCheckoutConfigured && paddle.IsSandbox && !canUseSandboxCheckout;
+        var checkoutEnabled = paddle.IsCheckoutConfigured && !sandboxRestricted;
+        var bindToken = checkoutEnabled && currentUser != null
+            ? PaddleWebhookService.ComputeUserBindToken(currentUser.Id, paddle.WebhookSecret)
+            : null;
+
         var model = new IndexViewModel
         {
             IsSignedIn = currentUser != null,
-            PaddleCheckoutEnabled = paddle.IsCheckoutConfigured,
+            PaddleCheckoutEnabled = checkoutEnabled,
             PaddleIsSandbox = paddle.IsSandbox,
+            SandboxRestrictedForPublic = sandboxRestricted,
             PaddleEnvironmentName = paddle.EnvironmentName,
-            PaddleClientToken = paddle.IsCheckoutConfigured ? paddle.ClientToken : null,
-            PaddleProPriceId = paddle.IsCheckoutConfigured ? paddle.ProPriceId : null,
-            CurrentUserId = currentUser?.Id,
+            PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
+            PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
+            CurrentUserId = checkoutEnabled ? currentUser?.Id : null,
+            CurrentUserBindToken = bindToken,
             CurrentUserEmail = currentUser?.Email,
             InitialClaimToken = RandomNumberGenerator.GetHexString(64, lowercase: true),
-            AutoOpenCheckout = autoOpen && paddle.IsCheckoutConfigured
+            AutoOpenCheckout = autoOpen && checkoutEnabled
         };
 
         return this.SimpleView(model);
@@ -60,12 +72,28 @@ public class BuyController(
         [FromBody] GuestOrderStatusRequest? request,
         CancellationToken cancellationToken)
     {
+        var paddle = await paddleSettingsProvider.GetAsync();
+        if (paddle.IsSandbox)
+        {
+            var canUseSandboxCheckout = User.Identity?.IsAuthenticated == true &&
+                                        (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+            if (!canUseSandboxCheckout)
+            {
+                return StatusCode(StatusCodes.Status403Forbidden, new
+                {
+                    found = false,
+                    fulfilled = false,
+                    status = "SandboxRestricted",
+                    codes = Array.Empty<string>()
+                });
+            }
+        }
+
         if (request == null || string.IsNullOrWhiteSpace(request.TransactionId))
         {
             return BadRequest(new { found = false, fulfilled = false, status = "InvalidRequest", codes = Array.Empty<string>() });
         }
 
-        var paddle = await paddleSettingsProvider.GetAsync();
         var trimmedTxId = request.TransactionId.Trim();
 
         var order = await db.CommerceOrders

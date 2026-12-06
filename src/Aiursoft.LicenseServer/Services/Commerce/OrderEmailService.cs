@@ -206,7 +206,9 @@ public class OrderEmailService(
         text.AppendLine($"  Merchant of Record: {order.SellerParty}");
         text.AppendLine($"  Product Supplier: {order.OurLegalEntity}");
         text.AppendLine();
-        text.AppendLine("Keep this email for your records. Need help? Visit https://www.anduinos.com/refund.html or https://licenses.anduinos.com/MyLicenses");
+        text.AppendLine("Invoices & Refunds: Manage your invoice or request a refund/statutory withdrawal via the Paddle buyer portal at https://paddle.net/");
+        text.AppendLine("Terms of Service: https://www.anduinos.com/terms.html | Refund Policy: https://www.anduinos.com/refund.html");
+        text.AppendLine($"Keep this email for your records. Manage devices or open support tickets anytime at {myLicensesUrl}");
 
         // HTML version
         var html = new StringBuilder();
@@ -263,7 +265,8 @@ public class OrderEmailService(
         AppendRow(html, "Product Supplier", order.OurLegalEntity);
         html.AppendLine("</table>");
 
-        html.AppendLine("<p style=\"margin:20px 0 0;font-size:12px;color:#6b7280;\">Please keep this email in a safe place. Once activated online, AnduinOS 2 Pro continues working permanently even offline. Your files and encrypted disks always remain yours.</p>");
+        html.AppendLine("<p style=\"margin:20px 0 8px;font-size:12px;color:#6b7280;\">Please keep this email in a safe place. Once activated online, AnduinOS 2 Pro continues working permanently even offline. Your files and encrypted disks always remain yours.</p>");
+        html.AppendLine("<p style=\"margin:0;font-size:12px;color:#6b7280;\">Manage invoices or refund/withdrawal requests via <a href=\"https://paddle.net/\" style=\"color:#2563eb;\">paddle.net</a> &middot; <a href=\"https://www.anduinos.com/terms.html\" style=\"color:#2563eb;\">Terms of Service</a> &middot; <a href=\"https://www.anduinos.com/refund.html\" style=\"color:#2563eb;\">Refund Policy</a></p>");
         html.AppendLine("</div>");
         html.AppendLine("</div>");
         html.AppendLine("</body></html>");

@@ -15,6 +15,8 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public bool PaddleIsSandbox { get; set; }
 
+    public bool SandboxRestrictedForPublic { get; set; }
+
     public string PaddleEnvironmentName { get; set; } = "Sandbox";
 
     public string? PaddleClientToken { get; set; }
@@ -22,6 +24,8 @@ public class IndexViewModel : UiStackLayoutViewModel
     public string? PaddleProPriceId { get; set; }
 
     public string? CurrentUserId { get; set; }
+
+    public string? CurrentUserBindToken { get; set; }
 
     public string? CurrentUserEmail { get; set; }
 

@@ -66,6 +66,27 @@ public class OrderEmailServiceTests
         Assert.Contains("Redeem Activation Code", email.HtmlBody);
         Assert.Contains("Paddle", email.HtmlBody);
         Assert.Contains("AIURSOFT LIMITED", email.HtmlBody);
+        Assert.Contains("https://paddle.net/", email.TextBody);
+        Assert.Contains("https://www.anduinos.com/terms.html", email.HtmlBody);
+        Assert.Contains("https://www.anduinos.com/refund.html", email.HtmlBody);
+    }
+
+    [TestMethod]
+    public void UserBindToken_ComputeAndVerify_ShouldEnforceConstantTimeHmacMatch()
+    {
+        const string secret = "pdl_ntfset_bind_token_test_secret";
+        const string userId = "user-abc-123";
+
+        Assert.IsNull(PaddleWebhookService.ComputeUserBindToken(null, secret));
+        Assert.IsNull(PaddleWebhookService.ComputeUserBindToken(userId, ""));
+
+        var token = PaddleWebhookService.ComputeUserBindToken(userId, secret);
+        Assert.IsNotNull(token);
+        Assert.AreEqual(64, token.Length);
+        Assert.IsTrue(PaddleWebhookService.VerifyUserBindToken(userId, token, secret));
+        Assert.IsFalse(PaddleWebhookService.VerifyUserBindToken("other-user", token, secret));
+        Assert.IsFalse(PaddleWebhookService.VerifyUserBindToken(userId, token + "0", secret));
+        Assert.IsFalse(PaddleWebhookService.VerifyUserBindToken(userId, token, "wrong-secret"));
     }
 
     [TestMethod]

@@ -248,11 +248,11 @@
                                 else
                                 {
                                     <div class="d-flex flex-column gap-1">
-                                        @foreach (var code in order.LicenseCodes)
+                                        @foreach (var license in order.LicenseCodes)
                                         {
-                                            <a asp-controller="Licenses" asp-action="Details" asp-route-id="@code.Id" class="font-monospace small text-decoration-none">
-                                                @LicenseCodeFormatter.FormatMasked(code.Code)
-                                                <span class="badge bg-light text-dark border ms-1">@code.Status</span>
+                                            <a asp-controller="Licenses" asp-action="Details" asp-route-id="@license.Id" class="font-monospace small text-decoration-none">
+                                                @LicenseCodeFormatter.FormatMasked(license.Code)
+                                                <span class="badge bg-light text-dark border ms-1">@license.Status</span>
                                             </a>
                                         }
                                     </div>

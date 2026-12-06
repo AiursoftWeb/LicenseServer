@@ -28,6 +28,7 @@
             priceId: host.dataset.paddlePriceId || '',
             environment: host.dataset.paddleEnvironment || 'Sandbox',
             userId: host.dataset.paddleUserId || '',
+            userBindToken: host.dataset.paddleUserBindToken || '',
             email: host.dataset.paddleEmail || '',
             initialClaimToken: host.dataset.paddleClaimToken || '',
             statusUrl: host.dataset.paddleStatusUrl || '/MyLicenses/OrderStatus',
@@ -259,7 +260,7 @@
         return true;
     }
 
-    function openCheckout(config) {
+    function openCheckout(config, forceGuest = false) {
         if (!ensureInitialized(config)) {
             showFulfillmentBanner('warning', 'Paddle checkout script is still loading. Please try again in a moment.');
             return;
@@ -270,8 +271,9 @@
         const customData = {
             environment: config.environment
         };
-        if (config.userId) {
+        if (!forceGuest && config.userId && config.userBindToken) {
             customData.user_id = config.userId;
+            customData.user_bind_token = config.userBindToken;
         }
         if (activeClaimToken) {
             customData.claim_token = activeClaimToken;
@@ -287,7 +289,7 @@
             customData
         };
 
-        if (config.email) {
+        if (!forceGuest && config.email) {
             options.customer = { email: config.email };
         }
 
@@ -306,7 +308,8 @@
                 return;
             }
             event.preventDefault();
-            openCheckout(config);
+            const forceGuest = btn.dataset.paddleForceGuest === 'true';
+            openCheckout(config, forceGuest);
         });
 
         // Support Paddle Default Payment Links (?_ptxn=txn_...) automatically when Paddle.js loads.

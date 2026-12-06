@@ -29,6 +29,7 @@
          data-paddle-price-id="@Model.PaddleProPriceId"
          data-paddle-environment="@Model.PaddleEnvironmentName"
          data-paddle-user-id="@Model.CurrentUserId"
+         data-paddle-user-bind-token="@Model.CurrentUserBindToken"
          data-paddle-email="@Model.CurrentUserEmail"
          data-paddle-claim-token="@Model.InitialClaimToken"
          data-paddle-status-url="@Url.Action("OrderStatus", "Buy")"
@@ -121,7 +122,7 @@
                             </li>
                             <li class="d-flex align-items-start gap-2">
                                 <i data-lucide="check" class="text-success flex-shrink-0 mt-1" style="width: 18px; height: 18px;"></i>
-                                <span><strong>@Localizer["1 year of official support"]</strong> — @Localizer["4 urgent + 25 standard support tickets per year (optional free Aiursoft account used only when opening tickets or managing devices)."]</span>
+                                <span><strong>@Localizer["1 year of official support"]</strong> — @Localizer["4 urgent + 25 standard support tickets per year starting upon payment and code issuance (sign in and redeem your code to submit tickets or manage devices)."]</span>
                             </li>
                         </ul>
 
@@ -137,6 +138,12 @@
                                             <span class="badge bg-warning text-dark ms-1">@Localizer["Sandbox"]</span>
                                         }
                                     </button>
+                                    @if (Model.PaddleIsSandbox && Model.IsSignedIn)
+                                    {
+                                        <button type="button" class="btn btn-outline-secondary btn-lg" data-paddle-buy-btn data-paddle-force-guest="true">
+                                            @Localizer["Test Guest Checkout (Unbound)"]
+                                        </button>
+                                    }
                                     @if (!Model.IsSignedIn)
                                     {
                                         <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-secondary btn-lg">
@@ -149,6 +156,13 @@
                                             @Localizer["Signed in as"] <strong>@Model.CurrentUserEmail</strong> — @Localizer["your code will also be auto-linked to your account."]
                                         </span>
                                     }
+                                </div>
+                            }
+                            else if (Model.SandboxRestrictedForPublic)
+                            {
+                                <div class="alert alert-info mb-0">
+                                    @Localizer["Online checkout is currently in internal Sandbox verification and restricted to authorized administrators. Already have an activation code?"]
+                                    <a asp-controller="MyLicenses" asp-action="Index" class="alert-link">@Localizer["Redeem it here"]</a>.
                                 </div>
                             }
                             else
