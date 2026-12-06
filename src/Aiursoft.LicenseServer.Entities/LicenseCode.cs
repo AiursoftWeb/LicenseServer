@@ -68,6 +68,12 @@ public class LicenseCode
     [MaxLength(128)]
     public string? ExternalOrderId { get; set; }
 
+    public int? CommerceOrderId { get; set; }
+
+    [JsonIgnore]
+    [ForeignKey(nameof(CommerceOrderId))]
+    public CommerceOrder? CommerceOrder { get; set; }
+
     [MaxLength(500)]
     public string? IssueReason { get; set; }
 

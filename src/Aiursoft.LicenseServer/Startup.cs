@@ -11,6 +11,7 @@ using Aiursoft.LicenseServer.InMemory;
 using Aiursoft.LicenseServer.MySql;
 using Aiursoft.LicenseServer.Services.Authentication;
 using Aiursoft.LicenseServer.Services.BackgroundJobs;
+using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.LicenseServer.Services.Support;
 using Aiursoft.LicenseServer.Sqlite;
@@ -60,6 +61,8 @@ public class Startup : IWebStartup
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
         services.AddScoped<IAlertCenterSettingsProvider, AlertCenterSettingsProvider>();
         services.AddScoped<ISupportAlertCenterClient, SupportAlertCenterClient>();
+        services.AddScoped<IPaddleSettingsProvider, PaddleSettingsProvider>();
+        services.AddScoped<IPaddleApiClient, PaddleApiClient>();
         services.AddSingleton<NavigationState<Startup>>();
         services.AddHostedService<LicensePoolStartupService>();
 

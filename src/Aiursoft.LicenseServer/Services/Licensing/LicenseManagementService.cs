@@ -70,6 +70,7 @@ public class LicenseManagementService(
         int? maxActiveDevices = null,
         int? maxLifetimeDevices = null,
         string? ipAddress = null,
+        int? commerceOrderId = null,
         CancellationToken cancellationToken = default)
     {
         var state = await poolService.EnsurePoolInitializedAsync(cancellationToken);
@@ -90,6 +91,7 @@ public class LicenseManagementService(
         nextCode.IssuedByUserId = issuedByUserId;
         nextCode.RecipientNote = string.IsNullOrWhiteSpace(recipientNote) ? null : recipientNote.Trim();
         nextCode.ExternalOrderId = string.IsNullOrWhiteSpace(externalOrderId) ? null : externalOrderId.Trim();
+        nextCode.CommerceOrderId = commerceOrderId;
         nextCode.IssueReason = string.IsNullOrWhiteSpace(issueReason) ? null : issueReason.Trim();
 
         if (maxActiveDevices is > 0)

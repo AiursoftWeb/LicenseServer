@@ -1,0 +1,760 @@
+using System.Globalization;
+using Aiursoft.LicenseServer.Configuration;
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Licensing;
+using Aiursoft.Scanner.Abstractions;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
+
+namespace Aiursoft.LicenseServer.Services.Commerce;
+
+public record PaddleWebhookProcessResult(
+    bool Accepted,
+    bool Duplicate,
+    string EventId,
+    string EventType,
+    WebhookEventStatus Status,
+    string Message,
+    int? OrderId = null);
+
+public record OrderRetryFulfillmentResult(
+    bool Success,
+    string Message);
+
+public class PaddleWebhookService(
+    TemplateDbContext db,
+    LicenseManagementService licenseService,
+    IPaddleApiClient paddleApiClient,
+    ILogger<PaddleWebhookService> logger) : IScopedDependency
+{
+    private const int MaxAutoFulfillQuantity = 50;
+
+    public async Task<PaddleWebhookProcessResult> ProcessWebhookAsync(
+        string rawBody,
+        PaddleSettings settings,
+        string? remoteIp,
+        CancellationToken cancellationToken = default)
+    {
+        JObject root;
+        try
+        {
+            root = JObject.Parse(rawBody);
+        }
+        catch (JsonException ex)
+        {
+            logger.LogWarning(ex, "Received malformed JSON on Paddle webhook endpoint.");
+            return new PaddleWebhookProcessResult(
+                Accepted: false,
+                Duplicate: false,
+                EventId: string.Empty,
+                EventType: string.Empty,
+                Status: WebhookEventStatus.Failed,
+                Message: "Malformed JSON payload.");
+        }
+
+        var eventId = root["event_id"]?.Value<string>()?.Trim();
+        var eventType = root["event_type"]?.Value<string>()?.Trim();
+        var notificationId = root["notification_id"]?.Value<string>()?.Trim();
+        var occurredAtUtc = ParseUtcDateTime(root["occurred_at"]?.Value<string>());
+        var data = root["data"] as JObject;
+
+        if (string.IsNullOrWhiteSpace(eventId) || string.IsNullOrWhiteSpace(eventType) || data == null)
+        {
+            return new PaddleWebhookProcessResult(
+                Accepted: false,
+                Duplicate: false,
+                EventId: eventId ?? string.Empty,
+                EventType: eventType ?? string.Empty,
+                Status: WebhookEventStatus.Failed,
+                Message: "Missing required Paddle webhook fields (event_id, event_type, or data).");
+        }
+
+        // Layer 1 idempotency: Webhook Inbox deduplication on (Environment, Channel, EventId).
+        var webhookEvent = await db.CommerceWebhookEvents.FirstOrDefaultAsync(
+            e => e.Environment == settings.Environment &&
+                 e.Channel == LicenseIssueChannel.Paddle &&
+                 e.EventId == eventId,
+            cancellationToken);
+
+        if (webhookEvent != null && webhookEvent.Status is WebhookEventStatus.Processed or WebhookEventStatus.Ignored)
+        {
+            logger.LogInformation(
+                "Skipping duplicate Paddle webhook event {EventId} ({EventType}) in {Environment}.",
+                eventId, eventType, settings.EnvironmentName);
+            return new PaddleWebhookProcessResult(
+                Accepted: true,
+                Duplicate: true,
+                EventId: eventId,
+                EventType: eventType,
+                Status: webhookEvent.Status,
+                Message: "Duplicate webhook event ignored idempotently.");
+        }
+
+        var providerTransactionId = ExtractTransactionId(eventType, data);
+        var providerAdjustmentId = eventType.StartsWith("adjustment.", StringComparison.OrdinalIgnoreCase)
+            ? data["id"]?.Value<string>()?.Trim()
+            : null;
+
+        if (webhookEvent == null)
+        {
+            webhookEvent = new CommerceWebhookEvent
+            {
+                Environment = settings.Environment,
+                Channel = LicenseIssueChannel.Paddle,
+                EventId = eventId,
+                EventType = eventType,
+                NotificationId = notificationId,
+                ProviderTransactionId = providerTransactionId,
+                ProviderAdjustmentId = providerAdjustmentId,
+                OccurredAtUtc = occurredAtUtc,
+                ReceivedAtUtc = DateTime.UtcNow,
+                Status = WebhookEventStatus.Received,
+                RawPayload = rawBody
+            };
+            db.CommerceWebhookEvents.Add(webhookEvent);
+            try
+            {
+                await db.SaveChangesAsync(cancellationToken);
+            }
+            catch (DbUpdateException)
+            {
+                // Concurrent delivery of the exact same event_id hit the unique index.
+                db.Entry(webhookEvent).State = EntityState.Detached;
+                return new PaddleWebhookProcessResult(
+                    Accepted: true,
+                    Duplicate: true,
+                    EventId: eventId,
+                    EventType: eventType,
+                    Status: WebhookEventStatus.Ignored,
+                    Message: "Concurrent duplicate webhook event ignored idempotently.");
+            }
+        }
+        else
+        {
+            // Reprocessing a previously failed event.
+            webhookEvent.RawPayload = rawBody;
+            webhookEvent.Status = WebhookEventStatus.Received;
+            webhookEvent.ProcessingNote = null;
+            await db.SaveChangesAsync(cancellationToken);
+        }
+
+        try
+        {
+            var (status, note, orderId) = eventType.ToLowerInvariant() switch
+            {
+                "transaction.paid" or "transaction.completed" =>
+                    await HandleTransactionPaidOrCompletedAsync(eventId, eventType, data, settings, remoteIp, cancellationToken),
+                "transaction.canceled" =>
+                    await HandleTransactionCanceledAsync(eventId, data, settings, cancellationToken),
+                "adjustment.created" or "adjustment.updated" =>
+                    await HandleAdjustmentAsync(eventId, data, settings, remoteIp, cancellationToken),
+                "payout.created" or "payout.paid" =>
+                    (WebhookEventStatus.Ignored, "Payout settlement event recorded for reconciliation only (not recorded as duplicate sales revenue).", null),
+                _ =>
+                    (WebhookEventStatus.Ignored, $"Lifecycle event '{eventType}' recorded without fulfillment action.", null)
+            };
+
+            webhookEvent.Status = status;
+            webhookEvent.ProcessingNote = Truncate(note, 1000);
+            webhookEvent.ProcessedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync(cancellationToken);
+
+            return new PaddleWebhookProcessResult(
+                Accepted: true,
+                Duplicate: false,
+                EventId: eventId,
+                EventType: eventType,
+                Status: status,
+                Message: note,
+                OrderId: orderId);
+        }
+        catch (Exception ex)
+        {
+            logger.LogError(ex, "Error processing Paddle webhook {EventId} ({EventType}).", eventId, eventType);
+            webhookEvent.Status = WebhookEventStatus.Failed;
+            webhookEvent.ProcessingNote = Truncate(ex.Message, 1000);
+            webhookEvent.ProcessedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync(cancellationToken);
+            throw;
+        }
+    }
+
+    public async Task<OrderRetryFulfillmentResult> RetryFulfillmentAsync(
+        int orderId,
+        string actorUserId,
+        string? remoteIp,
+        CancellationToken cancellationToken = default)
+    {
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(o => o.Id == orderId, cancellationToken);
+
+        if (order == null)
+        {
+            return new OrderRetryFulfillmentResult(false, "Order not found.");
+        }
+
+        if (order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.Refunded or CommerceOrderStatus.PartiallyRefunded)
+        {
+            return new OrderRetryFulfillmentResult(false, $"Order is already in status '{order.Status}'.");
+        }
+
+        if (order.Status is not (CommerceOrderStatus.Paid or CommerceOrderStatus.FulfillmentFailed))
+        {
+            return new OrderRetryFulfillmentResult(false, $"Only Paid or FulfillmentFailed orders can be retried (current status: {order.Status}).");
+        }
+
+        if (string.IsNullOrWhiteSpace(order.UserId))
+        {
+            var matchedUser = await FindUserByEmailAsync(order.CustomerEmail, cancellationToken);
+            if (matchedUser == null)
+            {
+                return new OrderRetryFulfillmentResult(false, "Cannot fulfill order because no buyer user account is linked and customer email does not match any registered user.");
+            }
+
+            order.UserId = matchedUser.Id;
+        }
+
+        var (fulfilled, note, _) = await FulfillOrderLicensesAsync(
+            order,
+            issuedByUserId: actorUserId,
+            remoteIp: remoteIp,
+            cancellationToken: cancellationToken);
+
+        await db.SaveChangesAsync(cancellationToken);
+        return new OrderRetryFulfillmentResult(fulfilled, note);
+    }
+
+    private async Task<(WebhookEventStatus Status, string Note, int? OrderId)> HandleTransactionPaidOrCompletedAsync(
+        string eventId,
+        string eventType,
+        JObject data,
+        PaddleSettings settings,
+        string? remoteIp,
+        CancellationToken cancellationToken)
+    {
+        var transactionId = data["id"]?.Value<string>()?.Trim();
+        var txStatus = data["status"]?.Value<string>()?.Trim();
+        if (string.IsNullOrWhiteSpace(transactionId))
+        {
+            return (WebhookEventStatus.Failed, "Transaction payload is missing data.id.", null);
+        }
+
+        if (!string.Equals(txStatus, "paid", StringComparison.OrdinalIgnoreCase) &&
+            !string.Equals(txStatus, "completed", StringComparison.OrdinalIgnoreCase))
+        {
+            return (WebhookEventStatus.Ignored,
+                $"Ignoring {eventType} for {transactionId} because transaction status is '{txStatus ?? "unknown"}' (not paid/completed).",
+                null);
+        }
+
+        // Reject cross-environment payloads if custom_data.environment is explicitly tagged.
+        var customData = data["custom_data"] as JObject;
+        var taggedEnv = customData?["environment"]?.Value<string>()?.Trim();
+        if (!string.IsNullOrWhiteSpace(taggedEnv) &&
+            !string.Equals(taggedEnv, settings.EnvironmentName, StringComparison.OrdinalIgnoreCase))
+        {
+            return (WebhookEventStatus.Failed,
+                $"Environment mismatch: webhook custom_data.environment='{taggedEnv}' does not match configured environment '{settings.EnvironmentName}'.",
+                null);
+        }
+
+        // Calculate eligible quantity from transaction line items.
+        var (matchedQuantity, matchedPriceId) = ExtractEligibleQuantityAndPrice(data, settings.ProPriceId);
+        if (matchedQuantity <= 0)
+        {
+            return (WebhookEventStatus.Ignored,
+                $"Transaction {transactionId} contains no line items matching configured Pro Price ID '{settings.ProPriceId}'.",
+                null);
+        }
+
+        var customerId = data["customer_id"]?.Value<string>()?.Trim();
+        var invoiceNumber = data["invoice_number"]?.Value<string>()?.Trim();
+        var currencyCode = (data["currency_code"]?.Value<string>()
+                            ?? data["details"]?["totals"]?["currency_code"]?.Value<string>()
+                            ?? "USD").Trim().ToUpperInvariant();
+        var billingCountry = (data["address"]?["country_code"]?.Value<string>()
+                              ?? data["billing_details"]?["country_code"]?.Value<string>())?.Trim().ToUpperInvariant();
+
+        var totals = data["details"]?["totals"] as JObject;
+        var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);
+        var discountMinor = ParseMinorUnits(totals?["discount"]);
+        var taxMinor = ParseMinorUnits(totals?["tax"]);
+        var totalMinor = ParseMinorUnits(totals?["total"]);
+        var feeMinor = ParseNullableMinorUnits(totals?["fee"]);
+        var earningsMinor = ParseNullableMinorUnits(totals?["earnings"]);
+
+        // Resolve customer email (inline if provided, otherwise optional Paddle API enrichment).
+        var customerEmail = data["customer"]?["email"]?.Value<string>()?.Trim();
+        if (string.IsNullOrWhiteSpace(customerEmail))
+        {
+            customerEmail = customData?["customer_email"]?.Value<string>()?.Trim();
+        }
+
+        var customUserId = customData?["user_id"]?.Value<string>()?.Trim();
+        User? buyerUser = null;
+        if (!string.IsNullOrWhiteSpace(customUserId))
+        {
+            buyerUser = await db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == customUserId, cancellationToken);
+        }
+
+        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId) && buyerUser == null)
+        {
+            customerEmail = await paddleApiClient.GetCustomerEmailAsync(settings, customerId, cancellationToken);
+        }
+
+        if (buyerUser == null && !string.IsNullOrWhiteSpace(customerEmail))
+        {
+            buyerUser = await FindUserByEmailAsync(customerEmail, cancellationToken);
+        }
+
+        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(buyerUser?.Email))
+        {
+            customerEmail = buyerUser.Email;
+        }
+
+        // Layer 2 idempotency: unique order per (Environment, Channel, ProviderTransactionId).
+        var now = DateTime.UtcNow;
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(
+                o => o.Environment == settings.Environment &&
+                     o.Channel == LicenseIssueChannel.Paddle &&
+                     o.ProviderTransactionId == transactionId,
+                cancellationToken);
+
+        if (order == null)
+        {
+            order = new CommerceOrder
+            {
+                Environment = settings.Environment,
+                Channel = LicenseIssueChannel.Paddle,
+                ChannelAccount = settings.ChannelAccountName,
+                SalesOfferCode = "GLOBAL_PADDLE_PRO_2",
+                SellerParty = "Paddle",
+                OurLegalEntity = "AIURSOFT LIMITED",
+                ProviderTransactionId = transactionId,
+                ProviderCustomerId = customerId,
+                ProviderPriceId = matchedPriceId,
+                ProviderInvoiceNumber = invoiceNumber,
+                ProductEdition = "anduinos-pro-2",
+                Quantity = matchedQuantity,
+                UserId = buyerUser?.Id,
+                CustomerEmail = customerEmail,
+                BillingCountry = billingCountry,
+                CurrencyCode = currencyCode,
+                SubtotalMinor = subtotalMinor,
+                DiscountMinor = discountMinor,
+                TaxMinor = taxMinor,
+                TotalMinor = totalMinor,
+                FeeMinor = feeMinor,
+                EarningsMinor = earningsMinor,
+                Status = CommerceOrderStatus.Paid,
+                LastEventId = eventId,
+                CreatedAtUtc = now,
+                UpdatedAtUtc = now,
+                PaidAtUtc = now
+            };
+            db.CommerceOrders.Add(order);
+            await db.SaveChangesAsync(cancellationToken);
+        }
+        else
+        {
+            // Enrich fields that often arrive on transaction.completed after transaction.paid.
+            order.ProviderCustomerId ??= customerId;
+            order.ProviderPriceId ??= matchedPriceId;
+            if (!string.IsNullOrWhiteSpace(invoiceNumber))
+            {
+                order.ProviderInvoiceNumber = invoiceNumber;
+            }
+
+            if (!string.IsNullOrWhiteSpace(customerEmail) && string.IsNullOrWhiteSpace(order.CustomerEmail))
+            {
+                order.CustomerEmail = customerEmail;
+            }
+
+            if (!string.IsNullOrWhiteSpace(billingCountry) && string.IsNullOrWhiteSpace(order.BillingCountry))
+            {
+                order.BillingCountry = billingCountry;
+            }
+
+            if (feeMinor.HasValue)
+            {
+                order.FeeMinor = feeMinor;
+            }
+
+            if (earningsMinor.HasValue)
+            {
+                order.EarningsMinor = earningsMinor;
+            }
+
+            if (string.IsNullOrWhiteSpace(order.UserId) && buyerUser != null)
+            {
+                order.UserId = buyerUser.Id;
+            }
+
+            order.PaidAtUtc ??= now;
+            order.LastEventId = eventId;
+            order.UpdatedAtUtc = now;
+
+            if (order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.Refunded or CommerceOrderStatus.PartiallyRefunded)
+            {
+                await db.SaveChangesAsync(cancellationToken);
+                return (WebhookEventStatus.Processed,
+                    $"Order #{order.Id} ({transactionId}) is already in status '{order.Status}'; metadata refreshed without duplicate license issuance.",
+                    order.Id);
+            }
+        }
+
+        if (order.Quantity > MaxAutoFulfillQuantity)
+        {
+            order.Status = CommerceOrderStatus.FulfillmentFailed;
+            order.FulfillmentError = $"Quantity {order.Quantity} exceeds automatic fulfillment safety cap ({MaxAutoFulfillQuantity}). Manual review required.";
+            order.UpdatedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync(cancellationToken);
+            return (WebhookEventStatus.Processed, order.FulfillmentError, order.Id);
+        }
+
+        if (string.IsNullOrWhiteSpace(order.UserId))
+        {
+            order.Status = CommerceOrderStatus.FulfillmentFailed;
+            order.FulfillmentError = "Payment recorded, but buyer user account could not be resolved from custom_data.user_id or customer email. Manual retry required.";
+            order.UpdatedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync(cancellationToken);
+            return (WebhookEventStatus.Processed, order.FulfillmentError, order.Id);
+        }
+
+        var (fulfilled, note, _) = await FulfillOrderLicensesAsync(
+            order,
+            issuedByUserId: null,
+            remoteIp: remoteIp,
+            cancellationToken: cancellationToken);
+
+        await db.SaveChangesAsync(cancellationToken);
+        return (fulfilled ? WebhookEventStatus.Processed : WebhookEventStatus.Failed, note, order.Id);
+    }
+
+    private async Task<(bool Success, string Note, int NewlyIssued)> FulfillOrderLicensesAsync(
+        CommerceOrder order,
+        string? issuedByUserId,
+        string? remoteIp,
+        CancellationToken cancellationToken)
+    {
+        var existingCount = await db.LicenseCodes
+            .CountAsync(c => c.CommerceOrderId == order.Id, cancellationToken);
+
+        var remainingToIssue = order.Quantity - existingCount;
+        var newlyIssued = 0;
+
+        if (remainingToIssue > 0)
+        {
+            var envPrefix = order.Environment == CommerceEnvironment.Sandbox ? "[Sandbox] " : string.Empty;
+            var reason = $"{envPrefix}Paddle {order.SalesOfferCode} ({order.ProviderTransactionId})";
+
+            try
+            {
+                for (var i = 0; i < remainingToIssue; i++)
+                {
+                    await licenseService.IssueNextCodeAsync(
+                        channel: LicenseIssueChannel.Paddle,
+                        issuedByUserId: issuedByUserId,
+                        ownerUserId: order.UserId,
+                        recipientNote: order.CustomerEmail,
+                        externalOrderId: order.ProviderTransactionId,
+                        issueReason: reason,
+                        ipAddress: remoteIp,
+                        commerceOrderId: order.Id,
+                        cancellationToken: cancellationToken);
+                    newlyIssued++;
+                }
+            }
+            catch (Exception ex)
+            {
+                logger.LogError(ex, "Fulfillment failed for CommerceOrder #{OrderId} ({TransactionId}).", order.Id, order.ProviderTransactionId);
+                order.Status = CommerceOrderStatus.FulfillmentFailed;
+                order.FulfillmentError = Truncate(ex.Message, 500);
+                order.UpdatedAtUtc = DateTime.UtcNow;
+                return (false, $"Fulfillment failed after issuing {newlyIssued} code(s): {ex.Message}", newlyIssued);
+            }
+        }
+
+        var now = DateTime.UtcNow;
+        order.Status = CommerceOrderStatus.Fulfilled;
+        order.FulfillmentError = null;
+        order.FulfilledAtUtc ??= now;
+        order.UpdatedAtUtc = now;
+
+        return (true,
+            $"Order #{order.Id} ({order.ProviderTransactionId}) fulfilled with {existingCount + newlyIssued} license code(s) for user {order.UserId}.",
+            newlyIssued);
+    }
+
+    private async Task<(WebhookEventStatus Status, string Note, int? OrderId)> HandleTransactionCanceledAsync(
+        string eventId,
+        JObject data,
+        PaddleSettings settings,
+        CancellationToken cancellationToken)
+    {
+        var transactionId = data["id"]?.Value<string>()?.Trim();
+        if (string.IsNullOrWhiteSpace(transactionId))
+        {
+            return (WebhookEventStatus.Ignored, "Canceled transaction missing data.id.", null);
+        }
+
+        var order = await db.CommerceOrders.FirstOrDefaultAsync(
+            o => o.Environment == settings.Environment &&
+                 o.Channel == LicenseIssueChannel.Paddle &&
+                 o.ProviderTransactionId == transactionId,
+            cancellationToken);
+
+        if (order == null)
+        {
+            return (WebhookEventStatus.Ignored, $"Transaction {transactionId} canceled before any paid order was created.", null);
+        }
+
+        if (order.Status == CommerceOrderStatus.Pending)
+        {
+            order.Status = CommerceOrderStatus.Canceled;
+            order.LastEventId = eventId;
+            order.UpdatedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync(cancellationToken);
+            return (WebhookEventStatus.Processed, $"Pending order #{order.Id} marked as Canceled.", order.Id);
+        }
+
+        return (WebhookEventStatus.Ignored, $"Ignored cancel event for order #{order.Id} already in status '{order.Status}'.", order.Id);
+    }
+
+    private async Task<(WebhookEventStatus Status, string Note, int? OrderId)> HandleAdjustmentAsync(
+        string eventId,
+        JObject data,
+        PaddleSettings settings,
+        string? remoteIp,
+        CancellationToken cancellationToken)
+    {
+        var adjustmentId = data["id"]?.Value<string>()?.Trim();
+        var transactionId = data["transaction_id"]?.Value<string>()?.Trim();
+        var action = data["action"]?.Value<string>()?.Trim().ToLowerInvariant();
+        var status = data["status"]?.Value<string>()?.Trim().ToLowerInvariant();
+        var adjustmentType = data["type"]?.Value<string>()?.Trim().ToLowerInvariant();
+
+        if (string.IsNullOrWhiteSpace(adjustmentId) || string.IsNullOrWhiteSpace(transactionId))
+        {
+            return (WebhookEventStatus.Failed, "Adjustment payload is missing id or transaction_id.", null);
+        }
+
+        if (action is not ("refund" or "chargeback"))
+        {
+            return (WebhookEventStatus.Ignored, $"Adjustment {adjustmentId} action '{action ?? "unknown"}' does not revoke commercial entitlements.", null);
+        }
+
+        if (!string.Equals(status, "approved", StringComparison.OrdinalIgnoreCase))
+        {
+            return (WebhookEventStatus.Ignored,
+                $"Adjustment {adjustmentId} ({action}) is in status '{status ?? "unknown"}'; awaiting 'approved' status before modifying entitlements.",
+                null);
+        }
+
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(
+                o => o.Environment == settings.Environment &&
+                     o.Channel == LicenseIssueChannel.Paddle &&
+                     o.ProviderTransactionId == transactionId,
+                cancellationToken);
+
+        if (order == null)
+        {
+            return (WebhookEventStatus.Ignored,
+                $"No matching order found for refunded transaction {transactionId} in {settings.EnvironmentName}.",
+                null);
+        }
+
+        var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(
+            data["totals"]?["total"] ?? data["details"]?["totals"]?["total"]));
+
+        var isSameAdjustmentReplay = string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal);
+        if (!isSameAdjustmentReplay && adjustmentTotalMinor > 0)
+        {
+            order.RefundedMinor += adjustmentTotalMinor;
+        }
+
+        var isFullRefundOrChargeback =
+            string.Equals(action, "chargeback", StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(adjustmentType, "full", StringComparison.OrdinalIgnoreCase) ||
+            (order.TotalMinor > 0 && order.RefundedMinor >= order.TotalMinor);
+
+        var now = DateTime.UtcNow;
+        order.LastAdjustmentId = adjustmentId;
+        order.LastEventId = eventId;
+        order.UpdatedAtUtc = now;
+
+        if (isFullRefundOrChargeback)
+        {
+            var revokedCodes = 0;
+            var reason = $"Paddle {action} ({adjustmentId}) for transaction {transactionId}";
+            foreach (var code in order.LicenseCodes)
+            {
+                if (code.Status == LicenseCodeStatus.Issued)
+                {
+                    code.Status = LicenseCodeStatus.Refunded;
+                    code.RevokedAtUtc ??= now;
+                    code.RevokedReason = Truncate(reason, 500);
+                    revokedCodes++;
+
+                    db.LicenseAuditLogs.Add(new LicenseAuditLog
+                    {
+                        LicenseCodeId = code.Id,
+                        Action = "Refunded",
+                        Detail = $"Commercial entitlements and support year revoked due to approved Paddle {action} ({adjustmentId}). Existing local files and encrypted disks are never affected.",
+                        IpAddress = remoteIp,
+                        CreatedAtUtc = now
+                    });
+                }
+            }
+
+            order.Status = CommerceOrderStatus.Refunded;
+            order.RefundedAtUtc ??= now;
+            await db.SaveChangesAsync(cancellationToken);
+
+            return (WebhookEventStatus.Processed,
+                $"Approved full {action} ({adjustmentId}) processed for order #{order.Id}: revoked {revokedCodes} license code(s).",
+                order.Id);
+        }
+
+        // Partial refund: preserve active license entitlements per commerce guidelines; record audit trail for review.
+        if (order.Status != CommerceOrderStatus.Refunded)
+        {
+            order.Status = CommerceOrderStatus.PartiallyRefunded;
+        }
+
+        if (!isSameAdjustmentReplay)
+        {
+            foreach (var code in order.LicenseCodes)
+            {
+                db.LicenseAuditLogs.Add(new LicenseAuditLog
+                {
+                    LicenseCodeId = code.Id,
+                    Action = "PartialRefundRecorded",
+                    Detail = $"Approved partial Paddle {action} ({adjustmentId}) for {CurrencyFormatter.FormatMinorAmount(adjustmentTotalMinor, order.CurrencyCode)} recorded. Commercial license entitlements preserved pending manual review.",
+                    IpAddress = remoteIp,
+                    CreatedAtUtc = now
+                });
+            }
+        }
+
+        await db.SaveChangesAsync(cancellationToken);
+        return (WebhookEventStatus.Processed,
+            $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
+            order.Id);
+    }
+
+    private async Task<User?> FindUserByEmailAsync(string? email, CancellationToken cancellationToken)
+    {
+        if (string.IsNullOrWhiteSpace(email))
+        {
+            return null;
+        }
+
+        var normalized = email.Trim().ToUpperInvariant();
+        return await db.Users
+            .AsNoTracking()
+            .FirstOrDefaultAsync(u => u.NormalizedEmail == normalized, cancellationToken);
+    }
+
+    private static (int Quantity, string? PriceId) ExtractEligibleQuantityAndPrice(JObject data, string configuredProPriceId)
+    {
+        if (data["items"] is not JArray items || items.Count == 0)
+        {
+            return (0, null);
+        }
+
+        var totalQty = 0;
+        string? firstMatchedPrice = null;
+        var filterByPrice = !string.IsNullOrWhiteSpace(configuredProPriceId);
+
+        foreach (var token in items)
+        {
+            if (token is not JObject item)
+            {
+                continue;
+            }
+
+            var priceId = item["price"]?["id"]?.Value<string>()?.Trim()
+                          ?? item["price_id"]?.Value<string>()?.Trim();
+            var quantity = item["quantity"]?.Value<int?>() ?? 0;
+            if (quantity <= 0)
+            {
+                continue;
+            }
+
+            if (filterByPrice && !string.Equals(priceId, configuredProPriceId, StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            totalQty += quantity;
+            firstMatchedPrice ??= priceId;
+        }
+
+        return (totalQty, firstMatchedPrice);
+    }
+
+    private static string? ExtractTransactionId(string eventType, JObject data)
+    {
+        if (eventType.StartsWith("transaction.", StringComparison.OrdinalIgnoreCase))
+        {
+            return data["id"]?.Value<string>()?.Trim();
+        }
+
+        return data["transaction_id"]?.Value<string>()?.Trim();
+    }
+
+    private static long ParseMinorUnits(JToken? token)
+    {
+        return ParseNullableMinorUnits(token) ?? 0L;
+    }
+
+    private static long? ParseNullableMinorUnits(JToken? token)
+    {
+        if (token == null || token.Type == JTokenType.Null)
+        {
+            return null;
+        }
+
+        if (token.Type == JTokenType.Integer)
+        {
+            return token.Value<long>();
+        }
+
+        var raw = token.Value<string>()?.Trim();
+        if (string.IsNullOrWhiteSpace(raw))
+        {
+            return null;
+        }
+
+        return long.TryParse(raw, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed)
+            ? parsed
+            : null;
+    }
+
+    private static DateTime? ParseUtcDateTime(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw))
+        {
+            return null;
+        }
+
+        if (DateTimeOffset.TryParse(raw, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal, out var dto))
+        {
+            return dto.UtcDateTime;
+        }
+
+        return null;
+    }
+
+    private static string Truncate(string input, int maxLength)
+    {
+        return input.Length <= maxLength ? input : input[..maxLength];
+    }
+}

@@ -20,6 +20,14 @@ public class SettingsMap
     public const string AlertCenterPublicBaseUrl = "AlertCenter_PublicBaseUrl";
     public const string SupportEscalationHours = "Support_EscalationHours";
 
+    // Paddle Billing (MoR) Integration
+    public const string PaddleEnabled = "Paddle_Enabled";
+    public const string PaddleEnvironment = "Paddle_Environment";
+    public const string PaddleClientToken = "Paddle_ClientToken";
+    public const string PaddleApiKey = "Paddle_ApiKey";
+    public const string PaddleWebhookSecret = "Paddle_WebhookSecret";
+    public const string PaddleProPriceId = "Paddle_ProPriceId";
+
     public class FakeLocalizer
     {
         public string this[string name] => name;
@@ -140,6 +148,59 @@ public class SettingsMap
             Description = Localizer["Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -> sev2, Urgent: sev2 -> sev1). Default is 8."],
             Type = SettingType.Number,
             DefaultValue = "8"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleEnabled,
+            Name = Localizer["Paddle Checkout Enabled"],
+            Description = Localizer["Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro."],
+            Type = SettingType.Bool,
+            DefaultValue = "False"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleEnvironment,
+            Name = Localizer["Paddle Environment"],
+            Description = Localizer["Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records."],
+            Type = SettingType.Choice,
+            DefaultValue = "Sandbox",
+            ChoiceOptions = new Dictionary<string, string>
+            {
+                { "Sandbox", "Sandbox (Test Mode)" },
+                { "Live", "Live (Production)" }
+            }
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleClientToken,
+            Name = Localizer["Paddle Client-Side Token"],
+            Description = Localizer["Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)."],
+            Type = SettingType.Text,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleApiKey,
+            Name = Localizer["Paddle Server API Key"],
+            Description = Localizer["Secret server-side API key used to query Paddle transactions and customer details."],
+            Type = SettingType.Secret,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleWebhookSecret,
+            Name = Localizer["Paddle Webhook Secret Key"],
+            Description = Localizer["Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers."],
+            Type = SettingType.Secret,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = PaddleProPriceId,
+            Name = Localizer["Paddle AnduinOS 2 Pro Price ID"],
+            Description = Localizer["Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)."],
+            Type = SettingType.Text,
+            DefaultValue = ""
         }
     };
 }

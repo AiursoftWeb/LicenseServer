@@ -15,6 +15,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<LicenseAuditLog> LicenseAuditLogs => Set<LicenseAuditLog>();
     public DbSet<SupportTicket> SupportTickets => Set<SupportTicket>();
     public DbSet<SupportTicketMessage> SupportTicketMessages => Set<SupportTicketMessage>();
+    public DbSet<CommerceOrder> CommerceOrders => Set<CommerceOrder>();
+    public DbSet<CommerceWebhookEvent> CommerceWebhookEvents => Set<CommerceWebhookEvent>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -30,6 +32,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
         builder.Entity<LicenseCode>()
             .HasIndex(c => c.ExternalOrderId);
         builder.Entity<LicenseCode>()
+            .HasIndex(c => c.CommerceOrderId);
+        builder.Entity<LicenseCode>()
             .HasOne(c => c.OwnerUser)
             .WithMany()
             .HasForeignKey(c => c.OwnerUserId)
@@ -38,6 +42,11 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .HasOne(c => c.IssuedByUser)
             .WithMany()
             .HasForeignKey(c => c.IssuedByUserId)
+            .OnDelete(DeleteBehavior.SetNull);
+        builder.Entity<LicenseCode>()
+            .HasOne(c => c.CommerceOrder)
+            .WithMany(o => o.LicenseCodes)
+            .HasForeignKey(c => c.CommerceOrderId)
             .OnDelete(DeleteBehavior.SetNull);
 
         builder.Entity<LicenseActivation>()
@@ -101,6 +110,27 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .WithMany()
             .HasForeignKey(m => m.AuthorUserId)
             .OnDelete(DeleteBehavior.SetNull);
+
+        builder.Entity<CommerceOrder>()
+            .HasIndex(o => new { o.Environment, o.Channel, o.ProviderTransactionId })
+            .IsUnique();
+        builder.Entity<CommerceOrder>()
+            .HasIndex(o => o.UserId);
+        builder.Entity<CommerceOrder>()
+            .HasIndex(o => new { o.Environment, o.Status, o.CreatedAtUtc });
+        builder.Entity<CommerceOrder>()
+            .HasOne(o => o.User)
+            .WithMany()
+            .HasForeignKey(o => o.UserId)
+            .OnDelete(DeleteBehavior.SetNull);
+
+        builder.Entity<CommerceWebhookEvent>()
+            .HasIndex(e => new { e.Environment, e.Channel, e.EventId })
+            .IsUnique();
+        builder.Entity<CommerceWebhookEvent>()
+            .HasIndex(e => e.ProviderTransactionId);
+        builder.Entity<CommerceWebhookEvent>()
+            .HasIndex(e => new { e.Environment, e.Status, e.ReceivedAtUtc });
     }
 
     public virtual Task MigrateAsync(CancellationToken cancellationToken) =>
