@@ -713,4 +713,96 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.AreEqual("Refunded", postRefundJson["status"]?.Value<string>());
         Assert.IsEmpty(postRefundJson["codes"] as JArray ?? new JArray());
     }
+
+    [TestMethod]
+    public async Task ConcurrentPaidAndCompletedWebhooks_ShouldIssueExactlyOneLicenseWithoutError()
+    {
+        const string txId = "txn_live_concurrent_race_1";
+        var paidTask = PostSignedLiveWebhookAsync(new
+        {
+            event_id = "evt_live_race_paid",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_live_race_paid",
+            data = new
+            {
+                id = txId,
+                status = "paid",
+                customer_id = "ctm_live_race",
+                currency_code = "USD",
+                custom_data = new { environment = "Live" },
+                customer = new { email = "race@example.com" },
+                items = new[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900",
+                        currency_code = "USD"
+                    }
+                }
+            }
+        });
+
+        var completedTask = PostSignedLiveWebhookAsync(new
+        {
+            event_id = "evt_live_race_completed",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_live_race_completed",
+            data = new
+            {
+                id = txId,
+                status = "completed",
+                customer_id = "ctm_live_race",
+                invoice_number = "INV-RACE-001",
+                currency_code = "USD",
+                custom_data = new { environment = "Live" },
+                customer = new { email = "race@example.com" },
+                items = new[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900",
+                        currency_code = "USD"
+                    }
+                }
+            }
+        });
+
+        var responses = await Task.WhenAll(paidTask, completedTask);
+        Assert.AreEqual(HttpStatusCode.OK, responses[0].StatusCode);
+        Assert.AreEqual(HttpStatusCode.OK, responses[1].StatusCode);
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var orders = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .Where(o => o.ProviderTransactionId == txId)
+            .ToListAsync();
+        Assert.HasCount(1, orders);
+        Assert.AreEqual(CommerceOrderStatus.Fulfilled, orders[0].Status);
+        Assert.HasCount(1, orders[0].LicenseCodes);
+    }
 }

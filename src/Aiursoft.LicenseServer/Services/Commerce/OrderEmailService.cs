@@ -30,23 +30,20 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
         message.To.Add(new MailAddress(payload.ToAddress));
         message.Subject = payload.Subject;
         message.SubjectEncoding = Encoding.UTF8;
+        message.Body = payload.TextBody;
         message.BodyEncoding = Encoding.UTF8;
+        message.IsBodyHtml = false;
 
-        var plainView = AlternateView.CreateAlternateViewFromString(
-            payload.TextBody,
-            Encoding.UTF8,
-            MediaTypeNames.Text.Plain);
         var htmlView = AlternateView.CreateAlternateViewFromString(
             payload.HtmlBody,
             Encoding.UTF8,
             MediaTypeNames.Text.Html);
-        message.AlternateViews.Add(plainView);
         message.AlternateViews.Add(htmlView);
 
         using var client = new SmtpClient(settings.Host, settings.Port);
         client.EnableSsl = settings.EnableSsl;
         client.DeliveryMethod = SmtpDeliveryMethod.Network;
-        client.Timeout = 15000;
+        client.Timeout = 10_000;
 
         if (!string.IsNullOrWhiteSpace(settings.Username))
         {
@@ -54,7 +51,10 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
             client.Credentials = new NetworkCredential(settings.Username, settings.Password);
         }
 
-        await client.SendMailAsync(message, cancellationToken);
+        // SmtpClient.Timeout is ignored by SendMailAsync; enforce a real deadline via linked CancellationToken.
+        using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+        timeoutCts.CancelAfter(TimeSpan.FromSeconds(10));
+        await client.SendMailAsync(message, timeoutCts.Token);
     }
 }
 

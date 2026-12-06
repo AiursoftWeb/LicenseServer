@@ -13,6 +13,8 @@ public record PaddleSignatureVerificationResult(
 public class PaddleSignatureVerifier : ISingletonDependency
 {
     public static readonly TimeSpan DefaultReplayTolerance = TimeSpan.FromMinutes(5);
+    private static readonly long MinUnixSeconds = DateTimeOffset.MinValue.ToUnixTimeSeconds();
+    private static readonly long MaxUnixSeconds = DateTimeOffset.MaxValue.ToUnixTimeSeconds();
 
     public PaddleSignatureVerificationResult Verify(
         string? signatureHeader,
@@ -61,6 +63,14 @@ public class PaddleSignatureVerifier : ISingletonDependency
         if (!parsedTimestamp.HasValue)
         {
             return new PaddleSignatureVerificationResult(false, "Missing or invalid ts component in Paddle-Signature header.");
+        }
+
+        if (parsedTimestamp.Value < MinUnixSeconds || parsedTimestamp.Value > MaxUnixSeconds)
+        {
+            return new PaddleSignatureVerificationResult(
+                false,
+                "Webhook timestamp is out of valid Unix timestamp range.",
+                parsedTimestamp);
         }
 
         if (candidateHashes.Count == 0)

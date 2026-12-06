@@ -3,6 +3,10 @@
     let pollTimer = null;
     let activeClaimToken = '';
 
+    const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
+    const PENDING_TX_TTL_MS = 15 * 60 * 1000;
+    const POLL_DELAYS_MS = [1000, 1500, 1500, 2000, 2000, 2500, 2500, 3000, 3000, 3500, 4000, 4500, 5000, 5000];
+
     function generateClaimToken(fallbackToken) {
         if (window.crypto && typeof window.crypto.getRandomValues === 'function') {
             const bytes = new Uint8Array(32);
@@ -10,6 +14,49 @@
             return Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
         }
         return fallbackToken || '';
+    }
+
+    function savePendingGuestTx(transactionId, claimToken) {
+        if (!transactionId || !claimToken) {
+            return;
+        }
+        try {
+            window.sessionStorage.setItem(PENDING_TX_STORAGE_KEY, JSON.stringify({
+                transactionId,
+                claimToken,
+                savedAt: Date.now()
+            }));
+        } catch {
+            // sessionStorage may be unavailable in strict private browsing modes.
+        }
+    }
+
+    function loadPendingGuestTx() {
+        try {
+            const raw = window.sessionStorage.getItem(PENDING_TX_STORAGE_KEY);
+            if (!raw) {
+                return null;
+            }
+            const parsed = JSON.parse(raw);
+            if (!parsed || !parsed.transactionId || !parsed.claimToken || !parsed.savedAt) {
+                return null;
+            }
+            if (Date.now() - parsed.savedAt > PENDING_TX_TTL_MS) {
+                window.sessionStorage.removeItem(PENDING_TX_STORAGE_KEY);
+                return null;
+            }
+            return parsed;
+        } catch {
+            return null;
+        }
+    }
+
+    function clearPendingGuestTx() {
+        try {
+            window.sessionStorage.removeItem(PENDING_TX_STORAGE_KEY);
+        } catch {
+            // Ignore storage errors.
+        }
     }
 
     function getAntiForgeryToken() {
@@ -119,16 +166,14 @@
         if (emailBox) {
             const parts = [];
             if (data.emailSent && data.customerEmail) {
-                parts.push(`A backup copy of your activation code has been emailed to ${data.customerEmail}.`);
+                parts.push(`A copy has also been emailed to ${data.customerEmail}.`);
             } else if (data.customerEmail) {
-                parts.push(`Your order email (${data.customerEmail}) has been recorded. Please also copy and save the activation code above now.`);
+                parts.push(`Your order email (${data.customerEmail}) has been recorded. Please copy and save your code above.`);
             } else {
-                parts.push('Please copy and save your activation code above now for your records.');
+                parts.push('Please copy and save your activation code above.');
             }
             if (data.boundToAccount) {
-                parts.push('This license is also automatically linked to your signed-in Aiursoft account.');
-            } else {
-                parts.push('No Aiursoft account is needed to activate AnduinOS 2 Pro. You can optionally sign in and Redeem this code later to manage devices or open official support tickets.');
+                parts.push('Linked to your Aiursoft account.');
             }
             emailBox.textContent = parts.join(' ');
         }
@@ -146,21 +191,23 @@
             return;
         }
 
+        if (config.mode === 'guest' && claimToken) {
+            savePendingGuestTx(transactionId, claimToken);
+        }
+
         if (pollTimer) {
             window.clearTimeout(pollTimer);
             pollTimer = null;
         }
 
-        let attempts = 0;
-        const maxAttempts = 25;
+        let attemptIndex = 0;
 
         showFulfillmentBanner(
             'info',
-            `Payment received (${transactionId}). Waiting for verified Paddle webhook to issue your activation code...`
+            `Payment received (${transactionId}). Issuing your activation code...`
         );
 
         const checkOnce = async () => {
-            attempts++;
             try {
                 let response;
                 if (config.mode === 'guest') {
@@ -204,6 +251,7 @@
                         return;
                     }
                     if (data.found && data.status === 'FulfillmentFailed') {
+                        clearPendingGuestTx();
                         showFulfillmentBanner(
                             'warning',
                             `Payment (${transactionId}) was recorded, but automatic license issuance requires review. Please refresh shortly or contact support with this transaction ID.`
@@ -215,17 +263,19 @@
                 // Transient network error while polling; continue retrying until timeout.
             }
 
-            if (attempts < maxAttempts) {
-                pollTimer = window.setTimeout(checkOnce, 1500);
+            if (attemptIndex < POLL_DELAYS_MS.length) {
+                const nextDelay = POLL_DELAYS_MS[attemptIndex++];
+                pollTimer = window.setTimeout(checkOnce, nextDelay);
             } else {
                 showFulfillmentBanner(
                     'warning',
-                    `Payment (${transactionId}) completed. Webhook confirmation is taking longer than expected — please check your email inbox shortly or contact support with this transaction ID.`
+                    `Payment (${transactionId}) completed. Confirmation is taking longer than expected — please check your email inbox shortly or contact support with this transaction ID.`
                 );
             }
         };
 
-        pollTimer = window.setTimeout(checkOnce, 1000);
+        const initialDelay = POLL_DELAYS_MS[attemptIndex++];
+        pollTimer = window.setTimeout(checkOnce, initialDelay);
     }
 
     function ensureInitialized(config) {
@@ -266,6 +316,7 @@
             return;
         }
 
+        clearPendingGuestTx();
         activeClaimToken = generateClaimToken(config.initialClaimToken);
 
         const customData = {
@@ -311,6 +362,15 @@
             const forceGuest = btn.dataset.paddleForceGuest === 'true';
             openCheckout(config, forceGuest);
         });
+
+        // Recover an in-flight or just-completed guest order if the buyer refreshed the page.
+        if (config.mode === 'guest') {
+            const pending = loadPendingGuestTx();
+            if (pending) {
+                activeClaimToken = pending.claimToken;
+                pollOrderFulfillment(config, pending.transactionId, pending.claimToken);
+            }
+        }
 
         // Support Paddle Default Payment Links (?_ptxn=txn_...) automatically when Paddle.js loads.
         const hasPtxnParam = new URLSearchParams(window.location.search).has('_ptxn');

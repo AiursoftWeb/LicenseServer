@@ -58,7 +58,9 @@ public class PaddleWebhookController(
         }
 
         var remoteIp = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
-        var result = await webhookService.ProcessWebhookAsync(rawBody, settings, remoteIp, cancellationToken);
+        // Once signature is verified, decouple fulfillment & DB persistence from HTTP RequestAborted
+        // so a client timeout never leaves an order half-committed or skips status persistence.
+        var result = await webhookService.ProcessWebhookAsync(rawBody, settings, remoteIp, CancellationToken.None);
         if (!result.Accepted)
         {
             return BadRequest(new

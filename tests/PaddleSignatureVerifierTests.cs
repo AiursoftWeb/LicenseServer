@@ -60,6 +60,17 @@ public class PaddleSignatureVerifierTests
     }
 
     [TestMethod]
+    public void OutOfRangeUnixTimestamp_ShouldFailGracefullyWithoutThrowing()
+    {
+        var now = new DateTimeOffset(2026, 12, 6, 12, 0, 0, TimeSpan.Zero);
+        var tooLarge = _verifier.Verify("ts=99999999999999999;h1=abcd", "{}", TestSecret, now);
+        var tooSmall = _verifier.Verify("ts=-99999999999999999;h1=abcd", "{}", TestSecret, now);
+
+        Assert.IsFalse(tooLarge.IsValid);
+        Assert.IsFalse(tooSmall.IsValid);
+    }
+
+    [TestMethod]
     public void MissingOrMalformedHeaders_ShouldFail()
     {
         var now = DateTimeOffset.UtcNow;
