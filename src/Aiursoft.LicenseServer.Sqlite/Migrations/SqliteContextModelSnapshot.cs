@@ -35,6 +35,10 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                         .HasMaxLength(64)
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("ClaimTokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("TEXT");
+
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("TEXT");
 
@@ -45,6 +49,13 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
 
                     b.Property<string>("CustomerEmail")
                         .HasMaxLength(256)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("DeliveryEmailError")
+                        .HasMaxLength(500)
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime?>("DeliveryEmailSentAtUtc")
                         .HasColumnType("TEXT");
 
                     b.Property<long>("DiscountMinor")

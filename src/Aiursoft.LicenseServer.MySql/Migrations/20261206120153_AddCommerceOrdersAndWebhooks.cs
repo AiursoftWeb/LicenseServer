@@ -65,6 +65,11 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .Annotation("MySql:CharSet", "utf8mb4"),
                     LastEventId = table.Column<string>(type: "varchar(128)", maxLength: 128, nullable: true)
                         .Annotation("MySql:CharSet", "utf8mb4"),
+                    ClaimTokenHash = table.Column<string>(type: "varchar(64)", maxLength: 64, nullable: true)
+                        .Annotation("MySql:CharSet", "utf8mb4"),
+                    DeliveryEmailSentAtUtc = table.Column<DateTime>(type: "datetime(6)", nullable: true),
+                    DeliveryEmailError = table.Column<string>(type: "varchar(500)", maxLength: 500, nullable: true)
+                        .Annotation("MySql:CharSet", "utf8mb4"),
                     FulfillmentError = table.Column<string>(type: "varchar(500)", maxLength: 500, nullable: true)
                         .Annotation("MySql:CharSet", "utf8mb4"),
                     CreatedAtUtc = table.Column<DateTime>(type: "datetime(6)", nullable: false),

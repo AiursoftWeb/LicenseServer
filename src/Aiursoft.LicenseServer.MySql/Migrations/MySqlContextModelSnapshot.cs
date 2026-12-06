@@ -42,6 +42,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .HasMaxLength(64)
                         .HasColumnType("varchar(64)");
 
+                    b.Property<string>("ClaimTokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime(6)");
 
@@ -53,6 +57,13 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Property<string>("CustomerEmail")
                         .HasMaxLength(256)
                         .HasColumnType("varchar(256)");
+
+                    b.Property<string>("DeliveryEmailError")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime?>("DeliveryEmailSentAtUtc")
+                        .HasColumnType("datetime(6)");
 
                     b.Property<long>("DiscountMinor")
                         .HasColumnType("bigint");

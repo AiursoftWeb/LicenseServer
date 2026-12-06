@@ -8,7 +8,7 @@
     <div class="col">
         <h3 class="mb-1 fw-semibold">@Localizer["Commerce & Orders"]</h3>
         <p class="text-muted mb-0">
-            @Localizer["Inspect Paddle orders, license fulfillment status, refund revocations, and verified webhook delivery logs."]
+            @Localizer["Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs."]
         </p>
     </div>
     <div class="col-auto d-flex align-items-center gap-2 flex-wrap">
@@ -132,7 +132,7 @@
                     <th>@Localizer["Entities"]</th>
                     <th>@Localizer["Buyer"]</th>
                     <th>@Localizer["Amount"]</th>
-                    <th>@Localizer["Status"]</th>
+                    <th>@Localizer["Status & Email"]</th>
                     <th>@Localizer["Licenses"]</th>
                     <th>@Localizer["Created"]</th>
                     <th class="text-end">@Localizer["Actions"]</th>
@@ -159,6 +159,9 @@
                         };
                         var canRetry = Model.CanIssueLicenses &&
                             (order.Status == CommerceOrderStatus.FulfillmentFailed || order.Status == CommerceOrderStatus.Paid);
+                        var canResendEmail = Model.CanIssueLicenses &&
+                            (order.Status == CommerceOrderStatus.Fulfilled || order.Status == CommerceOrderStatus.PartiallyRefunded) &&
+                            !string.IsNullOrWhiteSpace(order.CustomerEmail);
                         <tr>
                             <td>
                                 <div class="font-monospace small fw-medium">@order.ProviderTransactionId</div>
@@ -186,6 +189,10 @@
                                 @if (order.User != null)
                                 {
                                     <div class="fw-medium">@order.User.DisplayName</div>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-info-subtle text-info mb-1">@Localizer["Guest Checkout"]</span>
                                 }
                                 <div class="text-muted">@(order.CustomerEmail ?? order.User?.Email ?? "-")</div>
                                 @if (!string.IsNullOrWhiteSpace(order.BillingCountry))
@@ -217,6 +224,17 @@
                             </td>
                             <td>
                                 <span class="badge @statusBadge">@order.Status</span>
+                                <div class="mt-1">
+                                    @if (order.DeliveryEmailSentAtUtc.HasValue)
+                                    {
+                                        <span class="badge bg-success-subtle text-success">@Localizer["Email Sent"]</span>
+                                    }
+                                    else if (!string.IsNullOrWhiteSpace(order.DeliveryEmailError))
+                                    {
+                                        <span class="badge bg-warning-subtle text-warning" title="@order.DeliveryEmailError">@Localizer["Email Pending"]</span>
+                                        <div class="small text-muted mt-1" style="max-width: 240px;">@order.DeliveryEmailError</div>
+                                    }
+                                </div>
                                 @if (!string.IsNullOrWhiteSpace(order.FulfillmentError))
                                 {
                                     <div class="small text-danger mt-1" style="max-width: 240px;">@order.FulfillmentError</div>
@@ -244,14 +262,24 @@
                                 <span data-utc-time="@order.CreatedAtUtc.ToHtmlDateTime()"></span>
                             </td>
                             <td class="text-end">
-                                @if (canRetry)
-                                {
-                                    <form asp-action="RetryFulfillment" asp-route-id="@order.Id" method="post" class="d-inline">
-                                        <button type="submit" class="btn btn-sm btn-outline-primary">
-                                            @Localizer["Retry Fulfillment"]
-                                        </button>
-                                    </form>
-                                }
+                                <div class="d-inline-flex gap-1 flex-wrap justify-content-end">
+                                    @if (canRetry)
+                                    {
+                                        <form asp-action="RetryFulfillment" asp-route-id="@order.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-sm btn-outline-primary">
+                                                @Localizer["Retry Fulfillment"]
+                                            </button>
+                                        </form>
+                                    }
+                                    @if (canResendEmail)
+                                    {
+                                        <form asp-action="ResendEmail" asp-route-id="@order.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-sm btn-outline-secondary">
+                                                @Localizer["Resend Email"]
+                                            </button>
+                                        </form>
+                                    }
+                                </div>
                             </td>
                         </tr>
                     }

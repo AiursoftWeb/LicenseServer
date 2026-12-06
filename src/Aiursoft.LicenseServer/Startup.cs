@@ -63,6 +63,8 @@ public class Startup : IWebStartup
         services.AddScoped<ISupportAlertCenterClient, SupportAlertCenterClient>();
         services.AddScoped<IPaddleSettingsProvider, PaddleSettingsProvider>();
         services.AddScoped<IPaddleApiClient, PaddleApiClient>();
+        services.AddScoped<ISmtpSettingsProvider, SmtpSettingsProvider>();
+        services.AddScoped<ISmtpEmailTransport, SmtpEmailTransport>();
         services.AddSingleton<NavigationState<Startup>>();
         services.AddHostedService<LicensePoolStartupService>();
 

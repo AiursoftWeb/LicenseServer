@@ -17,7 +17,10 @@
                 <a class="nav-link active text-lg px-lg-3" href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["Documentation"]</a>
             </li>
         </ul>
-        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-lg btn-primary btn-pill my-2 my-sm-0 ms-3">
+        <a asp-controller="Buy" asp-action="Index" class="btn btn-lg btn-success btn-pill my-2 my-sm-0 ms-3">
+            <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy Pro"]
+        </a>
+        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-lg btn-primary btn-pill my-2 my-sm-0 ms-2">
             <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["My Devices"]
         </a>
         <a asp-controller="Dashboard" asp-action="Index" class="btn btn-lg btn-outline-light btn-pill my-2 my-sm-0 ms-2">

@@ -19,17 +19,17 @@
                     @Localizer["Your AnduinOS Devices,"] <span class="text-primary">@Localizer["All in One Place."]</span>
                 </h1>
                 <p class="text-lg text-white-50 mb-4">
-                    @Localizer["Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime."]
+                    @Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]
                 </p>
                 <div class="d-flex gap-2 flex-wrap">
+                    <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-lg btn-pill px-4">
+                        <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro"]
+                    </a>
                     <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill px-4">
                         <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Manage My Devices"]
                     </a>
                     <a asp-controller="Dashboard" asp-action="Index" class="btn btn-outline-light btn-lg btn-pill px-4">
                         <i class="align-middle me-1" data-lucide="layout-dashboard"></i> @Localizer["Open Dashboard"]
-                    </a>
-                    <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-lg btn-pill">
-                        <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Explore Pro"]
                     </a>
                 </div>
             </div>
@@ -181,8 +181,8 @@
                 <div class="d-flex align-items-start gap-3">
                     <span class="lp-step-num">1</span>
                     <div>
-                        <h5 class="mb-1">@Localizer["Redeem Your Activation Code"]</h5>
-                        <p class="text-muted mb-0">@Localizer["Sign in and add your 20-character activation code to link it safely to your account."]</p>
+                        <h5 class="mb-1">@Localizer["Purchase Without Signing Up"]</h5>
+                        <p class="text-muted mb-0">@Localizer["Buy AnduinOS 2 Pro directly on /Buy to receive your 20-character activation code on-screen and by email immediately."]</p>
                     </div>
                 </div>
             </div>
@@ -191,7 +191,7 @@
                     <span class="lp-step-num">2</span>
                     <div>
                         <h5 class="mb-1">@Localizer["Activate Your Computers"]</h5>
-                        <p class="text-muted mb-0">@Localizer["Enter your code during AnduinOS 2 Pro setup or in system settings—your PC appears here automatically."]</p>
+                        <p class="text-muted mb-0">@Localizer["Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever."]</p>
                     </div>
                 </div>
             </div>
@@ -199,8 +199,8 @@
                 <div class="d-flex align-items-start gap-3">
                     <span class="lp-step-num">3</span>
                     <div>
-                        <h5 class="mb-1">@Localizer["Organize & Get Official Support"]</h5>
-                        <p class="text-muted mb-0">@Localizer["Label each PC, free slots whenever you switch hardware, and check your official support plan anytime."]</p>
+                        <h5 class="mb-1">@Localizer["Optionally Redeem & Get Support"]</h5>
+                        <p class="text-muted mb-0">@Localizer["Sign in anytime to redeem your code, label PCs, free slots when switching hardware, and open official support tickets."]</p>
                     </div>
                 </div>
             </div>
@@ -210,11 +210,14 @@
 
 <section class="py-6">
     <div class="container text-center">
-        <h3 class="h2 mb-3">@Localizer["Already have an AnduinOS 2 Pro activation code?"]</h3>
+        <h3 class="h2 mb-3">@Localizer["Ready for AnduinOS 2 Pro?"]</h3>
         <p class="text-muted fs-lg mb-4">
-            @Localizer["Sign in to view your computers, redeem a new code, and check your official support status."]
+            @Localizer["Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan."]
         </p>
         <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-lg btn-pill px-4">
+                <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro"]
+            </a>
             <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary btn-lg btn-pill px-4">
                 <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Go to My Devices"]
             </a>

@@ -1,4 +1,6 @@
 using System.Globalization;
+using System.Security.Cryptography;
+using System.Text;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Licensing;
@@ -26,9 +28,47 @@ public class PaddleWebhookService(
     TemplateDbContext db,
     LicenseManagementService licenseService,
     IPaddleApiClient paddleApiClient,
+    OrderEmailService orderEmailService,
     ILogger<PaddleWebhookService> logger) : IScopedDependency
 {
     private const int MaxAutoFulfillQuantity = 50;
+    private const int MinClaimTokenLength = 24;
+
+    public static string? ComputeClaimTokenHash(string? claimToken)
+    {
+        if (string.IsNullOrWhiteSpace(claimToken))
+        {
+            return null;
+        }
+
+        var trimmed = claimToken.Trim();
+        if (trimmed.Length < MinClaimTokenLength)
+        {
+            return null;
+        }
+
+        var hashBytes = SHA256.HashData(Encoding.UTF8.GetBytes(trimmed));
+        return Convert.ToHexStringLower(hashBytes);
+    }
+
+    public static bool VerifyClaimToken(string? storedHash, string? candidateToken)
+    {
+        if (string.IsNullOrWhiteSpace(storedHash))
+        {
+            return false;
+        }
+
+        var candidateHash = ComputeClaimTokenHash(candidateToken);
+        if (string.IsNullOrWhiteSpace(candidateHash))
+        {
+            return false;
+        }
+
+        var expectedBytes = Encoding.UTF8.GetBytes(storedHash.Trim().ToLowerInvariant());
+        var actualBytes = Encoding.UTF8.GetBytes(candidateHash);
+        return expectedBytes.Length == actualBytes.Length &&
+               CryptographicOperations.FixedTimeEquals(expectedBytes, actualBytes);
+    }
 
     public async Task<PaddleWebhookProcessResult> ProcessWebhookAsync(
         string rawBody,
@@ -205,15 +245,14 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, $"Only Paid or FulfillmentFailed orders can be retried (current status: {order.Status}).");
         }
 
-        if (string.IsNullOrWhiteSpace(order.UserId))
+        // Opportunistically bind if buyer registered an account with the same email; guest checkout still fulfills unbound.
+        if (string.IsNullOrWhiteSpace(order.UserId) && !string.IsNullOrWhiteSpace(order.CustomerEmail))
         {
             var matchedUser = await FindUserByEmailAsync(order.CustomerEmail, cancellationToken);
-            if (matchedUser == null)
+            if (matchedUser != null)
             {
-                return new OrderRetryFulfillmentResult(false, "Cannot fulfill order because no buyer user account is linked and customer email does not match any registered user.");
+                order.UserId = matchedUser.Id;
             }
-
-            order.UserId = matchedUser.Id;
         }
 
         var (fulfilled, note, _) = await FulfillOrderLicensesAsync(
@@ -223,7 +262,47 @@ public class PaddleWebhookService(
             cancellationToken: cancellationToken);
 
         await db.SaveChangesAsync(cancellationToken);
+
+        if (fulfilled)
+        {
+            var emailNote = await TrySendFulfillmentEmailAndSaveAsync(order, cancellationToken);
+            if (!string.IsNullOrWhiteSpace(emailNote))
+            {
+                note = $"{note} {emailNote}";
+            }
+        }
+
         return new OrderRetryFulfillmentResult(fulfilled, note);
+    }
+
+    public async Task<OrderRetryFulfillmentResult> ResendOrderEmailAsync(
+        int orderId,
+        CancellationToken cancellationToken = default)
+    {
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(o => o.Id == orderId, cancellationToken);
+
+        if (order == null)
+        {
+            return new OrderRetryFulfillmentResult(false, "Order not found.");
+        }
+
+        if (order.Status is not (CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded))
+        {
+            return new OrderRetryFulfillmentResult(false, $"Cannot send activation email while order is in status '{order.Status}'.");
+        }
+
+        var result = await orderEmailService.TrySendOrderFulfillmentEmailAsync(
+            order,
+            order.LicenseCodes.ToList(),
+            cancellationToken);
+        order.UpdatedAtUtc = DateTime.UtcNow;
+        await db.SaveChangesAsync(cancellationToken);
+
+        return result.Sent
+            ? new OrderRetryFulfillmentResult(true, $"Activation email sent to {order.CustomerEmail}.")
+            : new OrderRetryFulfillmentResult(false, result.ErrorMessage ?? "Failed to send activation email.");
     }
 
     private async Task<(WebhookEventStatus Status, string Note, int? OrderId)> HandleTransactionPaidOrCompletedAsync(
@@ -276,6 +355,7 @@ public class PaddleWebhookService(
                             ?? "USD").Trim().ToUpperInvariant();
         var billingCountry = (data["address"]?["country_code"]?.Value<string>()
                               ?? data["billing_details"]?["country_code"]?.Value<string>())?.Trim().ToUpperInvariant();
+        var claimTokenHash = ComputeClaimTokenHash(customData?["claim_token"]?.Value<string>());
 
         var totals = data["details"]?["totals"] as JObject;
         var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);
@@ -285,7 +365,7 @@ public class PaddleWebhookService(
         var feeMinor = ParseNullableMinorUnits(totals?["fee"]);
         var earningsMinor = ParseNullableMinorUnits(totals?["earnings"]);
 
-        // Resolve customer email (inline if provided, otherwise optional Paddle API enrichment).
+        // Resolve customer email (inline if provided, otherwise Paddle API enrichment so guest buyers still get emailed).
         var customerEmail = data["customer"]?["email"]?.Value<string>()?.Trim();
         if (string.IsNullOrWhiteSpace(customerEmail))
         {
@@ -299,7 +379,7 @@ public class PaddleWebhookService(
             buyerUser = await db.Users.AsNoTracking().FirstOrDefaultAsync(u => u.Id == customUserId, cancellationToken);
         }
 
-        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId) && buyerUser == null)
+        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId))
         {
             customerEmail = await paddleApiClient.GetCustomerEmailAsync(settings, customerId, cancellationToken);
         }
@@ -352,6 +432,7 @@ public class PaddleWebhookService(
                 EarningsMinor = earningsMinor,
                 Status = CommerceOrderStatus.Paid,
                 LastEventId = eventId,
+                ClaimTokenHash = claimTokenHash,
                 CreatedAtUtc = now,
                 UpdatedAtUtc = now,
                 PaidAtUtc = now
@@ -364,6 +445,7 @@ public class PaddleWebhookService(
             // Enrich fields that often arrive on transaction.completed after transaction.paid.
             order.ProviderCustomerId ??= customerId;
             order.ProviderPriceId ??= matchedPriceId;
+            order.ClaimTokenHash ??= claimTokenHash;
             if (!string.IsNullOrWhiteSpace(invoiceNumber))
             {
                 order.ProviderInvoiceNumber = invoiceNumber;
@@ -401,8 +483,18 @@ public class PaddleWebhookService(
             if (order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.Refunded or CommerceOrderStatus.PartiallyRefunded)
             {
                 await db.SaveChangesAsync(cancellationToken);
+
+                // If email arrived on transaction.completed after transaction.paid already fulfilled the order, send delivery email now.
+                var lateEmailNote = string.Empty;
+                if (order.Status == CommerceOrderStatus.Fulfilled &&
+                    !order.DeliveryEmailSentAtUtc.HasValue &&
+                    !string.IsNullOrWhiteSpace(order.CustomerEmail))
+                {
+                    lateEmailNote = " " + await TrySendFulfillmentEmailAndSaveAsync(order, cancellationToken);
+                }
+
                 return (WebhookEventStatus.Processed,
-                    $"Order #{order.Id} ({transactionId}) is already in status '{order.Status}'; metadata refreshed without duplicate license issuance.",
+                    $"Order #{order.Id} ({transactionId}) is already in status '{order.Status}'; metadata refreshed without duplicate license issuance.{lateEmailNote}",
                     order.Id);
             }
         }
@@ -416,15 +508,8 @@ public class PaddleWebhookService(
             return (WebhookEventStatus.Processed, order.FulfillmentError, order.Id);
         }
 
-        if (string.IsNullOrWhiteSpace(order.UserId))
-        {
-            order.Status = CommerceOrderStatus.FulfillmentFailed;
-            order.FulfillmentError = "Payment recorded, but buyer user account could not be resolved from custom_data.user_id or customer email. Manual retry required.";
-            order.UpdatedAtUtc = DateTime.UtcNow;
-            await db.SaveChangesAsync(cancellationToken);
-            return (WebhookEventStatus.Processed, order.FulfillmentError, order.Id);
-        }
-
+        // Both signed-in and anonymous (guest) buyers are fulfilled immediately.
+        // Guest buyers receive an unbound license code (OwnerUserId = null) with 1-year support starting immediately.
         var (fulfilled, note, _) = await FulfillOrderLicensesAsync(
             order,
             issuedByUserId: null,
@@ -432,7 +517,41 @@ public class PaddleWebhookService(
             cancellationToken: cancellationToken);
 
         await db.SaveChangesAsync(cancellationToken);
+
+        if (fulfilled)
+        {
+            var emailNote = await TrySendFulfillmentEmailAndSaveAsync(order, cancellationToken);
+            if (!string.IsNullOrWhiteSpace(emailNote))
+            {
+                note = $"{note} {emailNote}";
+            }
+        }
+
         return (fulfilled ? WebhookEventStatus.Processed : WebhookEventStatus.Failed, note, order.Id);
+    }
+
+    private async Task<string> TrySendFulfillmentEmailAndSaveAsync(
+        CommerceOrder order,
+        CancellationToken cancellationToken)
+    {
+        if (order.DeliveryEmailSentAtUtc.HasValue)
+        {
+            return string.Empty;
+        }
+
+        var codes = await db.LicenseCodes
+            .AsNoTracking()
+            .Where(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued)
+            .OrderBy(c => c.Id)
+            .ToListAsync(cancellationToken);
+
+        var emailResult = await orderEmailService.TrySendOrderFulfillmentEmailAsync(order, codes, cancellationToken);
+        order.UpdatedAtUtc = DateTime.UtcNow;
+        await db.SaveChangesAsync(cancellationToken);
+
+        return emailResult.Sent
+            ? $"Delivery email sent to {order.CustomerEmail}."
+            : $"Delivery email pending ({emailResult.ErrorMessage}).";
     }
 
     private async Task<(bool Success, string Note, int NewlyIssued)> FulfillOrderLicensesAsync(
@@ -485,8 +604,12 @@ public class PaddleWebhookService(
         order.FulfilledAtUtc ??= now;
         order.UpdatedAtUtc = now;
 
+        var ownerSummary = string.IsNullOrWhiteSpace(order.UserId)
+            ? $"guest ({order.CustomerEmail ?? "anonymous"})"
+            : $"user {order.UserId}";
+
         return (true,
-            $"Order #{order.Id} ({order.ProviderTransactionId}) fulfilled with {existingCount + newlyIssued} license code(s) for user {order.UserId}.",
+            $"Order #{order.Id} ({order.ProviderTransactionId}) fulfilled with {existingCount + newlyIssued} license code(s) for {ownerSummary}.",
             newlyIssued);
     }
 

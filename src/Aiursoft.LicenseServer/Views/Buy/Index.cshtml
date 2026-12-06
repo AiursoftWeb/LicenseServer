@@ -1,0 +1,212 @@
+@model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/site.css" xmlns="http://www.w3.org/1999/html" />
+    <link rel="stylesheet" href="~/styles/marketing.css" xmlns="http://www.w3.org/1999/html" />
+    <link rel="stylesheet" href="~/styles/license-portal.css" xmlns="http://www.w3.org/1999/html" />
+}
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    @if (Model.PaddleCheckoutEnabled)
+    {
+        <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
+        <script src="~/scripts/paddle-checkout.js" defer></script>
+    }
+}
+
+<vc:marketing-navbar></vc:marketing-navbar>
+
+<div class="d-none">
+    @Html.AntiForgeryToken()
+</div>
+
+@if (Model.PaddleCheckoutEnabled)
+{
+    <div id="paddleCheckoutConfig"
+         class="d-none"
+         data-paddle-mode="guest"
+         data-paddle-token="@Model.PaddleClientToken"
+         data-paddle-price-id="@Model.PaddleProPriceId"
+         data-paddle-environment="@Model.PaddleEnvironmentName"
+         data-paddle-user-id="@Model.CurrentUserId"
+         data-paddle-email="@Model.CurrentUserEmail"
+         data-paddle-claim-token="@Model.InitialClaimToken"
+         data-paddle-status-url="@Url.Action("OrderStatus", "Buy")"
+         data-paddle-my-licenses-url="@Url.Action("Index", "MyLicenses")"
+         data-paddle-auto-open="@(Model.AutoOpenCheckout ? "true" : "false")">
+    </div>
+}
+
+<section class="py-5 py-lg-6 bg-body-tertiary min-vh-75">
+    <div class="container">
+        @if (Model.PaddleCheckoutEnabled && Model.PaddleIsSandbox)
+        {
+            <div class="alert alert-warning d-flex align-items-center gap-2 mb-4" role="alert">
+                <i data-lucide="flask-conical" class="flex-shrink-0"></i>
+                <div class="alert-message mb-0">
+                    <strong>@Localizer["Paddle Sandbox Test Mode"]</strong>:
+                    @Localizer["This checkout is running in Paddle Sandbox for end-to-end verification. No real money is charged, and test orders are isolated from live billing records."]
+                </div>
+            </div>
+        }
+
+        <div id="paddleFulfillmentBanner" class="alert alert-info d-none mb-4" role="status">
+            <div class="d-flex align-items-center gap-2">
+                <div id="paddleFulfillmentSpinner" class="spinner-border spinner-border-sm flex-shrink-0" role="status" aria-hidden="true"></div>
+                <div id="paddleFulfillmentMessage" class="alert-message mb-0"></div>
+            </div>
+        </div>
+
+        <div id="paddleDeliveryResult" class="card border-success shadow-sm d-none mb-4">
+            <div class="card-header bg-success-subtle text-success py-3 d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <div class="d-flex align-items-center gap-2">
+                    <i data-lucide="check-circle" style="width: 20px; height: 20px;"></i>
+                    <h4 class="mb-0 fw-semibold">@Localizer["Payment Complete — Your Activation Code is Ready"]</h4>
+                </div>
+                <span id="paddleDeliveryTransactionBadge" class="badge bg-light text-dark border font-monospace"></span>
+            </div>
+            <div class="card-body p-4">
+                <p class="text-muted mb-3">
+                    @Localizer["Copy and save your activation code below. You can enter it immediately during AnduinOS 2 Pro installation or inside aosver—no Aiursoft account required."]
+                </p>
+
+                <div id="paddleDeliveryCodesList" class="d-flex flex-column gap-2 mb-4"></div>
+
+                <div id="paddleDeliveryEmailStatus" class="alert alert-light border small mb-4"></div>
+
+                <div class="d-flex flex-wrap gap-2 align-items-center">
+                    <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary">
+                        <i class="align-middle me-1" data-lucide="laptop"></i>
+                        @Localizer["Manage Devices / Redeem to Account (Optional)"]
+                    </a>
+                    <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
+                        @Localizer["Installation Guide"]
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+            <div class="col-12 col-lg-7 d-flex">
+                <div class="card lp-card shadow-sm w-100">
+                    <div class="card-body p-4 p-lg-5 d-flex flex-column">
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="badge bg-primary-subtle text-primary px-2 py-1">@Localizer["One-Time Purchase"]</span>
+                            <span class="badge bg-success-subtle text-success px-2 py-1">@Localizer["No Account Required"]</span>
+                            <span class="badge bg-light text-dark border px-2 py-1">@Localizer["Instant Code + Email"]</span>
+                        </div>
+
+                        <h1 class="h2 fw-semibold mb-2">@Localizer["AnduinOS 2 Pro"]</h1>
+                        <p class="text-muted mb-4">
+                            @Localizer["More possibilities. Same freedom. Unlock Pro features and official support for your everyday Linux desktop."]
+                        </p>
+
+                        <div class="d-flex align-items-baseline gap-2 mb-4">
+                            <span class="display-5 fw-bold">$29</span>
+                            <span class="text-muted">USD + @Localizer["applicable taxes"]</span>
+                        </div>
+
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-4">
+                            <li class="d-flex align-items-start gap-2">
+                                <i data-lucide="check" class="text-success flex-shrink-0 mt-1" style="width: 18px; height: 18px;"></i>
+                                <span><strong>@Localizer["Buy anonymously or signed in"]</strong> — @Localizer["receive your 20-character activation code immediately on this page and by email."]</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i data-lucide="check" class="text-success flex-shrink-0 mt-1" style="width: 18px; height: 18px;"></i>
+                                <span><strong>@Localizer["Up to 7 active computers"]</strong> — @Localizer["one personal code covers your desktop, laptop, and spare PCs on AnduinOS 2.x."]</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i data-lucide="check" class="text-success flex-shrink-0 mt-1" style="width: 18px; height: 18px;"></i>
+                                <span><strong>@Localizer["Works offline forever"]</strong> — @Localizer["activate once online, then use permanently offline with zero background telemetry or desktop watermarks."]</span>
+                            </li>
+                            <li class="d-flex align-items-start gap-2">
+                                <i data-lucide="check" class="text-success flex-shrink-0 mt-1" style="width: 18px; height: 18px;"></i>
+                                <span><strong>@Localizer["1 year of official support"]</strong> — @Localizer["4 urgent + 25 standard support tickets per year (optional free Aiursoft account used only when opening tickets or managing devices)."]</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-auto pt-3 border-top">
+                            @if (Model.PaddleCheckoutEnabled)
+                            {
+                                <div class="d-flex flex-wrap gap-2 align-items-center">
+                                    <button type="button" class="btn btn-success btn-lg px-4 shadow-sm" data-paddle-buy-btn>
+                                        <i class="align-middle me-1" data-lucide="shopping-cart"></i>
+                                        @Localizer["Buy AnduinOS 2 Pro ($29)"]
+                                        @if (Model.PaddleIsSandbox)
+                                        {
+                                            <span class="badge bg-warning text-dark ms-1">@Localizer["Sandbox"]</span>
+                                        }
+                                    </button>
+                                    @if (!Model.IsSignedIn)
+                                    {
+                                        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-secondary btn-lg">
+                                            @Localizer["Sign in (Optional)"]
+                                        </a>
+                                    }
+                                    else
+                                    {
+                                        <span class="small text-muted">
+                                            @Localizer["Signed in as"] <strong>@Model.CurrentUserEmail</strong> — @Localizer["your code will also be auto-linked to your account."]
+                                        </span>
+                                    }
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="alert alert-secondary mb-0">
+                                    @Localizer["Online checkout is currently unavailable. Already have an activation code?"]
+                                    <a asp-controller="MyLicenses" asp-action="Index" class="alert-link">@Localizer["Redeem it here"]</a>.
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5 d-flex">
+                <div class="card lp-card shadow-sm w-100">
+                    <div class="card-body p-4 p-lg-5 d-flex flex-column">
+                        <h4 class="fw-semibold mb-3">@Localizer["How Guest Purchase Works"]</h4>
+                        <div class="d-flex flex-column gap-3 mb-4">
+                            <div class="d-flex align-items-start gap-3">
+                                <span class="lp-step-num flex-shrink-0">1</span>
+                                <div>
+                                    <div class="fw-medium">@Localizer["Complete Checkout with Paddle"]</div>
+                                    <div class="small text-muted">@Localizer["Enter your email address and payment details in the secure Paddle checkout overlay. Local taxes and invoices are handled automatically."]</div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start gap-3">
+                                <span class="lp-step-num flex-shrink-0">2</span>
+                                <div>
+                                    <div class="fw-medium">@Localizer["Get Your Code Instantly & by Email"]</div>
+                                    <div class="small text-muted">@Localizer["Your 20-character activation code appears right on this page within seconds and is also emailed to the address you entered at checkout."]</div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start gap-3">
+                                <span class="lp-step-num flex-shrink-0">3</span>
+                                <div>
+                                    <div class="fw-medium">@Localizer["Activate Directly on AnduinOS"]</div>
+                                    <div class="small text-muted">@Localizer["Paste your code into the AnduinOS 2 Pro installer or aosver. Sign in later only if you want to remove old machines or open support tickets."]</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-auto pt-3 border-top small text-muted">
+                            <p class="mb-2">
+                                <strong>@Localizer["Merchant of Record"]</strong>: Paddle.com Market Limited / Paddle.com Inc.<br />
+                                <strong>@Localizer["Product Supplier"]</strong>: AIURSOFT LIMITED
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="https://www.anduinos.com/terms.html" target="_blank" rel="noopener noreferrer">@Localizer["Terms of Service"]</a>
+                                <a href="https://www.anduinos.com/privacy.html" target="_blank" rel="noopener noreferrer">@Localizer["Privacy Policy"]</a>
+                                <a href="https://www.anduinos.com/refund.html" target="_blank" rel="noopener noreferrer">@Localizer["Refund Policy"]</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<vc:marketing-footer></vc:marketing-footer>

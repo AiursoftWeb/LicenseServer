@@ -28,6 +28,16 @@ public class SettingsMap
     public const string PaddleWebhookSecret = "Paddle_WebhookSecret";
     public const string PaddleProPriceId = "Paddle_ProPriceId";
 
+    // Transactional SMTP Email Delivery (License Fulfillment)
+    public const string SmtpEnabled = "Smtp_Enabled";
+    public const string SmtpHost = "Smtp_Host";
+    public const string SmtpPort = "Smtp_Port";
+    public const string SmtpEnableSsl = "Smtp_EnableSsl";
+    public const string SmtpUsername = "Smtp_Username";
+    public const string SmtpPassword = "Smtp_Password";
+    public const string SmtpFromAddress = "Smtp_FromAddress";
+    public const string SmtpFromDisplayName = "Smtp_FromDisplayName";
+
     public class FakeLocalizer
     {
         public string this[string name] => name;
@@ -201,6 +211,70 @@ public class SettingsMap
             Description = Localizer["Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)."],
             Type = SettingType.Text,
             DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpEnabled,
+            Name = Localizer["SMTP Email Delivery Enabled"],
+            Description = Localizer["Send transactional activation code delivery emails to buyers after payment is verified."],
+            Type = SettingType.Bool,
+            DefaultValue = "False"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpHost,
+            Name = Localizer["SMTP Server Host"],
+            Description = Localizer["Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)."],
+            Type = SettingType.Text,
+            DefaultValue = "mail.aiursoft.com"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpPort,
+            Name = Localizer["SMTP Server Port"],
+            Description = Localizer["Port of the outbound SMTP server (typically 587 for STARTTLS)."],
+            Type = SettingType.Number,
+            DefaultValue = "587"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpEnableSsl,
+            Name = Localizer["SMTP Require TLS/SSL"],
+            Description = Localizer["Use STARTTLS / SSL encryption when connecting to the SMTP server."],
+            Type = SettingType.Bool,
+            DefaultValue = "True"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpUsername,
+            Name = Localizer["SMTP Username"],
+            Description = Localizer["Username for SMTP authentication (e.g., service@aiursoft.com)."],
+            Type = SettingType.Text,
+            DefaultValue = "service@aiursoft.com"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpPassword,
+            Name = Localizer["SMTP Password"],
+            Description = Localizer["Secret password for SMTP authentication."],
+            Type = SettingType.Secret,
+            DefaultValue = ""
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpFromAddress,
+            Name = Localizer["SMTP From Address"],
+            Description = Localizer["Sender email address shown on outgoing license delivery emails."],
+            Type = SettingType.Text,
+            DefaultValue = "service@aiursoft.com"
+        },
+        new GlobalSettingDefinition
+        {
+            Key = SmtpFromDisplayName,
+            Name = Localizer["SMTP From Display Name"],
+            Description = Localizer["Display name shown next to the sender email address."],
+            Type = SettingType.Text,
+            DefaultValue = "AnduinOS License Center"
         }
     };
 }

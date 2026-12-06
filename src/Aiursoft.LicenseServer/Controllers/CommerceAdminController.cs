@@ -140,4 +140,14 @@ public class CommerceAdminController(
         TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = result.Message;
         return RedirectToAction(nameof(Index));
     }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanIssueLicenses)]
+    public async Task<IActionResult> ResendEmail(int id, CancellationToken cancellationToken)
+    {
+        var result = await paddleWebhookService.ResendOrderEmailAsync(id, cancellationToken);
+        TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = result.Message;
+        return RedirectToAction(nameof(Index));
+    }
 }

@@ -97,6 +97,14 @@ public class CommerceOrder
     [MaxLength(128)]
     public string? LastEventId { get; set; }
 
+    [MaxLength(64)]
+    public string? ClaimTokenHash { get; set; }
+
+    public DateTime? DeliveryEmailSentAtUtc { get; set; }
+
+    [MaxLength(500)]
+    public string? DeliveryEmailError { get; set; }
+
     [MaxLength(500)]
     public string? FulfillmentError { get; set; }
 
