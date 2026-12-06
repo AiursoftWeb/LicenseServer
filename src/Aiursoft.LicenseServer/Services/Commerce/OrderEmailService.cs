@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Net;
 using System.Net.Mail;
 using System.Net.Mime;
@@ -151,7 +152,7 @@ public class OrderEmailService(
             .OrderByDescending(d => d)
             .FirstOrDefault();
         var supportExpiryText = supportExpiry != default
-            ? supportExpiry.ToString("yyyy-MM-dd") + " UTC"
+            ? supportExpiry.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + " UTC"
             : "1 year from purchase date";
         var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
