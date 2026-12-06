@@ -11,7 +11,7 @@ public abstract class Program
 {
     public static async Task Main(string[] args)
     {
-        var app = await AppAsync<Startup>(args);
+        using var app = await AppAsync<Startup>(args);
         await app.Services.InitLoggingTableAsync();
         await app.UpdateDbAsync<TemplateDbContext>();
         await app.SeedAsync();
