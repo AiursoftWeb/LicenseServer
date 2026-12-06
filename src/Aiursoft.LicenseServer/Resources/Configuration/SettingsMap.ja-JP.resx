@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>ブランド名</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>送信者メールアドレスの横に表示される表示名。</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>ダミー選択</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>ダミー番号</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>AnduinOS 2 Pro 用に Paddle Billing（Merchant of Record）のチェックアウトと Webhook フルフィルメントを有効化します。</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>送信用 SMTP サーバーのホスト名（例: mail.aiursoft.com）。</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>サポートチケットが応答なしのまま自動的に重大度がエスカレートするまでの待機時間（標準: sev3 -&gt; sev2、緊急: sev2 -&gt; sev1）。デフォルトは8です。</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>ライセンスサーバーのパブリックベースURL</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro 価格ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Paddleチェックアウト有効化</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Paddle クライアントサイドトークン</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Paddle 環境</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>AnduinOS 2 Pro の一回購入用の Paddle Price ID（例: pri_...）</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle サーバー API キー</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook シークレットキー</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>送信用SMTPサーバーのポート（通常、STARTTLSには587を使用）。</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>プロジェクトロゴ</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>プロジェクト名</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>Paddle.js の公開クライアントサイドトークン（Sandbox では test_ で、Live では live_ で始まる）。</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>このライセンスサーバーの公開ベースURL（例: https://license.anduinos.com）。AlertCenterのインシデント内でチケットへの直接リンクを生成するために使用されます。</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>SMTPメール配信を有効化</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP 送信元アドレス</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>SMTP 差出人名</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>SMTP パスワード</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP TLS/SSL 必須</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>SMTPサーバーのホスト</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>SMTPサーバーポート</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>SMTP ユーザー名</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>SMTP認証用の秘密パスワード。</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Paddleの取引と顧客詳細を照会するために使用される秘密のサーバーサイドAPIキー。</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Paddle Webhook 送信先から取得したシークレット署名キーで、Paddle-Signature ヘッダーを検証するために使用します。</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>エンドツーエンドのテストにはSandbox、本番環境での実際の決済にはLiveを選択してください。Sandboxの取引はLiveのレコードから完全に分離されています。</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>支払いが確認された後、購入者にトランザクション型のアクティベーションコード配信メールを送信します。</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>送信ライセンス配信メールに表示される送信元メールアドレス。</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>サポート SLA エスカレーション時間</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>フロントエンドに表示されるプロジェクト名</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>SMTPサーバーに接続する際にSTARTTLS / SSL暗号化を使用します。</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>SMTP認証用のユーザー名（例: service@aiursoft.com）。</value>
   </data>
 
 </root>

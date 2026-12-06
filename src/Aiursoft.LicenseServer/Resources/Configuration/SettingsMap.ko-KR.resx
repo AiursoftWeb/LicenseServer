@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>브랜드 이름</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>발신자 이메일 주소 옆에 표시되는 표시 이름.</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>임의 선택</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>임시 번호</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>AnduinOS 2 Pro에 대한 Paddle Billing(Merchant of Record) 체크아웃 및 웹훅 처리를 활성화합니다.</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>발신용 SMTP 서버의 호스트 이름(예: mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>지원 티켓이 응답 없이 대기할 수 있는 시간(시간 단위)으로, 이 시간을 초과하면 심각도가 자동으로 상승합니다(표준: sev3 -&gt; sev2, 긴급: sev2 -&gt; sev1). 기본값은 8입니다.</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>라이선스 서버 공개 기본 URL</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro 가격 ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Paddle 체크아웃 사용</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Paddle 클라이언트 사이드 토큰</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Paddle 환경</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>AnduinOS 2 Pro 일시불 구매용 Paddle 가격 ID (예: pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Paddle 서버 API 키</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Paddle Webhook Secret Key</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>아웃바운드 SMTP 서버 포트 (일반적으로 STARTTLS의 경우 587).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>프로젝트 로고</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>프로젝트 이름</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>공개 Paddle.js 클라이언트 측 토큰 (Sandbox에서는 test_로, Live에서는 live_로 시작).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>이 License Server의 공개 기본 URL(예: https://license.anduinos.com)로, AlertCenter 인시던트 내에서 티켓 직접 링크를 생성하는 데 사용됩니다.</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>SMTP 이메일 전송 활성화</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP 발신 주소</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>SMTP 발신자 표시 이름</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>SMTP 비밀번호</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP TLS/SSL 사용</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>SMTP 서버 호스트</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>SMTP 서버 포트</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>SMTP 사용자 이름</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>SMTP 인증을 위한 비밀 비밀번호.</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Paddle의 거래 및 고객 세부 정보를 조회하는 데 사용되는 비공개 서버 측 API 키.</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Paddle 웹훅 대상에서 가져온 서명 키로, Paddle-Signature 헤더를 검증하는 데 사용됩니다.</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>엔드투엔드 테스트를 위해 Sandbox를, 실제 프로덕션 결제는 Live를 선택하세요. Sandbox 거래는 라이브 기록과 엄격하게 분리됩니다.</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>결제 확인 후 구매자에게 트랜잭션 활성화 코드 발송 이메일을 전송합니다.</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>발신되는 라이선스 전달 이메일에 표시되는 발신자 이메일 주소.</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>지원 SLA 에스컬레이션 시간</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>프론트엔드에 표시되는 프로젝트 이름</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>SMTP 서버에 연결할 때 STARTTLS / SSL 암호화를 사용하세요.</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>SMTP 인증에 사용되는 사용자 이름 (예: service@aiursoft.com).</value>
   </data>
 
 </root>

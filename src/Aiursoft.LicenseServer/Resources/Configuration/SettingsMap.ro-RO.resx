@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>Numele mărcii</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>Numele afișat afișat lângă adresa de e-mail a expeditorului.</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>Alegere Dummy</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>Număr dummy</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Activați checkout-ul și îndeplinirea prin webhook pentru facturarea Paddle (Merchant of Record) pentru AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>Numele gazdei serverului SMTP de ieșire (de ex., mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>Ore pe care un bilet de suport le poate aștepta fără răspuns înainte de a-și escalada automat severitatea (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Valoarea implicită este 8.</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>URL public de bază al serverului de licențe</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>ID de preț Paddle AnduinOS 2 Pro</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Checkout Paddle activat</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Token client-side Paddle</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Mediul Paddle</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>ID-ul prețului Paddle pentru achiziția unică AnduinOS 2 Pro (de ex., pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Cheia API de server Paddle</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Cheia secretă Webhook Paddle</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>Portul serverului SMTP de ieșire (de obicei 587 pentru STARTTLS).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo Proiect</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Numele proiectului</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>Token public client-side pentru Paddle.js (începe cu test_ în Sandbox sau live_ în Live).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>URL de bază publică al acestui server de licențe (de ex., https://license.anduinos.com), utilizată pentru a genera linkuri directe către bilete în incidentele AlertCenter.</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>Livrare prin e-mail SMTP activată</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>Adresă SMTP de la</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>Nume de afișare pentru SMTP From</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>Parolă SMTP</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP Necesită TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>Gazdă server SMTP</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>Port server SMTP</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>Nume de utilizator SMTP</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>Parolă secretă pentru autentificarea SMTP.</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Cheia secretă a API-ului de pe server, utilizată pentru a interoga tranzacțiile și detaliile clientilor Paddle.</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Cheia secretă de semnare din destinația webhook Paddle, utilizată pentru a verifica anteturile Paddle-Signature.</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>Selectați Sandbox pentru testare de la cap la cap sau Live pentru plăți reale de producție. Tranzațiile Sandbox sunt strict izolate de înregistrările live.</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>Trimite e-mailuri tranzacționale cu codul de activare cumpărătorilor după ce plata este verificată.</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>Adresa de e-mail a expeditorului afișată în e-mailurile de livrare a licențelor expediate.</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>Ore de escaladare SLA pentru suport</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Numele proiectului afișat în interfața frontend</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>Folosiți criptarea STARTTLS / SSL la conectarea la serverul SMTP.</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>Nume de utilizator pentru autentificarea SMTP (de ex., service@aiursoft.com).</value>
   </data>
 
 </root>
