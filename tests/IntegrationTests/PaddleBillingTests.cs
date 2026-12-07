@@ -956,6 +956,84 @@ public class PaddleLiveCheckoutTests : TestBase
         }
     }
 
+    [TestMethod]
+    public async Task PaddleWebhook_WhenOptionalObjectsAreJsonNull_FulfillsCleanlyAndBuyPageVersionsAssets()
+    {
+        var buyResponse = await Http.GetAsync("/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, buyResponse.StatusCode);
+        var buyHtml = await buyResponse.Content.ReadAsStringAsync();
+        Assert.IsTrue(
+            buyHtml.Contains("/styles/license-portal.css?v=", StringComparison.Ordinal),
+            "Buy page must append a version hash to license-portal.css so browsers and CDNs cannot serve stale CSS.");
+        Assert.IsTrue(
+            buyHtml.Contains("/scripts/paddle-checkout.js?v=", StringComparison.Ordinal),
+            "Buy page must append a version hash to paddle-checkout.js so browsers and CDNs cannot serve stale JS.");
+
+        var txId = $"txn_01jnull{Guid.NewGuid():N}"[..26];
+        var claimToken = $"claim_{Guid.NewGuid():N}123456";
+        var buyerEmail = "null-fields@example.com";
+
+        // Reproduce real Paddle Billing v2 Sandbox webhook payload where optional object fields are explicit JSON null.
+        var webhookResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_jnull_{Guid.NewGuid():N}",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_jnull_1",
+            data = new
+            {
+                id = txId,
+                status = "completed",
+                customer_id = "ctm_01jnull1",
+                invoice_number = (string?)null,
+                currency_code = "USD",
+                address = (object?)null,
+                billing_details = (object?)null,
+                customer = (object?)null,
+                custom_data = new
+                {
+                    environment = "Live",
+                    claim_token = claimToken,
+                    customer_email = buyerEmail
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900",
+                        fee = (string?)null,
+                        earnings = (string?)null
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = (object?)null,
+                        price_id = LiveProPriceId
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, webhookResp.StatusCode);
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .SingleOrDefaultAsync(o => o.ProviderTransactionId == txId);
+        Assert.IsNotNull(order);
+        Assert.AreEqual(CommerceOrderStatus.Fulfilled, order.Status);
+        Assert.IsNull(order.BillingCountry);
+        Assert.AreEqual(buyerEmail, order.CustomerEmail);
+        Assert.HasCount(1, order.LicenseCodes);
+    }
+
     private sealed class StubPaddleApiClient(JObject? transactionData) : IPaddleApiClient
     {
         public int TransactionLookupCount { get; private set; }
