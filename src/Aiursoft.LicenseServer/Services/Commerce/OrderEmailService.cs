@@ -175,7 +175,7 @@ public class OrderEmailService(
         }
 
         text.AppendLine();
-        text.AppendLine("Enter this code during setup or in aosver. Covers up to 7 PCs.");
+        text.AppendLine("Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series.");
         text.AppendLine();
         text.AppendLine($"Installation Guide: {docsUrl}");
         text.AppendLine($"Manage Devices & Support: {myLicensesUrl}");
@@ -199,7 +199,7 @@ public class OrderEmailService(
         text.AppendLine($"  Supplier: {order.OurLegalEntity}");
         text.AppendLine();
         text.AppendLine("Keep this email for your records.");
-        text.AppendLine("Invoices & refunds: https://paddle.net/ | Terms: https://www.anduinos.com/terms.html | Refund Policy: https://www.anduinos.com/refund.html");
+        text.AppendLine("Invoices & refunds: https://paddle.net/ | Terms: https://www.anduinos.com/terms.html | Privacy: https://www.anduinos.com/privacy.html | Refund Policy: https://www.anduinos.com/refund.html");
 
         // HTML version (table-based, minimal & scannable, aligned with AlertCenter & DMS)
         var headerBg = isSandbox ? "#f7c948" : "#175cd3";
@@ -257,7 +257,7 @@ public class OrderEmailService(
               <tr>
                 <td bgcolor="#ffffff" style="padding:28px;background-color:#ffffff;color:#172b4d;">
                   <h1 style="margin:0 0 8px;font-size:24px;line-height:1.3;color:#102a43;">{{headingText}}</h1>
-                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">Enter this code during setup or in <strong>aosver</strong>. Covers up to 7 PCs.</p>
+                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">Enter this code during setup or in <strong>AnduinOS's built-in activation tool</strong>. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series.</p>
                   {{sandboxNoticeHtml}}
                   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 22px;background-color:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #175cd3;border-radius:8px;">
                     <tr>
@@ -284,7 +284,7 @@ public class OrderEmailService(
               </tr>
               <tr>
                 <td style="padding:16px 28px;background-color:#f8fafc;border-top:1px solid #e2e8f0;border-radius:0 0 12px 12px;font-size:12px;line-height:1.6;color:#526579;">
-                  Keep this email for your records. Invoices &amp; refunds: <a href="https://paddle.net/" style="color:#175cd3;text-decoration:underline;">paddle.net</a> &middot; <a href="https://www.anduinos.com/terms.html" style="color:#175cd3;text-decoration:underline;">Terms</a> &middot; <a href="https://www.anduinos.com/refund.html" style="color:#175cd3;text-decoration:underline;">Refund Policy</a>
+                  Keep this email for your records. Invoices &amp; refunds: <a href="https://paddle.net/" style="color:#175cd3;text-decoration:underline;">paddle.net</a> &middot; <a href="https://www.anduinos.com/terms.html" style="color:#175cd3;text-decoration:underline;">Terms</a> &middot; <a href="https://www.anduinos.com/privacy.html" style="color:#175cd3;text-decoration:underline;">Privacy</a> &middot; <a href="https://www.anduinos.com/refund.html" style="color:#175cd3;text-decoration:underline;">Refund Policy</a>
                 </td>
               </tr>
             </table>
