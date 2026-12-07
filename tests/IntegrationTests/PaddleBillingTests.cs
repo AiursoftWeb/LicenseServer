@@ -820,7 +820,10 @@ public class PaddleLiveCheckoutTests : TestBase
 
         Assert.Contains("lang=\"zh-CN\"", html);
         Assert.Contains("购买 AnduinOS 2 Pro", html);
+        Assert.Contains("pro-buy-shell", html);
         Assert.Contains("pro-buy-checkout-panel", html);
+        Assert.Contains("pro-buy-faq", html);
+        Assert.Contains("pro-buy-faq-item", html);
         Assert.Contains("paddleFulfillmentRetryBtn", html);
         Assert.Contains("data-i18n-polling-with-email", html);
         Assert.Contains("data-i18n-timeout-with-email", html);
@@ -840,6 +843,12 @@ public class PaddleLiveCheckoutTests : TestBase
             Assert.Contains("刷新或关闭页面不会丢失", polling.Value);
             Assert.Contains("激活码已同步发送至 __EMAIL__", emailSent.Value);
             Assert.AreEqual("立即重试查询", retry.Value);
+            var faqHeader = buyLocalizer["Before you buy"];
+            var faqActivation = buyLocalizer["Does activation require internet? What if I reinstall or switch computers?"];
+            Assert.IsFalse(faqHeader.ResourceNotFound);
+            Assert.AreEqual("结账前常见疑问", faqHeader.Value);
+            Assert.IsFalse(faqActivation.ResourceNotFound);
+            Assert.Contains("激活需要联网吗", faqActivation.Value);
         }
         finally
         {
