@@ -39,6 +39,9 @@
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
     <value>激活码自动发送备份邮件至结账邮箱</value>
   </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>结账前常见疑问</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>购买 AnduinOS 2 Pro</value>
   </data>
@@ -60,14 +63,35 @@
   <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
     <value>每一份购买都直接资助 AnduinOS 开源研发</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>激活需要联网吗？重装系统或换电脑后还能继续用吗？</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>在安装 AnduinOS 2 Pro 时或系统 aosver 中直接输入即可激活，无需 Aiursoft 账号。</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>在 AnduinOS 2 Pro 安装过程或 aosver 中输入激活码完成一次联网激活后，日常使用即可离线验证、零后台遥测。同一台电脑重装系统会自动复用原设备槽位；更换新电脑时可在「我的设备」中移除旧设备并重新激活。</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>全盘加密与独立恢复环境</value>
   </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>全球结算、当地税费计算与电子发票由 Paddle（Merchant of Record）统一处理并随收据邮件自动发送；退款条件与申请方式请参阅我们的退款政策。</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>发票、税费和退款政策如何处理？</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>付款后如何拿到激活码？不小心刷新或关闭页面会丢吗？</value>
+  </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>安装指南</value>
+  </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>买断后还要每年续费吗？单枚激活码最多支持几台电脑？</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>一次性买断、永久有效，没有任何订阅扣费。单枚激活码支持最多 7 台活跃电脑同时使用，并附带 1 年官方团队工单支持。</value>
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>已自动绑定到您的 Aiursoft 账号，可随时在「我的设备」中查看。</value>
@@ -158,6 +182,9 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发！</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>支付完成后几秒内页面会自动显示激活码，同时系统会发送备份邮件到您的结账邮箱；刷新或关闭页面不会丢失激活码。如果您已登录账户，激活码还会自动保存到「我的设备」。</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>

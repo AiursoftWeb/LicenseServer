@@ -309,16 +309,30 @@
    AnduinOS 2 Pro — Streamlined Above-the-Fold /Buy Checkout
    ========================================= */
 
+.pro-buy-shell {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
 .pro-buy-canvas {
-    background: linear-gradient(180deg, #f4f7fb 0%, #eef2f8 100%);
-    padding: 1.75rem 0 2.5rem;
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 50% 0%, rgba(11, 134, 211, 0.06) 0%, transparent 55%),
+                linear-gradient(180deg, #f4f7fb 0%, #eef2f8 100%);
+    padding: 2.25rem 0 2.5rem;
 }
 
 [data-bs-theme="dark"] .pro-buy-canvas {
-    background: linear-gradient(180deg, #0f1623 0%, #141c2c 100%);
+    background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08) 0%, transparent 55%),
+                linear-gradient(180deg, #0f1623 0%, #141c2c 100%);
 }
 
 .pro-buy-container {
+    width: 100%;
     max-width: 1020px;
     margin: 0 auto;
 }
@@ -672,6 +686,109 @@
     border-color: rgba(59, 130, 246, 0.3);
 }
 
+/* Pre-checkout collapsible FAQ */
+.pro-buy-extra {
+    margin-top: 1.5rem;
+}
+
+.pro-buy-faq {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    border-radius: 18px;
+    padding: 1.1rem 1.5rem 0.45rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq {
+    background: rgba(26, 35, 51, 0.78);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.pro-buy-extra-header {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #64748b;
+    margin-bottom: 0.4rem;
+}
+
+[data-bs-theme="dark"] .pro-buy-extra-header {
+    color: #94a3b8;
+}
+
+.pro-buy-faq-item {
+    border-top: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.pro-buy-faq-item:first-of-type {
+    border-top: none;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq-item {
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.pro-buy-faq-q {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.82rem 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1e293b;
+    user-select: none;
+}
+
+.pro-buy-faq-q::-webkit-details-marker {
+    display: none;
+}
+
+.pro-buy-faq-q:hover {
+    color: #0284c7;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq-q {
+    color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq-q:hover {
+    color: #38bdf8;
+}
+
+.pro-buy-faq-chevron {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #94a3b8;
+    border-bottom: 2px solid #94a3b8;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+    margin-right: 4px;
+}
+
+.pro-buy-faq-item[open] .pro-buy-faq-chevron {
+    transform: rotate(-135deg);
+    border-color: #0284c7;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq-item[open] .pro-buy-faq-chevron {
+    border-color: #38bdf8;
+}
+
+.pro-buy-faq-a {
+    padding: 0 0 0.9rem;
+    font-size: 0.85rem;
+    line-height: 1.65;
+    color: #52627a;
+}
+
+[data-bs-theme="dark"] .pro-buy-faq-a {
+    color: #94a3b8;
+}
+
 .pro-buy-legal-footnote {
     margin-top: 1.15rem;
     text-align: center;
@@ -682,9 +799,4 @@
 .pro-buy-legal-footnote a {
     color: #64748b;
     text-decoration: none;
-}
-
-.pro-buy-legal-footnote a:hover {
-    color: #0284c7;
-    text-decoration: underline;
 }

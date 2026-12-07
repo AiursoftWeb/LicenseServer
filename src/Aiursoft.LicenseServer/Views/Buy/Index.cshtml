@@ -12,6 +12,7 @@
     }
 }
 
+<div class="pro-buy-shell">
 <vc:marketing-navbar></vc:marketing-navbar>
 
 <div class="d-none">
@@ -230,6 +231,48 @@
             </div>
         </div>
 
+        <div class="pro-buy-extra">
+            <div class="pro-buy-faq">
+                <div class="pro-buy-extra-header">@Localizer["Before you buy"]</div>
+                <details class="pro-buy-faq-item">
+                    <summary class="pro-buy-faq-q">
+                        <span>@Localizer["How do I receive my activation code? Will refreshing or closing the page lose it?"]</span>
+                        <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="pro-buy-faq-a">
+                        @Localizer["Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices."]
+                    </div>
+                </details>
+                <details class="pro-buy-faq-item">
+                    <summary class="pro-buy-faq-q">
+                        <span>@Localizer["Does activation require internet? What if I reinstall or switch computers?"]</span>
+                        <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="pro-buy-faq-a">
+                        @Localizer["Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices."]
+                    </div>
+                </details>
+                <details class="pro-buy-faq-item">
+                    <summary class="pro-buy-faq-q">
+                        <span>@Localizer["Is this a subscription? How many computers does one code cover?"]</span>
+                        <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="pro-buy-faq-a">
+                        @Localizer["It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support."]
+                    </div>
+                </details>
+                <details class="pro-buy-faq-item">
+                    <summary class="pro-buy-faq-q">
+                        <span>@Localizer["How are invoices, taxes, and refunds handled?"]</span>
+                        <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="pro-buy-faq-a">
+                        @Localizer["Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy."]
+                    </div>
+                </details>
+            </div>
+        </div>
+
         <p class="pro-buy-legal-footnote">
             @Localizer["Checkout & invoicing by"] <strong>Paddle</strong> &middot;
             @Localizer["Product by"] <strong>AIURSOFT LIMITED</strong> &middot;
@@ -241,3 +284,4 @@
 </section>
 
 <vc:marketing-footer></vc:marketing-footer>
+</div>
