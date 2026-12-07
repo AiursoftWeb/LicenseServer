@@ -309,16 +309,30 @@
    AnduinOS 2 Pro — Streamlined Above-the-Fold /Buy Checkout
    ========================================= */
 
+.pro-buy-shell {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
 .pro-buy-canvas {
-    background: linear-gradient(180deg, #f4f7fb 0%, #eef2f8 100%);
-    padding: 1.75rem 0 2.5rem;
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 50% 0%, rgba(11, 134, 211, 0.06) 0%, transparent 55%),
+                linear-gradient(180deg, #f4f7fb 0%, #eef2f8 100%);
+    padding: 2.25rem 0 2.5rem;
 }
 
 [data-bs-theme="dark"] .pro-buy-canvas {
-    background: linear-gradient(180deg, #0f1623 0%, #141c2c 100%);
+    background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.08) 0%, transparent 55%),
+                linear-gradient(180deg, #0f1623 0%, #141c2c 100%);
 }
 
 .pro-buy-container {
+    width: 100%;
     max-width: 1020px;
     margin: 0 auto;
 }
