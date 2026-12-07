@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Vue en cartes</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Vérifier à nouveau</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Copié</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mode de test Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Le script de paiement Paddle est toujours en cours de chargement. Veuillez réessayer dans un instant.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Paiement (__TX__) effectué, mais la confirmation prend plus de temps que prévu. Une fois émis, votre code sera également envoyé par e-mail à __EMAIL__, et le rafraîchissement de la page ne le fera pas perdre. Vous pouvez réessayer la vérification maintenant ou contacter le support en indiquant cet identifiant de transaction.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Paiement (__TX__) effectué, mais la confirmation prend plus de temps que prévu. Veuillez consulter votre boîte mail dans un instant, réessayer la vérification maintenant ou contacter le support en indiquant cet identifiant de transaction.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Le paiement (__TX__) a été enregistré, mais l&apos;émission automatique de la licence nécessite une vérification. Veuillez réessayer dans un instant ou contacter le support en indiquant cet identifiant de transaction.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Paiement effectué. En attente de confirmation...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Paiement reçu (__TX__). Émission de votre code d&apos;activation et envoi d&apos;une copie à __EMAIL__. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Paiement reçu (__TX__). Émission de votre code d&apos;activation et envoi d&apos;une copie à votre adresse e-mail de commande. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Quantité</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Valide jusqu&apos;au</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>Votre code d&apos;activation AnduinOS 2 Pro a été émis et envoyé par e-mail à __EMAIL__ ! Rechargement...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>Votre code d&apos;activation AnduinOS 2 Pro a été émis ! Rechargement...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>licence(s) active(s)</value>

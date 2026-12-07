@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>कार्ड दृश्य</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>फिर से जाँचें</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>कॉपी किया गया</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>पैडल सैंडबॉक्स टेस्ट मोड</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle चेकआउट स्क्रिप्ट अभी भी लोड हो रही है। कृपया कुछ देर बाद फिर से प्रयास करें।</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>भुगतान (__TX__) पूरा हो गया, लेकिन पुष्टि अपेक्षा से अधिक समय ले रही है। जारी होने के बाद, आपका कोड __EMAIL__ पर ईमेल भी किया जाएगा, और रिफ्रेश करने से यह खो नहीं जाएगा। आप अभी दोबारा जांच कर सकते हैं या इस लेन-देन ID के साथ सहायता से संपर्क कर सकते हैं।</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>भुगतान (__TX__) पूर्ण हो गया, लेकिन पुष्टि अपेक्षा से अधिक समय ले रही है। कृपया शीघ्र ही अपना ईमेल इनबॉक्स जांचें, अभी पुनः जांच करें, या इस लेन-देन आईडी के साथ सहायता से संपर्क करें।</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>भुगतान (__TX__) दर्ज किया गया, लेकिन स्वचालित लाइसेंस जारी करने के लिए समीक्षा आवश्यक है। कृपया कुछ देर बाद पुनः प्रयास करें या इस लेनदेन ID के साथ सहायता से संपर्क करें।</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>भुगतान पूरा हुआ। पुष्टि की प्रतीक्षा में...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>भुगतान प्राप्त हुआ (__TX__)। आपका सक्रियण कोड जारी किया जा रहा है और __EMAIL__ पर एक कॉपी ईमेल की जा रही है। इस पेज को रीफ्रेश करना या बंद करने से आपका कोड खो नहीं जाएगा।</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>भुगतान प्राप्त हुआ (__TX__)। आपका सक्रियण कोड जारी किया जा रहा है और एक प्रति आपके चेकआउट ईमेल पर भेजी जा रही है। इस पेज को रीफ्रेश करना या बंद करना आपके कोड को नहीं खोएगा।</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>मात्रा</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>मान्य है</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>आपका AnduinOS 2 Pro सक्रियण कोड जारी कर दिया गया है और __EMAIL__ पर ईमेल कर दिया गया है! रीलोड हो रहा है...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>आपका AnduinOS 2 Pro सक्रियण कोड जारी कर दिया गया है! रीलोड हो रहा है...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>सक्रिय लाइसेंस(स)</value>

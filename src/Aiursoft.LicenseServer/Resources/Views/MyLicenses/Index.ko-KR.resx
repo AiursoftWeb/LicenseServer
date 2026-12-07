@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>카드 보기</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>다시 확인</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>복사됨</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle 샌드박스 테스트 모드</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 결제 스크립트가 아직 로드 중입니다. 잠시 후 다시 시도해 주세요.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 완료되었지만 확인에 예상보다 시간이 더 걸리고 있습니다. 발급되면 코드가 __EMAIL__으로 이메일로 발송되며, 새로고침해도 소실되지 않습니다. 지금 다시 확인하거나 이 거래 ID로 지원팀에 문의할 수 있습니다.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 완료되었지만 확인에 예상보다 시간이 걸리고 있습니다. 잠시 후 이메일 받은 편지함을 확인하시거나, 지금 다시 확인을 시도하시거나, 이 거래 ID를 포함하여 지원에 문의해 주세요.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 기록되었으나 자동 라이선스 발급을 위해 확인이 필요합니다. 잠시 후 다시 시도하시거나 이 거래 ID를 포함하여 지원팀에 문의해 주세요.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>결제 완료. 확인을 기다리는 중...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>결제 완료(__TX__). 활성화 코드를 발급하고 __EMAIL__으로 사본을 보내고 있습니다. 이 페이지를 새로고침하거나 닫아도 코드가 사라지지 않습니다.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>결제 완료(__TX__). 활성화 코드를 발급하고 체크아웃 이메일로 사본을 보내고 있습니다. 이 페이지를 새로고침하거나 닫아도 코드가 손실되지 않습니다.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>수량</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>유효 기간</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드가 발급되어 __EMAIL__으로 이메일이 전송되었습니다! 새로고침 중...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드가 발급되었습니다! 새로고침 중...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>활성 라이선스</value>

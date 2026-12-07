@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Карточки</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Проверить снова</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Скопировано</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Тестовый режим Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Скрипт Paddle checkout всё ещё загружается. Пожалуйста, попробуйте снова через мгновение.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Оплата (__TX__) завершена, но подтверждение занимает больше времени, чем ожидалось. После выпуска ваш код также будет отправлен на __EMAIL__, и обновление страницы не приведёт к его потере. Вы можете повторить проверку сейчас или обратиться в службу поддержки, указав этот идентификатор транзакции.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Оплата (__TX__) завершена, но подтверждение занимает больше времени, чем ожидалось. Пожалуйста, проверьте папку «Входящие» в вашем почтовом ящике в ближайшее время, повторите проверку сейчас или свяжитесь со службой поддержки, указав этот ID транзакции.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Платёж (__TX__) был зафиксирован, но для автоматической выдачи лицензии требуется проверка. Повторите попытку через несколько минут или свяжитесь со службой поддержки, указав этот идентификатор транзакции.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Оплата завершена. Ожидание подтверждения...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Платёж получен (__TX__). Выпускаем ваш код активации и отправляем копию на __EMAIL__. Обновление или закрытие этой страницы не приведёт к потере кода.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Платёж получен (__TX__). Генерация вашего кода активации и отправка копии на ваш адрес электронной почты, указанный при оформлении заказа. Обновление или закрытие этой страницы не приведёт к потере кода.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Количество</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Действительно до</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>Ваш код активации AnduinOS 2 Pro был выдан и отправлен по электронной почте на __EMAIL__! Перезагрузка...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>Ваш код активации AnduinOS 2 Pro был выпущен! Перезагрузка...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>действующая лицензия(и)</value>

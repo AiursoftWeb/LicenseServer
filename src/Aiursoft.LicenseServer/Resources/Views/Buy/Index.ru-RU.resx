@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>1 год официальной поддержки.</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>1 год официальной поддержки команды</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>Поддержка на 1 год</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Копия также была отправлена по электронной почте на __EMAIL__.</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>Активация один раз. Работает офлайн навсегда. Ноль телеметрии, ноль водяных знаков.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Уже есть код? Войдите и активируйте</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Превью рабочего стола AnduinOS 2 Pro</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>Резервный код отправлен на адрес электронной почты, указанный при оформлении заказа</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>Перед покупкой</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Купить AnduinOS 2 Pro</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Проверить снова</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>Оформление заказа и выставление счетов:</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>Оплата проходит внутреннюю проверку Sandbox.</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Скопировано!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Копировать код</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>Прямая помощь от команды AnduinOS, когда она вам нужна.</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>Прямо финансирует разработку AnduinOS с открытым исходным кодом</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>Непосредственно финансирует разработку AnduinOS с открытым исходным кодом.</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>Требуется ли интернет для активации? Что будет при переустановке или смене компьютера?</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Введите этот код при установке AnduinOS 2 Pro или в утилите aosver — аккаунт Aiursoft не требуется.</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Введите ваш код при установке AnduinOS 2 Pro или в утилите aosver для одноразовой онлайн-активации; после этого ваша система останется активированной офлайн без фонового телеметрии. Переустановка на том же компьютере повторно использует существующее место, а при смене компьютера вы можете удалить неиспользуемые устройства в разделе «Мои устройства».</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>Шифрование всего диска и восстановление</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>Шифрование всего диска.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>Глобальное выставление счетов, применимые местные налоги и PDF-счета обрабатываются Paddle (продавец-посредник) и отправляются вместе с вашим email-квитанцией. Для информации о праве на возврат средств и подачи заявок, пожалуйста, ознакомьтесь с нашей Политикой возвратов.</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>Как оформляются счета, налоги и возвраты?</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>Как я получу код активации? Потеряется ли он при обновлении или закрытии страницы?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Независимое окружение восстановления.</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>Мгновенный код и email</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>Это подписка? Сколько компьютеров покрывает один код?</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>Это разовая покупка с бессрочной активностью и без регулярных платежей. Каждый код поддерживает до 7 активных компьютеров одновременно и включает 1 год официальной поддержки через тикеты команды.</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Ваши личные файлы остаются в тайне, даже если ноутбук будет потерян.</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Связано с вашей учётной записью Aiursoft.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>Управление устройствами / Активация (необязательно)</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>Аккаунт не требуется.</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Регистрация не требуется — мгновенный код на экране</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Настоящие деньги не списываются. Тестовые заказы изолированы от реальных записей о выставлении счетов.</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>Офлайн-обновления и эксклюзивные обои</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>Офлайн-обновления и дополнительные обои.</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Режим тестирования Paddle Sandbox</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Режим тестирования Paddle Sandbox — реальные средства не списываются</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Скрипт оплаты Paddle всё ещё загружается. Пожалуйста, попробуйте снова через минуту.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Оплата (__TX__) завершена, но подтверждение занимает больше времени, чем ожидалось. После выпуска ваш код также будет отправлен по электронной почте на __EMAIL__, и обновление страницы не приведёт к его потере. Вы можете повторить проверку сейчас или обратиться в службу поддержки, указав этот идентификатор транзакции.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Оплата (__TX__) завершена, но подтверждение занимает больше времени, чем ожидалось. Пожалуйста, проверьте папку «Входящие» в вашем электронном почтовом ящике в ближайшее время, повторите проверку сейчас или свяжитесь со службой поддержки, указав этот ID транзакции.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Оплата (__TX__) была зафиксирована, но для автоматической выдачи лицензии требуется проверка. Пожалуйста, повторите попытку через некоторое время или свяжитесь со службой поддержки, указав этот идентификатор транзакции.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Оплата завершена. Ожидание подтверждения...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Платёж получен (__TX__). Формируем ваш код активации и отправляем копию на __EMAIL__. Обновление или закрытие этой страницы не приведёт к потере кода.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Оплата получена (__TX__). Ваш код активации формируется, копия будет отправлена на email, указанный при оформлении заказа. Обновление или закрытие этой страницы не приведёт к потере кода.</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Пожалуйста, скопируйте и сохраните ваш код активации, указанный выше.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>Конфиденциальность</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Узнать, что входит в Pro</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Выделите и нажмите Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>Войдите или активируйте</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>До 7 активных ПК.</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>До 7 активных компьютеров</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>Ваш код активации AnduinOS 2 Pro готов</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>Ваш код активации AnduinOS 2 Pro выпущен!</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Ваш код активации появляется прямо на этой странице через несколько секунд после оплаты, а резервная копия отправляется на ваш адрес электронной почты, указанный при оформлении заказа, — обновление или закрытие страницы не приведут к его потере. Если вы вошли в систему, код также автоматически сохраняется в разделе «Мои устройства».</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Ваш email для заказа (__EMAIL__) зафиксирован. Доставка письма может занять некоторое время — пожалуйста, скопируйте и сохраните ваш код выше.</value>
   </data>
 
 </root>

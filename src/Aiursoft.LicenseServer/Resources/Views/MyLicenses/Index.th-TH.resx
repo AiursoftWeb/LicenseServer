@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>มุมมองการ์ด</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>ตรวจสอบอีกครั้ง</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>คัดลอกแล้ว</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>โหมดทดสอบ Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>สคริปต์ชำระเงินของ Paddle ยังกำลังโหลดอยู่ กรุณาลองใหม่อีกครั้งในอีกสักครู่</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>การชำระเงิน (__TX__) เสร็จสมบูรณ์ แต่การยืนยันใช้เวลานานกว่าที่คาดไว้ เมื่อออกแล้ว โค้ดของคุณจะถูกส่งทางอีเมลไปยัง __EMAIL__ ด้วย และการรีเฟรชจะไม่ทำให้โค้ดสูญหาย คุณสามารถลองตรวจสอบอีกครั้งตอนนี้หรือติดต่อฝ่ายสนับสนุนพร้อมหมายเลขธุรกรรมนี้</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>การชำระเงิน (__TX__) เสร็จสิ้นแล้ว แต่การยืนยันใช้เวลาเกินกว่าที่คาดไว้ กรุณาตรวจสอบกล่องจดหมายของคุณในอีกสักครู่ ลองตรวจสอบอีกครั้งตอนนี้ หรือติดต่อฝ่ายสนับสนุนพร้อมหมายเลขธุรกรรมนี้</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>การชำระเงิน (__TX__) ได้รับการบันทึกแล้ว แต่การออกใบอนุญาตอัตโนมัติต้องได้รับการตรวจสอบ กรุณาลองใหม่ในอีกสักครู่หรือติดต่อฝ่ายสนับสนุนพร้อมหมายเลขธุรกรรมนี้</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>การชำระเงินเสร็จสมบูรณ์ กำลังรอการยืนยัน...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>ได้รับชำระเงินแล้ว (__TX__) กำลังออกโค้ดเปิดใช้งานและส่งสำเนาไปยัง __EMAIL__ การรีเฟรชหรือปิดหน้านี้จะไม่ทำให้โค้ดของคุณหายไป</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>ได้รับชำระเงินแล้ว (__TX__) กำลังออกโค้ดเปิดใช้งานและส่งสำเนาไปยังอีเมลที่ใช้ชำระเงิน การรีเฟรชหรือปิดหน้านี้จะไม่ทำให้โค้ดของคุณหายไป</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>จำนวน</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>ใช้ได้ถึง</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณออกแล้วและถูกส่งไปที่ __EMAIL__! กำลังโหลดใหม่...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณได้ถูกออกแล้ว! กำลังโหลดใหม่...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>ใบอนุญาตใช้งาน (s)</value>

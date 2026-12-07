@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>1 yıl resmi destek.</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>1 yıl resmi ekip desteği</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>1 yıllık destek</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>__EMAIL__ adresine de bir kopya e-posta ile gönderildi.</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>Bir kez etkinleştirin. Sonsuza dek çevrimdışı çalışır. Sıfır telemetri, sıfır filigran.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Zaten bir kodunuz var mı? Giriş yapın &amp; Kullanın</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro masaüstü önizlemesi</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>Yedekleme kodu, ödeme adresinize e-posta ile gönderilir</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>Satın Almadan Önce</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro Satın Al</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Tekrar Kontrol Et</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>Ödeme ve faturalandırma:</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>Ödeme işlemi dahili Sandbox doğrulamasında.</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopyalandı!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Kodu Kopyala</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>İhtiyaç duyduğunuzda AnduinOS ekibinden doğrudan yardım.</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>AnduinOS açık kaynak geliştirmesine doğrudan katkıda bulunur</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>AnduinOS&apos;un açık kaynak geliştirilmesine doğrudan fon sağlar.</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>Aktivasyon için internet gerekli mi? Yeniden yüklersem veya bilgisayarı değiştirirsem ne olur?</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya aosver içinde girin — Aiursoft hesabı gerekmez.</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya aosver içinde tek seferlik çevrimiçi etkinleştirme için girin; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makineye yeniden kurulum, mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz, kullanılmayan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>Tam disk şifreleme ve kurtarma</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>Tam disk şifreleme.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>Küresel faturalandırma, uygulanabilir yerel vergiler ve PDF faturalar Paddle (Merchant of Record) tarafından işlenir ve fiş e-postanızla birlikte gönderilir. İade uygunluğu ve talepleri için lütfen İade Politikamıza bakın.</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>Faturalar, vergiler ve iadeler nasıl işlenir?</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>Aktivasyon kodumu nasıl alacağım? Sayfayı yenilemek veya kapatmak kodu kaybettirir mi?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Bağımsız kurtarma ortamı.</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>Anında kod &amp; e-posta</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>Bu bir abonelik mi? Bir kod kaç bilgisayarı kapsar?</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>Bu, kalıcı geçerliliğe sahip, tekrarlayan ücret içermeyen tek seferlik bir satın alımdır. Her kod, aynı anda en fazla 7 aktif bilgisayarı destekler ve 1 yıllık resmi ekip bilet desteği içerir.</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Dizüstü bilgisayarınız kaybolursa bile kişisel dosyalarınızı gizli tutun.</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Aiursoft hesabınıza bağlıdır.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>Cihazları Yönet / Kullan (İsteğe Bağlı)</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>Hesap Gerekmez.</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Hesap gerekmez — ekranda anında kod</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Gerçek para tahsil edilmez. Test siparişleri, canlı faturalama kayıtlarından izole edilir.</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>Çevrimdışı güncellemeler &amp; özel duvar kağıtları</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>Çevrimdışı güncellemeler ve ek duvar kağıtları.</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Test Modu</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle Sandbox Test Modu — Gerçek para tahsil edilmez</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen bir süre sonra tekrar deneyin.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) tamamlandı, ancak onay beklenenden daha uzun sürüyor. Kodunuz çıkarıldığında, __EMAIL__ adresine de e-posta ile gönderilecek ve sayfayı yenilemeniz kodu kaybetmenize neden olmayacaktır. Şimdi kontrolü tekrar deneyebilir veya bu işlem kimliğiyle destek ekibiyle iletişime geçebilirsiniz.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) tamamlandı, ancak onay beklenenden uzun sürüyor. Lütfen kısa süre içinde e-posta gelen kutunuzu kontrol edin, şimdi yeniden kontrol edin veya bu işlem kimliğiyle destek ekibiyle iletişime geçin.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) kaydedildi, ancak otomatik lisans çıkarma işlemi için inceleme gereklidir. Lütfen birazdan tekrar deneyin veya bu işlem kimliğiyle destek ekibimize başvurun.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Ödeme tamamlandı. Onay bekleniyor...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Ödeme alındı (__TX__). Etkinleştirme kodunuz oluşturuluyor ve bir kopyası __EMAIL__ adresine e-posta ile gönderilecek. Bu sayfayı yenilemeniz veya kapatmanız kodunuzu kaybetmenize neden olmaz.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Ödeme alındı (__TX__). Etkinleştirme kodunuz oluşturuluyor ve bir kopyası ödeme sırasında kullandığınız e-posta adresinize gönderiliyor. Bu sayfayı yenilemeniz veya kapatmanız, kodunuzun kaybolmasına neden olmaz.</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Lütfen yukarıdaki aktivasyon kodunuzu kopyalayın ve kaydedin.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>Gizlilik</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Pro&apos;da nelerin yer aldığına göz atın</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Seç &amp; Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>Giriş yap veya Kullan</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>En fazla 7 Aktif PC.</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>En fazla 7 aktif bilgisayar</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>AnduinOS 2 Pro Etkinleştirme Kodunuz Hazır</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu!</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Aktivasyon kodunuz, ödeme yapıldıktan birkaç saniye sonra bu sayfada doğrudan görüntülenir ve bir yedek kopyası ödeme adresinize e-posta ile gönderilir — sayfanın yenilenmesi veya kapatılması kodunuzu kaybettirmez. Giriş yaptıysanız, kod ayrıca Otomatik olarak Cihazlarım bölümünde saklanır.</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
   </data>
 
 </root>

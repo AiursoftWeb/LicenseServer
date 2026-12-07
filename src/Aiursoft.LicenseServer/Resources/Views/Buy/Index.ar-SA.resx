@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>سنة واحدة من الدعم الرسمي.</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>سنة واحدة من دعم الفريق الرسمي</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>دعم لمدة عام واحد</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>تم أيضًا إرسال نسخة إلى __EMAIL__.</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>فعّل مرة واحدة. يعمل دون اتصال إلى الأبد. لا تتبع، لا علامات مائية.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>هل لديك رمز بالفعل؟ سجّل الدخول واستبدله</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>معاينة سطح مكتب AnduinOS 2 Pro</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>تم إرسال رمز الاحتياط عبر البريد الإلكتروني إلى عنوان الدفع الخاص بك</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>قبل الشراء</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>شراء AnduinOS 2 Pro</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>تحقق مرة أخرى</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>الدفع والفواتير بواسطة</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>عملية الدفع قيد التحقق الداخلي في بيئة Sandbox.</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>تم النسخ!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>نسخ الرمز</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>مساعدة مباشرة من فريق AnduinOS عندما تحتاج إليها.</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>يدعم مباشرةً تطوير AnduinOS مفتوح المصدر</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>يدعم بشكل مباشر تطوير AnduinOS مفتوح المصدر.</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>هل يتطلب التفعيل اتصالاً بالإنترنت؟ ماذا لو أعدت التثبيت أو انتقلت إلى حاسوب آخر؟</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل aosver — لا يُطلب حساب Aiursoft.</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو داخل aosver لتفعيل عبر الإنترنت لمرة واحدة؛ بعد ذلك، يبقى نظامك مفعّلًا دون اتصال مع انعدام التتبع في الخلفية. عند إعادة التثبيت على نفس الجهاز، يتم إعادة استخدام الفتحة الحالية له، وإذا قمت بتبديل الحواسيب، يمكنك إزالة الأجهزة المتقاعدة في أجهزتي.</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>تشفير القرص الكامل والاسترداد</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>تشفير القرص الكامل.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>يتم التعامل مع الفوترة العالمية والرسوم المحلية المطبقة والفواتير بصيغة PDF من قِبل Paddle (تاجر السجل) وإرسالها مع بريد إلكتروني للإيصال. فيما يتعلق بمعايير الاسترداد وطلباته، يرجى الرجوع إلى سياسة الاسترداد الخاصة بنا.</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>كيف يتم التعامل مع الفواتير والضرائب والاسترداد؟</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>كيف أستلم رمز التفعيل؟ هل يؤدي تحديث الصفحة أو إغلاقها إلى فقدانه؟</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>بيئة استرداد مستقلة.</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>رمز فوري وبريد إلكتروني</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>هل هذا اشتراك؟ كم عدد الحواسيب التي يغطيها رمز واحد؟</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>إنه شراء لمرة واحدة مع صلاحية دائمة وبدون رسوم متكررة. يدعم كل رمز ما يصل إلى 7 حواسيب نشطة في نفس الوقت، ويتضمن سنة واحدة من دعم التذاكر الرسمي من الفريق.</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>حافظ على خصوصية ملفاتك الشخصية حتى إذا فقدت حاسوبك المحمول.</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>مرتبط بحساب Aiursoft الخاص بك.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>إدارة الأجهزة / استبدال (اختياري)</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>لا يلزم إنشاء حساب.</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>لا يتطلب حسابًا — رمز فوري على الشاشة</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>لا يتم خصم أي مبالغ حقيقية. طلبات الاختبار معزولة عن سجلات الفوترة الفعلية.</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>تحديثات دون اتصال وخلفيات حصرية</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>تحديثات دون اتصال وخلفيات إضافية.</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>وضع اختبار Paddle Sandbox</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>وضع الاختبار في بيئة Paddle Sandbox — لا يتم خصم أي مبلغ حقيقي</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>لا يزال سكربت Paddle للدفع قيد التحميل. يرجى المحاولة مرة أخرى بعد لحظات.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>اكتمل الدفع (__TX__)، لكن التأكيد يستغرق وقتًا أطول مما هو متوقع. بمجرد إصداره، سيتم أيضًا إرسال رمزك إلى __EMAIL__ عبر البريد الإلكتروني، ولن تضيعه عند تحديث الصفحة. يمكنك إعادة المحاولة الآن أو التواصل مع الدعم باستخدام معرف هذه المعاملة.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>اكتمل الدفع (__TX__)، لكن التأكيد يستغرق وقتًا أطول من المتوقع. يرجى التحقق من صندوق الوارد بريدك الإلكتروني قريبًا، أو إعادة المحاولة الآن، أو التواصل مع الدعم باستخدام معرّف المعاملة هذا.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>تم تسجيل الدفع (__TX__)، لكن إصدار الترخيص تلقائيًا يتطلب مراجعة. يرجى إعادة المحاولة بعد قليل أو التواصل مع الدعم مع تحديد معرف هذه المعاملة.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>تم إتمام الدفع. بانتظار التأكيد...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>تم استلام الدفع (__TX__). جارٍ إصدار رمز التفعيل وإرسال نسخة عبر البريد الإلكتروني إلى __EMAIL__. لن يؤدي تحديث هذه الصفحة أو إغلاقها إلى فقدان رمزك.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>تم استلام الدفع (__TX__). جارٍ إصدار رمز التفعيل الخاص بك وإرسال نسخة إلى بريدك الإلكتروني المستخدم عند الدفع. لن يؤدي تحديث هذه الصفحة أو إغلاقها إلى فقدان رمزك.</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>يرجى نسخ رمز التفعيل أعلاه وحفظه.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>الخصوصية</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>شاهد ما هو مضمون في Pro</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>حدد &amp; Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>تسجيل الدخول أو استبدال</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>حتى 7 حواسيب نشطة.</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>حتى 7 حواسيب نشطة</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>رمز تفعيل AnduinOS 2 Pro الخاص بك جاهز</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>تم إصدار رمز التفعيل الخاص بك لـ AnduinOS 2 Pro!</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>يظهر رمز التفعيل الخاص بك مباشرةً على هذه الصفحة بعد ثوانٍ من إتمام عملية الدفع، وتُرسل نسخة احتياطية عبر البريد الإلكتروني إلى عنوان الدفع الخاص بك — لن يؤدي تحديث الصفحة أو إغلاقها إلى فقدانه. إذا كنت مسجلاً الدخول، فسيتم حفظه تلقائيًا أيضًا تحت &quot;أجهزتي&quot;.</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
 
 </root>

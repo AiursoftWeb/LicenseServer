@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="+ applicable taxes" xml:space="preserve">
+      <data name="+ applicable taxes" xml:space="preserve">
     <value>+ 适用税费</value>
   </data>
   <data name="1 year of official team support" xml:space="preserve">
@@ -132,11 +132,11 @@
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
     <value>付款已完成，正在等待确认…</value>
   </data>
-  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>已收到付款（__TX__），正在签发激活码并同步发送至您的结账邮箱。刷新或关闭页面不会丢失，请稍候…</value>
-  </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>已收到付款（__TX__），正在签发激活码并同步发送至 __EMAIL__。刷新或关闭页面不会丢失，请稍候…</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__），正在签发激活码并同步发送至您的结账邮箱。刷新或关闭页面不会丢失，请稍候…</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>请复制并妥善保存上方激活码。</value>

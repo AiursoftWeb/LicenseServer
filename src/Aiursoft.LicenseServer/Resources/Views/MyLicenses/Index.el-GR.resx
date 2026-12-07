@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Προβολή καρτών</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Ελέγξτε ξανά</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Αντιγράφηκε</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Λειτουργία δοκιμών Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Το script ελέγχου Paddle φορτώνεται ακόμα. Παρακαλώ δοκιμάστε ξανά σε λίγο.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Η πληρωμή (__TX__) ολοκληρώθηκε, αλλά η επιβεβαίωση διαρκεί περισσότερο από το αναμενόμενο. Μόλις εκδοθεί, ο κωδικός σας θα σταλεί επίσης μέσω email στο __EMAIL__ και η ανανέωση της σελίδας δεν θα τον χαλάσει. Μπορείτε να δοκιμάσετε ξανά τον έλεγχο τώρα ή να επικοινωνήσετε με την υποστήριξη αναφέροντας αυτόν τον αριθμό συναλλαγής.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Η πληρωμή (__TX__) ολοκληρώθηκε, αλλά η επιβεβαίωση διαρκεί περισσότερο από το αναμενόμενο. Παρακαλούμε ελέγξτε το φάκελο εισερχομένων του email σας σύντομα, δοκιμάστε ξανά την ελέγξτε τώρα ή επικοινωνήστε με την υποστήριξη αναφέροντας αυτόν τον αριθμό συναλλαγής.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Η πληρωμή (__TX__) καταχωρήθηκε, αλλά η αυτόματη έκδοση άδειας χρήσης απαιτεί επεξεργασία. Παρακαλούμε προσπαθήστε ξανά σύντομα ή επικοινωνήστε με την υποστήριξη αναφέροντας αυτόν τον αριθμό συναλλαγής.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Η πληρωμή ολοκληρώθηκε. Αναμονή για επιβεβαίωση...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Πληρωμή λήφθηκε (__TX__). Εκδίδουμε τον κωδικό ενεργοποίησης και στέλνουμε ένα αντίγραφο στο __EMAIL__. Το ανανέωση ή το κλείσιμο αυτής της σελίδας δεν θα χάνει τον κωδικό σας.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Η πληρωμή ελήφθη (__TX__). Εκδίδουμε τον κωδικό ενεργοποίησης σας και στέλνουμε ένα αντίγραφο στο email πληρωμής σας. Το ανανέωση ή το κλείσιμο αυτής της σελίδας δεν θα χάσει τον κωδικό σας.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Ποσότητα</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Έγκυρο έως</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>Ο κωδικός ενεργοποίησης AnduinOS 2 Pro σας έχει εκδοθεί και έχει σταλεί με email στο __EMAIL__! Επαναφόρτωση...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>Ο κωδικός ενεργοποίησης AnduinOS 2 Pro έχει εκδοθεί! Επαναφόρτωση...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>ενεργές άδειες</value>

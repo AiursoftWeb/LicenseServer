@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Vizualizare card</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Verifică din nou</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Copiat</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mod de testare Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Script-ul de checkout Paddle încă se încarcă. Vă rugăm să încercați din nou într-un moment.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Plata (__TX__) a fost finalizată, dar confirmarea durează mai mult decât se aștepta. Odată emis, codul dumneavoastră va fi trimis și prin e-mail la adresa __EMAIL__, iar reîncărcarea paginii nu va duce la pierderea acestuia. Puteți reîncerca verificarea acum sau contactați serviciul de asistență cu acest ID de tranzacție.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Plata (__TX__) a fost finalizată, dar confirmarea durează mai mult decât se aștepta. Vă rugăm să verificați cutia de primire a e-mailului în curând, să încercați din nou verificarea acum sau să contactați serviciul de asistență cu acest ID de tranzacție.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Plata (__TX__) a fost înregistrată, dar emiterea automată a licenței necesită verificare. Vă rugăm să încercați din nou în curând sau să contactați serviciul de asistență cu acest ID de tranzacție.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Plată finalizată. Aștept confirmarea...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Plată primită (__TX__). Emitem codul dvs. de activare și trimitem o copie prin e-mail la __EMAIL__. Reîmprospătarea sau închiderea acestei pagini nu va duce la pierderea codului.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Plată primită (__TX__). Emit codul de activare și trimitem o copie la adresa de e-mail utilizată la checkout. Reîmprospătarea sau închiderea acestei pagini nu va duce la pierderea codului.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Cantitate</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Valabil până la</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>Codul dvs. de activare pentru AnduinOS 2 Pro a fost emis și trimis prin e-mail la __EMAIL__! Se reîncarcă...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>Codul dvs. de activare AnduinOS 2 Pro a fost emis! Se reîncarcă...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>licență(e) activă(e)</value>

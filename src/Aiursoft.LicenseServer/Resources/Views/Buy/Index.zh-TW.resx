@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>1 年官方支援。</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>1 年官方團隊支援</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>1 年支援</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>一份副本也已透過電子郵件寄送至 __EMAIL__。</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>一次啟用，永久離線使用。零遙測，零浮水印。</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>已有代碼？登入並兌換</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro 桌面預覽</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>備用碼已透過電子郵件寄送至您的結帳地址</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>購買前請注意</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>購買 AnduinOS 2 Pro</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>再次檢查</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>結帳與發票由</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>結帳功能目前處於內部沙箱驗證階段。</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>已複製！</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>複製代碼</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>需要時，可直接獲得 AnduinOS 團隊的協助。</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>直接資助 AnduinOS 開源開發</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>直接資助 AnduinOS 的開源開發。</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>啟用需要網路嗎？如果我重新安裝或更換電腦怎麼辦？</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 安裝期間或 aosver 中輸入此代碼——無需 Aiursoft 帳號。</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>在 AnduinOS 2 Pro 設定期間或 aosver 內輸入您的代碼，以進行一次性線上啟用；之後，您的系統將保持離線啟用狀態，且完全沒有背景遙測。在同一部電腦上重新安裝時，將沿用其現有的授權槽位；若您更換電腦，可前往「我的裝置」移除已退役的裝置。</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>全碟加密與復原</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>完整磁碟加密。</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>全球計費、適用的當地稅務及 PDF 發票均由 Paddle（記錄商家）處理，並隨您的收據電子郵件一併發送。關於退款資格與申請，請參閱我們的退款政策。</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>發票、稅金和退款是如何處理的？</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>我該如何收到我的啟用碼？重新整理或關閉頁面會導致它遺失嗎？</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>獨立修復環境。</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>即時取得序號與電子郵件</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>這是訂閱制嗎？一個序號可以涵蓋幾台電腦？</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>這是一次性購買，永久有效且無持續費用。每個序號最多可同時支援 7 台電腦，並包含 1 年官方團隊工單支援。</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>即使筆記型電腦遺失，您的個人檔案仍保持私密。</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>已連結至您的 Aiursoft 帳號。</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>管理裝置 / 兌換（選填）</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>無需帳戶。</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>無需帳號 — 立即在螢幕上顯示代碼</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>不會收取實際費用。測試訂單與正式計費記錄相互隔離。</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>離線更新與專屬桌布</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>離線更新與額外桌布。</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle 沙盒測試模式</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle 沙盒測試模式 — 不會扣除實際費用</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 結帳腳本仍在載入中，請稍後再試一次。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，但確認時間比預期長。一旦發行，您的代碼也會透過電子郵件發送至 __EMAIL__，重新整理頁面不會遺失代碼。您可以現在重新嘗試檢查，或憑此交易 ID 聯繫客服。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，但確認時間比預期長。請稍後檢查您的電子郵件收件匣，現在重新檢查，或聯絡客服並提供此交易編號。</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已記錄，但自動授權發行需要審核。請稍後重試，或憑此交易 ID 聯繫支援。</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>付款完成。正在等待確認...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__）。正在為您生成啟用碼，並將副本透過電子郵件寄送至 __EMAIL__。重新整理或關閉此頁面不會遺失您的啟用碼。</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__）。正在發出您的啟用碼，並將副本傳送至您的結帳電子郵件。重新整理或關閉此頁面不會導致您遺失啟用碼。</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>請複製並儲存上方的啟用碼。</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>隱私權</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>查看 Pro 包含哪些內容</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>選取後按 Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>登入或兌換</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>最多 7 台啟用中的電腦。</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>最多可啟用 7 台電腦</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 啟用碼已準備就緒</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 啟用碼已發行！</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>您的啟用碼會在付款完成後幾秒內直接顯示在此頁面上，同時也會將備份副本寄送至您的結帳地址——重新整理或關閉頁面都不會導致遺失。若您已登入，系統也會自動將其儲存在「我的裝置」中。</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>您的訂單電子郵件（__EMAIL__）已記錄。電子郵件發送可能需要一點時間——請複製並儲存上方的代碼。</value>
   </data>
 
 </root>
