@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>啟用需要網絡嗎？如果重新安裝或更換電腦點算？</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>喺 AnduinOS 2 Pro 安裝過程或者 AnduinOS 內置嘅激活工具入面輸入呢個代碼——唔使 Aiursoft 帳戶。</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>喺 AnduinOS 2 Pro 安裝期間或者喺 aosver 入面輸入呢個代碼 — 唔需要 Aiursoft 帳戶。</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>喺 AnduinOS 2 Pro 安裝過程或者 AnduinOS 內建激活工具入面輸入你嘅代碼，進行一次性線上激活；之後你嘅系統就會保持離線激活狀態，完全冇背景遙測。喺同一部電腦重新安裝會重用現有嘅授權位，如果換電腦，你可以喺「我嘅裝置」入面移除已停用嘅裝置。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>喺 AnduinOS 2 Pro 安裝期間或喺 aosver 入面輸入你嘅代碼，進行一次性在線激活；之後你嘅系統會保持離線激活狀態，完全冇背景數據收集。喺同一部電腦重新安裝會重用其現有槽位，如果你更換電腦，可以喺「我的裝置」移除已停用嘅裝置。</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>全球計費、適用當地稅項及 PDF 發票均由 Paddle（記錄商家）處理，並隨收據電郵一併發送。有關退款資格及申請，請參閱我們的《退款政策》。</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>全球計費、適用當地稅項及 PDF 發票均由 Paddle（記錄商戶）處理，並隨閣下的收據電郵一併發送。有關退款資格、法定撤回權及申請（經 paddle.net），請參閱我哋嘅</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>發票、稅項及退款點樣處理？</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>呢個係訂閱制嗎？一個授權碼可以喺幾多部電腦上使用？</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>此為一次性購買，涵蓋 AnduinOS 2.x 版本系列，提供永久離線本地激活，無任何持續費用（未來主要版本如 AnduinOS 3 Pro 可能會另行提供）。每個代碼限一位個人用戶同時在最多 7 部電腦上使用，並包含自付款及代碼發出起計 1 年的官方團隊工單支援。</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>這是一次性購買，永久有效，無需支付任何定期費用。每個授權碼最多可同時支援 7 台活躍電腦，並包含 1 年官方團隊工單支援。</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>私隱</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>私隱政策</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>產品由</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>條款</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>服務條款</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>測試訪客結帳（未綁定）</value>

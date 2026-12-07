@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Απαιτείται internet για την ενεργοποίηση; Τι γίνεται αν κάνω επαναφορά ή αλλάξω υπολογιστή;</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Εισαγάγετε αυτόν τον κώδικα κατά την εγκατάσταση του AnduinOS 2 Pro ή μέσα από το ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS — δεν απαιτείται λογαριασμός Aiursoft.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Εισάγετε αυτόν τον κωδικό κατά τη ρύθμιση του AnduinOS 2 Pro ή εντός του aosver — δεν απαιτείται λογαριασμός Aiursoft.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή μέσα στο ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS για μια μονοεπίπεδη ενεργοποίηση μέσω δικτύου. Μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο εκτός δικτύου, χωρίς καθόλου telemetria στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον του χώρο, και αν αλλάξετε υπολογιστή, μπορείτε να αφαιρέσετε τα παλαιότερα συσκευές στην ενότητα «Οι Συσκευές μου».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή μέσα στο aosver για μια ενιαία ενεργοποίηση σε σύνδεση με το διαδίκτυο. Μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο χωρίς σύνδεση, με μηδενική telemetria σε δεύτερο πλάνο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον του χώρο, και αν αλλάξετε υπολογιστές, μπορείτε να αφαιρέσετε τα παλιά συσκευές στην ενότητα «Οι Συσκευές μου».</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Οι παγκόσμιοι χρεωστικοί όροι, οι εφαρμοστέοι τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Πωλητής Καταχώρισης) και αποστέλλονται μαζί με το email επιβεβαίωσης παραγγελίας σας. Για τη νομιμότητα και τις αιτήσεις επιστροφής χρημάτων, παρακαλούμε ανατρέξτε στη Πολιτική Επιστροφών μας.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>Η παγκόσμια χρέωση, οι ισχύουσες τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Εμπορικό Μέρος Καταχώρισης) και αποστέλλονται μαζί με το email επιβεβαίωσης αγοράς. Για την επιλεξιμότητα επιστροφής, τα νόμιμα δικαιώματα άσκησης δικαιώματος υπαγωγής και αιτήματα (μέσω paddle.net), παρακαλούμε να εξετάσετε το</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Πώς διαχειρίζονται οι τιμολόγια, οι φόροι και οι επιστροφές;</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>Πρόκειται για συνδρομή; Πόσα υπολογιστικά μηχανικά καλύπτει ένας κωδικός;</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>Πρόκειται για μονοσήμαντη αγορά που καλύπτει τη σειρά εκδόσεων AnduinOS 2.x με μόνιμη τοπική ενεργοποίηση εκτός σύνδεσης και χωρίς επαναλαμβανόμενα τέλη (μελλοντικές μεγάλες εκδόσεις, όπως το AnduinOS 3 Pro, μπορεί να προσφερθούν ξεχωριστά). Κάθε κωδικός προορίζεται για έναν ατομικό χρήστη σε έως και 7 ενεργούς υπολογιστές ταυτόχρονα και περιλαμβάνει 1 έτος επίσημης υποστήριξης μέσω εισιτηρίων της ομάδας, με έναρξη από την στιγμή της πληρωμής και της έκδοσης του κωδικού.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Πρόκειται για μονοεπίπεδη αγορά με μόνιμη ισχύ και χωρίς επαναλαμβανόμενα τέλη. Κάθε κώδικας υποστηρίζει έως 7 ενεργούς υπολογιστές ταυτόχρονα και περιλαμβάνει 1 έτος επίσημης υποστήριξης μέσω εγγράφων της ομάδας.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>Απορρήτου</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Πολιτική Απορρήτου</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>Προϊόν από</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Όροι</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Όροι Χρήσης</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Δοκιμή Checkout επισκέπτη (χωρίς σύνδεση)</value>

@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>アクティベーションにはインターネット接続が必要ですか？OSを再インストールしたり、パソコンを乗り換えたりした場合はどうなりますか？</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>AnduinOS 2 Pro のセットアップ時または AnduinOS 組み込みのアクティベーションツール内でこのコードを入力してください — Aiursoft アカウントは不要です。</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または aosver 内でこのコードを入力してください。Aiursoft アカウントは不要です。</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>AnduinOS 2 Proのセットアップ時、またはAnduinOSの組み込みアクティベーションツールでコードを入力し、一度だけオンラインでアクティベーションしてください。その後、システムはオフラインでもアクティベーションされた状態を維持し、バックグラウンドでのテレメトリ送信は一切ありません。同じマシンに再インストールしても既存のスロットが再利用され、コンピューターを変更した場合は「My Devices」で不要なデバイスを削除できます。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または aosver 内でコードを入力して、一度だけオンラインアクティベーションを行ってください。その後、システムはオフラインでもアクティベーションされた状態を維持し、バックグラウンドでのテレメトリはゼロです。同じマシンに再インストールすると、既存のスロットが再利用されます。また、コンピューターを切り替える場合は、[My Devices] で不要になったデバイスを削除できます。</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>グローバルな請求処理、適用される地方税、およびPDF形式の請求書は、Paddle（記録上の販売者）によって処理され、受領メールとともに送信されます。返金資格と返金申請については、当社の返金ポリシーをご参照ください。</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>グローバルな請求処理、適用される地方税、およびPDF形式の請求書は、Paddle（記録上の販売者）によって処理され、領収書メールとともに送信されます。返金条件、法定の撤回権、および申請（paddle.net経由）については、弊社のをご確認ください。</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>請求書、税金、返金はどのように処理されますか？</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>サブスクリプションですか？1つのコードで何台のコンピューターに対応できますか？</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>AnduinOS 2.xリリースシリーズを対象とする買い切りで、永続的なオフラインローカルアクティベーションに対応し、継続的な料金はありません（AnduinOS 3 Proなどの将来のメジャーリリースは別途提供される場合があります）。1つのコードは1人の個人ユーザー向けで、最大7台のコンピュータで同時にアクティブに使用でき、支払いとコード発行開始時点で1年間の公式チームチケットサポートが含まれます。</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>一度の購入で永続的に有効であり、継続的な料金はありません。各コードは最大7台のアクティブなコンピューターを同時にサポートし、1年間の公式チームチケットサポートが含まれています。</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>プライバシー</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>プライバシーポリシー</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>プロダクトは</value>
   </data>
@@ -229,6 +244,9 @@
     <value>AnduinOSをサポート。</value>
   </data>
   <data name="Terms" xml:space="preserve">
+    <value>利用規約</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
     <value>利用規約</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
