@@ -43,6 +43,10 @@ public class PaddleWebhookService(
     // Prevents duplicate fulfillment emails when transaction.paid and transaction.completed race.
     private static readonly ConcurrentDictionary<int, byte> InFlightEmailOrders = new();
 
+    // Per-transaction cooldown for Paddle API pull-fallback syncs so polling cannot hammer upstream APIs.
+    private static readonly ConcurrentDictionary<string, DateTime> RecentApiSyncAttempts = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly TimeSpan ApiSyncCooldown = TimeSpan.FromSeconds(3);
+
     public static string? ComputeClaimTokenHash(string? claimToken)
     {
         if (string.IsNullOrWhiteSpace(claimToken))
@@ -261,6 +265,110 @@ public class PaddleWebhookService(
             await db.SaveChangesAsync(cancellationToken);
             throw;
         }
+    }
+
+    public static bool IsValidPaddleTransactionId(string? transactionId)
+    {
+        if (string.IsNullOrWhiteSpace(transactionId))
+        {
+            return false;
+        }
+
+        var trimmed = transactionId.Trim();
+        if (trimmed.Length is < 10 or > 64 ||
+            !trimmed.StartsWith("txn_", StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        for (var i = 4; i < trimmed.Length; i++)
+        {
+            var c = trimmed[i];
+            var isValidChar = (c >= 'a' && c <= 'z') ||
+                              (c >= 'A' && c <= 'Z') ||
+                              (c >= '0' && c <= '9') ||
+                              c == '_';
+            if (!isValidChar)
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    public async Task<bool> TrySyncTransactionFromApiAsync(
+        string transactionId,
+        PaddleSettings settings,
+        string? remoteIp,
+        CancellationToken cancellationToken = default)
+    {
+        if (!settings.IsApiConfigured || !IsValidPaddleTransactionId(transactionId))
+        {
+            return false;
+        }
+
+        var trimmedTxId = transactionId.Trim();
+        var cacheKey = $"{settings.Environment}:{trimmedTxId}";
+        var now = DateTime.UtcNow;
+
+        if (RecentApiSyncAttempts.TryGetValue(cacheKey, out var lastAttempt) &&
+            now - lastAttempt < ApiSyncCooldown)
+        {
+            return false;
+        }
+
+        RecentApiSyncAttempts[cacheKey] = now;
+        if (RecentApiSyncAttempts.Count > 512)
+        {
+            var cutoff = now - TimeSpan.FromMinutes(5);
+            foreach (var entry in RecentApiSyncAttempts)
+            {
+                if (entry.Value < cutoff)
+                {
+                    RecentApiSyncAttempts.TryRemove(entry.Key, out _);
+                }
+            }
+        }
+
+        var txData = await paddleApiClient.GetTransactionAsync(settings, trimmedTxId, cancellationToken);
+        if (txData == null)
+        {
+            return false;
+        }
+
+        var payloadTxId = txData["id"]?.Value<string>()?.Trim();
+        if (!string.Equals(payloadTxId, trimmedTxId, StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        var txStatus = txData["status"]?.Value<string>()?.Trim();
+        if (!string.Equals(txStatus, "paid", StringComparison.OrdinalIgnoreCase) &&
+            !string.Equals(txStatus, "completed", StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        var (status, note, orderId) = await HandleTransactionPaidOrCompletedAsync(
+            eventId: $"api_sync:{trimmedTxId}",
+            eventType: "transaction.api_sync",
+            data: txData,
+            settings: settings,
+            remoteIp: remoteIp,
+            cancellationToken: cancellationToken);
+
+        if (status == WebhookEventStatus.Processed && orderId.HasValue)
+        {
+            logger.LogInformation(
+                "Synchronized Paddle transaction {TransactionId} via API pull fallback in {Environment}: {Note}",
+                trimmedTxId,
+                settings.EnvironmentName,
+                note);
+            return true;
+        }
+
+        return false;
     }
 
     public async Task<OrderRetryFulfillmentResult> RetryFulfillmentAsync(

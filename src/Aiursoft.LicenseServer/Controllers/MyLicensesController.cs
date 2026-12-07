@@ -21,7 +21,8 @@ public class MyLicensesController(
     IAuthorizationService authorizationService,
     TemplateDbContext db,
     LicenseManagementService licenseService,
-    IPaddleSettingsProvider paddleSettingsProvider) : Controller
+    IPaddleSettingsProvider paddleSettingsProvider,
+    PaddleWebhookService paddleWebhookService) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -96,12 +97,34 @@ public class MyLicensesController(
         }
 
         var trimmed = transactionId.Trim();
+        var paddle = await paddleSettingsProvider.GetAsync();
         var order = await db.CommerceOrders
             .AsNoTracking()
             .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(
                 o => o.UserId == user.Id && o.ProviderTransactionId == trimmed,
                 cancellationToken);
+
+        if (order == null &&
+            paddle.IsApiConfigured &&
+            PaddleWebhookService.IsValidPaddleTransactionId(trimmed))
+        {
+            var remoteIp = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+            var synced = await paddleWebhookService.TrySyncTransactionFromApiAsync(
+                trimmed,
+                paddle,
+                remoteIp,
+                CancellationToken.None);
+            if (synced)
+            {
+                order = await db.CommerceOrders
+                    .AsNoTracking()
+                    .Include(o => o.LicenseCodes)
+                    .FirstOrDefaultAsync(
+                        o => o.UserId == user.Id && o.ProviderTransactionId == trimmed,
+                        cancellationToken);
+            }
+        }
 
         if (order == null)
         {
@@ -119,7 +142,9 @@ public class MyLicensesController(
             found = true,
             fulfilled = order.Status == CommerceOrderStatus.Fulfilled,
             status = order.Status.ToString(),
-            licenseCount = order.LicenseCodes.Count
+            licenseCount = order.LicenseCodes.Count,
+            customerEmail = order.CustomerEmail,
+            emailSent = order.DeliveryEmailSentAtUtc.HasValue
         });
     }
 
