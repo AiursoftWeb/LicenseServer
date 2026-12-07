@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>제거하시겠습니까</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro 구매 ($29)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>취소</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>활성화 코드 복사</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>날짜</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>기기</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Pro 라이선스를 등록하면 활성 지원 기간 1년당 긴급 지원 요청 4건과 일반 지원 요청 25건을 포함합니다.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Paddle 주문의 세금계산서와 영수증은 Paddle이 기록상 판매자(Merchant of Record)로서 직접 발행합니다.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>마지막 활성화</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>공식 지원 플랜</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>온라인 체크아웃은 현재 Paddle Sandbox에 연결되어 있으며, 끝에서 끝까지(end-to-end) 테스트를 위해 사용됩니다. 실제 금액은 청구되지 않으며, 테스트 주문은 프로덕션 청구 기록과 분리됩니다.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>주문 내역</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle 샌드박스 테스트 모드</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>수량</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>첫 번째 컴퓨터 준비 완료</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>기기 이름 변경</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>샌드박스</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>이름 저장</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>AnduinOS 2 Pro 라이선스로 활성화된 모든 컴퓨터를 확인하고, 각 기기에 명확한 이름을 지정하거나, 더 이상 사용하지 않는 기기를 언제든지 제거할 수 있습니다.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>판매자</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>전체 코드 표시 또는 숨기기</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>테이블 보기</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>총계</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>거래</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>유효 기간</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>예: 스튜디오 워크스테이션, 업무용 노트북</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>세금 포함</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>의</value>

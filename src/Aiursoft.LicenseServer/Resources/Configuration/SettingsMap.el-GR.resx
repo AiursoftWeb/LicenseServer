@@ -57,11 +57,20 @@
   <data name="Brand Name" xml:space="preserve">
     <value>Όνομα Εταιρείας</value>
   </data>
+  <data name="Display name shown next to the sender email address." xml:space="preserve">
+    <value>Όνομα προβολής που εμφανίζεται δίπλα στη διεύθυνση email του αποστολέα.</value>
+  </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>Προσχέδιο Επιλογής</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
     <value>Τυχαίος Αριθμός</value>
+  </data>
+  <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Ενεργοποίηση της χρέωσης Paddle (Merchant of Record) για πληρωμές και εκτέλεση webhook για το AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
+    <value>Όνομα υπολογιστή του εξερχόμενου διακομιστή SMTP (π.χ., mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>Ώρες που ένα ticket υποστήριξης μπορεί να περιμένει χωρίς απάντηση πριν αυξηθεί αυτόματα η σοβαρότητά του (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Η προεπιλογή είναι 8.</value>
@@ -72,14 +81,83 @@
   <data name="License Server Public Base URL" xml:space="preserve">
     <value>Δημόσιο Βασικό URL Διακομιστικού Άδειας</value>
   </data>
+  <data name="Paddle AnduinOS 2 Pro Price ID" xml:space="preserve">
+    <value>Paddle AnduinOS 2 Pro Price ID</value>
+  </data>
+  <data name="Paddle Checkout Enabled" xml:space="preserve">
+    <value>Ενεργοποιημένη Εξόφληση Paddle</value>
+  </data>
+  <data name="Paddle Client-Side Token" xml:space="preserve">
+    <value>Τόκεν Paddle για πελάτη</value>
+  </data>
+  <data name="Paddle Environment" xml:space="preserve">
+    <value>Περιβάλλον Paddle</value>
+  </data>
+  <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
+    <value>Αναγνωριστικό τιμής Paddle για τη μοναδική αγορά AnduinOS 2 Pro (π.χ., pri_...).</value>
+  </data>
+  <data name="Paddle Server API Key" xml:space="preserve">
+    <value>Πληκτρολόγιο API διακομιστή Paddle</value>
+  </data>
+  <data name="Paddle Webhook Secret Key" xml:space="preserve">
+    <value>Κλειδί Μυστικού Webhook Paddle</value>
+  </data>
+  <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
+    <value>Θύρα του εξερχόμενου διακομιστή SMTP (συνήθως 587 για STARTTLS).</value>
+  </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Λογότυπο Έργου</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Όνομα Έργου</value>
   </data>
+  <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
+    <value>Δημόσιο client-side token του Paddle.js (αρχίζει με test_ σε Sandbox ή live_ σε Live).</value>
+  </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
     <value>Δημόσιο βασικό URL αυτού του License Server (π.χ., https://license.anduinos.com) που χρησιμοποιείται για τη δημιουργία απευθείας συνδέσμων εισιτηρίων εντός των περιστατικών AlertCenter.</value>
+  </data>
+  <data name="SMTP Email Delivery Enabled" xml:space="preserve">
+    <value>Ενεργοποιημένη Αποστολή Email μέσω SMTP</value>
+  </data>
+  <data name="SMTP From Address" xml:space="preserve">
+    <value>SMTP Διεύθυνση Αποστολέα</value>
+  </data>
+  <data name="SMTP From Display Name" xml:space="preserve">
+    <value>Όνομα Εμφάνισης Αποστολέα SMTP</value>
+  </data>
+  <data name="SMTP Password" xml:space="preserve">
+    <value>Κωδικός πρόσβασης SMTP</value>
+  </data>
+  <data name="SMTP Require TLS/SSL" xml:space="preserve">
+    <value>SMTP Απαιτεί TLS/SSL</value>
+  </data>
+  <data name="SMTP Server Host" xml:space="preserve">
+    <value>Κόμβος διακομιστή SMTP</value>
+  </data>
+  <data name="SMTP Server Port" xml:space="preserve">
+    <value>Θύρα διακομιστή SMTP</value>
+  </data>
+  <data name="SMTP Username" xml:space="preserve">
+    <value>Όνομα χρήστη SMTP</value>
+  </data>
+  <data name="Secret password for SMTP authentication." xml:space="preserve">
+    <value>Μυστικός κωδικός για τηuthentication SMTP.</value>
+  </data>
+  <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
+    <value>Κρυφό κλειδί API εξυπηρετητή που χρησιμοποιείται για τη truyήτηση συναλλαγών Paddle και λεπτομερειών πελατών.</value>
+  </data>
+  <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
+    <value>Μυστικό κλειφή υπογραφής από τον προορισμό webhook του Paddle που χρησιμοποιείται για την επαλήθευση των κεφαλίδων Paddle-Signature.</value>
+  </data>
+  <data name="Select Sandbox for end-to-end testing or Live for real production payments. Sandbox transactions are strictly isolated from live records." xml:space="preserve">
+    <value>Επιλέξτε Sandbox για δοκιμές end-to-end ή Live για πραγματικές πληρωμές παραγωγής. Οι συναλλαγές Sandbox είναι αυστηρά απομονωμένες από τα αρχεία παραγωγής.</value>
+  </data>
+  <data name="Send transactional activation code delivery emails to buyers after payment is verified." xml:space="preserve">
+    <value>Αποστολή συναλλακτικών email παράδοσης κωδικών ενεργοποίησης στους αγοραστές αφού επιβεβαιωθεί η πληρωμή.</value>
+  </data>
+  <data name="Sender email address shown on outgoing license delivery emails." xml:space="preserve">
+    <value>Διεύθυνση email αποστολέα που εμφανίζεται στα εξερχόμενα emails αποστολής αδειών.</value>
   </data>
   <data name="Support SLA Escalation Hours" xml:space="preserve">
     <value>Ώρες Επείγοντος SLA Υποστήριξης</value>
@@ -95,6 +173,12 @@
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Το όνομα του έργου που εμφανίζεται στον προβολέα</value>
+  </data>
+  <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
+    <value>Χρησιμοποιήστε κρυπτογράφηση STARTTLS / SSL κατά τη σύνδεση με τον διακομιστή SMTP.</value>
+  </data>
+  <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
+    <value>Όνομα χρήστη για την επαλήθευση SMTP (π.χ., service@aiursoft.com).</value>
   </data>
 
 </root>

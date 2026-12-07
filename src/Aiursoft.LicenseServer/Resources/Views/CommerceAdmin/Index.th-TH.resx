@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>การจัดการ</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>ทุกสภาพแวดล้อม</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>ทุกสถานะ</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>จำนวนเงิน</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>ผู้ซื้อ</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>การค้าและการสั่งซื้อ</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>รายได้</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>อีเมลรอการส่ง</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>อีเมลถูกส่งแล้ว</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>สภาพแวดล้อม</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>เหตุการณ์</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>กรอง</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>คำสั่งที่ดำเนินการสำเร็จ</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>การชำระเงินแบบผู้เยี่ยมชม</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>ตรวจสอบคำสั่งซื้อ Paddle สถานะการดำเนินการใบอนุญาต การเพิกถอนการคืนเงิน การจัดส่งอีเมล และบันทึก webhook ที่ตรวจสอบแล้ว</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>ใบแจ้งหนี้</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>ใบอนุญาต</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>สด</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>ต้องดำเนินการกู้คืน</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>ยังไม่มีคำสั่งซื้อที่บันทึกไว้</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>ยังไม่ได้รับการแจ้งเตือน Webhook</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>หมายเหตุ</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>สถานะคำสั่งซื้อ</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>คำสั่งซื้อ</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle ปิดใช้งานแล้ว</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>โหมด Paddle Live</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>โหมด Sandbox ของ Paddle</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>ข้อมูล</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>รับเมื่อ</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>อ้างอิง</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>คืนเงินแล้ว</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>คืนเงิน / บางส่วน</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>ส่งอีเมลใหม่</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>รีเซ็ต</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>ลองดำเนินการใหม่</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>แซนด์บ็อกซ์</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>ค้นหา</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>ผู้ขาย</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>การตั้งค่า</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>สถานะและอีเมล</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>ยอดรวมย่อย</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>ผู้จัดจำหน่าย</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>ภาษี</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>ธุรกรรม</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>Transaction ID, event ID, ใบแจ้งหนี้ หรืออีเมล</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>เหตุการณ์ Webhook</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>กล่องจดหมาย Webhook (100 รายการล่าสุด)</value>
+  </data>
+
+</root>

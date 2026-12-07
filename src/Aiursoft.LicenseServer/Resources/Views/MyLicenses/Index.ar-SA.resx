@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>هل أنت متأكد أنك تريد إزالة</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>شراء AnduinOS 2 Pro (29$)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>إلغاء</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>نسخ رمز التفعيل</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>التاريخ</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>الجهاز</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>يشمل 4 طلبات دعم رسمية عاجلة و25 طلب دعم قياسي لكل عام دعم نشط بعد استرداد ترخيص Pro.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>تصدر الفواتير وإيصالات الدفع لطلبات Paddle مباشرةً من Paddle بصفته البائع المسجَّل.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>آخر تفعيل</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>خطة الدعم الرسمية</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>الدفع الإلكتروني متصل حاليًا ببيئة Paddle Sandbox لاختبار نهاية إلى نهاية. لن يتم خصم أي أموال حقيقية، وتُفصل طلبات الاختبار عن سجلات الفوترة الإنتاجية.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>سجل الطلبات</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>وضع اختبار Paddle Sandbox</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>الكمية</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>جاهز لجهازك الحاسوب الأول</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>إعادة تسمية الجهاز</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>بيئة الاختبار</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>حفظ الاسم</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>شاهد جميع الحواسيب المفعّلة برخص AnduinOS 2 Pro الخاصة بك، وأعطِ كل جهاز اسمًا واضحًا، أو احذف الأجهزة المتقادمة في أي وقت.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>البائع</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>إظهار أو إخفاء الرمز الكامل</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>عرض الجدول</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>الإجمالي</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>المعاملة</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>صالح حتى</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>مثال: محطة عمل الاستوديو، حاسوب محمول للعمل</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>شامل الضريبة</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>من</value>

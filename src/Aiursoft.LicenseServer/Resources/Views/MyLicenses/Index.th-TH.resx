@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบ</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>ซื้อ AnduinOS 2 Pro ($29)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>คัดลอกโค้ดเปิดใช้งาน</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>วันที่</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>อุปกรณ์</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>รวมคำขอรับการสนับสนุนอย่างเป็นทางการระดับเร่งด่วน 4 ครั้ง และระดับมาตรฐาน 25 ครั้งต่อปีการสนับสนุนที่ใช้งานอยู่ เมื่อมีการแลกใช้งานใบอนุญาต Pro แล้ว</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>ใบแจ้งหนี้และใบเสร็จรับเงินสำหรับคำสั่งซื้อ Paddle จะออกโดย Paddle โดยตรงในฐานะผู้ขายตามบันทึก (Merchant of Record)</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>เปิดใช้งานล่าสุด</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>แผนการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>ระบบชำระเงินออนไลน์ปัจจุบันเชื่อมต่อกับ Paddle Sandbox เพื่อการทดสอบแบบครบวงจร ไม่มีการเรียกเก็บเงินจริง และคำสั่งซื้อสำหรับการทดสอบจะถูกแยกออกจากบันทึกการเรียกเก็บเงินในระบบผลิต</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>ประวัติการสั่งซื้อ</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>โหมดทดสอบ Paddle Sandbox</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>จำนวน</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>พร้อมสำหรับคอมพิวเตอร์เครื่องแรกของคุณ</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>เปลี่ยนชื่ออุปกรณ์</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>แซนด์บ็อกซ์</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>บันทึกชื่อ</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>ดูคอมพิวเตอร์ทุกเครื่องที่ใช้งานร่วมกับใบอนุญาต AnduinOS 2 Pro ของคุณ ตั้งชื่อที่ชัดเจนให้แต่ละอุปกรณ์ หรือลบเครื่องที่ไม่ได้ใช้งานแล้วได้ทุกเมื่อ</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>ผู้ขาย</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>แสดงหรือซ่อนโค้ดเต็ม</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>มุมมองตาราง</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>รวม</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>ธุรกรรม</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>ใช้ได้ถึง</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>เช่น สถานีทำงานสตูดิโอ, โน้ตบุ๊กทำงาน</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>รวมภาษี</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>ของ</value>

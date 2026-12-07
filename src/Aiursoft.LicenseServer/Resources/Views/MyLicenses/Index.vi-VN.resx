@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Bạn có chắc chắn muốn gỡ bỏ</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>Mua AnduinOS 2 Pro ($29)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Sao chép mã kích hoạt</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Ngày</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Thiết bị</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Bao gồm 4 yêu cầu hỗ trợ chính thức khẩn cấp và 25 yêu cầu hỗ trợ chính thức tiêu chuẩn cho mỗi năm hỗ trợ hoạt động sau khi giấy phép Pro được kích hoạt.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Hóa đơn và biên lai cho các đơn hàng Paddle được phát hành trực tiếp bởi Paddle với tư cách là Thương nhân Ghi nhận.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Kích hoạt lần cuối</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Gói Hỗ Trợ Chính Thức</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Thanh toán trực tuyến hiện đang được kết nối với Paddle Sandbox để kiểm thử đầu-cuối. Không có khoản tiền thực nào được thanh toán, và các đơn hàng kiểm thử được tách biệt khỏi các bản ghi hóa đơn sản xuất.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>Lịch sử đơn hàng</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Chế độ kiểm thử Paddle Sandbox</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Số lượng</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Sẵn sàng cho máy tính đầu tiên của bạn</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Đổi tên thiết bị</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>Lưu tên</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Xem mọi máy tính đã được kích hoạt bằng giấy phép AnduinOS 2 Pro của bạn, đặt tên rõ ràng cho từng thiết bị hoặc xóa các máy đã ngừng sử dụng bất cứ lúc nào.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Người bán</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Hiển thị hoặc ẩn mã đầy đủ</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Xem dạng bảng</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Tổng cộng</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Giao dịch</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Hiệu lực đến</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>vd., Trạm làm việc Studio, Laptop làm việc</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>bao gồm thuế</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>của</value>

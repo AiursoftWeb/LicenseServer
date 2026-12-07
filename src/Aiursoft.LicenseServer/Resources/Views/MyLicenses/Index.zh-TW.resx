@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>您確定要移除</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>購買 AnduinOS 2 Pro（$29）</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>複製啟用碼</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>日期</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>裝置</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>兌換 Pro 授權後，每個有效支援年度包含 4 次緊急及 25 次標準的官方支援請求。</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Paddle 訂單的發票和收據將由 Paddle 以紀錄商戶（Merchant of Record）的身分直接開立。</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>最後啟用</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>官方支援方案</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>線上結帳目前已連接至 Paddle Sandbox，以進行端到端測試。不會扣除實際金額，且測試訂單與正式環境的帳務記錄相互隔離。</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>訂單歷史</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle 沙盒測試模式</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>數量</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>準備好您的第一台電腦</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>重新命名裝置</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>沙箱</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>儲存名稱</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>查看所有已使用您的 AnduinOS 2 Pro 授權啟動的電腦，為每部裝置設定明確的名稱，或隨時移除已退役的機器。</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>賣家</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>顯示或隱藏完整程式碼</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>表格檢視</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>總計</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>交易</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>例如：工作室工作站、工作筆電</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>含稅</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>of</value>
