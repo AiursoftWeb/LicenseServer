@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>क्या एक्टिवेशन के लिए इंटरनेट आवश्यक है? अगर मैं पुनः स्थापना करता हूँ या कंप्यूटर बदलता हूँ तो क्या होगा?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>AnduinOS 2 Pro सेटअप के दौरान या AnduinOS की बिल्ट-इन एक्टिवेशन टूल के अंदर यह कोड दर्ज करें — कोई Aiursoft खाता आवश्यक नहीं।</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro सेटअप के दौरान या aosver के अंदर यह कोड दर्ज करें — Aiursoft खाता आवश्यक नहीं है।</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>AnduinOS 2 Pro सेटअप के दौरान या AnduinOS के बिल्ट-इन एक्टिवेशन टूल के अंदर अपना कोड दर्ज करें, एक बार ऑनलाइन एक्टिवेशन के लिए; उसके बाद, आपका सिस्टम ऑफ़लाइन सक्रिय रहता है, शून्य बैकग्राउंड टेलीमेट्री के साथ। उसी मशीन पर दोबारा इंस्टॉल करने पर उसका मौजूदा स्लॉट फिर से उपयोग होता है, और यदि आप कंप्यूटर बदलते हैं तो आप My Devices में सेवानिवृत्त डिवाइस हटा सकते हैं।</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>एंडुइनओएस 2 प्रो सेटअप के दौरान या aosver के अंदर अपना कोड दर्ज करें, एक बार ऑनलाइन सक्रियण के लिए; उसके बाद, आपका सिस्टम ऑफ़लाइन सक्रिय रहता है, बिना किसी बैकग्राउंड टेलीमेट्री के। उसी मशीन पर दोबारा इंस्टॉल करने पर उसका मौजूदा स्लॉट फिर से उपयोग होता है, और यदि आप कंप्यूटर बदलते हैं, तो आप My Devices में पुराने डिवाइस हटा सकते हैं।</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>वैश्विक बिलिंग, लागू स्थानीय करों और PDF बिलों को Paddle (Merchant of Record) द्वारा संभाला जाता है और आपके रसीद ईमेल के साथ भेजा जाता है। रिफंड पात्रता और अनुरोधों के लिए, कृपया हमारी रिफंड नीति का संदर्भ लें।</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>वैश्विक बिलिंग, लागू स्थानीय करों और PDF बिलों का प्रबंधन Paddle (Merchant of Record) द्वारा किया जाता है और ये आपके रसीद ईमेल के साथ भेजे जाते हैं। रिफंड पात्रता, कानूनी वापसी अधिकारों और अनुरोधों (paddle.net के माध्यम से) के लिए, कृपया हमारे को देखें</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>इनवॉइस, कर और रिफंड कैसे संभाले जाते हैं?</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>क्या यह एक सब्सक्रिप्शन है? एक कोड कितने कंप्यूटरों को कवर करता है?</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>यह एक एक-बार की खरीदारी है जो AnduinOS 2.x रिलीज़ श्रृंखला को कवर करती है, जिसमें स्थायी ऑफलाइन लोकल एक्टिवेशन और कोई आवर्ती शुल्क नहीं है (भविष्य की प्रमुख रिलीज़ जैसे AnduinOS 3 Pro अलग से उपलब्ध कराई जा सकती हैं)। प्रत्येक कोड एक व्यक्तिगत उपयोगकर्ता के लिए है जो एक साथ अधिकतम 7 सक्रिय कंप्यूटरों पर उपयोग कर सकता है, और इसमें भुगतान और कोड जारी होने के समय से शुरू होकर 1 वर्ष की आधिकारिक टीम टिकट सहायता शामिल है।</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>यह एक बार की खरीदारी है, जिसमें स्थायी वैधता है और कोई आवर्ती शुल्क नहीं है। प्रत्येक कोड एक साथ अधिकतम 7 सक्रिय कंप्यूटरों को समर्थन करता है और इसमें 1 वर्ष की आधिकारिक टीम टिकट सहायता शामिल है।</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>गोपनीयता</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>गोपनीयता नीति</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>उत्पाद द्वारा</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>शर्तें</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>सेवा की शर्तें</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>टेस्ट गेस्ट चेकआउट (अनबाउंड)</value>

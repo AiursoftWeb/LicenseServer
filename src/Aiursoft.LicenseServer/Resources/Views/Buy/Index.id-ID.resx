@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Apakah aktivasi memerlukan internet? Bagaimana jika saya menginstal ulang atau mengganti komputer?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Masukkan kode ini saat pengaturan AnduinOS 2 Pro atau di dalam alat aktivasi bawaan AnduinOS — tidak diperlukan akun Aiursoft.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Masukkan kode ini saat pengaturan AnduinOS 2 Pro atau di dalam aosver — tidak diperlukan akun Aiursoft.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Masukkan kode Anda saat pengaturan AnduinOS 2 Pro atau di dalam alat aktivasi bawaan AnduinOS untuk aktivasi daring sekali jalan; setelah itu, sistem Anda tetap teraktivasi secara luring tanpa telemetri latar belakang sama sekali. Instalasi ulang di mesin yang sama akan menggunakan slot yang sudah ada, dan jika Anda mengganti komputer, Anda dapat menghapus perangkat yang tidak terpakai di Perangkat Saya.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Masukkan kode Anda selama proses instalasi AnduinOS 2 Pro atau di dalam aosver untuk aktivasi online sekali jalan; setelah itu, sistem Anda tetap teraktivasi secara offline tanpa telemetri latar belakang. Menginstal ulang pada mesin yang sama akan menggunakan slot yang sudah ada, dan jika Anda mengganti komputer, Anda dapat menghapus perangkat yang tidak terpakai di My Devices.</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Penagihan global, pajak lokal yang berlaku, dan faktur PDF ditangani oleh Paddle (Merchant of Record) dan dikirim bersama email resi Anda. Untuk kelayakan dan permintaan pengembalian dana, silakan lihat Kebijakan Pengembalian Dana kami.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>Penagihan global, pajak lokal yang berlaku, dan faktur PDF ditangani oleh Paddle (Merchant of Record) dan dikirim bersama email struk Anda. Untuk kelayakan pengembalian dana, hak penarikan diri sesuai undang-undang, dan permintaan (melalui paddle.net), silakan tinjau</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Bagaimana faktur, pajak, dan pengembalian dana ditangani?</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>Apakah ini langganan? Berapa banyak komputer yang dicakup oleh satu kode?</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>Ini adalah pembelian sekali yang mencakup seri rilis AnduinOS 2.x dengan aktivasi lokal offline permanen dan tanpa biaya berulang (rilis besar masa depan seperti AnduinOS 3 Pro mungkin ditawarkan secara terpisah). Setiap kode untuk satu pengguna individu pada hingga 7 komputer aktif secara bersamaan dan termasuk 1 tahun dukungan tiket tim resmi yang dimulai setelah pembayaran dan penerbitan kode.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Ini adalah pembelian sekali dengan masa berlaku permanen dan tanpa biaya berulang. Setiap kode mendukung hingga 7 komputer aktif secara bersamaan dan mencakup 1 tahun dukungan tiket tim resmi.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>Privasi</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Kebijakan Privasi</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>Produk oleh</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Ketentuan</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Syarat Layanan</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Uji Checkout Tamu (Tidak Terikat)</value>

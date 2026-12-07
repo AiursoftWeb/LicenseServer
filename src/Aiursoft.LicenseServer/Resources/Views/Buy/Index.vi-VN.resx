@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Việc kích hoạt có yêu cầu internet không? Nếu tôi cài đặt lại hoặc đổi máy tính thì sao?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong công cụ kích hoạt tích hợp của AnduinOS — không cần tài khoản Aiursoft.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong aosver — không cần tài khoản Aiursoft.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Nhập mã của bạn trong quá trình cài đặt AnduinOS 2 Pro hoặc trong công cụ kích hoạt tích hợp sẵn của AnduinOS để kích hoạt trực tuyến một lần; sau đó, hệ thống của bạn sẽ duy trì trạng thái đã kích hoạt ngoại tuyến với lượng dữ liệu đo lường nền bằng không. Cài đặt lại trên cùng một máy sẽ tái sử dụng vị trí hiện có của nó, và nếu bạn chuyển sang máy tính khác, bạn có thể xóa các thiết bị đã ngừng sử dụng trong My Devices.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Nhập mã của bạn trong quá trình cài đặt AnduinOS 2 Pro hoặc bên trong aosver để kích hoạt trực tuyến một lần; sau đó, hệ thống của bạn sẽ duy trì trạng thái đã kích hoạt ngoại tuyến với mức đo lường nền bằng không. Cài đặt lại trên cùng một máy sẽ tái sử dụng khe hiện có của nó, và nếu bạn chuyển sang máy tính khác, bạn có thể xóa các thiết bị đã ngừng sử dụng trong My Devices.</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Hóa đơn toàn cầu, thuế địa phương áp dụng và hóa đơn PDF được xử lý bởi Paddle (Bên bán hàng ghi nhận) và gửi kèm email xác nhận thanh toán của bạn. Về điều kiện và yêu cầu hoàn tiền, vui lòng tham khảo Chính sách hoàn tiền của chúng tôi.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>Việc thanh toán toàn cầu, các loại thuế địa phương áp dụng và hóa đơn PDF được xử lý bởi Paddle (Bên ghi nhận giao dịch) và gửi kèm email xác nhận thanh toán của bạn. Về điều kiện hoàn tiền, quyền rút lại theo luật định và các yêu cầu (qua paddle.net), vui lòng xem xét của chúng tôi</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Hóa đơn, thuế và hoàn tiền được xử lý như thế nào?</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>Đây có phải là gói đăng ký không? Một mã kích hoạt bao gồm bao nhiêu máy tính?</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>Đây là hình thức mua một lần, bao phủ cho dòng bản phát hành AnduinOS 2.x với kích hoạt cục bộ ngoại tuyến vĩnh viễn và không có phí định kỳ (các bản phát hành lớn trong tương lai như AnduinOS 3 Pro có thể được cung cấp riêng biệt). Mỗi mã dành cho một người dùng cá nhân trên tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ vé chính thức từ đội ngũ, bắt đầu từ thời điểm thanh toán và phát hành mã.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Đây là mua một lần, có hiệu lực vĩnh viễn và không có phí định kỳ. Mỗi mã hỗ trợ tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ vé từ đội ngũ chính thức.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>Quyền riêng tư</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Chính sách bảo mật</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>Sản phẩm do</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Điều khoản</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Điều khoản dịch vụ</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Kiểm tra Thanh toán Khách (Không liên kết)</value>

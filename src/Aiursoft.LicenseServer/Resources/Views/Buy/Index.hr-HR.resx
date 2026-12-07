@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Je za aktivaciju potreban internetski pristup? Što ako ponovno instaliram ili promijenim računalnik?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u ugrađeno alat za aktivaciju u AnduinOS-u — Aiursoft račun nije potreban.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili unutar aosver — nije potreban Aiursoft račun.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili unutar ugrađenog alata za aktivaciju u AnduinOS-u za jednokratnu online aktivaciju; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi njegov postojeći slot, a ako promijenite računalo, možete ukloniti povučene uređaje u Mojim uređajima.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili unutar aplikacije aosver za jednokratnu aktivaciju putem interneta; nakon toga, vaš sustav ostaje aktiviran offline, bez bilo kakve pozadinske telemetrije. Ponovna instalacija na istom računalu ponovno koristi njegov postojeći slot, a ako promijenite računalo, možete ukloniti neaktivne uređaje u odjeljku Moji uređaji.</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Globalno naplaćivanje, primjenjivi lokalni porezi i PDF fakture obrađuje Paddle (trgovač u evidenciji), a šalju se uz vašu e-poštu s potvrdom o plaćanju. Za uvjete i zahtjeve za povrat novca, molimo vas da se uputite na našu Politiku povrata.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>Globalno naplata, primjenjivi lokalni porezi i PDF računi obrađuje Paddle (trgovač zapisnika) i šalju se uz vašu e-poštu s potvrdom o narudžbi. Za uvjete povrata, zakonska prava na odustajanje i zahtjeve (preko paddle.net), molimo vas da pregledate našu</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Kako se obrađuju računi, porezi i povraćaji?</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>Je li u pitanju pretplata? Na koliko računala pokriva jedna koda?</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>Radi se o jednokratnu kupnju koja pokriva seriju izdanja AnduinOS 2.x s trajnom lokalnom aktivacijom bez interneta i bez ponavljajućih troškova (buduća velika izdanja, kao što je AnduinOS 3 Pro, mogu se nuditi zasebno). Svaki kod namijenjen je jednom pojedinačnom korisniku na najviše 7 istovremeno aktivnih računala i uključuje 1 godinu službene podrške putem zahtjeva tima, koja počinje odmah nakon plaćanja i izdavanja koda.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Radi se o jednokratnu kupnju s trajanom važnošću i bez ponavljajućih troškova. Svaki kod podržava do 7 istovremeno aktivnih računala i uključuje 1 godinu službene podrške putem tiketa tima.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>Privatnost</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Politika privatnosti</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>Proizvod od</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Uvjeti</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Uvjeti korištenja</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Testiraj gostovske naplate (Nevezano)</value>

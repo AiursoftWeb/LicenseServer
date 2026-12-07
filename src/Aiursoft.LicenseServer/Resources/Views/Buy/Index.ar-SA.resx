@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>هل يتطلب التفعيل اتصالاً بالإنترنت؟ ماذا لو أعدت التثبيت أو انتقلت إلى حاسوب آخر؟</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS — لا يلزم وجود حساب Aiursoft.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل aosver — لا يُطلب حساب Aiursoft.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS لتفعيل عبر الإنترنت مرة واحدة؛ بعد ذلك، يبقى نظامك مفعلاً دون اتصال بالإنترنت دون أي قياسات خلفية. عند إعادة التثبيت على نفس الجهاز، يُعاد استخدام الخانة الحالية له، وإذا قمت بتبديل الحواسيب يمكنك إزالة الأجهزة المتقادمة في أجهزتي.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو داخل aosver لتفعيل عبر الإنترنت لمرة واحدة؛ بعد ذلك، يبقى نظامك مفعّلًا دون اتصال مع انعدام التتبع في الخلفية. عند إعادة التثبيت على نفس الجهاز، يتم إعادة استخدام الفتحة الحالية له، وإذا قمت بتبديل الحواسيب، يمكنك إزالة الأجهزة المتقاعدة في أجهزتي.</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>يتم التعامل مع الفوترة العالمية والرسوم المحلية المطبقة والفواتير بصيغة PDF من قِبل Paddle (تاجر السجل) وإرسالها مع بريد إلكتروني للإيصال. فيما يتعلق بمعايير الاسترداد وطلباته، يرجى الرجوع إلى سياسة الاسترداد الخاصة بنا.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>تُدار الفوترة العالمية والضرائب المحلية المطبقة والفواتير بصيغة PDF بواسطة Paddle (تاجر السجل) وتُرسل مع بريد إيصالك. للاطلاع على أهلية الاسترداد وحقوق الانسحاب القانونية والطلبات (عبر paddle.net)، يرجى مراجعة</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>كيف يتم التعامل مع الفواتير والضرائب والاسترداد؟</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>هل هذا اشتراك؟ كم عدد الحواسيب التي يغطيها رمز واحد؟</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>إنه شراء لمرة واحدة يغطي سلسلة إصدارات AnduinOS 2.x مع تفعيل محلي دائم دون اتصال بالإنترنت وبدون رسوم متكررة (قد يتم تقديم الإصدارات الرئيسية المستقبلية مثل AnduinOS 3 Pro بشكل منفصل). كل رمز مخصص لمستخدم فردي واحد على ما يصل إلى 7 أجهزة حاسوب نشطة في نفس الوقت، ويشمل سنة واحدة من دعم التذاكر الرسمي للفريق بدءًا من تاريخ الدفع وإصدار الرمز.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>إنه شراء لمرة واحدة مع صلاحية دائمة وبدون رسوم متكررة. يدعم كل رمز ما يصل إلى 7 حواسيب نشطة في نفس الوقت، ويتضمن سنة واحدة من دعم التذاكر الرسمي من الفريق.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>الخصوصية</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>المنتج بواسطة</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>الشروط</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>شروط الخدمة</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>اختبار الدفع كضيف (غير مرتبط)</value>

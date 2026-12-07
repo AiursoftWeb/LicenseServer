@@ -81,8 +81,14 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>L&apos;activation nécessite-t-elle Internet ? Que se passe-t-il si je réinstalle ou change d&apos;ordinateur ?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Saisissez ce code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans l&apos;outil d&apos;activation intégré d&apos;AnduinOS — aucun compte Aiursoft n&apos;est requis.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Saisissez ce code lors de l’installation d’AnduinOS 2 Pro ou dans aosver — aucun compte Aiursoft requis.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Saisissez votre code lors de la configuration d&apos;AnduinOS 2 Pro ou dans l&apos;outil d&apos;activation intégré d&apos;AnduinOS pour une activation en ligne unique ; par la suite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Une réinstallation sur la même machine réutilise son emplacement existant, et si vous changez d&apos;ordinateur, vous pouvez supprimer les appareils désactivés dans Mes Appareils.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Saisissez votre code lors de l’installation d’AnduinOS 2 Pro ou dans aosver pour une activation en ligne unique ; par la suite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Une réinstallation sur la même machine réutilise son emplacement existant, et si vous changez d’ordinateur, vous pouvez supprimer les appareils retirés dans Mes appareils.</value>
@@ -95,6 +101,9 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>La facturation mondiale, les taxes locales applicables et les factures PDF sont gérées par Paddle (Merchant of Record) et envoyées avec votre e-mail de reçu. Pour les conditions et les demandes de remboursement, veuillez consulter notre Politique de remboursement.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
+    <value>La facturation mondiale, les taxes locales applicables et les factures PDF sont gérées par Paddle (commerçant de référence) et envoyées avec votre e-mail de reçu. Pour l&apos;éligibilité aux remboursements, les droits de rétractation légaux et les demandes (via paddle.net), veuillez consulter notre</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Comment les factures, les taxes et les remboursements sont-ils gérés ?</value>
@@ -113,6 +122,9 @@
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
     <value>S&apos;agit-il d&apos;un abonnement ? Combien d&apos;ordinateurs un code couvre-t-il ?</value>
+  </data>
+  <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
+    <value>Il s&apos;agit d&apos;un achat unique couvrant la série de versions AnduinOS 2.x, avec une activation locale hors ligne permanente et sans frais récurrents (les futures versions majeures, telles qu&apos;AnduinOS 3 Pro, peuvent être proposées séparément). Chaque code est destiné à un utilisateur individuel sur un maximum de 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l&apos;équipe officielle, à compter du paiement et de la délivrance du code.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Il s&apos;agit d&apos;un achat unique avec une validité permanente et sans frais récurrents. Chaque code prend en charge jusqu&apos;à 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l&apos;équipe officielle.</value>
@@ -192,6 +204,9 @@
   <data name="Privacy" xml:space="preserve">
     <value>Confidentialité</value>
   </data>
+  <data name="Privacy Policy" xml:space="preserve">
+    <value>Politique de confidentialité</value>
+  </data>
   <data name="Product by" xml:space="preserve">
     <value>Produit par</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Conditions</value>
+  </data>
+  <data name="Terms of Service" xml:space="preserve">
+    <value>Conditions d&apos;utilisation</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Test de l&apos;achat invité (non lié)</value>
