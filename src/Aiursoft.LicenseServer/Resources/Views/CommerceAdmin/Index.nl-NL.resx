@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Acties</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Alle omgevingen</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Alle statussen</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Bedrag</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Koper</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Handel &amp; Bestellingen</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Aangemaakt</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Verdiensten</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>E-mail in afwachting</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>E-mail verzonden</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Omgeving</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Gebeurtenis</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Voltoorde bestellingen</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Gastbestelling</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Inspecteer Paddle-bestellingen, de status van licentievollediging, intrekkingen van restitutie, e-mailbezorging en geverifieerde webhooklogs.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Factuur</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Licenties</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Behoort hersteld te worden</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Nog geen bestellingen geregistreerd.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Nog geen webhookmeldingen ontvangen.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Opmerking</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Bestelstatus</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Bestellingen</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle uitgeschakeld</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Paddle Live-modus</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Paddle-sandboxmodus</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Payload</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Ontvangen</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Referentie</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Gestort</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>Teruggelopen / Gedeeltelijk</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>E-mail opnieuw verzenden</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Opnieuw uitvoeren</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Verkoper</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Status &amp; E-mail</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Subtotaal</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Leverancier</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Belasting</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Transactie</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>Transactiekenteken, gebeurteniskenteken, factuur of e-mail</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Webhookgebeurtenissen</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook-inbox (Laatste 100)</value>
+  </data>
+
+</root>

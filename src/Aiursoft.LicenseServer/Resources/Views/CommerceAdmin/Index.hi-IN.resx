@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>क्रियाएँ</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>सभी पर्यावरण</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>सभी स्थितियाँ</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>राशि</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>खरीदार</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>वाणिज्य और ऑर्डर</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>निर्मित</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>कमाई</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>ईमेल लंबित</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>ईमेल भेजा गया</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>परिस्थिति</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>इवेंट</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>फ़िल्टर</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>पूर्ण किए गए ऑर्डर</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>अतिथि चेकआउट</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Paddle ऑर्डर, लाइसेंस पूर्ति स्थिति, रिफंड रद्दीकरण, ईमेल डिलीवरी और सत्यापित वेबहूक लॉग का निरीक्षण करें।</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>चालान</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>लाइसेंस</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>लाइव</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>पुनर्प्राप्ति आवश्यक</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>अभी तक कोई ऑर्डर दर्ज नहीं किया गया है।</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>अभी तक कोई Webhook सूचना प्राप्त नहीं हुई है।</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>नोट</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>ऑर्डर स्थिति</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>ऑर्डर</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>पैडल अक्षम</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Paddle लाइव मोड</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>पैडल सैंडबॉक्स मोड</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>भार</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>प्राप्त</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>संदर्भ</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>वापसी</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>वापसी / आंशिक</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>ईमेल पुनः भेजें</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>रीसेट</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>पूरा करना दोहराएँ</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>खोजें</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>विक्रेता</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>सेटिंग्स</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>स्थिति</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>स्थिति और ईमेल</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>उप</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>आपूर्तिकर्ता</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>कर</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>लेन-देन</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>लेनदेन ID, इवेंट ID, इनवॉइस या ईमेल</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>वेबहुक इवेंट्स</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook इनबॉक्स (नवीनतम 100)</value>
+  </data>
+
+</root>

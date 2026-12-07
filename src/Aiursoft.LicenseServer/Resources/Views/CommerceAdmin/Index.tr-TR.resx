@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Tüm Ortamlar</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Tüm Durumlar</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Tutar</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Alıcı</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Ticaret ve Siparişler</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oluşturulma</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Kazançlar</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>E-posta Beklemede</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>E-posta Gönderildi</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Ortam</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Olay</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrele</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Tamamlanan Siparişler</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Misafir Satın Alma</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Paddle siparişlerini, lisans yerine getirme durumunu, iade iptallerini, e-posta teslimatlarını ve doğrulanmış webhook kayıtlarını inceleyin.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Fatura</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Lisanslar</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Canlı</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Kurtarma Gerekli</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Henüz kayıtlı sipariş yok.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Henüz webhook bildirimi alınmadı.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Not</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Sipariş Durumu</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Siparişler</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle Devre Dışı</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Paddle Canlı Mod</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Paddle Sandbox Modu</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Yük</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Alındı</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Referans</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>İade Edilen</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>İade Edilen / Kısmi</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>E-postayı Yeniden Gönder</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Sıfırla</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Tedariki Tekrar Dene</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Satıcı</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Durum &amp; E-posta</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Ara Toplam</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Tedarikçi</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Vergi</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>İşlem</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>İşlem ID&apos;si, etkinlik ID&apos;si, fatura veya e-posta</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Webhook Olayları</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook Gelen Kutusu (Son 100)</value>
+  </data>
+
+</root>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Handlinger</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Alle miljøer</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Alle statusser</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Beløb</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Køber</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Handel &amp; Ordrer</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oprettet</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Indtægter</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>E-mail afventer</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>E-mail sendt</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Miljø</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Hændelse</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrér</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Gennemførte ordrer</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Gæstecheckud</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Gennemse Paddle-ordrer, licensudfyldelsesstatus, tilbagekaldte refusioner, e-mailleveringer og verificerede webhook-logge.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Faktura</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Licenser</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Kræver genvinding</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Ingen ordrer er registreret endnu.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Ingen webhook-notifikationer modtaget endnu.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Ordrestatus</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Ordrer</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle deaktiveret</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Paddle Live-tilstand</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Paddle Sandkasse-tilstand</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Betjening</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Modtaget</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Reference</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Refunderet</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>Refunderet / Delvis</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>Send e-mail igen</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Nulstil</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Prøv opfyldelse igen</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandkasse</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Søg</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Sælger</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Status &amp; E-mail</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Subtotal</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Leverandør</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Moms</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Transaktion</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>Transaktions-ID, hændelses-ID, faktura eller e-mail</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Webhook-hændelser</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook-indbakke (seneste 100)</value>
+  </data>
+
+</root>

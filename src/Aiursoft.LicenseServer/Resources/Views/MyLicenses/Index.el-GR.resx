@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Είστε βέβαιοι ότι θέλετε να αφαιρέσετε</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>Αγορά AnduinOS 2 Pro ($29)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Αντιγραφή κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Ημερομηνία</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Συσκευή</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Περιλαμβάνει 4 επείγουσες και 25 τυπικές αιτήσεις επίσημης υποστήριξης ανά έτος ενεργής υποστήριξης μόλις εξαργυρωθεί μια άδεια Pro.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Τα τιμολόγια και τα αποδείξεις για παραγγελίες Paddle εκδίδονται απευθείας από την Paddle ως Εμπορικό Μοντέλο (Merchant of Record).</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Τελευταία ενεργοποίηση</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Επίσημο Σχέδιο Υποστήριξης</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Η online πληρωμή είναι αυτή τη στιγμή συνδεδεμένη με το Paddle Sandbox για δοκιμές από άκρο σε άκρο. Δεν χρεώνεται πραγματικό χρήμα και οι δοκιμαστικές παραγγελίες είναι απομονωμένες από τα αρχεία χρεώσεων παραγωγής.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>Ιστορικό Παραγγελιών</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Λειτουργία δοκιμών Paddle Sandbox</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Ποσότητα</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Έτοιμο για τον πρώτο σας υπολογιστή</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Μετονομασία Συσκευής</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>Αποθήκευση Ονόματος</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Δείτε κάθε υπολογιστή που έχει ενεργοποιηθεί με τις άδειες AnduinOS 2 Pro, δώστε σε κάθε συσκευή ένα σαφές όνομα ή αφαιρέστε μηχανές που δεν χρησιμοποιούνται πια οποιαδήποτε στιγμή.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Πωλητής</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Εμφάνιση ή απόκρυψη πλήρους κώδικα</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Προβολή πίνακα</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Σύνολο</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Συναλλαγή</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Έγκυρο έως</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>π.χ., Σταθμός Εργασίας Στούντιο, Εργατικό Laptop</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>συμπεριλαμβανομένου ΦΠΑ</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>του</value>

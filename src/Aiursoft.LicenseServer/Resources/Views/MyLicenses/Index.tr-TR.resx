@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Emin misiniz kaldırmak istediğinizden</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro&apos;yu Satın Al ($29)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>İptal</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Aktivasyon kodunu kopyala</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Tarih</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Cihaz</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Bir Pro lisansı kullanıma sunulduğunda, her aktif destek yılı için 4 acil ve 25 standart resmi destek isteği içerir.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Paddle siparişlerine ait faturalar ve fişler, Satıcı olarak Paddle tarafından doğrudan düzenlenir.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Son Etkinleştirilme</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Resmî Destek Planı</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox&apos;a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>Sipariş Geçmişi</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle Sandbox Test Modu</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Miktar</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>İlk Bilgisayarınız İçin Hazır</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Cihazı Yeniden Adlandır</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>İsmi Kaydet</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>AnduinOS 2 Pro lisanslarınızla etkinleştirilen her bilgisayarı görüntüleyin, her cihaza açık bir ad verin veya emekliye ayrılmış makineleri istediğiniz zaman kaldırın.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Satıcı</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Tam kodu göster veya gizle</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Tablo Görünümü</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Toplam</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>İşlem</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik süresi</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>ör. Stüdyo İş İstasyonu, İş Dizüstü Bilgisayarı</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>KDV dahil</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>of</value>
