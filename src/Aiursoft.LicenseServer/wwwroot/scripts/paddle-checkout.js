@@ -2,10 +2,39 @@
     let paddleInitialized = false;
     let pollTimer = null;
     let activeClaimToken = '';
+    let lastCheckoutWasGuest = false;
+    let activeRetryHandler = null;
 
     const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
     const PENDING_TX_TTL_MS = 15 * 60 * 1000;
     const POLL_DELAYS_MS = [1000, 1500, 1500, 2000, 2000, 2500, 2500, 3000, 3000, 3500, 4000, 4500, 5000, 5000];
+
+    const DEFAULT_I18N = {
+        pollingWithEmail: 'Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code.',
+        pollingNoEmail: 'Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code.',
+        waitingGeneric: 'Payment completed. Waiting for confirmation...',
+        issuedReloadingWithEmail: 'Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading...',
+        issuedReloading: 'Your AnduinOS 2 Pro activation code has been issued! Reloading...',
+        issuedSimple: 'Your AnduinOS 2 Pro activation code has been issued!',
+        failedReview: 'Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID.',
+        timeoutWithEmail: 'Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID.',
+        timeoutNoEmail: 'Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID.',
+        scriptLoading: 'Paddle checkout script is still loading. Please try again in a moment.',
+        copyCode: 'Copy Code',
+        copied: 'Copied!',
+        selectCopy: 'Select & Ctrl+C',
+        emailSent: 'A copy has also been emailed to __EMAIL__.',
+        emailRecorded: 'Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above.',
+        emailFallback: 'Please copy and save your activation code above.',
+        boundToAccount: 'Linked to your Aiursoft account.',
+        retryCheck: 'Check Again'
+    };
+
+    function formatTemplate(template, vars) {
+        return String(template || '').replace(/__([A-Z]+)__/g, (_, key) => {
+            return Object.prototype.hasOwnProperty.call(vars, key) ? vars[key] : '';
+        });
+    }
 
     function generateClaimToken(fallbackToken) {
         if (window.crypto && typeof window.crypto.getRandomValues === 'function') {
@@ -16,7 +45,7 @@
         return fallbackToken || '';
     }
 
-    function savePendingGuestTx(transactionId, claimToken) {
+    function savePendingGuestTx(transactionId, claimToken, customerEmail) {
         if (!transactionId || !claimToken) {
             return;
         }
@@ -24,6 +53,7 @@
             window.sessionStorage.setItem(PENDING_TX_STORAGE_KEY, JSON.stringify({
                 transactionId,
                 claimToken,
+                customerEmail: customerEmail || '',
                 savedAt: Date.now()
             }));
         } catch {
@@ -69,25 +99,47 @@
         if (!host) {
             return null;
         }
+        const d = host.dataset;
         return {
-            mode: host.dataset.paddleMode || 'account',
-            token: host.dataset.paddleToken || '',
-            priceId: host.dataset.paddlePriceId || '',
-            environment: host.dataset.paddleEnvironment || 'Sandbox',
-            userId: host.dataset.paddleUserId || '',
-            userBindToken: host.dataset.paddleUserBindToken || '',
-            email: host.dataset.paddleEmail || '',
-            initialClaimToken: host.dataset.paddleClaimToken || '',
-            statusUrl: host.dataset.paddleStatusUrl || '/MyLicenses/OrderStatus',
-            myLicensesUrl: host.dataset.paddleMyLicensesUrl || '/MyLicenses',
-            autoOpen: host.dataset.paddleAutoOpen === 'true'
+            mode: d.paddleMode || 'account',
+            token: d.paddleToken || '',
+            priceId: d.paddlePriceId || '',
+            environment: d.paddleEnvironment || 'Sandbox',
+            userId: d.paddleUserId || '',
+            userBindToken: d.paddleUserBindToken || '',
+            email: d.paddleEmail || '',
+            initialClaimToken: d.paddleClaimToken || '',
+            statusUrl: d.paddleStatusUrl || '/MyLicenses/OrderStatus',
+            myLicensesUrl: d.paddleMyLicensesUrl || '/MyLicenses',
+            autoOpen: d.paddleAutoOpen === 'true',
+            i18n: {
+                pollingWithEmail: d.i18nPollingWithEmail || DEFAULT_I18N.pollingWithEmail,
+                pollingNoEmail: d.i18nPollingNoEmail || DEFAULT_I18N.pollingNoEmail,
+                waitingGeneric: d.i18nWaitingGeneric || DEFAULT_I18N.waitingGeneric,
+                issuedReloadingWithEmail: d.i18nIssuedReloadingWithEmail || DEFAULT_I18N.issuedReloadingWithEmail,
+                issuedReloading: d.i18nIssuedReloading || DEFAULT_I18N.issuedReloading,
+                issuedSimple: d.i18nIssuedSimple || DEFAULT_I18N.issuedSimple,
+                failedReview: d.i18nFailedReview || DEFAULT_I18N.failedReview,
+                timeoutWithEmail: d.i18nTimeoutWithEmail || DEFAULT_I18N.timeoutWithEmail,
+                timeoutNoEmail: d.i18nTimeoutNoEmail || DEFAULT_I18N.timeoutNoEmail,
+                scriptLoading: d.i18nScriptLoading || DEFAULT_I18N.scriptLoading,
+                copyCode: d.i18nCopyCode || DEFAULT_I18N.copyCode,
+                copied: d.i18nCopied || DEFAULT_I18N.copied,
+                selectCopy: d.i18nSelectCopy || DEFAULT_I18N.selectCopy,
+                emailSent: d.i18nEmailSent || DEFAULT_I18N.emailSent,
+                emailRecorded: d.i18nEmailRecorded || DEFAULT_I18N.emailRecorded,
+                emailFallback: d.i18nEmailFallback || DEFAULT_I18N.emailFallback,
+                boundToAccount: d.i18nBoundToAccount || DEFAULT_I18N.boundToAccount,
+                retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck
+            }
         };
     }
 
-    function showFulfillmentBanner(state, detailText) {
+    function showFulfillmentBanner(state, detailText, retryCallback = null, retryLabel = '') {
         const banner = document.getElementById('paddleFulfillmentBanner');
         const spinner = document.getElementById('paddleFulfillmentSpinner');
         const message = document.getElementById('paddleFulfillmentMessage');
+        const retryBtn = document.getElementById('paddleFulfillmentRetryBtn');
         if (!banner || !message) {
             return;
         }
@@ -104,6 +156,20 @@
             if (spinner) spinner.classList.remove('d-none');
         }
         message.textContent = detailText;
+
+        activeRetryHandler = typeof retryCallback === 'function' ? retryCallback : null;
+        if (retryBtn) {
+            if (activeRetryHandler) {
+                if (retryLabel) {
+                    retryBtn.textContent = retryLabel;
+                }
+                retryBtn.classList.remove('d-none');
+            } else {
+                retryBtn.classList.add('d-none');
+            }
+        }
+
+        banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
     function hideFulfillmentBanner() {
@@ -111,18 +177,20 @@
         if (banner) {
             banner.classList.add('d-none');
         }
+        activeRetryHandler = null;
     }
 
-    function renderGuestDeliveryResult(transactionId, data) {
+    function renderGuestDeliveryResult(config, transactionId, data, fallbackEmail) {
         const card = document.getElementById('paddleDeliveryResult');
         const list = document.getElementById('paddleDeliveryCodesList');
         const txBadge = document.getElementById('paddleDeliveryTransactionBadge');
         const emailBox = document.getElementById('paddleDeliveryEmailStatus');
         if (!card || !list) {
-            showFulfillmentBanner('success', 'Your AnduinOS 2 Pro activation code has been issued!');
+            showFulfillmentBanner('success', config.i18n.issuedSimple);
             return;
         }
 
+        clearPendingGuestTx();
         hideFulfillmentBanner();
         if (txBadge) {
             txBadge.textContent = transactionId || '';
@@ -141,20 +209,20 @@
             const copyBtn = document.createElement('button');
             copyBtn.type = 'button';
             copyBtn.className = 'btn btn-outline-primary btn-sm';
-            copyBtn.textContent = 'Copy Code';
+            copyBtn.textContent = config.i18n.copyCode;
             copyBtn.addEventListener('click', async () => {
                 try {
                     await navigator.clipboard.writeText(code);
-                    copyBtn.textContent = 'Copied!';
+                    copyBtn.textContent = config.i18n.copied;
                     copyBtn.classList.remove('btn-outline-primary');
                     copyBtn.classList.add('btn-success');
                     window.setTimeout(() => {
-                        copyBtn.textContent = 'Copy Code';
+                        copyBtn.textContent = config.i18n.copyCode;
                         copyBtn.classList.remove('btn-success');
                         copyBtn.classList.add('btn-outline-primary');
                     }, 2000);
                 } catch {
-                    copyBtn.textContent = 'Select & Ctrl+C';
+                    copyBtn.textContent = config.i18n.selectCopy;
                 }
             });
 
@@ -164,16 +232,17 @@
         });
 
         if (emailBox) {
+            const resolvedEmail = (data.customerEmail || fallbackEmail || '').trim();
             const parts = [];
-            if (data.emailSent && data.customerEmail) {
-                parts.push(`A copy has also been emailed to ${data.customerEmail}.`);
-            } else if (data.customerEmail) {
-                parts.push(`Your order email (${data.customerEmail}) has been recorded. Please copy and save your code above.`);
+            if (data.emailSent && resolvedEmail) {
+                parts.push(formatTemplate(config.i18n.emailSent, { EMAIL: resolvedEmail }));
+            } else if (resolvedEmail) {
+                parts.push(formatTemplate(config.i18n.emailRecorded, { EMAIL: resolvedEmail }));
             } else {
-                parts.push('Please copy and save your activation code above.');
+                parts.push(config.i18n.emailFallback);
             }
             if (data.boundToAccount) {
-                parts.push('Linked to your Aiursoft account.');
+                parts.push(config.i18n.boundToAccount);
             }
             emailBox.textContent = parts.join(' ');
         }
@@ -182,9 +251,10 @@
         card.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
-    function pollOrderFulfillment(config, transactionId, claimToken) {
+    function pollOrderFulfillment(config, transactionId, claimToken, buyerEmail) {
+        const effectiveEmail = (buyerEmail || '').trim();
         if (!transactionId) {
-            showFulfillmentBanner('info', 'Payment completed. Waiting for confirmation...');
+            showFulfillmentBanner('info', config.i18n.waitingGeneric);
             if (config.mode !== 'guest') {
                 window.setTimeout(() => window.location.reload(), 3000);
             }
@@ -192,7 +262,7 @@
         }
 
         if (config.mode === 'guest' && claimToken) {
-            savePendingGuestTx(transactionId, claimToken);
+            savePendingGuestTx(transactionId, claimToken, effectiveEmail);
         }
 
         if (pollTimer) {
@@ -202,10 +272,14 @@
 
         let attemptIndex = 0;
 
-        showFulfillmentBanner(
-            'info',
-            `Payment received (${transactionId}). Issuing your activation code...`
-        );
+        const pollingMsg = effectiveEmail
+            ? formatTemplate(config.i18n.pollingWithEmail, { TX: transactionId, EMAIL: effectiveEmail })
+            : formatTemplate(config.i18n.pollingNoEmail, { TX: transactionId });
+        showFulfillmentBanner('info', pollingMsg);
+
+        const retryNow = () => {
+            pollOrderFulfillment(config, transactionId, claimToken, effectiveEmail);
+        };
 
         const checkOnce = async () => {
             try {
@@ -241,20 +315,26 @@
                     const data = await response.json();
                     if (data.fulfilled) {
                         if (config.mode === 'guest') {
-                            renderGuestDeliveryResult(transactionId, data);
+                            renderGuestDeliveryResult(config, transactionId, data, effectiveEmail);
                             return;
                         }
-                        showFulfillmentBanner('success', 'Your AnduinOS 2 Pro activation code has been issued! Reloading...');
+                        const resolvedEmail = (data.customerEmail || effectiveEmail || '').trim();
+                        const successMsg = resolvedEmail
+                            ? formatTemplate(config.i18n.issuedReloadingWithEmail, { EMAIL: resolvedEmail })
+                            : config.i18n.issuedReloading;
+                        showFulfillmentBanner('success', successMsg);
                         window.setTimeout(() => {
                             window.location.href = config.myLicensesUrl;
-                        }, 800);
+                        }, 1200);
                         return;
                     }
                     if (data.found && data.status === 'FulfillmentFailed') {
                         clearPendingGuestTx();
                         showFulfillmentBanner(
                             'warning',
-                            `Payment (${transactionId}) was recorded, but automatic license issuance requires review. Please refresh shortly or contact support with this transaction ID.`
+                            formatTemplate(config.i18n.failedReview, { TX: transactionId }),
+                            retryNow,
+                            config.i18n.retryCheck
                         );
                         return;
                     }
@@ -267,10 +347,10 @@
                 const nextDelay = POLL_DELAYS_MS[attemptIndex++];
                 pollTimer = window.setTimeout(checkOnce, nextDelay);
             } else {
-                showFulfillmentBanner(
-                    'warning',
-                    `Payment (${transactionId}) completed. Confirmation is taking longer than expected — please check your email inbox shortly or contact support with this transaction ID.`
-                );
+                const timeoutMsg = effectiveEmail
+                    ? formatTemplate(config.i18n.timeoutWithEmail, { TX: transactionId, EMAIL: effectiveEmail })
+                    : formatTemplate(config.i18n.timeoutNoEmail, { TX: transactionId });
+                showFulfillmentBanner('warning', timeoutMsg, retryNow, config.i18n.retryCheck);
             }
         };
 
@@ -301,7 +381,11 @@
                 }
                 if (event.name === 'checkout.completed') {
                     const txId = event.data && (event.data.transaction_id || event.data.id);
-                    pollOrderFulfillment(config, txId, activeClaimToken);
+                    const eventEmail = event.data && event.data.customer && event.data.customer.email
+                        ? String(event.data.customer.email).trim()
+                        : '';
+                    const buyerEmail = eventEmail || (!lastCheckoutWasGuest ? config.email : '');
+                    pollOrderFulfillment(config, txId, activeClaimToken, buyerEmail);
                 }
             }
         });
@@ -312,11 +396,12 @@
 
     function openCheckout(config, forceGuest = false) {
         if (!ensureInitialized(config)) {
-            showFulfillmentBanner('warning', 'Paddle checkout script is still loading. Please try again in a moment.');
+            showFulfillmentBanner('warning', config.i18n.scriptLoading);
             return;
         }
 
         clearPendingGuestTx();
+        lastCheckoutWasGuest = Boolean(forceGuest);
         activeClaimToken = generateClaimToken(config.initialClaimToken);
 
         const customData = {
@@ -341,7 +426,7 @@
         };
 
         if (!forceGuest && config.email) {
-            options.customer = { email: config.email };
+            options.customer = { EMAIL: config.email };
         }
 
         window.Paddle.Checkout.open(options);
@@ -351,6 +436,15 @@
         const config = getConfig();
         if (!config) {
             return;
+        }
+
+        const retryBtn = document.getElementById('paddleFulfillmentRetryBtn');
+        if (retryBtn) {
+            retryBtn.addEventListener('click', () => {
+                if (typeof activeRetryHandler === 'function') {
+                    activeRetryHandler();
+                }
+            });
         }
 
         document.addEventListener('click', event => {
@@ -368,7 +462,7 @@
             const pending = loadPendingGuestTx();
             if (pending) {
                 activeClaimToken = pending.claimToken;
-                pollOrderFulfillment(config, pending.transactionId, pending.claimToken);
+                pollOrderFulfillment(config, pending.transactionId, pending.claimToken, pending.customerEmail || '');
             }
         }
 

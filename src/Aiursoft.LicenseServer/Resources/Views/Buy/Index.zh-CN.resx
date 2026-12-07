@@ -18,17 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
-    <value>“一次激活，永久离线可用。零后台遥测，零桌面水印。”</value>
-  </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ 适用税费</value>
   </data>
-  <data name="1 year of official support." xml:space="preserve">
-    <value>1 年官方技术支持。</value>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>含 1 年官方团队工单支持</value>
   </data>
-  <data name="1-year support" xml:space="preserve">
-    <value>含 1 年官方支持</value>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>激活码已同步发送至 __EMAIL__（如未收到请留意垃圾邮件箱）。</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>一次激活，永久离线可用。零后台遥测，零桌面水印。</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>已有激活码？登录并兑换</value>
@@ -36,8 +36,14 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro 桌面预览</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>激活码自动发送备份邮件至结账邮箱</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>购买 AnduinOS 2 Pro</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>立即重试查询</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>结算与发票服务由</value>
@@ -45,50 +51,38 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>在线结账目前处于内部沙盒联调阶段。</value>
   </data>
-  <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
-    <value>由 AnduinOS 核心团队直接提供一对一工单协助。</value>
+  <data name="Copied!" xml:space="preserve">
+    <value>已复制！</value>
   </data>
-  <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
-    <value>每一份购买都直接资助 AnduinOS 的持续开源开发。</value>
+  <data name="Copy Code" xml:space="preserve">
+    <value>复制激活码</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>每一份购买都直接资助 AnduinOS 开源研发</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>在安装 AnduinOS 2 Pro 时或系统 aosver 中直接输入即可激活，无需 Aiursoft 账号。</value>
   </data>
-  <data name="Full-disk encryption." xml:space="preserve">
-    <value>全盘加密保护。</value>
-  </data>
-  <data name="Independent recovery environment." xml:space="preserve">
-    <value>独立恢复环境。</value>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>全盘加密与独立恢复环境</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>安装指南</value>
   </data>
-  <data name="Instant code &amp; email" xml:space="preserve">
-    <value>即时出码 + 邮件送达</value>
-  </data>
-  <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
-    <value>即使电脑遗失，没有密钥也无法读取你的个人文件。</value>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>已自动绑定到您的 Aiursoft 账号，可随时在「我的设备」中查看。</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>管理设备 / 兑换到账号（可选）</value>
   </data>
-  <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
-    <value>更多可能，同样自由。为你每天使用的桌面系统带来额外保护与官方支持。</value>
-  </data>
   <data name="My Devices" xml:space="preserve">
     <value>我的设备</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>无需注册账号。</value>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>无需注册账号，付完即刻亮码</value>
   </data>
-  <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
-    <value>不会产生真实扣款，测试订单与正式账务严格隔离。</value>
-  </data>
-  <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
-    <value>离线更新与专属壁纸。</value>
-  </data>
-  <data name="One personal code covers your desktop, laptop, and spare machines." xml:space="preserve">
-    <value>一枚个人激活码即可覆盖你的台式机、笔记本和备用机。</value>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>离线更新与 Pro 专属壁纸</value>
   </data>
   <data name="One-time payment" xml:space="preserve">
     <value>一次性买断</value>
@@ -96,11 +90,32 @@
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>在线结账暂未开启。</value>
   </data>
-  <data name="Only" xml:space="preserve">
-    <value>仅需</value>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle 沙盒测试模式 · 不会扣真钱</value>
   </data>
-  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
-    <value>Paddle 沙盒测试模式</value>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 结账脚本仍在加载中，请稍候重试。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，签发确认比预期略慢。签发后激活码也会同步发送至 __EMAIL__，刷新或关闭页面不会丢失；您可点击右侧按钮立即重试查询，或凭此交易号联系客服。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，签发确认比预期略慢。请稍后查收结账邮箱、点击右侧按钮立即重试查询，或凭此交易号联系客服。</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>已记录付款（__TX__），但自动签发需要人工复核。请稍后重试或凭此交易号联系客服。</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>付款已完成，正在等待确认…</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__），正在签发激活码并同步发送至您的结账邮箱。刷新或关闭页面不会丢失，请稍候…</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__），正在签发激活码并同步发送至 __EMAIL__。刷新或关闭页面不会丢失，请稍候…</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>请复制并妥善保存上方激活码。</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>隐私政策</value>
@@ -108,17 +123,11 @@
   <data name="Product by" xml:space="preserve">
     <value>产品提供方</value>
   </data>
-  <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
-    <value>付完款页面立刻亮码，并同步发送备份邮件到你的邮箱。</value>
-  </data>
   <data name="Redeem a code" xml:space="preserve">
     <value>兑换已有激活码</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>退款政策</value>
-  </data>
-  <data name="Roll back cleanly to a working desktop without losing your files." xml:space="preserve">
-    <value>系统故障时一键无损回退，个人数据完好如初。</value>
   </data>
   <data name="Sandbox" xml:space="preserve">
     <value>沙盒</value>
@@ -126,17 +135,14 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>查看 Pro 全部特性</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>请选中后按 Ctrl+C 复制</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>登录或兑换激活码</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>已登录</value>
-  </data>
-  <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
-    <value>无网环境也能保持系统最新，附赠 Pro 专属高清壁纸。</value>
-  </data>
-  <data name="Supports AnduinOS." xml:space="preserve">
-    <value>支持开源研发。</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>服务条款</value>
@@ -144,11 +150,17 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>测试匿名购买（不绑账号）</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>支持 7 台活跃电脑。</value>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>支持最多 7 台活跃电脑</value>
   </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>你的 AnduinOS 2 Pro 激活码已就绪</value>
+    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 激活码已签发！</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>
   </data>
 
 </root>

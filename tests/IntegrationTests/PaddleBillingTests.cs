@@ -1,3 +1,4 @@
+using Aiursoft.LicenseServer.Configuration;
 using System.Net;
 using System.Text;
 using Aiursoft.LicenseServer.Entities;
@@ -585,7 +586,9 @@ public class PaddleLiveCheckoutTests : TestBase
         var buyHtml = await buyResp.Content.ReadAsStringAsync();
         Assert.Contains(LiveClientToken, buyHtml);
         Assert.Contains(LiveProPriceId, buyHtml);
-        Assert.Contains("No Account Required", buyHtml);
+        Assert.Contains("No account required", buyHtml);
+        Assert.Contains("paddleFulfillmentRetryBtn", buyHtml);
+        Assert.Contains("data-i18n-polling-with-email", buyHtml);
         Assert.DoesNotContain(LiveApiKey, buyHtml);
         Assert.DoesNotContain(LiveWebhookSecret, buyHtml);
 
@@ -804,5 +807,168 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.HasCount(1, orders);
         Assert.AreEqual(CommerceOrderStatus.Fulfilled, orders[0].Status);
         Assert.HasCount(1, orders[0].LicenseCodes);
+    }
+
+    [TestMethod]
+    public async Task BuyPage_ZhCnCulture_RendersLocalizedCheckoutFeedbackAndRetryButton()
+    {
+        var setResp = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/Buy");
+        Assert.AreEqual(HttpStatusCode.Found, setResp.StatusCode);
+        var resp = await Http.GetAsync("/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, resp.StatusCode);
+        var html = WebUtility.HtmlDecode(await resp.Content.ReadAsStringAsync());
+
+        Assert.Contains("lang=\"zh-CN\"", html);
+        Assert.Contains("购买 AnduinOS 2 Pro", html);
+        Assert.Contains("pro-buy-checkout-panel", html);
+        Assert.Contains("paddleFulfillmentRetryBtn", html);
+        Assert.Contains("data-i18n-polling-with-email", html);
+        Assert.Contains("data-i18n-timeout-with-email", html);
+
+        // Verify the compiled zh-CN satellite resource bundle resolves the localized checkout feedback strings.
+        using var scope = Server!.Services.CreateScope();
+        var localizerFactory = scope.ServiceProvider.GetRequiredService<Microsoft.Extensions.Localization.IStringLocalizerFactory>();
+        var buyLocalizer = localizerFactory.Create("Views.Buy.Index", typeof(Startup).Assembly.GetName().Name!);
+        var originalUiCulture = System.Globalization.CultureInfo.CurrentUICulture;
+        try
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo("zh-CN");
+            var polling = buyLocalizer["Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code."];
+            var emailSent = buyLocalizer["A copy has also been emailed to __EMAIL__."];
+            var retry = buyLocalizer["Check Again"];
+            Assert.IsFalse(polling.ResourceNotFound);
+            Assert.Contains("刷新或关闭页面不会丢失", polling.Value);
+            Assert.Contains("激活码已同步发送至 __EMAIL__", emailSent.Value);
+            Assert.AreEqual("立即重试查询", retry.Value);
+        }
+        finally
+        {
+            System.Globalization.CultureInfo.CurrentUICulture = originalUiCulture;
+        }
+    }
+
+    [TestMethod]
+    public async Task TrySyncTransactionFromApi_WhenWebhookMissed_FulfillsOnceAndStaysIdempotentWithLaterWebhook()
+    {
+        var txId = $"txn_apisync_{Guid.NewGuid():N}"[..30];
+        var claimToken = $"{Guid.NewGuid():N}{Guid.NewGuid():N}";
+        var buyerEmail = $"pull-fallback-{Guid.NewGuid():N}@example.com";
+
+        Assert.IsTrue(PaddleWebhookService.IsValidPaddleTransactionId(txId));
+        Assert.IsFalse(PaddleWebhookService.IsValidPaddleTransactionId("not_a_paddle_tx"));
+        Assert.IsFalse(PaddleWebhookService.IsValidPaddleTransactionId("txn_short"));
+        Assert.IsFalse(PaddleWebhookService.IsValidPaddleTransactionId("txn_invalid/path?x=1"));
+
+        var txPayload = JObject.FromObject(new
+        {
+            id = txId,
+            status = "completed",
+            customer_id = "ctm_api_sync_1",
+            invoice_number = "INV-APISYNC-001",
+            currency_code = "USD",
+            custom_data = new
+            {
+                environment = "Live",
+                claim_token = claimToken
+            },
+            customer = new { email = buyerEmail },
+            items = new[]
+            {
+                new
+                {
+                    quantity = 1,
+                    price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                }
+            },
+            details = new
+            {
+                totals = new
+                {
+                    subtotal = "2900",
+                    discount = "0",
+                    tax = "0",
+                    total = "2900",
+                    currency_code = "USD"
+                }
+            }
+        });
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var orderEmailService = scope.ServiceProvider.GetRequiredService<OrderEmailService>();
+            var logger = scope.ServiceProvider.GetRequiredService<ILogger<PaddleWebhookService>>();
+            var settingsProvider = scope.ServiceProvider.GetRequiredService<IPaddleSettingsProvider>();
+            var settings = await settingsProvider.GetAsync();
+
+            var stubApiClient = new StubPaddleApiClient(txPayload);
+            var syncService = new PaddleWebhookService(db, licenseService, stubApiClient, orderEmailService, logger);
+
+            var synced = await syncService.TrySyncTransactionFromApiAsync(txId, settings, "127.0.0.1");
+            Assert.IsTrue(synced);
+            Assert.AreEqual(1, stubApiClient.TransactionLookupCount);
+
+            // Second call within cooldown must not hammer upstream Paddle API.
+            var cooledDown = await syncService.TrySyncTransactionFromApiAsync(txId, settings, "127.0.0.1");
+            Assert.IsFalse(cooledDown);
+            Assert.AreEqual(1, stubApiClient.TransactionLookupCount);
+        }
+
+        // Guest OrderStatus returns the issued code & customerEmail immediately with valid claim token.
+        var csrfToken = await GetAntiCsrfToken("/Buy");
+        var statusResp = await PostGuestOrderStatusAsync(csrfToken, txId, claimToken);
+        Assert.AreEqual(HttpStatusCode.OK, statusResp.StatusCode);
+        var statusJson = JObject.Parse(await statusResp.Content.ReadAsStringAsync());
+        Assert.IsTrue(statusJson["found"]?.Value<bool>() ?? false);
+        Assert.IsTrue(statusJson["fulfilled"]?.Value<bool>() ?? false);
+        Assert.AreEqual(buyerEmail, statusJson["customerEmail"]?.Value<string>());
+        Assert.AreEqual(1, (statusJson["codes"] as JArray)?.Count);
+
+        // Wrong claim token must still be denied identically.
+        var badClaimResp = await PostGuestOrderStatusAsync(csrfToken, txId, "wrong-claim-token-that-is-long-enough-123456");
+        Assert.AreEqual(HttpStatusCode.OK, badClaimResp.StatusCode);
+        var badClaimJson = JObject.Parse(await badClaimResp.Content.ReadAsStringAsync());
+        Assert.IsFalse(badClaimJson["found"]?.Value<bool>() ?? true);
+
+        // Late-arriving webhook for the same transaction must remain strictly idempotent (still 1 order, 1 code).
+        var lateWebhookResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_late_{Guid.NewGuid():N}",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_late_1",
+            data = txPayload
+        });
+        Assert.AreEqual(HttpStatusCode.OK, lateWebhookResp.StatusCode);
+
+        using (var verifyScope = Server!.Services.CreateScope())
+        {
+            var db = verifyScope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var orders = await db.CommerceOrders
+                .Include(o => o.LicenseCodes)
+                .Where(o => o.ProviderTransactionId == txId)
+                .ToListAsync();
+            Assert.HasCount(1, orders);
+            Assert.AreEqual(CommerceOrderStatus.Fulfilled, orders[0].Status);
+            Assert.HasCount(1, orders[0].LicenseCodes);
+            Assert.AreEqual(buyerEmail, orders[0].CustomerEmail);
+        }
+    }
+
+    private sealed class StubPaddleApiClient(JObject? transactionData) : IPaddleApiClient
+    {
+        public int TransactionLookupCount { get; private set; }
+
+        public Task<string?> GetCustomerEmailAsync(PaddleSettings settings, string customerId, CancellationToken cancellationToken = default)
+        {
+            return Task.FromResult<string?>(null);
+        }
+
+        public Task<JObject?> GetTransactionAsync(PaddleSettings settings, string transactionId, CancellationToken cancellationToken = default)
+        {
+            TransactionLookupCount++;
+            return Task.FromResult(transactionData);
+        }
     }
 }

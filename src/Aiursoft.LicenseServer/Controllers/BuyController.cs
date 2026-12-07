@@ -27,7 +27,8 @@ public class BuyController(
     UserManager<User> userManager,
     IAuthorizationService authorizationService,
     TemplateDbContext db,
-    IPaddleSettingsProvider paddleSettingsProvider) : Controller
+    IPaddleSettingsProvider paddleSettingsProvider,
+    PaddleWebhookService paddleWebhookService) : Controller
 {
     [HttpGet]
     public async Task<IActionResult> Index(bool autoOpen = false)
@@ -104,6 +105,32 @@ public class BuyController(
                      o.Channel == LicenseIssueChannel.Paddle &&
                      o.ProviderTransactionId == trimmedTxId,
                 cancellationToken);
+
+        var hasLookupCredential = User.Identity?.IsAuthenticated == true ||
+                                  (request.ClaimToken?.Trim().Length ?? 0) >= 24;
+        if (order == null &&
+            paddle.IsApiConfigured &&
+            hasLookupCredential &&
+            PaddleWebhookService.IsValidPaddleTransactionId(trimmedTxId))
+        {
+            var remoteIp = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+            var synced = await paddleWebhookService.TrySyncTransactionFromApiAsync(
+                trimmedTxId,
+                paddle,
+                remoteIp,
+                CancellationToken.None);
+            if (synced)
+            {
+                order = await db.CommerceOrders
+                    .AsNoTracking()
+                    .Include(o => o.LicenseCodes)
+                    .FirstOrDefaultAsync(
+                        o => o.Environment == paddle.Environment &&
+                             o.Channel == LicenseIssueChannel.Paddle &&
+                             o.ProviderTransactionId == trimmedTxId,
+                        cancellationToken);
+            }
+        }
 
         if (order == null)
         {

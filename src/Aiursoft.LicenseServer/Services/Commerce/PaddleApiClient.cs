@@ -7,6 +7,8 @@ namespace Aiursoft.LicenseServer.Services.Commerce;
 public interface IPaddleApiClient
 {
     Task<string?> GetCustomerEmailAsync(PaddleSettings settings, string customerId, CancellationToken cancellationToken = default);
+
+    Task<JObject?> GetTransactionAsync(PaddleSettings settings, string transactionId, CancellationToken cancellationToken = default);
 }
 
 public sealed class PaddleApiClient(
@@ -57,6 +59,53 @@ public sealed class PaddleApiClient(
         catch (Exception ex)
         {
             logger.LogWarning(ex, "Failed to query Paddle customer {CustomerId} in {Environment}.", customerId, settings.EnvironmentName);
+            return null;
+        }
+    }
+
+    public async Task<JObject?> GetTransactionAsync(
+        PaddleSettings settings,
+        string transactionId,
+        CancellationToken cancellationToken = default)
+    {
+        if (!settings.IsApiConfigured || string.IsNullOrWhiteSpace(transactionId))
+        {
+            return null;
+        }
+
+        try
+        {
+            var client = httpClientFactory.CreateClient();
+            using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
+            timeoutCts.CancelAfter(TimeSpan.FromSeconds(5));
+
+            var url = $"{settings.ApiBaseUrl}/transactions/{Uri.EscapeDataString(transactionId.Trim())}?include=customer";
+            using var request = new HttpRequestMessage(HttpMethod.Get, url);
+            request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", settings.ApiKey);
+            request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+
+            using var response = await client.SendAsync(request, timeoutCts.Token);
+            if (!response.IsSuccessStatusCode)
+            {
+                logger.LogWarning(
+                    "Paddle transaction lookup returned HTTP {StatusCode} for transaction {TransactionId} in {Environment}.",
+                    (int)response.StatusCode,
+                    transactionId,
+                    settings.EnvironmentName);
+                return null;
+            }
+
+            var content = await response.Content.ReadAsStringAsync(timeoutCts.Token);
+            var json = JObject.Parse(content);
+            return json["data"] as JObject;
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+        {
+            throw;
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to query Paddle transaction {TransactionId} in {Environment}.", transactionId, settings.EnvironmentName);
             return null;
         }
     }
