@@ -1,14 +1,14 @@
 @model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
-    <link rel="stylesheet" href="~/styles/license-portal.css" xmlns="http://www.w3.org/1999/html" />
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
 }
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section scripts {
     @if (Model.PaddleCheckoutEnabled)
     {
         <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
-        <script src="~/scripts/paddle-checkout.js" defer></script>
+        <script src="~/scripts/paddle-checkout.js" asp-append-version="true" defer></script>
     }
 }
 

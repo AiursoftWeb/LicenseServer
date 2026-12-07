@@ -510,16 +510,21 @@ public class PaddleWebhookService(
                 null);
         }
 
-        var customerId = data["customer_id"]?.Value<string>()?.Trim();
-        var invoiceNumber = data["invoice_number"]?.Value<string>()?.Trim();
-        var currencyCode = (data["currency_code"]?.Value<string>()
-                            ?? data["details"]?["totals"]?["currency_code"]?.Value<string>()
-                            ?? "USD").Trim().ToUpperInvariant();
-        var billingCountry = (data["address"]?["country_code"]?.Value<string>()
-                              ?? data["billing_details"]?["country_code"]?.Value<string>())?.Trim().ToUpperInvariant();
-        var claimTokenHash = ComputeClaimTokenHash(customData?["claim_token"]?.Value<string>());
+        var details = GetObject(data, "details");
+        var totals = GetObject(details, "totals");
+        var address = GetObject(data, "address");
+        var billingDetails = GetObject(data, "billing_details");
+        var customer = GetObject(data, "customer");
 
-        var totals = data["details"]?["totals"] as JObject;
+        var customerId = GetString(data, "customer_id");
+        var invoiceNumber = GetString(data, "invoice_number");
+        var currencyCode = (GetString(data, "currency_code")
+                            ?? GetString(totals, "currency_code")
+                            ?? "USD").ToUpperInvariant();
+        var billingCountry = (GetString(address, "country_code")
+                              ?? GetString(billingDetails, "country_code"))?.ToUpperInvariant();
+        var claimTokenHash = ComputeClaimTokenHash(GetString(customData, "claim_token"));
+
         var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);
         var discountMinor = ParseMinorUnits(totals?["discount"]);
         var taxMinor = ParseMinorUnits(totals?["tax"]);
@@ -528,10 +533,10 @@ public class PaddleWebhookService(
         var earningsMinor = ParseNullableMinorUnits(totals?["earnings"]);
 
         // Resolve customer email & verified buyer user BEFORE entering the order fulfillment lock.
-        var customerEmail = data["customer"]?["email"]?.Value<string>()?.Trim();
+        var customerEmail = GetString(customer, "email");
         if (string.IsNullOrWhiteSpace(customerEmail))
         {
-            customerEmail = customData?["customer_email"]?.Value<string>()?.Trim();
+            customerEmail = GetString(customData, "customer_email");
         }
 
         var customUserId = customData?["user_id"]?.Value<string>()?.Trim();
@@ -929,8 +934,8 @@ public class PaddleWebhookService(
                 null);
         }
 
-        var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(
-            data["totals"]?["total"] ?? data["details"]?["totals"]?["total"]));
+        var adjustmentTotals = GetObject(data, "totals") ?? GetObject(GetObject(data, "details"), "totals");
+        var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(adjustmentTotals?["total"]));
 
         var isSameAdjustmentReplay = string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal);
         if (!isSameAdjustmentReplay && adjustmentTotalMinor > 0)
@@ -1030,8 +1035,8 @@ public class PaddleWebhookService(
                 continue;
             }
 
-            var priceId = item["price"]?["id"]?.Value<string>()?.Trim()
-                          ?? item["price_id"]?.Value<string>()?.Trim();
+            var priceId = GetString(GetObject(item, "price"), "id")
+                          ?? GetString(item, "price_id");
             var quantity = item["quantity"]?.Value<int?>() ?? 0;
             if (quantity <= 0)
             {
@@ -1058,6 +1063,23 @@ public class PaddleWebhookService(
         }
 
         return data["transaction_id"]?.Value<string>()?.Trim();
+    }
+
+    private static JObject? GetObject(JToken? parent, string propertyName)
+    {
+        return (parent as JObject)?[propertyName] as JObject;
+    }
+
+    private static string? GetString(JToken? parent, string propertyName)
+    {
+        var token = (parent as JObject)?[propertyName];
+        if (token is not JValue { Type: not JTokenType.Null })
+        {
+            return null;
+        }
+
+        var value = token.Value<string>()?.Trim();
+        return string.IsNullOrWhiteSpace(value) ? null : value;
     }
 
     private static long ParseMinorUnits(JToken? token)

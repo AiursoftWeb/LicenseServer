@@ -49,7 +49,7 @@ public sealed class PaddleApiClient(
 
             var content = await response.Content.ReadAsStringAsync(timeoutCts.Token);
             var json = JObject.Parse(content);
-            var email = json["data"]?["email"]?.Value<string>();
+            var email = (json["data"] as JObject)?["email"] is JValue { Type: not JTokenType.Null } emailToken ? emailToken.Value<string>() : null;
             return string.IsNullOrWhiteSpace(email) ? null : email.Trim();
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
