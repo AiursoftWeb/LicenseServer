@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>卡片檢視</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>重新檢查</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>已複製</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle 沙盒測試模式</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 結帳腳本仍在載入中，請稍後再試。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，但確認時間比預期長。代碼發出後，也會一併寄送至 __EMAIL__，重新整理不會遺失。您可以現在重試查詢，或聯絡客服並附上此交易 ID。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已完成，但確認時間比預期長。請稍後檢查您的電子郵件收件匣、立即重新檢查，或附上此交易 ID 聯繫支援。</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>付款（__TX__）已記錄，但自動授權發行需經審核。請稍後重試，或附上此交易 ID 聯繫客服。</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>付款完成。等待確認中...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__）。正在為您發出啟用碼，並寄送一封副本至 __EMAIL__。重新整理或關閉此頁面不會遺失您的啟用碼。</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>已收到付款（__TX__）。正在為您簽發啟用碼，並將副本傳送至您的結帳電子郵件。重新整理或關閉此頁面不會遺失您的啟用碼。</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>數量</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 啟用碼已發出，並已透過電子郵件寄送至 __EMAIL__！正在重新載入...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 啟用碼已發行！正在重新載入...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>有效授權（s）</value>

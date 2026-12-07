@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>1 năm hỗ trợ chính thức.</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>1 năm hỗ trợ từ đội ngũ chính thức</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>Hỗ trợ 1 năm</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Một bản sao cũng đã được gửi qua email đến __EMAIL__.</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>Kích hoạt một lần. Hoạt động ngoại tuyến mãi mãi. Không có đo lường từ xa, không có dấu mờ.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Đã có mã? Đăng nhập &amp; Đổi mã</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Xem trước màn hình AnduinOS 2 Pro</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>Mã dự phòng được gửi qua email đến địa chỉ thanh toán của bạn</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>Trước khi mua</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Mua AnduinOS 2 Pro</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Kiểm tra lại</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>Thanh toán &amp; xuất hóa đơn bởi</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>Thanh toán đang trong giai đoạn xác minh Sandbox nội bộ.</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Đã sao chép!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Sao chép mã</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>Hỗ trợ trực tiếp từ đội ngũ phát triển AnduinOS khi bạn cần.</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>Trực tiếp tài trợ cho việc phát triển mã nguồn mở AnduinOS</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>Trực tiếp tài trợ cho việc phát triển mã nguồn mở của AnduinOS.</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>Việc kích hoạt có yêu cầu internet không? Nếu tôi cài đặt lại hoặc đổi máy tính thì sao?</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong aosver — không cần tài khoản Aiursoft.</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Nhập mã của bạn trong quá trình cài đặt AnduinOS 2 Pro hoặc bên trong aosver để kích hoạt trực tuyến một lần; sau đó, hệ thống của bạn sẽ duy trì trạng thái đã kích hoạt ngoại tuyến với mức đo lường nền bằng không. Cài đặt lại trên cùng một máy sẽ tái sử dụng khe hiện có của nó, và nếu bạn chuyển sang máy tính khác, bạn có thể xóa các thiết bị đã ngừng sử dụng trong My Devices.</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>Mã hóa &amp; khôi phục toàn bộ ổ đĩa</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>Mã hóa toàn bộ ổ đĩa.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>Hóa đơn toàn cầu, thuế địa phương áp dụng và hóa đơn PDF được xử lý bởi Paddle (Bên bán hàng ghi nhận) và gửi kèm email xác nhận thanh toán của bạn. Về điều kiện và yêu cầu hoàn tiền, vui lòng tham khảo Chính sách hoàn tiền của chúng tôi.</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>Hóa đơn, thuế và hoàn tiền được xử lý như thế nào?</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>Làm thế nào để nhận mã kích hoạt? Làm mới hoặc đóng trang có làm mất mã không?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Môi trường khôi phục độc lập.</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>Mã &amp; email ngay lập tức</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>Đây có phải là gói đăng ký không? Một mã kích hoạt bao gồm bao nhiêu máy tính?</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>Đây là mua một lần, có hiệu lực vĩnh viễn và không có phí định kỳ. Mỗi mã hỗ trợ tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ vé từ đội ngũ chính thức.</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Giữ các tệp cá nhân của bạn ở trạng thái riêng tư ngay cả khi máy tính xách tay của bạn bị mất.</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Đã liên kết với tài khoản Aiursoft của bạn.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>Quản lý thiết bị / Đổi mã (Tùy chọn)</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>Không yêu cầu tài khoản.</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Không cần tài khoản — mã hiển thị ngay trên màn hình</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Không thu phí tiền thật. Các đơn hàng thử nghiệm được tách biệt khỏi hồ sơ thanh toán thực tế.</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>Cập nhật ngoại tuyến &amp; hình nền độc quyền</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>Cập nhật ngoại tuyến &amp; hình nền bổ sung.</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Chế độ kiểm thử Sandbox của Paddle</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Chế độ kiểm thử Paddle Sandbox — Không trừ tiền thật</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Script thanh toán Paddle vẫn đang tải. Vui lòng thử lại sau một lát.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã hoàn tất, nhưng xác nhận đang mất nhiều thời gian hơn dự kiến. Khi được phát hành, mã của bạn cũng sẽ được gửi qua email đến __EMAIL__, và việc làm mới trang sẽ không làm mất mã. Bạn có thể thử kiểm tra lại ngay bây giờ hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã hoàn tất, nhưng xác nhận đang mất nhiều thời gian hơn dự kiến. Vui lòng kiểm tra hộp thư email của bạn trong ít phút, thử kiểm tra lại ngay bây giờ, hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã được ghi nhận, nhưng việc cấp giấy phép tự động cần được xem xét. Vui lòng thử lại sau ít phút hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Thanh toán hoàn tất. Đang chờ xác nhận...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Đã nhận được thanh toán (__TX__). Đang phát hành mã kích hoạt của bạn và gửi bản sao qua email đến __EMAIL__. Làm mới hoặc đóng trang này sẽ không làm mất mã của bạn.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Đã nhận thanh toán (__TX__). Đang phát hành mã kích hoạt của bạn và gửi bản sao qua email thanh toán. Việc làm mới hoặc đóng trang này sẽ không làm mất mã của bạn.</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Vui lòng sao chép và lưu mã kích hoạt ở trên.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>Quyền riêng tư</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Xem những gì có trong Pro</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Chọn &amp; Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>Đăng nhập hoặc Đổi mã</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>Tối đa 7 PC hoạt động.</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>Tối đa 7 máy tính đang hoạt động</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã sẵn sàng</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành!</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Mã kích hoạt của bạn sẽ hiển thị ngay trên trang này chỉ vài giây sau khi thanh toán, và một bản sao lưu sẽ được gửi qua email đến địa chỉ thanh toán của bạn — việc làm mới hoặc đóng trang sẽ không làm mất mã. Nếu bạn đã đăng nhập, mã cũng sẽ được tự động lưu trong mục Thiết bị của tôi.</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
   </data>
 
 </root>

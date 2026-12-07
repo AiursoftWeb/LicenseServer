@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Góc nhìn thẻ</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Kiểm tra lại</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Đã sao chép</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Chế độ kiểm thử Paddle Sandbox</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Script thanh toán Paddle vẫn đang tải. Vui lòng thử lại sau một lúc.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã hoàn tất, nhưng xác nhận đang mất nhiều thời gian hơn dự kiến. Khi được phát hành, mã của bạn cũng sẽ được gửi qua email đến __EMAIL__, và việc làm mới trang sẽ không làm mất mã. Bạn có thể thử kiểm tra lại ngay bây giờ hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã hoàn tất, nhưng việc xác nhận đang mất nhiều thời gian hơn dự kiến. Vui lòng kiểm tra hộp thư email của bạn trong ít phút, thử kiểm tra lại ngay bây giờ, hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Thanh toán (__TX__) đã được ghi nhận, nhưng việc phát hành giấy phép tự động cần được xem xét. Vui lòng thử lại sau ít phút hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Thanh toán hoàn tất. Đang chờ xác nhận...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Đã nhận được thanh toán (__TX__). Đang phát hành mã kích hoạt và gửi một bản sao qua email đến __EMAIL__. Việc làm mới hoặc đóng trang này sẽ không làm mất mã của bạn.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Đã nhận được thanh toán (__TX__). Đang phát hành mã kích hoạt và gửi bản sao đến email thanh toán của bạn. Làm mới hoặc đóng trang này sẽ không làm mất mã của bạn.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Số lượng</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Hiệu lực đến</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành và gửi qua email đến __EMAIL__! Đang tải lại...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành! Đang tải lại...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>giấy phép (s) đang hoạt động</value>

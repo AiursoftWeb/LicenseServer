@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>공식 지원 1년.</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>공식 팀 지원 1년</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>1년 지원</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>사본이 __EMAIL__ 주소로도 이메일로 전송되었습니다.</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>한 번만 활성화하세요. 영원히 오프라인에서 작동합니다. 텔레메트리 제로, 워터마크 제로.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>코드가 있으신가요? 로그인 &amp; 사용</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro 데스크톱 미리보기</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>결제 주소로 백업 코드가 이메일로 전송됩니다</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>구매 전</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro 구매</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>다시 확인</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>결제 및 청구 제공:</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>체크아웃은 내부 샌드박스 검증 중에 있습니다.</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>복사됨!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>코드 복사</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>필요할 때 AnduinOS 개발 팀으로부터 직접 도움을 받으세요.</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>AnduinOS 오픈소스 개발을 직접 지원합니다</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>AnduinOS의 오픈소스 개발을 직접 지원합니다.</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>활성화에 인터넷이 필요합니까? 재설치하거나 컴퓨터를 변경하면 어떻게 되나요?</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro 설치 중 또는 aosver에서 이 코드를 입력하십시오 — Aiursoft 계정이 필요하지 않습니다.</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>AnduinOS 2 Pro 설치 중 또는 aosver에서 코드를 입력하여 일회성 온라인 활성화를 수행하세요. 이후에는 시스템이 배경 텔레메트리 없이 오프라인에서 활성화된 상태로 유지됩니다. 동일한 기기에 재설치하면 기존 슬롯이 재사용되며, 컴퓨터를 교체한 경우 &apos;내 장치&apos;에서 사용하지 않는 장치를 삭제할 수 있습니다.</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>전체 디스크 암호화 및 복구</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>전체 디스크 암호화.</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>글로벌 결제, 해당 지역 세금, PDF 청구서는 Paddle(기록상 판매자)에서 처리하며, 영수증 이메일과 함께 전송됩니다. 환불 대상 및 환불 요청에 대해서는 환불 정책을 참조해 주세요.</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>세금, 세금계산서, 환불은 어떻게 처리되나요?</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>활성화 코드는 어떻게 받을 수 있나요? 페이지를 새로고침하거나 닫으면 코드가 사라지나요?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>독립 복구 환경.</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>즉시 코드 &amp; 이메일</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>구독인가요? 하나의 코드로 몇 대의 컴퓨터를 사용할 수 있나요?</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>일회성 구매이며 영구적으로 유효하며 정기 요금은 없습니다. 각 코드는 최대 7대의 활성 컴퓨터를 동시에 지원하며, 1년 간의 공식 팀 티켓 지원이 포함되어 있습니다.</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>노트북이 분실되더라도 개인 파일의 비밀을 유지하세요.</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Aiursoft 계정에 연결되었습니다.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>기기 관리 / 사용 (선택)</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>계정 없이 사용 가능.</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>계정 없이 — 화면에 즉시 코드 표시</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>실제 금액이 청구되지 않습니다. 테스트 주문은 실제 청구 기록과 분리됩니다.</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>오프라인 업데이트 &amp; 전용 배경화면</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>오프라인 업데이트 &amp; 추가 배경화면.</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle 샌드박스 테스트 모드</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle 샌드박스 테스트 모드 — 실제 금액 청구 없음</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 체크아웃 스크립트가 아직 로드되고 있습니다. 잠시 후 다시 시도해 주세요.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 완료되었으나 확인에 예상보다 시간이 걸리고 있습니다. 발급이 완료되면 코드가 __EMAIL__(으)로 이메일로도 전송되며, 새로고침해도 소실되지 않습니다. 지금 다시 확인을 시도하거나 이 거래 ID로 지원팀에 문의하실 수 있습니다.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 완료되었으나 확인에 예상보다 시간이 더 걸리고 있습니다. 잠시 후 이메일 받은 편지함을 확인하시거나, 지금 다시 확인해 보시거나, 이 거래 ID와 함께 고객 지원에 문의해 주세요.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>결제(__TX__)가 기록되었으나, 자동 라이선스 발급에 검토가 필요합니다. 잠시 후 다시 시도하시거나 해당 거래 ID로 지원팀에 문의해 주세요.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>결제 완료. 확인 중...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>결제 완료(__TX__). 활성화 코드를 발급하고 __EMAIL__으로 사본을 이메일로 보내고 있습니다. 이 페이지를 새로고침하거나 닫아도 코드가 소실되지 않습니다.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>결제 완료(__TX__). 활성화 코드를 발급하고 체크아웃 이메일로 사본을 보내고 있습니다. 이 페이지를 새로 고치거나 닫아도 코드가 손실되지 않습니다.</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>위 활성화 코드를 복사하여 저장해 주세요.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>개인정보 처리방침</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Pro에 포함된 항목 보기</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>선택 후 Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>로그인 또는 코드 등록</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>최대 7대의 활성 PC.</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>최대 7대의 활성 컴퓨터</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드가 준비되었습니다</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드가 발급되었습니다!</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>결제 완료 후 몇 초 이내에 활성화 코드가 바로 이 페이지에 표시되며, 백업 사본이 결제 시 입력하신 이메일 주소로 발송됩니다. 페이지를 새로고침하거나 닫아도 코드가 사라지지 않습니다. 로그인 상태라면 &apos;내 기기&apos;에 자동으로 저장됩니다.</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>주문 이메일(__EMAIL__)이 기록되었습니다. 이메일 전송에 시간이 걸릴 수 있으니, 위의 코드를 복사하여 저장해 주세요.</value>
   </data>
 
 </root>

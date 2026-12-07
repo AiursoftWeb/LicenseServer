@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>Kart Görünümü</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>Tekrar Kontrol Et</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Kopyalandı</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Test Modu</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen birazdan tekrar deneyin.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) tamamlandı, ancak onay beklenenden daha uzun sürüyor. Kodunuz düzenlendiğinde __EMAIL__ adresine de e-posta ile gönderilecek ve sayfayı yenilemeniz kodu kaybetmenize neden olmayacaktır. Şimdi tekrar kontrol edebilir veya bu işlem kimliğiyle destek ekibimize ulaşabilirsiniz.</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) tamamlandı, ancak onay beklenenden uzun sürüyor. Lütfen e-posta gelen kutunuzu birazdan kontrol edin, şimdi tekrar kontrol edin veya bu işlem kimliğiyle destek ekibimize ulaşın.</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>Ödeme (__TX__) kaydedildi, ancak otomatik lisans yayını için inceleme gereklidir. Lütfen birazdan tekrar deneyin veya bu işlem kimliğiyle destek ekibiyle iletişime geçin.</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>Ödeme tamamlandı. Onay bekleniyor...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Ödeme alındı (__TX__). Aktivasyon kodunuz oluşturuluyor ve bir kopyası __EMAIL__ adresine e-posta ile gönderiliyor. Bu sayfayı yenilemeniz veya kapatmanız kodunuzu kaybetmenize neden olmaz.</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>Ödeme alındı (__TX__). Etkinleştirme kodunuz oluşturuluyor ve ödeme sırasında kullandığınız e-posta adresine bir kopyası gönderiliyor. Bu sayfayı yenilemeniz veya kapatmanız kodunuzu kaybetmenize neden olmaz.</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Miktar</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik süresi</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu ve __EMAIL__ adresine e-posta ile gönderildi! Yenileniyor...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu! Yenileniyor...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>aktif lisans(lar)</value>

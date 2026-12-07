@@ -51,6 +51,9 @@
   <data name="Card View" xml:space="preserve">
     <value>カード表示</value>
   </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>再確認する</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>コピーしました</value>
   </data>
@@ -123,6 +126,27 @@
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle サンドボックステストモード</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddleのチェックアウトスクリプトの読み込み中です。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>決済（__TX__）は完了しましたが、確認に予想以上の時間がかかっています。発行されると、コードは __EMAIL__ にもメールで送信され、ページを更新しても失われません。今すぐ再確認するか、この取引IDを添えてサポートにご連絡ください。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>支払い（__TX__）は完了しましたが、確認に予想以上の時間がかかっています。しばらくしてからメールの受信トレイをご確認ください。今すぐ再確認するか、この取引IDを添えてサポートまでご連絡ください。</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>決済（__TX__）は記録されましたが、ライセンスの自動発行には確認が必要です。しばらくしてから再試行するか、この取引IDを添えてサポートにお問い合わせください。</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>支払いが完了しました。確認をお待ちください...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>お支払いを確認しました（__TX__）。アクティベーションコードを発行し、__EMAIL__ 宛にコピーを送信しています。このページを更新しても閉じても、コードは失われません。</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>支払いが完了しました（__TX__）。アクティベーションコードを発行し、チェックアウト時に使用したメールアドレスにコピーを送信しています。このページを更新しても閉じても、コードは失われません。</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>数量</value>
   </data>
@@ -185,6 +209,12 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>有効期限</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro のアクティベーションコードが発行され、__EMAIL__ 宛にメールで送信されました。再読み込み中...</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
+    <value>AnduinOS 2 Pro のアクティベーションコードが発行されました！リロード中...</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>アクティブライセンス</value>

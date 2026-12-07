@@ -27,8 +27,17 @@
   <data name="1 year of official support." xml:space="preserve">
     <value>公式サポート1年。</value>
   </data>
+  <data name="1 year of official team support" xml:space="preserve">
+    <value>公式チームによる1年間のサポート</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>1年間のサポート</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>__EMAIL__ にもコピーを送信しました。</value>
+  </data>
+  <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
+    <value>一度アクティベートすれば、オフラインでも永久に動作します。テレメトリなし、ウォーターマークなし。</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>コードをお持ちですか？サインインして兑换</value>
@@ -36,8 +45,17 @@
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro デスクトッププレビュー</value>
   </data>
+  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+    <value>バックアップコードを購入手続きのメールアドレスに送信します</value>
+  </data>
+  <data name="Before you buy" xml:space="preserve">
+    <value>ご購入の前に</value>
+  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入する</value>
+  </data>
+  <data name="Check Again" xml:space="preserve">
+    <value>再確認する</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
     <value>Paddleによるチェックアウトおよび請求書発行</value>
@@ -45,17 +63,44 @@
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>チェックアウトは内部Sandbox検証中です。</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>コピーしました！</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>コードをコピー</value>
+  </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
     <value>必要に応じて、AnduinOSの開発チームから直接サポートを受けられます。</value>
+  </data>
+  <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
+    <value>AnduinOSのオープンソース開発を直接支援します</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>AnduinOSのオープンソース開発に直接資金を提供します。</value>
   </data>
+  <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
+    <value>アクティベーションにはインターネット接続が必要ですか？OSを再インストールしたり、パソコンを乗り換えたりした場合はどうなりますか？</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または aosver 内でこのコードを入力してください。Aiursoft アカウントは不要です。</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>AnduinOS 2 Pro のセットアップ時または aosver 内でコードを入力して、一度だけオンラインアクティベーションを行ってください。その後、システムはオフラインでもアクティベーションされた状態を維持し、バックグラウンドでのテレメトリはゼロです。同じマシンに再インストールすると、既存のスロットが再利用されます。また、コンピューターを切り替える場合は、[My Devices] で不要になったデバイスを削除できます。</value>
+  </data>
+  <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
+    <value>全ディスク暗号化と復旧</value>
+  </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>ディスク全体暗号化。</value>
+  </data>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
+    <value>グローバルな請求処理、適用される地方税、およびPDF形式の請求書は、Paddle（記録上の販売者）によって処理され、受領メールとともに送信されます。返金資格と返金申請については、当社の返金ポリシーをご参照ください。</value>
+  </data>
+  <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
+    <value>請求書、税金、返金はどのように処理されますか？</value>
+  </data>
+  <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
+    <value>アクティベーションコードはどのように受け取れますか？ページをリフレッシュしたり閉じたりしても失われませんか？</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>独立したリカバリー環境。</value>
@@ -66,8 +111,17 @@
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>即座にコードとメール</value>
   </data>
+  <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
+    <value>サブスクリプションですか？1つのコードで何台のコンピューターに対応できますか？</value>
+  </data>
+  <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
+    <value>一度の購入で永続的に有効であり、継続的な料金はありません。各コードは最大7台のアクティブなコンピューターを同時にサポートし、1年間の公式チームチケットサポートが含まれています。</value>
+  </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>ノートパソコンを紛失しても、個人ファイルはプライベートに保たれます。</value>
+  </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Aiursoftアカウントに紐付けられています。</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>デバイスの管理 / 交換（任意）</value>
@@ -81,8 +135,14 @@
   <data name="No Account Required." xml:space="preserve">
     <value>アカウント不要。</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>アカウント不要 — コードをその場で画面に表示</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>実際の請求は行われません。テスト注文は本番の請求記録から分離されています。</value>
+  </data>
+  <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
+    <value>オフライン更新 &amp; 限定壁紙</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>オフライン更新 &amp; 追加壁紙</value>
@@ -101,6 +161,33 @@
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddleサンドボックステストモード</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle サンドボックス テストモード — 実際の課金は発生しません</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddleのチェックアウトスクリプトを読み込んでいます。しばらくしてからもう一度お試しください。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
+    <value>支払い（__TX__）が完了しました。確認に通常より時間がかかっています。発行されると、コードは__EMAIL__にもメールで送信されます。ページを更新しても失われません。今すぐ確認を再試行するか、この取引IDを添えてサポートにお問い合わせください。</value>
+  </data>
+  <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
+    <value>支払い（__TX__）は完了しましたが、確認に通常より時間がかかっています。まもなくご登録のメールアドレス宛に通知が届きますので、受信トレイをご確認ください。今すぐ再確認するか、この取引IDを添えてサポートにお問い合わせください。</value>
+  </data>
+  <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
+    <value>支払い（__TX__）は記録されましたが、ライセンスの自動発行には確認が必要です。しばらくしてから再試行するか、この取引IDを添えてサポートにお問い合わせください。</value>
+  </data>
+  <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
+    <value>支払いが完了しました。確認をお待ちください...</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>支払いが完了しました（__TX__）。アクティベーションコードを発行し、__EMAIL__ 宛にコピーをお送りしています。このページを更新しても閉じても、コードは失われません。</value>
+  </data>
+  <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
+    <value>支払いを受け取りました（__TX__）。アクティベーションコードを発行し、チェックアウト時のメールアドレスにコピーを送信しています。このページを更新しても閉じても、コードは失われません。</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>上記のアクティベーションコードをコピーして保存してください。</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>プライバシー</value>
@@ -126,6 +213,9 @@
   <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Proに何が含まれているか見る</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>選択して Ctrl+C</value>
+  </data>
   <data name="Sign in or Redeem" xml:space="preserve">
     <value>ログインまたはコード入力</value>
   </data>
@@ -147,8 +237,20 @@
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>最大7台のPCで有効。</value>
   </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>最大7台のアクティブなコンピュータ</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
     <value>AnduinOS 2 Pro のアクティベーションコードの準備ができました</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>AnduinOS 2 Pro のアクティベーションコードが発行されました！</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>アクティベーションコードは支払い完了後数秒でこのページに表示され、バックアップとしてチェックアウト時に使用したメールアドレスにも送信されます。ページを更新しても閉じても失われることはありません。ログイン中の場合は、「マイデバイス」に自動保存されます。</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
 
 </root>
