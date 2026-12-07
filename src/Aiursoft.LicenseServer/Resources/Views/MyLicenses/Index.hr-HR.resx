@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Jeste li sigurni da želite ukloniti</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>Kupi AnduinOS 2 Pro (29 $)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Odustani</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Kopiraj aktivacijski kod</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Datum</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Uređaj</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Uključuje 4 hitna i 25 standardnih službenih zahtjeva za podršku po aktivnoj godini podrške nakon otkupnje Pro licence.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Računi i zaprimljene naplate za narudžbe putem Paddlea izdaje izravno Paddle kao trgovac na snimci.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Zadnje aktivirano</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Službeni plan podrške</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Online plaćanje je trenutno povezano s Paddle Sandboxom za testiranje od kraja do kraja. Ne naplaćuje se stvarni novac, a testne narudžbe odvojene su od produkcijskih zapisa o naplati.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>Povijest narudžbi</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle Sandbox testni način</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Količina</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Spremno za vaš prvi računar</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Preimenuj uređaj</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>Spremi ime</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Pogledajte svaki računalnik aktiviran s vašim AnduinOS 2 Pro licencama, dodijelite svakom uređaju jasan naziv ili u bilo kojem trenutku uklonite povučene strojeve.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Prodavač</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Prikaži ili sakrij cijeli kod</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Prikaz tablice</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Ukupno</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Transakcija</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Vrijedi do</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>npr., Radna stanica za studio, Radni laptop</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>uklj. PDV</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>od</value>

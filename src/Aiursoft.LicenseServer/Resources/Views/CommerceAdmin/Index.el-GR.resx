@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="All Environments" xml:space="preserve">
+    <value>Όλα τα περιβάλλοντα</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Όλες οι Καταστάσεις</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Ποσό</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Αγοραστής</value>
+  </data>
+  <data name="Commerce &amp; Orders" xml:space="preserve">
+    <value>Εμπορικές Συναλλαγές &amp; Παραγγελίες</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
+  </data>
+  <data name="Earnings" xml:space="preserve">
+    <value>Κέρδη</value>
+  </data>
+  <data name="Email Pending" xml:space="preserve">
+    <value>Email σε αναμονή</value>
+  </data>
+  <data name="Email Sent" xml:space="preserve">
+    <value>Αποστολή Email</value>
+  </data>
+  <data name="Entities" xml:space="preserve">
+    <value>Entities</value>
+  </data>
+  <data name="Environment" xml:space="preserve">
+    <value>Περιβάλλον</value>
+  </data>
+  <data name="Event" xml:space="preserve">
+    <value>Συμβάν</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Φιλτράρισμα</value>
+  </data>
+  <data name="Fulfilled Orders" xml:space="preserve">
+    <value>Εκτελεσμένες Παραγγελίες</value>
+  </data>
+  <data name="Guest Checkout" xml:space="preserve">
+    <value>Checkout ως επισκέπτης</value>
+  </data>
+  <data name="Inspect Paddle orders, license fulfillment status, refund revocations, email deliveries, and verified webhook logs." xml:space="preserve">
+    <value>Εξετάστε παραγγελίες Paddle, κατάσταση εκτέλεσης αδειών, ανακλήσεις επιστροφών, παραδόσεις email και επαληθευμένα αρχεία webhook.</value>
+  </data>
+  <data name="Invoice" xml:space="preserve">
+    <value>Τιμολόγιο</value>
+  </data>
+  <data name="JSON" xml:space="preserve">
+    <value>JSON</value>
+  </data>
+  <data name="Licenses" xml:space="preserve">
+    <value>Άδειες</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Ζωντανή</value>
+  </data>
+  <data name="Needs Recovery" xml:space="preserve">
+    <value>Χρειάζεται Ανάκτηση</value>
+  </data>
+  <data name="No orders recorded yet." xml:space="preserve">
+    <value>Δεν έχουν καταγραφεί παραγγελίες ακόμα.</value>
+  </data>
+  <data name="No webhook notifications received yet." xml:space="preserve">
+    <value>Δεν έχουν λάβει ακόμη ειδοποιήσεις webhook.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Σημείωση</value>
+  </data>
+  <data name="Order Status" xml:space="preserve">
+    <value>Κατάσταση παραγγελίας</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Παραγγελίες</value>
+  </data>
+  <data name="Paddle Disabled" xml:space="preserve">
+    <value>Paddle Απενεργοποιημένο</value>
+  </data>
+  <data name="Paddle Live Mode" xml:space="preserve">
+    <value>Λειτουργία Paddle Live</value>
+  </data>
+  <data name="Paddle Sandbox Mode" xml:space="preserve">
+    <value>Λειτουργία Sandbox Paddle</value>
+  </data>
+  <data name="Payload" xml:space="preserve">
+    <value>Φόρτος</value>
+  </data>
+  <data name="Received" xml:space="preserve">
+    <value>Λήφθηκε</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Αναφορά</value>
+  </data>
+  <data name="Refunded" xml:space="preserve">
+    <value>Επιστρεφόμενο</value>
+  </data>
+  <data name="Refunded / Partial" xml:space="preserve">
+    <value>Επιστρεφόμενα / Μερικά</value>
+  </data>
+  <data name="Resend Email" xml:space="preserve">
+    <value>Επανασύλλειψη Email</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="Retry Fulfillment" xml:space="preserve">
+    <value>Επαναλήψη Εκπλήρωσης</value>
+  </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Sandbox</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Αναζήτηση</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Πωλητής</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="Status &amp; Email" xml:space="preserve">
+    <value>Κατάσταση &amp; Email</value>
+  </data>
+  <data name="Sub" xml:space="preserve">
+    <value>Υποσύνολο</value>
+  </data>
+  <data name="Supplier" xml:space="preserve">
+    <value>Προμηθευτής</value>
+  </data>
+  <data name="Tax" xml:space="preserve">
+    <value>Φόρος</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Συναλλαγή</value>
+  </data>
+  <data name="Transaction ID, event ID, invoice, or email" xml:space="preserve">
+    <value>Αναγνωριστικό συναλλαγής, αναγνωριστικό συμβάντος, τιμολόγιο ή email</value>
+  </data>
+  <data name="Webhook Events" xml:space="preserve">
+    <value>Γεγονότα Webhook</value>
+  </data>
+  <data name="Webhook Inbox (Latest 100)" xml:space="preserve">
+    <value>Webhook Inbox (Τελευταία 100)</value>
+  </data>
+
+</root>

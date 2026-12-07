@@ -42,6 +42,9 @@
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Haluatko varmasti poistaa</value>
   </data>
+  <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>Osta AnduinOS 2 Pro (29 $)</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Peruuta</value>
   </data>
@@ -53,6 +56,9 @@
   </data>
   <data name="Copy activation code" xml:space="preserve">
     <value>Kopioi aktivointikoodi</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Päivämäärä</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Laite</value>
@@ -87,6 +93,9 @@
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Sisältää 4 kiireellistä ja 25 tavallista virallista tukipyyntöä per aktiivinen tukivuosi, kun Pro-lisenssi on lunastettu.</value>
   </data>
+  <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
+    <value>Laskut ja kuittit Paddle-tilauksista myönnetään suoraan Paddlen toimesta rekisteröityjen kauppiaiden (Merchant of Record) nimissä.</value>
+  </data>
   <data name="Last Activated" xml:space="preserve">
     <value>Viimeksi aktivoitu</value>
   </data>
@@ -104,6 +113,18 @@
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Virallinen tukikokonaisuus</value>
+  </data>
+  <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
+    <value>Verkkokassa on tällä hetkellä yhdistetty Paddle Sandbox -ympäristöön päästä päähän -testaukseen. Todellista rahaa ei veloiteta, ja testaukset ovat erillisiä tuotannon laskutustiedoista.</value>
+  </data>
+  <data name="Order History" xml:space="preserve">
+    <value>Tilaushistoria</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle Sandbox -testitila</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Määrä</value>
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Valmis ensimmäiseen tietokoneeseen</value>
@@ -129,11 +150,17 @@
   <data name="Rename device" xml:space="preserve">
     <value>Nimeä laite</value>
   </data>
+  <data name="Sandbox" xml:space="preserve">
+    <value>Hiekkalaatikko</value>
+  </data>
   <data name="Save Name" xml:space="preserve">
     <value>Tallenna nimi</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Näe kaikki tietokoneet, jotka on aktivoitu AnduinOS 2 Pro -lisensseilläsi, anna jokaiselle laitteelle selkeä nimi tai poista käytöstä jääneet koneet milloin tahansa.</value>
+  </data>
+  <data name="Seller" xml:space="preserve">
+    <value>Myyjä</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Näytä tai piilota koko koodi</value>
@@ -150,6 +177,12 @@
   <data name="Table View" xml:space="preserve">
     <value>Taulukonäkymä</value>
   </data>
+  <data name="Total" xml:space="preserve">
+    <value>Yhteensä</value>
+  </data>
+  <data name="Transaction" xml:space="preserve">
+    <value>Tapahtuma</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Voimassa</value>
   </data>
@@ -164,6 +197,9 @@
   </data>
   <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
     <value>esim. Studioasema, Työkone</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>sis. ALV</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>of</value>
