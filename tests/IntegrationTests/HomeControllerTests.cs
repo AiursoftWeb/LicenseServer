@@ -26,5 +26,27 @@ public class HomeControllerTests : TestBase
         Assert.DoesNotContain("/archive/licenses.bin", html);
         Assert.DoesNotContain("Stop Coding Boilerplate", html);
         Assert.DoesNotContain("template-docs.aiursoft.com", html);
+        Assert.DoesNotContain("aosver", html, StringComparison.OrdinalIgnoreCase);
+    }
+
+    [TestMethod]
+    public async Task GetBuyPageLegalLinksAndComplianceCopy()
+    {
+        var response = await Http.GetAsync("/Buy");
+        response.EnsureSuccessStatusCode();
+
+        var html = await response.Content.ReadAsStringAsync();
+        var decoded = System.Net.WebUtility.HtmlDecode(html);
+        Assert.Contains("href=\"https://www.anduinos.com/terms.html\"", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"https://www.anduinos.com/privacy.html\"", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"https://www.anduinos.com/refund.html\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("href=\"https://www.anduinos.com/terms\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("href=\"https://www.anduinos.com/privacy\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("href=\"https://www.anduinos.com/refund\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("aosver", decoded, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("built-in activation tool", decoded, StringComparison.Ordinal);
+        Assert.Contains("AnduinOS 2.x release series", decoded, StringComparison.Ordinal);
+        Assert.Contains("AnduinOS 3 Pro", decoded, StringComparison.Ordinal);
+        Assert.Contains("paddle.net", decoded, StringComparison.Ordinal);
     }
 }
