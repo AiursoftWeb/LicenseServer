@@ -974,6 +974,19 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.IsTrue(
             buyHtml.Contains("/styles/license-portal.css?v=", StringComparison.Ordinal),
             "Buy page must append a version hash to license-portal.css so browsers and CDNs cannot serve stale CSS.");
+        var checkoutJsResp = await Http.GetAsync("/scripts/paddle-checkout.js");
+        Assert.AreEqual(HttpStatusCode.OK, checkoutJsResp.StatusCode);
+        var checkoutJs = await checkoutJsResp.Content.ReadAsStringAsync();
+        Assert.IsTrue(
+            checkoutJs.Contains("options.customer = { email: config.email };", StringComparison.Ordinal),
+            "Paddle.Checkout.open requires lowercase customer.email; uppercase EMAIL fails Paddle.js validation.");
+        Assert.IsFalse(
+            checkoutJs.Contains("{ EMAIL: config.email }", StringComparison.Ordinal),
+            "Upper-case EMAIL key must not be passed to Paddle.Checkout.open.");
+        Assert.IsTrue(
+            checkoutJs.Contains("checkout.loaded", StringComparison.Ordinal),
+            "Checkout script must clear the button loading state when Paddle emits checkout.loaded.");
+
         Assert.IsTrue(
             buyHtml.Contains("/scripts/paddle-checkout.js?v=", StringComparison.Ordinal),
             "Buy page must append a version hash to paddle-checkout.js so browsers and CDNs cannot serve stale JS.");
