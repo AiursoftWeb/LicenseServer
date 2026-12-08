@@ -4,6 +4,8 @@
     let activeClaimToken = '';
     let lastCheckoutWasGuest = false;
     let activeRetryHandler = null;
+    let activeTriggerButton = null;
+    let buttonLoadingTimer = null;
 
     const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
     const PENDING_TX_TTL_MS = 15 * 60 * 1000;
@@ -358,6 +360,44 @@
         pollTimer = window.setTimeout(checkOnce, initialDelay);
     }
 
+    function clearButtonLoading() {
+        if (buttonLoadingTimer) {
+            window.clearTimeout(buttonLoadingTimer);
+            buttonLoadingTimer = null;
+        }
+        if (!activeTriggerButton) {
+            return;
+        }
+        const spinner = activeTriggerButton.querySelector('[data-paddle-btn-spinner]');
+        if (spinner) {
+            spinner.remove();
+        }
+        activeTriggerButton.disabled = false;
+        activeTriggerButton.removeAttribute('aria-busy');
+        activeTriggerButton = null;
+    }
+
+    function setButtonLoading(btn) {
+        clearButtonLoading();
+        if (!btn) {
+            return;
+        }
+        activeTriggerButton = btn;
+        btn.disabled = true;
+        btn.setAttribute('aria-busy', 'true');
+        const spinner = document.createElement('span');
+        spinner.className = 'spinner-border spinner-border-sm me-2';
+        spinner.setAttribute('role', 'status');
+        spinner.setAttribute('aria-hidden', 'true');
+        spinner.setAttribute('data-paddle-btn-spinner', 'true');
+        btn.prepend(spinner);
+
+        // Safety valve so the button never stays disabled if the overlay fails to emit an event.
+        buttonLoadingTimer = window.setTimeout(() => {
+            clearButtonLoading();
+        }, 12000);
+    }
+
     function ensureInitialized(config) {
         if (paddleInitialized) {
             return true;
@@ -379,7 +419,14 @@
                 if (!event || !event.name) {
                     return;
                 }
+                if (event.name === 'checkout.loaded' ||
+                    event.name === 'checkout.closed' ||
+                    event.name === 'checkout.error' ||
+                    event.name === 'checkout.failed') {
+                    clearButtonLoading();
+                }
                 if (event.name === 'checkout.completed') {
+                    clearButtonLoading();
                     const txId = event.data && (event.data.transaction_id || event.data.id);
                     const eventEmail = event.data && event.data.customer && event.data.customer.email
                         ? String(event.data.customer.email).trim()
@@ -394,12 +441,13 @@
         return true;
     }
 
-    function openCheckout(config, forceGuest = false) {
+    function openCheckout(config, forceGuest = false, triggerBtn = null) {
         if (!ensureInitialized(config)) {
             showFulfillmentBanner('warning', config.i18n.scriptLoading);
             return;
         }
 
+        setButtonLoading(triggerBtn);
         clearPendingGuestTx();
         lastCheckoutWasGuest = Boolean(forceGuest);
         activeClaimToken = generateClaimToken(config.initialClaimToken);
@@ -426,10 +474,16 @@
         };
 
         if (!forceGuest && config.email) {
-            options.customer = { EMAIL: config.email };
+            options.customer = { email: config.email };
         }
 
-        window.Paddle.Checkout.open(options);
+        try {
+            window.Paddle.Checkout.open(options);
+        } catch (err) {
+            clearButtonLoading();
+            const detail = err && err.message ? err.message : config.i18n.scriptLoading;
+            showFulfillmentBanner('warning', detail);
+        }
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -449,12 +503,12 @@
 
         document.addEventListener('click', event => {
             const btn = event.target.closest('[data-paddle-buy-btn]');
-            if (!btn) {
+            if (!btn || btn.disabled) {
                 return;
             }
             event.preventDefault();
             const forceGuest = btn.dataset.paddleForceGuest === 'true';
-            openCheckout(config, forceGuest);
+            openCheckout(config, forceGuest, btn);
         });
 
         // Recover an in-flight or just-completed guest order if the buyer refreshed the page.
@@ -466,21 +520,19 @@
             }
         }
 
-        // Support Paddle Default Payment Links (?_ptxn=txn_...) automatically when Paddle.js loads.
+        // Eagerly initialize Paddle.js as soon as it finishes loading so clicking Buy opens faster,
+        // and honor autoOpen / Default Payment Links (?_ptxn=txn_...).
         const hasPtxnParam = new URLSearchParams(window.location.search).has('_ptxn');
-        if (config.autoOpen || hasPtxnParam) {
-            const waitAndRun = triesLeft => {
-                if (typeof window.Paddle !== 'undefined') {
-                    if (hasPtxnParam) {
-                        ensureInitialized(config);
-                    } else if (config.autoOpen) {
-                        openCheckout(config);
-                    }
-                } else if (triesLeft > 0) {
-                    window.setTimeout(() => waitAndRun(triesLeft - 1), 250);
+        const waitAndInit = triesLeft => {
+            if (typeof window.Paddle !== 'undefined') {
+                ensureInitialized(config);
+                if (!hasPtxnParam && config.autoOpen) {
+                    openCheckout(config);
                 }
-            };
-            waitAndRun(20);
-        }
+            } else if (triesLeft > 0) {
+                window.setTimeout(() => waitAndInit(triesLeft - 1), 150);
+            }
+        };
+        waitAndInit(40);
     });
 })();

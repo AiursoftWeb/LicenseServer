@@ -2,6 +2,11 @@
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
     <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+    @if (Model.PaddleCheckoutEnabled)
+    {
+        <link rel="preconnect" href="https://cdn.paddle.com" crossorigin />
+        <link rel="preconnect" href="https://@(Model.PaddleIsSandbox ? "sandbox-buy.paddle.com" : "buy.paddle.com")" crossorigin />
+    }
 }
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section scripts {
