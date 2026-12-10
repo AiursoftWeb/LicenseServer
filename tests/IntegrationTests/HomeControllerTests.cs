@@ -16,6 +16,11 @@ public class HomeControllerTests : TestBase
         Assert.Contains("https://www.anduinos.com/terms.html", html);
         Assert.Contains("https://www.anduinos.com/privacy.html", html);
         Assert.Contains("https://www.anduinos.com/refund.html", html);
+        Assert.Contains("https://discord.gg/YGBzvmyBrR", html);
+        Assert.Contains("https://x.com/anduin17", html);
+        Assert.Contains("https://www.linkedin.com/company/aiursoft-limited/", html);
+        Assert.Contains("https://reddit.com/r/AnduinOS/", html);
+        Assert.Contains("Reddit (Community-run)", html);
 
         // Consumer landing page must stay jargon-free
         Assert.DoesNotContain("Ed25519", html);
