@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Authorization;
@@ -77,7 +78,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
             is_preview = result.IsPreview,
-            expires_at = result.ExpiresAtUtc?.ToString("O")
+            expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture)
         });
     }
 
@@ -126,7 +127,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
                 license_id = result.LicenseId,
                 license_code_suffix = result.LicenseCodeSuffix,
                 is_preview = result.IsPreview,
-                expires_at = result.ExpiresAtUtc?.ToString("O")
+                expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture)
             });
         }
 
@@ -139,7 +140,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
             is_preview = result.IsPreview,
-            expires_at = result.ExpiresAtUtc?.ToString("O"),
+            expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture),
             license_signed = result.Envelope
         });
     }
