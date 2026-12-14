@@ -16,5 +16,13 @@ public class LicensePoolOptions
 
     public int DefaultMaxLifetimeDevices { get; set; } = 45;
 
+    public int StandardDurationYears { get; set; } = 100;
+
+    public bool AllowPreviewActivationCode { get; set; }
+
+    public string PreviewActivationCode { get; set; } = "11111111111111111111";
+
+    public int PreviewDurationDays { get; set; } = 30;
+
     public bool AutoInitializeOnStartup { get; set; } = true;
 }

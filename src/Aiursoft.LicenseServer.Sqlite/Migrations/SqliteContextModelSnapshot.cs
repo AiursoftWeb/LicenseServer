@@ -15,7 +15,7 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "10.0.15");
+            modelBuilder.HasAnnotation("ProductVersion", "10.0.16");
 
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.CommerceOrder", b =>
                 {
@@ -490,6 +490,59 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("LicensePoolStates");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.PreviewActivation", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("ActivationCount")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("BoardModelHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("ExpiresAtUtc")
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("FirstActivatedAtUtc")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("HardwareFingerprintHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Hostname")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("LastActivatedAtUtc")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("LastIpAddress")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("MotherboardModel")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FirstActivatedAtUtc");
+
+                    b.HasIndex("HardwareFingerprintHash")
+                        .IsUnique();
+
+                    b.ToTable("PreviewActivations");
                 });
 
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>

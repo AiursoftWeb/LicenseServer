@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Authorization;
@@ -49,6 +50,11 @@ public class VerifySignedLicenseRequest
 [Route("api/pro")]
 public class ProLicenseApiController(LicenseManagementService licenseService) : ControllerBase
 {
+    private static string? FormatUtcIso(DateTime? value) =>
+        value.HasValue
+            ? DateTime.SpecifyKind(value.Value, DateTimeKind.Utc).ToString("O", CultureInfo.InvariantCulture)
+            : null;
+
     [HttpPost("precheck")]
     public async Task<IActionResult> Precheck([FromBody] PrecheckLicenseRequest request, CancellationToken cancellationToken)
     {
@@ -75,7 +81,9 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             max_active_devices = result.MaxActiveDevices,
             already_activated = result.AlreadyActivated,
             license_id = result.LicenseId,
-            license_code_suffix = result.LicenseCodeSuffix
+            license_code_suffix = result.LicenseCodeSuffix,
+            is_preview = result.IsPreview,
+            expires_at = FormatUtcIso(result.ExpiresAtUtc)
         });
     }
 
@@ -108,7 +116,8 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             var statusCode = result.ErrorCode switch
             {
                 LicenseErrorCodes.InvalidCode or LicenseErrorCodes.InvalidRequest => StatusCodes.Status400BadRequest,
-                LicenseErrorCodes.NotIssued or LicenseErrorCodes.Revoked or LicenseErrorCodes.Refunded => StatusCodes.Status403Forbidden,
+                LicenseErrorCodes.NotIssued or LicenseErrorCodes.Revoked or LicenseErrorCodes.Refunded
+                    or LicenseErrorCodes.PreviewEnded or LicenseErrorCodes.PreviewAlreadyUsed => StatusCodes.Status403Forbidden,
                 LicenseErrorCodes.ActiveLimitReached or LicenseErrorCodes.LifetimeLimitReached => StatusCodes.Status409Conflict,
                 _ => StatusCodes.Status400BadRequest
             };
@@ -121,7 +130,9 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
                 active_devices = result.ActiveDevices,
                 max_active_devices = result.MaxActiveDevices,
                 license_id = result.LicenseId,
-                license_code_suffix = result.LicenseCodeSuffix
+                license_code_suffix = result.LicenseCodeSuffix,
+                is_preview = result.IsPreview,
+                expires_at = FormatUtcIso(result.ExpiresAtUtc)
             });
         }
 
@@ -133,6 +144,8 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             max_active_devices = result.MaxActiveDevices,
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
+            is_preview = result.IsPreview,
+            expires_at = FormatUtcIso(result.ExpiresAtUtc),
             license_signed = result.Envelope
         });
     }

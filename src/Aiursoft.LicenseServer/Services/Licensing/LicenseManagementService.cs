@@ -1,6 +1,9 @@
+using System.Globalization;
+using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.Scanner.Abstractions;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Services.Licensing;
 
@@ -14,6 +17,8 @@ public static class LicenseErrorCodes
     public const string ActiveLimitReached = "ACTIVE_LIMIT_REACHED";
     public const string LifetimeLimitReached = "LIFETIME_LIMIT_REACHED";
     public const string InvalidRequest = "INVALID_REQUEST";
+    public const string PreviewEnded = "PREVIEW_ENDED";
+    public const string PreviewAlreadyUsed = "PREVIEW_ALREADY_USED";
 }
 
 public record LicensePrecheckResult(
@@ -25,7 +30,9 @@ public record LicensePrecheckResult(
     int MaxActiveDevices = 7,
     bool AlreadyActivated = false,
     int? LicenseId = null,
-    string? LicenseCodeSuffix = null);
+    string? LicenseCodeSuffix = null,
+    bool IsPreview = false,
+    DateTime? ExpiresAtUtc = null);
 
 public record LicenseActivateResult(
     bool Success,
@@ -35,7 +42,9 @@ public record LicenseActivateResult(
     int MaxActiveDevices = 7,
     int? LicenseId = null,
     string? LicenseCodeSuffix = null,
-    SignedLicenseEnvelope? Envelope = null);
+    SignedLicenseEnvelope? Envelope = null,
+    bool IsPreview = false,
+    DateTime? ExpiresAtUtc = null);
 
 public record LicenseRedeemResult(
     bool Success,
@@ -58,9 +67,25 @@ public class LicenseManagementService(
     TemplateDbContext db,
     LicensePoolService poolService,
     LicenseHashIndexService hashIndex,
-    LicenseSigningService signingService) : IScopedDependency
+    LicenseSigningService signingService,
+    IOptions<LicensePoolOptions> poolOptions,
+    ILogger<LicenseManagementService> logger) : IScopedDependency
 {
     private static readonly SemaphoreSlim IssueLock = new(1, 1);
+    private static readonly SemaphoreSlim PreviewLock = new(1, 1);
+
+    private static DateTime EnsureUtc(DateTime value) =>
+        value.Kind == DateTimeKind.Utc ? value : DateTime.SpecifyKind(value, DateTimeKind.Utc);
+
+    private static string Truncate(string value, int maxLength) =>
+        value.Length <= maxLength ? value : value[..maxLength];
+
+    private bool IsConfiguredPreviewCode(string normalizedCode)
+    {
+        var configured = poolOptions.Value.PreviewActivationCode;
+        return LicenseCodeFormatter.TryNormalize(configured, out var normalizedPreview) &&
+               string.Equals(normalizedCode, normalizedPreview, StringComparison.Ordinal);
+    }
 
     public async Task<LicenseCode> IssueNextCodeAsync(
         LicenseIssueChannel channel,
@@ -161,6 +186,11 @@ public class LicenseManagementService(
                 "The activation code format is invalid.");
         }
 
+        if (IsConfiguredPreviewCode(normalized))
+        {
+            return await PrecheckPreviewAsync(normalized, hardwareFingerprintHash, cancellationToken);
+        }
+
         if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
         {
             return new LicensePrecheckResult(false, false, LicenseErrorCodes.InvalidCode,
@@ -258,6 +288,25 @@ public class LicenseManagementService(
                 "Both hw_fingerprint_hash and board_model_hash are required.");
         }
 
+        if (hardwareFingerprintHash.Trim().Length > 128 || boardModelHash.Trim().Length > 128)
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidRequest,
+                "hw_fingerprint_hash and board_model_hash must each be at most 128 characters.");
+        }
+
+        if (IsConfiguredPreviewCode(normalized))
+        {
+            return await ActivatePreviewAsync(
+                state,
+                normalized,
+                hardwareFingerprintHash,
+                boardModelHash,
+                motherboardModel,
+                hostname,
+                ipAddress,
+                cancellationToken);
+        }
+
         if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
         {
             return new LicenseActivateResult(false, LicenseErrorCodes.InvalidCode,
@@ -296,8 +345,9 @@ public class LicenseManagementService(
 
         var fp = hardwareFingerprintHash.Trim();
         var bmHash = boardModelHash.Trim();
-        var boardModel = string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim();
-        var host = string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim();
+        var boardModel = Truncate(string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim(), 256);
+        var host = Truncate(string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim(), 256);
+        var clientIp = Truncate(string.IsNullOrWhiteSpace(ipAddress) ? "unknown" : ipAddress.Trim(), 64);
         var now = DateTime.UtcNow;
 
         var existing = license.Activations.FirstOrDefault(a =>
@@ -308,7 +358,7 @@ public class LicenseManagementService(
             existing.BoardModelHash = bmHash;
             existing.MotherboardModel = boardModel;
             existing.Hostname = host;
-            existing.LastIpAddress = ipAddress;
+            existing.LastIpAddress = clientIp;
             existing.LastActivatedAtUtc = now;
         }
         else
@@ -328,7 +378,7 @@ public class LicenseManagementService(
                 existing.BoardModelHash = bmHash;
                 existing.MotherboardModel = boardModel;
                 existing.Hostname = host;
-                existing.LastIpAddress = ipAddress;
+                existing.LastIpAddress = clientIp;
                 existing.LastActivatedAtUtc = now;
                 activeCount++;
             }
@@ -348,7 +398,7 @@ public class LicenseManagementService(
                     BoardModelHash = bmHash,
                     MotherboardModel = boardModel,
                     Hostname = host,
-                    LastIpAddress = ipAddress,
+                    LastIpAddress = clientIp,
                     IsActive = true,
                     FirstActivatedAtUtc = now,
                     LastActivatedAtUtc = now
@@ -369,12 +419,14 @@ public class LicenseManagementService(
             LicenseCodeId = license.Id,
             Action = "Activated",
             Detail = $"Activated device host={host}, board={boardModel}, fp={fp[..Math.Min(8, fp.Length)]}...",
-            IpAddress = ipAddress,
+            IpAddress = clientIp,
             CreatedAtUtc = now
         });
 
         await db.SaveChangesAsync(cancellationToken);
 
+        var standardDurationYears = Math.Max(1, poolOptions.Value.StandardDurationYears);
+        var expiresAtUtc = EnsureUtc(now.AddYears(standardDurationYears));
         var payload = new SignedLicensePayload(
             SchemaVersion: 1,
             KeyId: state.SigningKeyId,
@@ -383,7 +435,9 @@ public class LicenseManagementService(
             LicenseCodeSuffix: suffix,
             BoardModelHash: bmHash,
             HwFingerprintHash: fp,
-            ActivatedAt: now.ToString("O"));
+            ActivatedAt: now.ToString("O", CultureInfo.InvariantCulture),
+            ExpiresAt: expiresAtUtc.ToString("O", CultureInfo.InvariantCulture),
+            LicenseType: "standard");
 
         var envelope = signingService.SignLicensePayload(payload, state.SigningPrivateKeyProtected);
         return new LicenseActivateResult(
@@ -394,7 +448,211 @@ public class LicenseManagementService(
             MaxActiveDevices: license.MaxActiveDevices,
             LicenseId: license.Id,
             LicenseCodeSuffix: suffix,
-            Envelope: envelope);
+            Envelope: envelope,
+            IsPreview: false,
+            ExpiresAtUtc: expiresAtUtc);
+    }
+
+    private async Task<LicensePrecheckResult> PrecheckPreviewAsync(
+        string normalizedPreviewCode,
+        string? hardwareFingerprintHash,
+        CancellationToken cancellationToken)
+    {
+        var opts = poolOptions.Value;
+        var suffix = LicenseCodeFormatter.GetSuffix(normalizedPreviewCode);
+        if (!opts.AllowPreviewActivationCode)
+        {
+            return new LicensePrecheckResult(
+                Valid: false,
+                Eligible: false,
+                ErrorCode: LicenseErrorCodes.PreviewEnded,
+                Message: "The AnduinOS 2 Pro Public Preview has ended. Get a permanent AnduinOS 2 Pro license at https://www.anduinos.com/pro.",
+                ActiveDevices: 0,
+                MaxActiveDevices: 1,
+                AlreadyActivated: false,
+                LicenseId: null,
+                LicenseCodeSuffix: suffix,
+                IsPreview: true);
+        }
+
+        var durationDays = Math.Max(1, opts.PreviewDurationDays);
+        var normalizedFp = hardwareFingerprintHash?.Trim().ToLowerInvariant();
+        if (!string.IsNullOrWhiteSpace(normalizedFp))
+        {
+            var existing = await db.PreviewActivations
+                .AsNoTracking()
+                .FirstOrDefaultAsync(p => p.HardwareFingerprintHash == normalizedFp, cancellationToken);
+
+            if (existing != null)
+            {
+                var existingExpiresAtUtc = EnsureUtc(existing.ExpiresAtUtc);
+                if (existingExpiresAtUtc <= DateTime.UtcNow)
+                {
+                    return new LicensePrecheckResult(
+                        Valid: true,
+                        Eligible: false,
+                        ErrorCode: LicenseErrorCodes.PreviewAlreadyUsed,
+                        Message: $"This device has already completed its {durationDays}-day AnduinOS 2 Pro Public Preview. Get a permanent AnduinOS 2 Pro license at https://www.anduinos.com/pro.",
+                        ActiveDevices: 1,
+                        MaxActiveDevices: 1,
+                        AlreadyActivated: false,
+                        LicenseId: existing.Id,
+                        LicenseCodeSuffix: suffix,
+                        IsPreview: true,
+                        ExpiresAtUtc: existingExpiresAtUtc);
+                }
+
+                return new LicensePrecheckResult(
+                    Valid: true,
+                    Eligible: true,
+                    ErrorCode: null,
+                    Message: $"AnduinOS 2 Pro (Preview) is active on this device until {existingExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
+                    ActiveDevices: 1,
+                    MaxActiveDevices: 1,
+                    AlreadyActivated: true,
+                    LicenseId: existing.Id,
+                    LicenseCodeSuffix: suffix,
+                    IsPreview: true,
+                    ExpiresAtUtc: existingExpiresAtUtc);
+            }
+        }
+
+        return new LicensePrecheckResult(
+            Valid: true,
+            Eligible: true,
+            ErrorCode: null,
+            Message: $"AnduinOS 2 Pro (Preview) — {durationDays}-day free preview, no official support tickets included. Everything you install stays yours after preview ends.",
+            ActiveDevices: 0,
+            MaxActiveDevices: 1,
+            AlreadyActivated: false,
+            LicenseId: null,
+            LicenseCodeSuffix: suffix,
+            IsPreview: true);
+    }
+
+    private async Task<LicenseActivateResult> ActivatePreviewAsync(
+        LicensePoolState state,
+        string normalizedPreviewCode,
+        string hardwareFingerprintHash,
+        string boardModelHash,
+        string? motherboardModel,
+        string? hostname,
+        string ipAddress,
+        CancellationToken cancellationToken)
+    {
+        var opts = poolOptions.Value;
+        var suffix = LicenseCodeFormatter.GetSuffix(normalizedPreviewCode);
+        if (!opts.AllowPreviewActivationCode)
+        {
+            return new LicenseActivateResult(
+                Success: false,
+                ErrorCode: LicenseErrorCodes.PreviewEnded,
+                Message: "The AnduinOS 2 Pro Public Preview has ended. Get a permanent AnduinOS 2 Pro license at https://www.anduinos.com/pro.",
+                ActiveDevices: 0,
+                MaxActiveDevices: 1,
+                LicenseId: null,
+                LicenseCodeSuffix: suffix,
+                IsPreview: true);
+        }
+
+        var durationDays = Math.Max(1, opts.PreviewDurationDays);
+        var fpRaw = hardwareFingerprintHash.Trim();
+        var fpKey = fpRaw.ToLowerInvariant();
+        var bmHash = boardModelHash.Trim();
+        var boardModel = Truncate(string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim(), 256);
+        var host = Truncate(string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim(), 256);
+        var clientIp = Truncate(string.IsNullOrWhiteSpace(ipAddress) ? "unknown" : ipAddress.Trim(), 64);
+        var now = DateTime.UtcNow;
+
+        PreviewActivation record;
+        await PreviewLock.WaitAsync(cancellationToken);
+        try
+        {
+            var existing = await db.PreviewActivations
+                .FirstOrDefaultAsync(p => p.HardwareFingerprintHash == fpKey, cancellationToken);
+
+            if (existing != null)
+            {
+                var existingExpiresAtUtc = EnsureUtc(existing.ExpiresAtUtc);
+                if (existingExpiresAtUtc <= now)
+                {
+                    return new LicenseActivateResult(
+                        Success: false,
+                        ErrorCode: LicenseErrorCodes.PreviewAlreadyUsed,
+                        Message: $"This device has already completed its {durationDays}-day AnduinOS 2 Pro Public Preview. Get a permanent AnduinOS 2 Pro license at https://www.anduinos.com/pro.",
+                        ActiveDevices: 1,
+                        MaxActiveDevices: 1,
+                        LicenseId: existing.Id,
+                        LicenseCodeSuffix: suffix,
+                        IsPreview: true,
+                        ExpiresAtUtc: existingExpiresAtUtc);
+                }
+
+                existing.BoardModelHash = bmHash;
+                existing.MotherboardModel = boardModel;
+                existing.Hostname = host;
+                existing.LastIpAddress = clientIp;
+                existing.LastActivatedAtUtc = now;
+                existing.ActivationCount++;
+                record = existing;
+            }
+            else
+            {
+                record = new PreviewActivation
+                {
+                    HardwareFingerprintHash = fpKey,
+                    BoardModelHash = bmHash,
+                    MotherboardModel = boardModel,
+                    Hostname = host,
+                    LastIpAddress = clientIp,
+                    ActivationCount = 1,
+                    FirstActivatedAtUtc = now,
+                    LastActivatedAtUtc = now,
+                    ExpiresAtUtc = now.AddDays(durationDays)
+                };
+                db.PreviewActivations.Add(record);
+            }
+
+            await db.SaveChangesAsync(cancellationToken);
+        }
+        finally
+        {
+            PreviewLock.Release();
+        }
+
+        var recordExpiresAtUtc = EnsureUtc(record.ExpiresAtUtc);
+        logger.LogInformation(
+            "Issued AnduinOS 2 Pro Preview license id={PreviewId} host={Hostname} board={BoardModel} expires={ExpiresAtUtc:O} count={ActivationCount}",
+            record.Id,
+            host,
+            boardModel,
+            recordExpiresAtUtc,
+            record.ActivationCount);
+
+        var payload = new SignedLicensePayload(
+            SchemaVersion: 2,
+            KeyId: state.SigningKeyId,
+            ProductEdition: opts.ProductEdition,
+            LicenseId: record.Id,
+            LicenseCodeSuffix: suffix,
+            BoardModelHash: bmHash,
+            HwFingerprintHash: fpRaw,
+            ActivatedAt: now.ToString("O", CultureInfo.InvariantCulture),
+            ExpiresAt: recordExpiresAtUtc.ToString("O", CultureInfo.InvariantCulture),
+            LicenseType: "preview");
+
+        var envelope = signingService.SignLicensePayload(payload, state.SigningPrivateKeyProtected);
+        return new LicenseActivateResult(
+            Success: true,
+            ErrorCode: null,
+            Message: $"AnduinOS 2 Pro (Preview) activated until {recordExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
+            ActiveDevices: 1,
+            MaxActiveDevices: 1,
+            LicenseId: record.Id,
+            LicenseCodeSuffix: suffix,
+            Envelope: envelope,
+            IsPreview: true,
+            ExpiresAtUtc: recordExpiresAtUtc);
     }
 
     public async Task<LicenseVerifyResult> VerifyEnvelopeAsync(
@@ -423,6 +681,31 @@ public class LicenseManagementService(
             return new LicenseVerifyResult(false, "Invalid Ed25519 signature or malformed payload.");
         }
 
+        if (payload.SchemaVersion == 2 ||
+            string.Equals(payload.LicenseType, "preview", StringComparison.OrdinalIgnoreCase))
+        {
+            var preview = await db.PreviewActivations
+                .AsNoTracking()
+                .FirstOrDefaultAsync(p => p.Id == payload.LicenseId, cancellationToken);
+
+            var expired = DateTime.TryParse(
+                              payload.ExpiresAt,
+                              CultureInfo.InvariantCulture,
+                              DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal,
+                              out var expiresAt) &&
+                          expiresAt <= DateTime.UtcNow;
+
+            return new LicenseVerifyResult(
+                Valid: true,
+                Message: expired
+                    ? "Ed25519 signature verified (Preview license has expired)."
+                    : "Ed25519 signature verified successfully (Preview license).",
+                Payload: payload,
+                CurrentStatus: null,
+                ActiveDevices: preview != null ? 1 : null,
+                MaxActiveDevices: preview != null ? 1 : null);
+        }
+
         var license = await db.LicenseCodes
             .AsNoTracking()
             .Include(c => c.Activations)
@@ -446,6 +729,12 @@ public class LicenseManagementService(
         if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
         {
             return new LicenseRedeemResult(false, "The activation code format is invalid.");
+        }
+
+        if (IsConfiguredPreviewCode(normalized))
+        {
+            return new LicenseRedeemResult(false,
+                "Preview activation codes are activated directly inside AnduinOS or the installer, and cannot be redeemed to an account or used for official support.");
         }
 
         if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))

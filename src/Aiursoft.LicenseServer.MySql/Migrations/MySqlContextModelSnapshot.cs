@@ -17,7 +17,7 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.15")
+                .HasAnnotation("ProductVersion", "10.0.16")
                 .HasAnnotation("Relational:MaxIdentifierLength", 64);
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
@@ -507,6 +507,61 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("LicensePoolStates");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.PreviewActivation", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("ActivationCount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("BoardModelHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<DateTime>("ExpiresAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("FirstActivatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("HardwareFingerprintHash")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.Property<string>("Hostname")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<DateTime>("LastActivatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("LastIpAddress")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
+                    b.Property<string>("MotherboardModel")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("FirstActivatedAtUtc");
+
+                    b.HasIndex("HardwareFingerprintHash")
+                        .IsUnique();
+
+                    b.ToTable("PreviewActivations");
                 });
 
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>
