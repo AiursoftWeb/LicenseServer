@@ -50,6 +50,11 @@ public class VerifySignedLicenseRequest
 [Route("api/pro")]
 public class ProLicenseApiController(LicenseManagementService licenseService) : ControllerBase
 {
+    private static string? FormatUtcIso(DateTime? value) =>
+        value.HasValue
+            ? DateTime.SpecifyKind(value.Value, DateTimeKind.Utc).ToString("O", CultureInfo.InvariantCulture)
+            : null;
+
     [HttpPost("precheck")]
     public async Task<IActionResult> Precheck([FromBody] PrecheckLicenseRequest request, CancellationToken cancellationToken)
     {
@@ -78,7 +83,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
             is_preview = result.IsPreview,
-            expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture)
+            expires_at = FormatUtcIso(result.ExpiresAtUtc)
         });
     }
 
@@ -127,7 +132,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
                 license_id = result.LicenseId,
                 license_code_suffix = result.LicenseCodeSuffix,
                 is_preview = result.IsPreview,
-                expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture)
+                expires_at = FormatUtcIso(result.ExpiresAtUtc)
             });
         }
 
@@ -140,7 +145,7 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
             is_preview = result.IsPreview,
-            expires_at = result.ExpiresAtUtc?.ToString("O", CultureInfo.InvariantCulture),
+            expires_at = FormatUtcIso(result.ExpiresAtUtc),
             license_signed = result.Envelope
         });
     }

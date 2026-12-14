@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.Scanner.Abstractions;
@@ -72,6 +73,12 @@ public class LicenseManagementService(
 {
     private static readonly SemaphoreSlim IssueLock = new(1, 1);
     private static readonly SemaphoreSlim PreviewLock = new(1, 1);
+
+    private static DateTime EnsureUtc(DateTime value) =>
+        value.Kind == DateTimeKind.Utc ? value : DateTime.SpecifyKind(value, DateTimeKind.Utc);
+
+    private static string Truncate(string value, int maxLength) =>
+        value.Length <= maxLength ? value : value[..maxLength];
 
     private bool IsConfiguredPreviewCode(string normalizedCode)
     {
@@ -281,6 +288,12 @@ public class LicenseManagementService(
                 "Both hw_fingerprint_hash and board_model_hash are required.");
         }
 
+        if (hardwareFingerprintHash.Trim().Length > 128 || boardModelHash.Trim().Length > 128)
+        {
+            return new LicenseActivateResult(false, LicenseErrorCodes.InvalidRequest,
+                "hw_fingerprint_hash and board_model_hash must each be at most 128 characters.");
+        }
+
         if (IsConfiguredPreviewCode(normalized))
         {
             return await ActivatePreviewAsync(
@@ -332,8 +345,9 @@ public class LicenseManagementService(
 
         var fp = hardwareFingerprintHash.Trim();
         var bmHash = boardModelHash.Trim();
-        var boardModel = string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim();
-        var host = string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim();
+        var boardModel = Truncate(string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim(), 256);
+        var host = Truncate(string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim(), 256);
+        var clientIp = Truncate(string.IsNullOrWhiteSpace(ipAddress) ? "unknown" : ipAddress.Trim(), 64);
         var now = DateTime.UtcNow;
 
         var existing = license.Activations.FirstOrDefault(a =>
@@ -344,7 +358,7 @@ public class LicenseManagementService(
             existing.BoardModelHash = bmHash;
             existing.MotherboardModel = boardModel;
             existing.Hostname = host;
-            existing.LastIpAddress = ipAddress;
+            existing.LastIpAddress = clientIp;
             existing.LastActivatedAtUtc = now;
         }
         else
@@ -364,7 +378,7 @@ public class LicenseManagementService(
                 existing.BoardModelHash = bmHash;
                 existing.MotherboardModel = boardModel;
                 existing.Hostname = host;
-                existing.LastIpAddress = ipAddress;
+                existing.LastIpAddress = clientIp;
                 existing.LastActivatedAtUtc = now;
                 activeCount++;
             }
@@ -384,7 +398,7 @@ public class LicenseManagementService(
                     BoardModelHash = bmHash,
                     MotherboardModel = boardModel,
                     Hostname = host,
-                    LastIpAddress = ipAddress,
+                    LastIpAddress = clientIp,
                     IsActive = true,
                     FirstActivatedAtUtc = now,
                     LastActivatedAtUtc = now
@@ -405,14 +419,14 @@ public class LicenseManagementService(
             LicenseCodeId = license.Id,
             Action = "Activated",
             Detail = $"Activated device host={host}, board={boardModel}, fp={fp[..Math.Min(8, fp.Length)]}...",
-            IpAddress = ipAddress,
+            IpAddress = clientIp,
             CreatedAtUtc = now
         });
 
         await db.SaveChangesAsync(cancellationToken);
 
         var standardDurationYears = Math.Max(1, poolOptions.Value.StandardDurationYears);
-        var expiresAtUtc = now.AddYears(standardDurationYears);
+        var expiresAtUtc = EnsureUtc(now.AddYears(standardDurationYears));
         var payload = new SignedLicensePayload(
             SchemaVersion: 1,
             KeyId: state.SigningKeyId,
@@ -421,8 +435,8 @@ public class LicenseManagementService(
             LicenseCodeSuffix: suffix,
             BoardModelHash: bmHash,
             HwFingerprintHash: fp,
-            ActivatedAt: now.ToString("O"),
-            ExpiresAt: expiresAtUtc.ToString("O"),
+            ActivatedAt: now.ToString("O", CultureInfo.InvariantCulture),
+            ExpiresAt: expiresAtUtc.ToString("O", CultureInfo.InvariantCulture),
             LicenseType: "standard");
 
         var envelope = signingService.SignLicensePayload(payload, state.SigningPrivateKeyProtected);
@@ -471,7 +485,8 @@ public class LicenseManagementService(
 
             if (existing != null)
             {
-                if (existing.ExpiresAtUtc <= DateTime.UtcNow)
+                var existingExpiresAtUtc = EnsureUtc(existing.ExpiresAtUtc);
+                if (existingExpiresAtUtc <= DateTime.UtcNow)
                 {
                     return new LicensePrecheckResult(
                         Valid: true,
@@ -484,21 +499,21 @@ public class LicenseManagementService(
                         LicenseId: existing.Id,
                         LicenseCodeSuffix: suffix,
                         IsPreview: true,
-                        ExpiresAtUtc: existing.ExpiresAtUtc);
+                        ExpiresAtUtc: existingExpiresAtUtc);
                 }
 
                 return new LicensePrecheckResult(
                     Valid: true,
                     Eligible: true,
                     ErrorCode: null,
-                    Message: $"AnduinOS 2 Pro (Preview) is active on this device until {existing.ExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
+                    Message: $"AnduinOS 2 Pro (Preview) is active on this device until {existingExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
                     ActiveDevices: 1,
                     MaxActiveDevices: 1,
                     AlreadyActivated: true,
                     LicenseId: existing.Id,
                     LicenseCodeSuffix: suffix,
                     IsPreview: true,
-                    ExpiresAtUtc: existing.ExpiresAtUtc);
+                    ExpiresAtUtc: existingExpiresAtUtc);
             }
         }
 
@@ -544,8 +559,9 @@ public class LicenseManagementService(
         var fpRaw = hardwareFingerprintHash.Trim();
         var fpKey = fpRaw.ToLowerInvariant();
         var bmHash = boardModelHash.Trim();
-        var boardModel = string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim();
-        var host = string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim();
+        var boardModel = Truncate(string.IsNullOrWhiteSpace(motherboardModel) ? "Unknown" : motherboardModel.Trim(), 256);
+        var host = Truncate(string.IsNullOrWhiteSpace(hostname) ? "Unknown" : hostname.Trim(), 256);
+        var clientIp = Truncate(string.IsNullOrWhiteSpace(ipAddress) ? "unknown" : ipAddress.Trim(), 64);
         var now = DateTime.UtcNow;
 
         PreviewActivation record;
@@ -557,7 +573,8 @@ public class LicenseManagementService(
 
             if (existing != null)
             {
-                if (existing.ExpiresAtUtc <= now)
+                var existingExpiresAtUtc = EnsureUtc(existing.ExpiresAtUtc);
+                if (existingExpiresAtUtc <= now)
                 {
                     return new LicenseActivateResult(
                         Success: false,
@@ -568,13 +585,13 @@ public class LicenseManagementService(
                         LicenseId: existing.Id,
                         LicenseCodeSuffix: suffix,
                         IsPreview: true,
-                        ExpiresAtUtc: existing.ExpiresAtUtc);
+                        ExpiresAtUtc: existingExpiresAtUtc);
                 }
 
                 existing.BoardModelHash = bmHash;
                 existing.MotherboardModel = boardModel;
                 existing.Hostname = host;
-                existing.LastIpAddress = ipAddress;
+                existing.LastIpAddress = clientIp;
                 existing.LastActivatedAtUtc = now;
                 existing.ActivationCount++;
                 record = existing;
@@ -587,7 +604,7 @@ public class LicenseManagementService(
                     BoardModelHash = bmHash,
                     MotherboardModel = boardModel,
                     Hostname = host,
-                    LastIpAddress = ipAddress,
+                    LastIpAddress = clientIp,
                     ActivationCount = 1,
                     FirstActivatedAtUtc = now,
                     LastActivatedAtUtc = now,
@@ -603,12 +620,13 @@ public class LicenseManagementService(
             PreviewLock.Release();
         }
 
+        var recordExpiresAtUtc = EnsureUtc(record.ExpiresAtUtc);
         logger.LogInformation(
             "Issued AnduinOS 2 Pro Preview license id={PreviewId} host={Hostname} board={BoardModel} expires={ExpiresAtUtc:O} count={ActivationCount}",
             record.Id,
             host,
             boardModel,
-            record.ExpiresAtUtc,
+            recordExpiresAtUtc,
             record.ActivationCount);
 
         var payload = new SignedLicensePayload(
@@ -619,22 +637,22 @@ public class LicenseManagementService(
             LicenseCodeSuffix: suffix,
             BoardModelHash: bmHash,
             HwFingerprintHash: fpRaw,
-            ActivatedAt: now.ToString("O"),
-            ExpiresAt: record.ExpiresAtUtc.ToString("O"),
+            ActivatedAt: now.ToString("O", CultureInfo.InvariantCulture),
+            ExpiresAt: recordExpiresAtUtc.ToString("O", CultureInfo.InvariantCulture),
             LicenseType: "preview");
 
         var envelope = signingService.SignLicensePayload(payload, state.SigningPrivateKeyProtected);
         return new LicenseActivateResult(
             Success: true,
             ErrorCode: null,
-            Message: $"AnduinOS 2 Pro (Preview) activated until {record.ExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
+            Message: $"AnduinOS 2 Pro (Preview) activated until {recordExpiresAtUtc:yyyy-MM-dd} UTC. Official support tickets are not included during preview.",
             ActiveDevices: 1,
             MaxActiveDevices: 1,
             LicenseId: record.Id,
             LicenseCodeSuffix: suffix,
             Envelope: envelope,
             IsPreview: true,
-            ExpiresAtUtc: record.ExpiresAtUtc);
+            ExpiresAtUtc: recordExpiresAtUtc);
     }
 
     public async Task<LicenseVerifyResult> VerifyEnvelopeAsync(
@@ -672,10 +690,10 @@ public class LicenseManagementService(
 
             var expired = DateTime.TryParse(
                               payload.ExpiresAt,
-                              System.Globalization.CultureInfo.InvariantCulture,
-                              System.Globalization.DateTimeStyles.RoundtripKind,
+                              CultureInfo.InvariantCulture,
+                              DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal,
                               out var expiresAt) &&
-                          expiresAt.ToUniversalTime() <= DateTime.UtcNow;
+                          expiresAt <= DateTime.UtcNow;
 
             return new LicenseVerifyResult(
                 Valid: true,

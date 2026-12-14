@@ -159,14 +159,24 @@ public class PreviewLicenseEnabledTests : TestBase
 
         var payloadB64 = act1Json["license_signed"]!["payload"]!.Value<string>()!;
         var sigB64 = act1Json["license_signed"]!["signature"]!.Value<string>()!;
-        var decoded = JObject.Parse(Encoding.UTF8.GetString(Convert.FromBase64String(payloadB64)));
+        var payloadRaw = Encoding.UTF8.GetString(Convert.FromBase64String(payloadB64));
+        var decoded = JObject.Parse(payloadRaw);
         Assert.AreEqual(2, decoded["schema_version"]!.Value<int>());
         Assert.AreEqual("preview", decoded["license_type"]!.Value<string>());
         Assert.AreEqual("1111", decoded["license_code_suffix"]!.Value<string>());
         Assert.IsTrue(decoded["license_id"]!.Value<int>() > 0);
 
-        var activatedAt = DateTime.Parse(decoded["activated_at"]!.Value<string>()!, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind).ToUniversalTime();
-        var firstExpiresAt = DateTime.Parse(decoded["expires_at"]!.Value<string>()!, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind).ToUniversalTime();
+        string firstActivatedRaw;
+        string firstExpiresRaw;
+        using (var firstDoc = System.Text.Json.JsonDocument.Parse(payloadRaw))
+        {
+            firstActivatedRaw = firstDoc.RootElement.GetProperty("activated_at").GetString()!;
+            firstExpiresRaw = firstDoc.RootElement.GetProperty("expires_at").GetString()!;
+            Assert.EndsWith("Z", firstActivatedRaw, StringComparison.Ordinal);
+            Assert.EndsWith("Z", firstExpiresRaw, StringComparison.Ordinal);
+        }
+        var activatedAt = DateTime.Parse(firstActivatedRaw, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal);
+        var firstExpiresAt = DateTime.Parse(firstExpiresRaw, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal);
         Assert.IsTrue(Math.Abs((firstExpiresAt - activatedAt).TotalDays - 30.0) < 0.01);
 
         // Verify via /api/pro/verify
@@ -186,18 +196,39 @@ public class PreviewLicenseEnabledTests : TestBase
         }
 
         // 3. Re-activating same hardware (case-insensitive) within 30 days keeps the exact same expiry
+        // Simulate real MySQL/SQLite returning DateTimeKind.Unspecified from DB
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var rec = await db.PreviewActivations.SingleAsync(p => p.HardwareFingerprintHash == "hw-preview-1");
+            rec.ExpiresAtUtc = DateTime.SpecifyKind(rec.ExpiresAtUtc, DateTimeKind.Unspecified);
+            await db.SaveChangesAsync();
+        }
+
         var reactivate = await PostJsonAsync("/api/pro/activate", new
         {
             code = PreviewCode,
             hw_fingerprint_hash = "HW-PREVIEW-1",
             board_model_hash = "board-preview-1",
-            motherboard_model = "Lenovo ThinkPad X1",
-            hostname = "preview-laptop-reinstall"
+            motherboard_model = new string('M', 400),
+            hostname = new string('H', 400)
         });
         Assert.AreEqual(HttpStatusCode.OK, reactivate.StatusCode);
-        var reactJson = JObject.Parse(await reactivate.Content.ReadAsStringAsync());
-        var reactDecoded = JObject.Parse(Encoding.UTF8.GetString(Convert.FromBase64String(reactJson["license_signed"]!["payload"]!.Value<string>()!)));
-        var secondExpiresAt = DateTime.Parse(reactDecoded["expires_at"]!.Value<string>()!, CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind).ToUniversalTime();
+        var reactRaw = await reactivate.Content.ReadAsStringAsync();
+        using (var doc = System.Text.Json.JsonDocument.Parse(reactRaw))
+        {
+            var wireExpiresAt = doc.RootElement.GetProperty("expires_at").GetString()!;
+            Assert.EndsWith("Z", wireExpiresAt, StringComparison.Ordinal);
+        }
+        var reactJson = JObject.Parse(reactRaw);
+        var reactPayloadRaw = Encoding.UTF8.GetString(Convert.FromBase64String(reactJson["license_signed"]!["payload"]!.Value<string>()!));
+        string reactExpiresRaw;
+        using (var payloadDoc = System.Text.Json.JsonDocument.Parse(reactPayloadRaw))
+        {
+            reactExpiresRaw = payloadDoc.RootElement.GetProperty("expires_at").GetString()!;
+            Assert.EndsWith("Z", reactExpiresRaw, StringComparison.Ordinal);
+        }
+        var secondExpiresAt = DateTime.Parse(reactExpiresRaw, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal);
         Assert.AreEqual(firstExpiresAt, secondExpiresAt, "Re-activation on the same device must not extend the 30-day preview expiry.");
 
         using (var scope = Server!.Services.CreateScope())
@@ -205,7 +236,22 @@ public class PreviewLicenseEnabledTests : TestBase
             var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
             var rec = await db.PreviewActivations.SingleAsync(p => p.HardwareFingerprintHash == "hw-preview-1");
             Assert.AreEqual(2, rec.ActivationCount);
+            Assert.AreEqual(256, rec.MotherboardModel.Length);
+            Assert.AreEqual(256, rec.Hostname.Length);
         }
+
+        // Oversized hardware fingerprint hash (>128) is cleanly rejected with 400 INVALID_REQUEST (never MySQL 500)
+        var oversizedResp = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = PreviewCode,
+            hw_fingerprint_hash = new string('x', 200),
+            board_model_hash = "board-preview-1",
+            motherboard_model = "Board",
+            hostname = "host"
+        });
+        Assert.AreEqual(HttpStatusCode.BadRequest, oversizedResp.StatusCode);
+        Assert.AreEqual(LicenseErrorCodes.InvalidRequest,
+            JObject.Parse(await oversizedResp.Content.ReadAsStringAsync())["error_code"]!.Value<string>());
 
         // 4. Another device activates independently without sharing a device cap
         var act2 = await PostJsonAsync("/api/pro/activate", new

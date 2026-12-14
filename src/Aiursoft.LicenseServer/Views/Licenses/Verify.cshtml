@@ -179,8 +179,20 @@
                                     <dd class="col-8 mb-1">@Model.VerifyResult.Payload.LicenseId</dd>
                                     <dt class="col-4">suffix</dt>
                                     <dd class="col-8 mb-1">****-@Model.VerifyResult.Payload.LicenseCodeSuffix</dd>
+                                    <dt class="col-4">schema_version</dt>
+                                    <dd class="col-8 mb-1">@Model.VerifyResult.Payload.SchemaVersion</dd>
+                                    @if (!string.IsNullOrWhiteSpace(Model.VerifyResult.Payload.LicenseType))
+                                    {
+                                        <dt class="col-4">license_type</dt>
+                                        <dd class="col-8 mb-1">@Model.VerifyResult.Payload.LicenseType</dd>
+                                    }
                                     <dt class="col-4">activated_at</dt>
-                                    <dd class="col-8 mb-0">@Model.VerifyResult.Payload.ActivatedAt</dd>
+                                    <dd class="col-8 mb-1">@Model.VerifyResult.Payload.ActivatedAt</dd>
+                                    @if (!string.IsNullOrWhiteSpace(Model.VerifyResult.Payload.ExpiresAt))
+                                    {
+                                        <dt class="col-4">expires_at</dt>
+                                        <dd class="col-8 mb-0">@Model.VerifyResult.Payload.ExpiresAt</dd>
+                                    }
                                 </dl>
                             }
                         </div>
