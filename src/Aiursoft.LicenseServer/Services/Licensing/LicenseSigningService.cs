@@ -18,7 +18,9 @@ public record SignedLicensePayload(
     [property: JsonProperty("license_code_suffix")] string LicenseCodeSuffix,
     [property: JsonProperty("board_model_hash")] string BoardModelHash,
     [property: JsonProperty("hw_fingerprint_hash")] string HwFingerprintHash,
-    [property: JsonProperty("activated_at")] string ActivatedAt);
+    [property: JsonProperty("activated_at")] string ActivatedAt,
+    [property: JsonProperty("expires_at", NullValueHandling = NullValueHandling.Ignore)] string? ExpiresAt = null,
+    [property: JsonProperty("license_type", NullValueHandling = NullValueHandling.Ignore)] string? LicenseType = null);
 
 public record SignedLicenseEnvelope(
     [property: JsonProperty("payload")] string Payload,

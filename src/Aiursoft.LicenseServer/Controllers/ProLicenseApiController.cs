@@ -75,7 +75,9 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             max_active_devices = result.MaxActiveDevices,
             already_activated = result.AlreadyActivated,
             license_id = result.LicenseId,
-            license_code_suffix = result.LicenseCodeSuffix
+            license_code_suffix = result.LicenseCodeSuffix,
+            is_preview = result.IsPreview,
+            expires_at = result.ExpiresAtUtc?.ToString("O")
         });
     }
 
@@ -108,7 +110,8 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             var statusCode = result.ErrorCode switch
             {
                 LicenseErrorCodes.InvalidCode or LicenseErrorCodes.InvalidRequest => StatusCodes.Status400BadRequest,
-                LicenseErrorCodes.NotIssued or LicenseErrorCodes.Revoked or LicenseErrorCodes.Refunded => StatusCodes.Status403Forbidden,
+                LicenseErrorCodes.NotIssued or LicenseErrorCodes.Revoked or LicenseErrorCodes.Refunded
+                    or LicenseErrorCodes.PreviewEnded or LicenseErrorCodes.PreviewAlreadyUsed => StatusCodes.Status403Forbidden,
                 LicenseErrorCodes.ActiveLimitReached or LicenseErrorCodes.LifetimeLimitReached => StatusCodes.Status409Conflict,
                 _ => StatusCodes.Status400BadRequest
             };
@@ -121,7 +124,9 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
                 active_devices = result.ActiveDevices,
                 max_active_devices = result.MaxActiveDevices,
                 license_id = result.LicenseId,
-                license_code_suffix = result.LicenseCodeSuffix
+                license_code_suffix = result.LicenseCodeSuffix,
+                is_preview = result.IsPreview,
+                expires_at = result.ExpiresAtUtc?.ToString("O")
             });
         }
 
@@ -133,6 +138,8 @@ public class ProLicenseApiController(LicenseManagementService licenseService) : 
             max_active_devices = result.MaxActiveDevices,
             license_id = result.LicenseId,
             license_code_suffix = result.LicenseCodeSuffix,
+            is_preview = result.IsPreview,
+            expires_at = result.ExpiresAtUtc?.ToString("O"),
             license_signed = result.Envelope
         });
     }

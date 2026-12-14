@@ -14,6 +14,7 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<LicensePoolState> LicensePoolStates => Set<LicensePoolState>();
     public DbSet<LicenseCode> LicenseCodes => Set<LicenseCode>();
     public DbSet<LicenseActivation> LicenseActivations => Set<LicenseActivation>();
+    public DbSet<PreviewActivation> PreviewActivations => Set<PreviewActivation>();
     public DbSet<LicenseAuditLog> LicenseAuditLogs => Set<LicenseAuditLog>();
     public DbSet<SupportTicket> SupportTickets => Set<SupportTicket>();
     public DbSet<SupportTicketMessage> SupportTicketMessages => Set<SupportTicketMessage>();
@@ -61,6 +62,12 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .WithMany(c => c.Activations)
             .HasForeignKey(a => a.LicenseCodeId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.Entity<PreviewActivation>()
+            .HasIndex(p => p.HardwareFingerprintHash)
+            .IsUnique();
+        builder.Entity<PreviewActivation>()
+            .HasIndex(p => p.FirstActivatedAtUtc);
 
         builder.Entity<LicenseAuditLog>()
             .HasIndex(l => new { l.LicenseCodeId, l.CreatedAtUtc });
