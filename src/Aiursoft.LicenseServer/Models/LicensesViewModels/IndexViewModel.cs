@@ -29,6 +29,10 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public int ActiveDevicesCount { get; set; }
 
+    public int PreviewDevicesCount { get; set; }
+
+    public int ActivePreviewDevicesCount { get; set; }
+
     public List<LicenseCode> Licenses { get; set; } = [];
 
     public string? SearchQuery { get; set; }

@@ -42,6 +42,10 @@
                 </li>
             </ul>
         </div>
+        <a asp-action="Preview" class="btn btn-outline-info">
+            <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Preview Activations"]
+            <span class="badge bg-info-subtle text-info ms-1">@Model.PreviewDevicesCount.ToString("N0", CultureInfo.InvariantCulture)</span>
+        </a>
         <a asp-action="Verify" class="btn btn-outline-primary">
             <i class="align-middle me-1" data-lucide="shield-check"></i> @Localizer["Verify & Test"]
         </a>

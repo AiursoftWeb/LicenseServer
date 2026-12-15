@@ -1,4 +1,5 @@
 using Aiursoft.LicenseServer.Authorization;
+using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.LicensesViewModels;
 using Aiursoft.LicenseServer.Services;
@@ -9,6 +10,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -20,7 +22,8 @@ public class LicensesController(
     TemplateDbContext db,
     LicensePoolService poolService,
     LicenseHashIndexService hashIndex,
-    LicenseManagementService licenseService) : Controller
+    LicenseManagementService licenseService,
+    IOptions<LicensePoolOptions> poolOptions) : Controller
 {
     [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
     [RenderInNavBar(
@@ -44,6 +47,10 @@ public class LicensesController(
             ? Math.Max(0, poolState.TotalCodes - issuedCount - revokedOrRefundedCount)
             : await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
         var activeDevicesCount = await db.LicenseActivations.CountAsync(a => a.IsActive, cancellationToken);
+        var nowUtc = DateTime.UtcNow;
+        var previewDevicesCount = await db.PreviewActivations.CountAsync(cancellationToken);
+        var activePreviewDevicesCount = await db.PreviewActivations.CountAsync(
+            p => p.ExpiresAtUtc > nowUtc, cancellationToken);
 
         List<LicenseCode> licenses;
         var skipQuery = false;
@@ -115,6 +122,8 @@ public class LicensesController(
             IssuedCount = issuedCount,
             RevokedOrRefundedCount = revokedOrRefundedCount,
             ActiveDevicesCount = activeDevicesCount,
+            PreviewDevicesCount = previewDevicesCount,
+            ActivePreviewDevicesCount = activePreviewDevicesCount,
             Licenses = licenses,
             SearchQuery = searchQuery,
             StatusFilter = statusFilter,
@@ -273,8 +282,125 @@ public class LicensesController(
         CascadedLinksGroupName = "Licensing",
         CascadedLinksIcon = "shield-check",
         CascadedLinksOrder = 9997,
-        LinkText = "Verify & Test",
+        LinkText = "Preview Activations",
         LinkOrder = 2)]
+    public async Task<IActionResult> Preview(
+        string? searchQuery,
+        string? statusFilter,
+        int page = 1,
+        CancellationToken cancellationToken = default)
+    {
+        const int pageSize = 50;
+        var nowUtc = DateTime.UtcNow;
+        var last24hUtc = nowUtc.AddHours(-24);
+        var last7dUtc = nowUtc.AddDays(-7);
+
+        var totalUnique = await db.PreviewActivations.CountAsync(cancellationToken);
+        var activeCount = await db.PreviewActivations.CountAsync(p => p.ExpiresAtUtc > nowUtc, cancellationToken);
+        var expiredCount = Math.Max(0, totalUnique - activeCount);
+        var totalEvents = totalUnique > 0
+            ? await db.PreviewActivations.SumAsync(p => p.ActivationCount, cancellationToken)
+            : 0;
+        var new24h = await db.PreviewActivations.CountAsync(p => p.FirstActivatedAtUtc >= last24hUtc, cancellationToken);
+        var new7d = await db.PreviewActivations.CountAsync(p => p.FirstActivatedAtUtc >= last7dUtc, cancellationToken);
+
+        var topMotherboards = await db.PreviewActivations
+            .AsNoTracking()
+            .GroupBy(p => p.MotherboardModel)
+            .Select(g => new PreviewMotherboardStat
+            {
+                MotherboardModel = g.Key,
+                DeviceCount = g.Count()
+            })
+            .OrderByDescending(x => x.DeviceCount)
+            .ThenBy(x => x.MotherboardModel)
+            .Take(6)
+            .ToListAsync(cancellationToken);
+
+        var normalizedStatus = (statusFilter ?? "all").Trim().ToLowerInvariant();
+        if (normalizedStatus is not ("all" or "active" or "expired"))
+        {
+            normalizedStatus = "all";
+        }
+
+        var query = db.PreviewActivations.AsNoTracking().AsQueryable();
+        if (normalizedStatus == "active")
+        {
+            query = query.Where(p => p.ExpiresAtUtc > nowUtc);
+        }
+        else if (normalizedStatus == "expired")
+        {
+            query = query.Where(p => p.ExpiresAtUtc <= nowUtc);
+        }
+
+        if (!string.IsNullOrWhiteSpace(searchQuery))
+        {
+            var trimmed = searchQuery.Trim();
+            query = query.Where(p =>
+                p.Hostname.Contains(trimmed) ||
+                p.MotherboardModel.Contains(trimmed) ||
+                p.LastIpAddress.Contains(trimmed) ||
+                p.HardwareFingerprintHash.Contains(trimmed));
+        }
+
+        var filteredCount = await query.CountAsync(cancellationToken);
+        var totalPages = Math.Max(1, (int)Math.Ceiling((double)filteredCount / pageSize));
+        var safePage = Math.Clamp(page, 1, totalPages);
+
+        var items = await query
+            .OrderByDescending(p => p.LastActivatedAtUtc)
+            .ThenByDescending(p => p.Id)
+            .Skip((safePage - 1) * pageSize)
+            .Take(pageSize)
+            .ToListAsync(cancellationToken);
+
+        foreach (var item in items)
+        {
+            item.FirstActivatedAtUtc = EnsureUtc(item.FirstActivatedAtUtc);
+            item.LastActivatedAtUtc = EnsureUtc(item.LastActivatedAtUtc);
+            item.ExpiresAtUtc = EnsureUtc(item.ExpiresAtUtc);
+        }
+
+        var opts = poolOptions.Value;
+        var previewCodeDisplay = LicenseCodeFormatter.TryNormalize(opts.PreviewActivationCode, out var normCode)
+            ? LicenseCodeFormatter.FormatDisplay(normCode)
+            : opts.PreviewActivationCode;
+
+        var model = new PreviewViewModel
+        {
+            AllowPreviewActivationCode = opts.AllowPreviewActivationCode,
+            PreviewActivationCodeDisplay = previewCodeDisplay,
+            PreviewDurationDays = Math.Clamp(opts.PreviewDurationDays, 1, 365),
+            TotalUniqueDevices = totalUnique,
+            ActiveDevicesCount = activeCount,
+            ExpiredDevicesCount = expiredCount,
+            TotalActivationEvents = totalEvents,
+            NewLast24HoursCount = new24h,
+            NewLast7DaysCount = new7d,
+            TopMotherboards = topMotherboards,
+            Activations = items,
+            SearchQuery = searchQuery,
+            StatusFilter = normalizedStatus,
+            CurrentPage = safePage,
+            PageSize = pageSize,
+            FilteredCount = filteredCount,
+            NowUtc = nowUtc
+        };
+        return this.StackView(model);
+    }
+
+    private static DateTime EnsureUtc(DateTime value) =>
+        value.Kind == DateTimeKind.Utc ? value : DateTime.SpecifyKind(value, DateTimeKind.Utc);
+
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
+    [RenderInNavBar(
+        NavGroupName = "Administration",
+        NavGroupOrder = 9999,
+        CascadedLinksGroupName = "Licensing",
+        CascadedLinksIcon = "shield-check",
+        CascadedLinksOrder = 9997,
+        LinkText = "Verify & Test",
+        LinkOrder = 3)]
     public IActionResult Verify(string? code)
     {
         return this.StackView(new VerifyViewModel
