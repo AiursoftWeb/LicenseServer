@@ -23,6 +23,7 @@
         timeoutNoEmail: 'Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID.',
         scriptLoading: 'Paddle checkout script is still loading. Please try again in a moment.',
         copyCode: 'Copy Code',
+        viewCertificate: 'View Certificate',
         copied: 'Copied!',
         selectCopy: 'Select & Ctrl+C',
         emailSent: 'A copy has also been emailed to __EMAIL__.',
@@ -112,6 +113,7 @@
             email: d.paddleEmail || '',
             initialClaimToken: d.paddleClaimToken || '',
             statusUrl: d.paddleStatusUrl || '/MyLicenses/OrderStatus',
+            certificateUrl: d.paddleCertificateUrl || '/Buy/Certificate',
             myLicensesUrl: d.paddleMyLicensesUrl || '/MyLicenses',
             autoOpen: d.paddleAutoOpen === 'true',
             i18n: {
@@ -126,6 +128,7 @@
                 timeoutNoEmail: d.i18nTimeoutNoEmail || DEFAULT_I18N.timeoutNoEmail,
                 scriptLoading: d.i18nScriptLoading || DEFAULT_I18N.scriptLoading,
                 copyCode: d.i18nCopyCode || DEFAULT_I18N.copyCode,
+                viewCertificate: d.i18nViewCertificate || DEFAULT_I18N.viewCertificate,
                 copied: d.i18nCopied || DEFAULT_I18N.copied,
                 selectCopy: d.i18nSelectCopy || DEFAULT_I18N.selectCopy,
                 emailSent: d.i18nEmailSent || DEFAULT_I18N.emailSent,
@@ -182,7 +185,40 @@
         activeRetryHandler = null;
     }
 
-    function renderGuestDeliveryResult(config, transactionId, data, fallbackEmail) {
+    function openGuestCertificate(config, transactionId, claimToken, licenseId) {
+        if (!config.certificateUrl || !transactionId) {
+            return;
+        }
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = config.certificateUrl;
+        form.target = '_blank';
+        form.style.display = 'none';
+
+        const addField = (name, value) => {
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = name;
+            input.value = value == null ? '' : String(value);
+            form.appendChild(input);
+        };
+
+        const csrf = getAntiForgeryToken();
+        if (csrf) {
+            addField('__RequestVerificationToken', csrf);
+        }
+        addField('TransactionId', transactionId);
+        addField('ClaimToken', claimToken || '');
+        if (licenseId) {
+            addField('LicenseId', licenseId);
+        }
+
+        document.body.appendChild(form);
+        form.submit();
+        document.body.removeChild(form);
+    }
+
+    function renderGuestDeliveryResult(config, transactionId, claimToken, data, fallbackEmail) {
         const card = document.getElementById('paddleDeliveryResult');
         const list = document.getElementById('paddleDeliveryCodesList');
         const txBadge = document.getElementById('paddleDeliveryTransactionBadge');
@@ -199,14 +235,21 @@
         }
 
         list.innerHTML = '';
-        const codes = Array.isArray(data.codes) ? data.codes : [];
-        codes.forEach(code => {
+        const licenseEntries = Array.isArray(data.licenses) && data.licenses.length > 0
+            ? data.licenses
+            : (Array.isArray(data.codes) ? data.codes.map(code => ({ id: 0, code })) : []);
+
+        licenseEntries.forEach(entry => {
+            const code = entry.code || '';
             const row = document.createElement('div');
             row.className = 'd-flex align-items-center justify-content-between gap-3 p-3 bg-body-tertiary border rounded-3 flex-wrap';
 
             const codeEl = document.createElement('code');
             codeEl.className = 'fs-4 fw-bold text-body user-select-all';
             codeEl.textContent = code;
+
+            const actions = document.createElement('div');
+            actions.className = 'd-flex align-items-center gap-2 flex-wrap';
 
             const copyBtn = document.createElement('button');
             copyBtn.type = 'button';
@@ -227,9 +270,21 @@
                     copyBtn.textContent = config.i18n.selectCopy;
                 }
             });
+            actions.appendChild(copyBtn);
+
+            if (transactionId) {
+                const certBtn = document.createElement('button');
+                certBtn.type = 'button';
+                certBtn.className = 'btn btn-primary btn-sm';
+                certBtn.textContent = config.i18n.viewCertificate;
+                certBtn.addEventListener('click', () => {
+                    openGuestCertificate(config, transactionId, claimToken, entry.id || 0);
+                });
+                actions.appendChild(certBtn);
+            }
 
             row.appendChild(codeEl);
-            row.appendChild(copyBtn);
+            row.appendChild(actions);
             list.appendChild(row);
         });
 
@@ -317,7 +372,7 @@
                     const data = await response.json();
                     if (data.fulfilled) {
                         if (config.mode === 'guest') {
-                            renderGuestDeliveryResult(config, transactionId, data, effectiveEmail);
+                            renderGuestDeliveryResult(config, transactionId, claimToken, data, effectiveEmail);
                             return;
                         }
                         const resolvedEmail = (data.customerEmail || effectiveEmail || '').trim();

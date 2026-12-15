@@ -3,6 +3,7 @@ using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.BuyViewModels;
+using CertificateViewModel = Aiursoft.LicenseServer.Models.MyLicensesViewModels.CertificateViewModel;
 using Aiursoft.LicenseServer.Services;
 using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
@@ -19,6 +20,15 @@ public sealed class GuestOrderStatusRequest
     public string? TransactionId { get; set; }
 
     public string? ClaimToken { get; set; }
+}
+
+public sealed class GuestCertificateRequest
+{
+    public string? TransactionId { get; set; }
+
+    public string? ClaimToken { get; set; }
+
+    public int LicenseId { get; set; }
 }
 
 [AllowAnonymous]
@@ -162,13 +172,18 @@ public class BuyController(
             });
         }
 
-        var activeCodes = order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded
+        var activeLicenses = order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded
             ? order.LicenseCodes
                 .Where(c => c.Status == LicenseCodeStatus.Issued)
                 .OrderBy(c => c.Id)
-                .Select(c => LicenseCodeFormatter.FormatDisplay(c.Code))
+                .Select(c => new
+                {
+                    id = c.Id,
+                    code = LicenseCodeFormatter.FormatDisplay(c.Code)
+                })
                 .ToArray()
-            : Array.Empty<string>();
+            : [];
+        var activeCodes = activeLicenses.Select(c => c.code).ToArray();
 
         var supportExpiry = order.LicenseCodes
             .Where(c => c.Status == LicenseCodeStatus.Issued && c.SupportExpiresAtUtc.HasValue)
@@ -182,10 +197,93 @@ public class BuyController(
             fulfilled = order.Status == CommerceOrderStatus.Fulfilled && activeCodes.Length > 0,
             status = order.Status.ToString(),
             codes = activeCodes,
+            licenses = activeLicenses,
             customerEmail = order.CustomerEmail,
             emailSent = order.DeliveryEmailSentAtUtc.HasValue,
             boundToAccount = !string.IsNullOrWhiteSpace(order.UserId),
             supportExpiresAtUtc = supportExpiry == default ? (DateTime?)null : supportExpiry
         });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Certificate(
+        [FromForm] GuestCertificateRequest? request,
+        CancellationToken cancellationToken)
+    {
+        var paddle = await paddleSettingsProvider.GetAsync();
+        if (paddle.IsSandbox)
+        {
+            var canUseSandboxCheckout = User.Identity?.IsAuthenticated == true &&
+                                        (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+            if (!canUseSandboxCheckout)
+            {
+                return Forbid();
+            }
+        }
+
+        if (request == null || string.IsNullOrWhiteSpace(request.TransactionId))
+        {
+            return BadRequest();
+        }
+
+        var trimmedTxId = request.TransactionId.Trim();
+        var order = await db.CommerceOrders
+            .AsNoTracking()
+            .Include(o => o.LicenseCodes)
+            .FirstOrDefaultAsync(
+                o => o.Environment == paddle.Environment &&
+                     o.Channel == LicenseIssueChannel.Paddle &&
+                     o.ProviderTransactionId == trimmedTxId,
+                cancellationToken);
+
+        if (order == null)
+        {
+            return NotFound();
+        }
+
+        var currentUser = User.Identity?.IsAuthenticated == true
+            ? await userManager.GetUserAsync(User)
+            : null;
+        var authorizedByClaim = PaddleWebhookService.VerifyClaimToken(order.ClaimTokenHash, request.ClaimToken);
+        var authorizedByUser = currentUser != null &&
+                               string.Equals(order.UserId, currentUser.Id, StringComparison.Ordinal);
+
+        if (!authorizedByClaim && !authorizedByUser)
+        {
+            return NotFound();
+        }
+
+        if (order.Status is not (CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded))
+        {
+            return NotFound();
+        }
+
+        var activeLicenses = order.LicenseCodes
+            .Where(c => c.Status == LicenseCodeStatus.Issued)
+            .OrderBy(c => c.Id)
+            .ToList();
+        var license = request.LicenseId > 0
+            ? activeLicenses.FirstOrDefault(c => c.Id == request.LicenseId)
+            : activeLicenses.FirstOrDefault();
+
+        if (license == null)
+        {
+            return NotFound();
+        }
+
+        var holderName = !string.IsNullOrWhiteSpace(currentUser?.DisplayName)
+            ? currentUser.DisplayName
+            : order.CustomerEmail;
+
+        var model = CertificateViewModel.FromLicense(
+            license: license,
+            holderName: holderName,
+            orderReference: order.ProviderTransactionId,
+            isSandboxOrder: order.Environment == CommerceEnvironment.Sandbox,
+            backUrl: Url.Action(nameof(Index), "Buy") ?? "/Buy",
+            backLabel: "Back to Checkout");
+
+        return View("~/Views/Shared/LicenseCertificate.cshtml", model);
     }
 }

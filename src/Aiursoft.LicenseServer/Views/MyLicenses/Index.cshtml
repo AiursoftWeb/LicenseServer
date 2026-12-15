@@ -292,30 +292,44 @@ else
                             }
                         </div>
 
-                        <div class="lp-code-pill font-monospace"
-                             data-lp-code-pill
-                             data-lp-masked-code="@maskedCode"
-                             data-lp-full-code="@formattedCode"
-                             data-lp-revealed="false">
-                            <span data-lp-code-display>@maskedCode</span>
-                            <button type="button"
-                                    class="btn-icon"
-                                    data-lp-toggle-code
-                                    title="@Localizer["Show or hide full code"]"
-                                    aria-label="@Localizer["Show or hide full code"]"
-                                    aria-pressed="false">
-                                <span data-lp-icon="show"><i data-lucide="eye" style="width: 15px; height: 15px;"></i></span>
-                                <span data-lp-icon="hide" class="d-none"><i data-lucide="eye-off" style="width: 15px; height: 15px;"></i></span>
-                            </button>
-                            <button type="button"
-                                    class="btn-icon"
-                                    data-lp-copy="@formattedCode"
-                                    data-lp-copied-text="@Localizer["Copied"]"
-                                    title="@Localizer["Copy activation code"]"
-                                    aria-label="@Localizer["Copy activation code"]">
-                                <span data-lp-icon="copy"><i data-lucide="copy" style="width: 15px; height: 15px;"></i></span>
-                                <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 15px; height: 15px;"></i></span>
-                            </button>
+                        <div class="d-flex flex-wrap align-items-center gap-2">
+                            <div class="lp-code-pill font-monospace"
+                                 data-lp-code-pill
+                                 data-lp-masked-code="@maskedCode"
+                                 data-lp-full-code="@formattedCode"
+                                 data-lp-revealed="false">
+                                <span data-lp-code-display>@maskedCode</span>
+                                <button type="button"
+                                        class="btn-icon"
+                                        data-lp-toggle-code
+                                        title="@Localizer["Show or hide full code"]"
+                                        aria-label="@Localizer["Show or hide full code"]"
+                                        aria-pressed="false">
+                                    <span data-lp-icon="show"><i data-lucide="eye" style="width: 15px; height: 15px;"></i></span>
+                                    <span data-lp-icon="hide" class="d-none"><i data-lucide="eye-off" style="width: 15px; height: 15px;"></i></span>
+                                </button>
+                                <button type="button"
+                                        class="btn-icon"
+                                        data-lp-copy="@formattedCode"
+                                        data-lp-copied-text="@Localizer["Copied"]"
+                                        title="@Localizer["Copy activation code"]"
+                                        aria-label="@Localizer["Copy activation code"]">
+                                    <span data-lp-icon="copy"><i data-lucide="copy" style="width: 15px; height: 15px;"></i></span>
+                                    <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 15px; height: 15px;"></i></span>
+                                </button>
+                            </div>
+                            @if (license.Status == LicenseCodeStatus.Issued)
+                            {
+                                <a asp-action="Certificate"
+                                   asp-route-id="@license.Id"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 rounded-pill px-3"
+                                   title="@Localizer["View or print official Certificate of Authenticity"]">
+                                    <i data-lucide="award" style="width: 14px; height: 14px;"></i>
+                                    <span>@Localizer["Certificate"]</span>
+                                </a>
+                            }
                         </div>
                     </div>
 

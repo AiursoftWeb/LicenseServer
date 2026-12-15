@@ -212,4 +212,42 @@ public class MyLicensesController(
             : "Could not update device name.";
         return RedirectToAction(nameof(Index));
     }
+
+    [HttpGet]
+    public async Task<IActionResult> Certificate(int id, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.CommerceOrder)
+            .FirstOrDefaultAsync(
+                c => c.Id == id && c.OwnerUserId == user.Id,
+                cancellationToken);
+
+        if (license == null || license.Status != LicenseCodeStatus.Issued)
+        {
+            return NotFound();
+        }
+
+        var holderName = !string.IsNullOrWhiteSpace(user.DisplayName)
+            ? user.DisplayName
+            : user.Email;
+        var orderRef = license.CommerceOrder?.ProviderTransactionId ?? license.ExternalOrderId;
+        var isSandbox = license.CommerceOrder?.Environment == CommerceEnvironment.Sandbox;
+
+        var model = CertificateViewModel.FromLicense(
+            license: license,
+            holderName: holderName,
+            orderReference: orderRef,
+            isSandboxOrder: isSandbox,
+            backUrl: Url.Action(nameof(Index), "MyLicenses") ?? "/MyLicenses",
+            backLabel: "Back to My Licenses");
+
+        return View("~/Views/Shared/LicenseCertificate.cshtml", model);
+    }
 }

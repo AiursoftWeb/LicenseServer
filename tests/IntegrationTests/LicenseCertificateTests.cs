@@ -1,0 +1,250 @@
+using System.Net;
+using System.Text;
+using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Commerce;
+using Aiursoft.LicenseServer.Services.Licensing;
+using Microsoft.EntityFrameworkCore;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
+
+namespace Aiursoft.LicenseServer.Tests.IntegrationTests;
+
+[TestClass]
+public class CertificateGraphicsTests
+{
+    [TestMethod]
+    public void TestCertificateGraphicsGeneratorsProduceValidSvg()
+    {
+        var barcode = CertificateGraphicsService.GenerateCode128BSvg("A7K9M-2P4XQ-8N3VR-6T0E7");
+        Assert.Contains("<svg", barcode);
+        Assert.Contains("viewBox=", barcode);
+        Assert.Contains("<path fill=\"currentColor\" d=\"M", barcode);
+
+        var qr = CertificateGraphicsService.GenerateQrCodeSvg("https://licenses.anduinos.com/MyLicenses");
+        Assert.Contains("<svg", qr);
+        Assert.Contains("shape-rendering=\"crispEdges\"", qr);
+        Assert.Contains("<path fill=\"currentColor\" d=\"M", qr);
+    }
+}
+
+[TestClass]
+public class LicenseCertificateTests : TestBase
+{
+    private const string TestWebhookSecret = "pdl_ntfset_cert_secret_123456789";
+    private const string TestApiKey = "pdl_live_apikey_cert_123456789";
+    private const string TestClientToken = "live_cert_client_token_abc";
+    private const string TestProPriceId = "pri_01cert_pro_29usd";
+
+    protected override string[] ServerArguments =>
+    [
+        "GlobalSettings:Paddle_Enabled=True",
+        "GlobalSettings:Paddle_Environment=Live",
+        $"GlobalSettings:Paddle_ClientToken={TestClientToken}",
+        $"GlobalSettings:Paddle_ApiKey={TestApiKey}",
+        $"GlobalSettings:Paddle_WebhookSecret={TestWebhookSecret}",
+        $"GlobalSettings:Paddle_ProPriceId={TestProPriceId}"
+    ];
+
+    protected override async Task PrepareServerAsync(IHost server)
+    {
+        var poolService = server.Services.GetRequiredService<LicensePoolService>();
+        await poolService.EnsurePoolInitializedAsync();
+    }
+
+    [TestCleanup]
+    public override async Task CleanServer()
+    {
+        // Reset records touched in the shared InMemory EF database so downstream test classes start clean.
+        if (Server != null)
+        {
+            using var scope = Server.Services.CreateScope();
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var touchedCodes = await db.LicenseCodes
+                .Where(c => c.Status != LicenseCodeStatus.InStock)
+                .ToListAsync();
+            foreach (var code in touchedCodes)
+            {
+                code.Status = LicenseCodeStatus.InStock;
+                code.Channel = LicenseIssueChannel.None;
+                code.OwnerUserId = null;
+                code.IssuedByUserId = null;
+                code.BoundAtUtc = null;
+                code.IssuedAtUtc = null;
+                code.RecipientNote = null;
+                code.ExternalOrderId = null;
+                code.CommerceOrderId = null;
+                code.IssueReason = null;
+                code.RevokedAtUtc = null;
+                code.RevokedReason = null;
+                code.FirstActivatedAtUtc = null;
+                code.SupportStartAtUtc = null;
+                code.SupportExpiresAtUtc = null;
+            }
+
+            db.CommerceWebhookEvents.RemoveRange(await db.CommerceWebhookEvents.ToListAsync());
+            db.CommerceOrders.RemoveRange(await db.CommerceOrders.ToListAsync());
+            db.LicenseAuditLogs.RemoveRange(await db.LicenseAuditLogs.ToListAsync());
+            await db.SaveChangesAsync();
+        }
+
+        await base.CleanServer();
+    }
+
+    [TestMethod]
+    public async Task TestOwnerCertificateAuthorizationAndRevocation()
+    {
+        await LoginAsAdmin();
+
+        LicenseCode activeLicense;
+        LicenseCode refundedLicense;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.SingleAsync(u => u.UserName == "admin");
+
+            activeLicense = await licenseService.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Website,
+                issuedByUserId: admin.Id,
+                ownerUserId: admin.Id,
+                recipientNote: "Anduin Xue",
+                externalOrderId: "ORD-CERT-001",
+                issueReason: "Test active COA",
+                ipAddress: "127.0.0.1");
+
+            refundedLicense = await licenseService.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Paddle,
+                issuedByUserId: admin.Id,
+                ownerUserId: admin.Id,
+                recipientNote: "Anduin Xue",
+                externalOrderId: "ORD-CERT-002",
+                issueReason: "Test refunded COA",
+                ipAddress: "127.0.0.1");
+
+            var entityToRefund = await db.LicenseCodes.SingleAsync(c => c.Id == refundedLicense.Id);
+            entityToRefund.Status = LicenseCodeStatus.Refunded;
+            await db.SaveChangesAsync();
+        }
+
+        // 1. MyLicenses page shows Certificate button for active license, NOT for refunded license
+        var myLicensesHtml = await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync();
+        Assert.Contains($"/MyLicenses/Certificate/{activeLicense.Id}", myLicensesHtml);
+        Assert.DoesNotContain($"/MyLicenses/Certificate/{refundedLicense.Id}", myLicensesHtml);
+
+        // 2. Owner can view Certificate of Authenticity for active license
+        var certResp = await Http.GetAsync($"/MyLicenses/Certificate/{activeLicense.Id}");
+        Assert.AreEqual(HttpStatusCode.OK, certResp.StatusCode);
+        var certHtml = await certResp.Content.ReadAsStringAsync();
+        var formattedKey = LicenseCodeFormatter.FormatDisplay(activeLicense.Code);
+        var maskedKey = LicenseCodeFormatter.FormatMasked(activeLicense.Code);
+        Assert.Contains("Certificate of Authenticity", certHtml);
+        Assert.Contains($"AOS2-{activeLicense.Id:D6}", certHtml);
+        Assert.Contains(formattedKey, certHtml);
+        Assert.Contains(maskedKey, certHtml);
+        Assert.Contains("coa-barcode-svg", certHtml);
+        Assert.Contains("coa-qr-svg", certHtml);
+        Assert.Contains("70mm", certHtml);
+        Assert.Contains("not a tax invoice", certHtml);
+
+        // 3. Refunded license cannot render a genuine certificate
+        var refundedResp = await Http.GetAsync($"/MyLicenses/Certificate/{refundedLicense.Id}");
+        Assert.AreEqual(HttpStatusCode.NotFound, refundedResp.StatusCode);
+
+        // 4. Another user cannot view admin's certificate (404, no info leak)
+        await RegisterAndLoginAsync();
+        var otherUserResp = await Http.GetAsync($"/MyLicenses/Certificate/{activeLicense.Id}");
+        Assert.AreEqual(HttpStatusCode.NotFound, otherUserResp.StatusCode);
+    }
+
+    [TestMethod]
+    public async Task TestGuestCheckoutCertificateFlow()
+    {
+        const string txId = "txn_01guestcerttest00001";
+        const string claimToken = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
+
+        // Fulfill a guest Live Paddle order via signed webhook
+        var payload = new
+        {
+            event_id = "evt_cert_guest_001",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_cert_guest_001",
+            data = new
+            {
+                id = txId,
+                status = "completed",
+                customer_id = "ctm_01guestcert",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    claim_token = claimToken
+                },
+                customer = new { email = "guest-cert@example.com" },
+                items = new[]
+                {
+                    new { quantity = 1, price = new { id = TestProPriceId } }
+                },
+                details = new
+                {
+                    totals = new { subtotal = "2900", tax = "0", total = "2900", currency_code = "USD" }
+                }
+            }
+        };
+
+        var rawBody = JsonConvert.SerializeObject(payload);
+        var ts = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+        var sig = PaddleSignatureVerifier.ComputeSignatureHeader(rawBody, TestWebhookSecret, ts);
+        using (var req = new HttpRequestMessage(HttpMethod.Post, "/api/webhooks/paddle"))
+        {
+            req.Content = new StringContent(rawBody, Encoding.UTF8, "application/json");
+            req.Headers.Add("Paddle-Signature", sig);
+            var webhookResp = await Http.SendAsync(req);
+            Assert.AreEqual(HttpStatusCode.OK, webhookResp.StatusCode);
+        }
+
+        // Fetch CSRF token from anonymous /Buy page
+        var csrf = await GetAntiCsrfToken("/Buy");
+
+        // 1. OrderStatus returns licenses array with id & code
+        using var statusReq = new HttpRequestMessage(HttpMethod.Post, "/Buy/OrderStatus");
+        statusReq.Headers.Add("RequestVerificationToken", csrf);
+        statusReq.Content = new StringContent(
+            JsonConvert.SerializeObject(new { transactionId = txId, claimToken }),
+            Encoding.UTF8,
+            "application/json");
+        var statusResp = await Http.SendAsync(statusReq);
+        Assert.AreEqual(HttpStatusCode.OK, statusResp.StatusCode);
+        var statusJson = JObject.Parse(await statusResp.Content.ReadAsStringAsync());
+        Assert.IsTrue(statusJson["fulfilled"]!.Value<bool>());
+        var licensesArr = statusJson["licenses"] as JArray;
+        Assert.IsNotNull(licensesArr);
+        Assert.HasCount(1, licensesArr);
+        var licenseId = licensesArr[0]["id"]!.Value<int>();
+        var codeText = licensesArr[0]["code"]!.Value<string>()!;
+        Assert.IsGreaterThan(0, licenseId);
+
+        // 2. Guest with valid claimToken can POST /Buy/Certificate and receive COA HTML
+        var certResp = await PostForm("/Buy/Certificate", new Dictionary<string, string>
+        {
+            ["TransactionId"] = txId,
+            ["ClaimToken"] = claimToken,
+            ["LicenseId"] = licenseId.ToString()
+        }, tokenUrl: "/Buy");
+        Assert.AreEqual(HttpStatusCode.OK, certResp.StatusCode);
+        var certHtml = await certResp.Content.ReadAsStringAsync();
+        Assert.Contains("Certificate of Authenticity", certHtml);
+        Assert.Contains(codeText, certHtml);
+        Assert.Contains("guest-cert@example.com", certHtml);
+        Assert.Contains(txId, certHtml);
+
+        // 3. Guest with wrong claimToken gets 404
+        var badClaimResp = await PostForm("/Buy/Certificate", new Dictionary<string, string>
+        {
+            ["TransactionId"] = txId,
+            ["ClaimToken"] = "wrong-claim-token-that-is-long-enough-to-pass-length-check",
+            ["LicenseId"] = licenseId.ToString()
+        }, tokenUrl: "/Buy");
+        Assert.AreEqual(HttpStatusCode.NotFound, badClaimResp.StatusCode);
+    }
+}
