@@ -99,7 +99,7 @@
                 <h4 class="fw-semibold mb-1">@Model.ExpiredDevicesCount.ToString("N0", CultureInfo.InvariantCulture)</h4>
                 @{
                     var expiredPct = Model.TotalUniqueDevices > 0
-                        ? (double)Model.ExpiredDevicesCount * 100.0 / Model.TotalUniqueDevices
+                        ? Model.ExpiredDevicesCount * 100.0 / Model.TotalUniqueDevices
                         : 0.0;
                 }
                 <div class="small text-muted">@expiredPct.ToString("F1", CultureInfo.InvariantCulture)% @Localizer["of unique devices"]</div>
@@ -121,7 +121,7 @@
                 {
                     var label = string.IsNullOrWhiteSpace(hw.MotherboardModel) ? "(Unknown)" : hw.MotherboardModel;
                     var pct = Model.TotalUniqueDevices > 0
-                        ? Math.Clamp((int)Math.Round((double)hw.DeviceCount * 100.0 / Model.TotalUniqueDevices), 2, 100)
+                        ? Math.Clamp((int)Math.Round(hw.DeviceCount * 100.0 / Model.TotalUniqueDevices), 2, 100)
                         : 0;
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="d-flex justify-content-between small mb-1 gap-2">
