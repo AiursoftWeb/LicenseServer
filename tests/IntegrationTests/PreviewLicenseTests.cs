@@ -304,5 +304,35 @@ public class PreviewLicenseEnabledTests : TestBase
         AssertRedirect(redeemResp, "/MyLicenses");
         var myLicensesHtml = await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync();
         Assert.Contains("Preview activation codes are activated directly inside AnduinOS", myLicensesHtml);
+
+        // 7. Non-admin user is denied access to /Licenses/Preview
+        var nonAdminPreviewResp = await Http.GetAsync("/Licenses/Preview");
+        Assert.AreEqual(HttpStatusCode.Redirect, nonAdminPreviewResp.StatusCode);
+
+        // 8. Admin can view /Licenses/Preview read-only dashboard with KPI stats, search, and status filter
+        await LoginAsAdmin();
+        var licensesIndexHtml = await (await Http.GetAsync("/Licenses")).Content.ReadAsStringAsync();
+        Assert.Contains("/Licenses/Preview", licensesIndexHtml);
+
+        var previewAllResp = await Http.GetAsync("/Licenses/Preview");
+        Assert.AreEqual(HttpStatusCode.OK, previewAllResp.StatusCode);
+        var previewAllHtml = await previewAllResp.Content.ReadAsStringAsync();
+        Assert.Contains("Preview Activations", previewAllHtml);
+        Assert.Contains("11111-11111-11111-11111", previewAllHtml);
+        Assert.Contains("preview-xps", previewAllHtml);
+        Assert.Contains("Dell XPS 13", previewAllHtml);
+        Assert.Contains("hw-preview-1", previewAllHtml);
+
+        var activeOnlyHtml = await (await Http.GetAsync("/Licenses/Preview?statusFilter=active")).Content.ReadAsStringAsync();
+        Assert.Contains("preview-xps", activeOnlyHtml);
+        Assert.DoesNotContain("hw-preview-1", activeOnlyHtml);
+
+        var expiredOnlyHtml = await (await Http.GetAsync("/Licenses/Preview?statusFilter=expired")).Content.ReadAsStringAsync();
+        Assert.Contains("hw-preview-1", expiredOnlyHtml);
+        Assert.DoesNotContain("preview-xps", expiredOnlyHtml);
+
+        var searchHtml = await (await Http.GetAsync("/Licenses/Preview?searchQuery=Dell")).Content.ReadAsStringAsync();
+        Assert.Contains("preview-xps", searchHtml);
+        Assert.DoesNotContain("hw-preview-1", searchHtml);
     }
 }
