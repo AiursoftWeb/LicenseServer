@@ -2,6 +2,7 @@ using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.LicensesViewModels;
+using CertificateViewModel = Aiursoft.LicenseServer.Models.MyLicensesViewModels.CertificateViewModel;
 using Aiursoft.LicenseServer.Services;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
@@ -450,5 +451,40 @@ public class LicensesController(
         }
 
         return this.StackView(model);
+    }
+
+    [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
+    [HttpGet]
+    public async Task<IActionResult> Certificate(int id, CancellationToken cancellationToken)
+    {
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.OwnerUser)
+            .Include(c => c.CommerceOrder)
+            .FirstOrDefaultAsync(c => c.Id == id, cancellationToken);
+
+        if (license == null || license.Status != LicenseCodeStatus.Issued)
+        {
+            return NotFound();
+        }
+
+        var holderName = !string.IsNullOrWhiteSpace(license.OwnerUser?.DisplayName)
+            ? license.OwnerUser.DisplayName
+            : !string.IsNullOrWhiteSpace(license.RecipientNote)
+                ? license.RecipientNote
+                : !string.IsNullOrWhiteSpace(license.OwnerUser?.Email)
+                    ? license.OwnerUser.Email
+                    : license.CommerceOrder?.CustomerEmail;
+        var isSandbox = license.CommerceOrder?.Environment == CommerceEnvironment.Sandbox;
+
+        var model = CertificateViewModel.FromLicense(
+            license: license,
+            poolOptions: poolOptions.Value,
+            holderName: holderName,
+            isSandboxOrder: isSandbox,
+            backUrl: Url.Action(nameof(Details), "Licenses", new { id = license.Id }) ?? $"/Licenses/Details/{license.Id}",
+            backLabel: "Back to License Details");
+
+        return View("~/Views/Shared/LicenseCertificate.cshtml", model);
     }
 }

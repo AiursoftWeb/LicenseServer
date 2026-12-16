@@ -1,0 +1,292 @@
+@using System.Globalization
+@model Aiursoft.LicenseServer.Models.MyLicensesViewModels.CertificateViewModel
+@{
+    Layout = null;
+    var issuedDateText = Model.IssuedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    var supportExpiryText = Model.SupportExpiresAtUtc?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+}
+<!DOCTYPE html>
+<html lang="@CultureInfo.CurrentUICulture.Name">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>@Model.ProductEditionName — @Localizer["Certificate of Authenticity"] (@Model.CertificateNumber)</title>
+    <link rel="icon" type="image/svg+xml" href="~/images/anduinos-logo.svg" asp-append-version="true" />
+    <link rel="stylesheet" href="~/styles/license-certificate.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="coa-toolbar" role="toolbar" aria-label="@Localizer["Certificate controls"]">
+        <div class="coa-toolbar-group">
+            <a href="@Model.BackUrl" class="coa-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                <span>@Localizer[Model.BackLabel]</span>
+            </a>
+            <button type="button" class="coa-btn" id="coaCopyKeyBtn" data-key="@Model.FormattedCode" data-label-default="@Localizer["Copy Key"]" data-label-copied="@Localizer["Copied!"]">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <span id="coaCopyKeyLabel">@Localizer["Copy Key"]</span>
+            </button>
+        </div>
+
+        <div class="coa-toolbar-group">
+            <button type="button" class="coa-btn coa-btn-primary" id="coaPrintBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+                <span>@Localizer["Print / Save PDF"]</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="coa-stage">
+        <div class="coa-sheet">
+            <article class="coa-certificate" aria-label="@Localizer["AnduinOS 2 Pro Certificate of Authenticity"]">
+                @* Layer 1: Micro-security guilloche background mesh *@
+                <svg class="coa-bg-pattern" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <pattern id="coaMicroWeave" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M0 20 Q10 10 20 20 T40 20" fill="none" stroke="#93c5fd" stroke-width="0.55" stroke-opacity="0.34" />
+                            <path d="M0 40 Q10 30 20 40 T40 40" fill="none" stroke="#67e8f9" stroke-width="0.5" stroke-opacity="0.28" />
+                            <path d="M20 0 Q30 10 20 20 T20 40" fill="none" stroke="#a5b4fc" stroke-width="0.45" stroke-opacity="0.22" />
+                            <circle cx="20" cy="20" r="0.8" fill="#3b82f6" fill-opacity="0.22" />
+                        </pattern>
+                        <linearGradient id="coaWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.16" />
+                            <stop offset="50%" stop-color="#2563eb" stop-opacity="0.12" />
+                            <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.16" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="1000" height="560" fill="url(#coaMicroWeave)" />
+                    <path d="M0 95 C220 45, 420 145, 650 85 S900 55, 1000 105" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.4" />
+                    <path d="M0 103 C220 53, 420 153, 650 93 S900 63, 1000 113" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.0" />
+                    <path d="M0 455 C240 505, 460 405, 700 470 S900 495, 1000 445" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.4" />
+                    <path d="M0 463 C240 513, 460 413, 700 478 S900 503, 1000 453" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.0" />
+                </svg>
+
+                @* Layer 2: Precision Double Security Border & Corner Medallions *@
+                <svg class="coa-border-svg" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="coaFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0284c7" />
+                            <stop offset="50%" stop-color="#2563eb" />
+                            <stop offset="100%" stop-color="#7c3aed" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="5" y="5" width="990" height="550" rx="5" fill="none" stroke="url(#coaFrameGrad)" stroke-width="1.5" stroke-opacity="0.65" />
+                    <rect x="9.5" y="9.5" width="981" height="541" rx="3" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-dasharray="4 3" stroke-opacity="0.65" />
+                    <g stroke="url(#coaFrameGrad)" stroke-width="1.2" fill="none" stroke-opacity="0.7">
+                        <path d="M5 24 L24 5 M5 16 L16 5" />
+                        <path d="M995 24 L976 5 M995 16 L984 5" />
+                        <path d="M5 536 L24 555 M5 544 L16 555" />
+                        <path d="M995 536 L976 555 M995 544 L984 555" />
+                    </g>
+                </svg>
+
+                @* Layer 3: Centered Ghost AnduinOS Emblem Watermark *@
+                <img src="~/images/anduinos-logo.svg" asp-append-version="true" alt="" class="coa-watermark" aria-hidden="true" />
+
+                @* Layer 4: Iridescent Holographic Security Ribbon *@
+                <div class="coa-holo-ribbon" aria-hidden="true">
+                    <div class="coa-holo-microtext">ANDUINOS 2 PRO &bull; GENUINE &bull; AIURSOFT LIMITED &bull; ANDUINOS 2 PRO &bull; GENUINE</div>
+                </div>
+
+                @if (Model.IsSandboxOrder)
+                {
+                    <div class="coa-sandbox-banner">
+                        @Localizer["Sandbox Test Certificate — Verification Mode Only"]
+                    </div>
+                }
+
+                <div class="coa-content">
+                    @* Header *@
+                    <div class="coa-header">
+                        <div class="coa-brand">
+                            <img src="~/images/anduinos-logo.svg"
+                                 asp-append-version="true"
+                                 alt="AnduinOS"
+                                 class="coa-brand-logo" />
+                            <div>
+                                <div class="coa-kicker">@Localizer["Certificate of Authenticity"]</div>
+                                <div class="coa-title-row">
+                                    <h1 class="coa-title">AnduinOS 2</h1>
+                                    <span class="coa-pro-pill">Pro</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="coa-registry">
+                            <div class="coa-reg-no">@Model.CertificateNumber</div>
+                            <div class="coa-reg-date">@issuedDateText</div>
+                        </div>
+                    </div>
+
+                    @* Center Hero Vault: Product Key & Code 128B Barcode *@
+                    <section class="coa-vault" aria-label="@Localizer["Product Key"]">
+                        <div class="coa-vault-label">@Localizer["Product Key"]</div>
+                        <div class="coa-key-display">@Model.FormattedCode</div>
+                        <div class="coa-barcode-wrap">
+                            @Html.Raw(Model.BarcodeSvg)
+                        </div>
+                        <div class="coa-vault-foot">
+                            <span>@Model.CertificateNumber &middot; @Model.VerificationDigest</span>
+                            <span>@Localizer["Activate once inside AnduinOS 2 Pro setup or About AnduinOS — works offline forever"]</span>
+                        </div>
+                    </section>
+
+                    @* Airy Borderless 3-Column Metadata Strip *@
+                    <section class="coa-specs" aria-label="@Localizer["License Details"]">
+                        <div class="coa-spec-cell">
+                            <div class="coa-spec-label">@Localizer["Licensed To"]</div>
+                            <div class="coa-spec-value">
+                                @(!string.IsNullOrWhiteSpace(Model.HolderName) ? Model.HolderName : Localizer["Authorized Holder"].Value)
+                            </div>
+                        </div>
+
+                        <div class="coa-spec-cell">
+                            <div class="coa-spec-label">@Localizer["Entitlement"]</div>
+                            <div class="coa-spec-value">
+                                @Localizer["AnduinOS 2.x · Up to {0} Devices", Model.MaxActiveDevices]
+                            </div>
+                        </div>
+
+                        <div class="coa-spec-cell">
+                            <div class="coa-spec-label">@Localizer["Official Support"]</div>
+                            <div class="coa-spec-value">
+                                @if (!string.IsNullOrWhiteSpace(supportExpiryText))
+                                {
+                                    @Localizer["Through {0}", supportExpiryText]
+                                }
+                                else
+                                {
+                                    @Localizer["1 Year Included"]
+                                }
+                            </div>
+                        </div>
+                    </section>
+
+                    @* Footer: Guilloche Authenticity Seal + Signature + Scannable Verification QR *@
+                    <footer class="coa-footer">
+                        <div class="coa-issuer-block">
+                            <svg class="coa-seal-svg" viewBox="0 0 120 120" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="coaSealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0284c7" />
+                                        <stop offset="55%" stop-color="#2563eb" />
+                                        <stop offset="100%" stop-color="#7c3aed" />
+                                    </linearGradient>
+                                    <path id="coaSealTextTop" d="M 19,60 A 41,41 0 1,1 101,60" />
+                                    <path id="coaSealTextBot" d="M 14,60 A 46,46 0 1,0 106,60" />
+                                </defs>
+                                <circle cx="60" cy="60" r="56" fill="rgba(239, 246, 255, 0.88)" stroke="url(#coaSealGrad)" stroke-width="2" />
+                                <circle cx="60" cy="60" r="51" fill="none" stroke="url(#coaSealGrad)" stroke-width="0.9" stroke-dasharray="2.5 2.5" />
+                                <circle cx="60" cy="60" r="32" fill="none" stroke="url(#coaSealGrad)" stroke-width="1.2" />
+                                <circle cx="17" cy="60" r="1.6" fill="#0284c7" />
+                                <circle cx="103" cy="60" r="1.6" fill="#0284c7" />
+                                <text font-size="6.8" font-weight="800" fill="#143062" letter-spacing="1.4">
+                                    <textPath href="#coaSealTextTop" startOffset="50%" text-anchor="middle">AIURSOFT LIMITED</textPath>
+                                </text>
+                                <text font-size="6.4" font-weight="700" fill="#0284c7" letter-spacing="1.3">
+                                    <textPath href="#coaSealTextBot" startOffset="50%" text-anchor="middle">GENUINE &bull; HONG KONG</textPath>
+                                </text>
+                                <text x="60" y="57" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0b1c3d" letter-spacing="0.8">AOS2</text>
+                                <text x="60" y="70" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563eb" letter-spacing="1.6">PRO</text>
+                            </svg>
+
+                            <div class="coa-issuer-text">
+                                <svg class="coa-sig-svg" viewBox="0 0 190 36" fill="none" aria-hidden="true">
+                                    <path d="M8 29 C14 14, 21 5, 25 6 C29 7, 26 24, 31 27 C34 29, 39 18, 43 18 C46 18, 46 26, 50 26 C55 26, 61 13, 65 8 C66 6, 62 25, 67 26 C72 27, 76 18, 80 19 C83 20, 82 26, 86 26 C91 26, 94 18, 97 19 C100 20, 100 26, 105 26 C111 26, 118 17, 126 17 C131 17, 128 26, 134 26 C140 26, 149 20, 162 19 C171 18, 178 19, 184 18"
+                                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M12 22 C24 20, 35 20, 44 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                                </svg>
+                                <div class="coa-issuer-name">AIURSOFT LIMITED</div>
+                                <div class="coa-issuer-meta">Anduin Xue &middot; @Localizer["Founder, AnduinOS"]</div>
+                            </div>
+                        </div>
+
+                        <div class="coa-qr-block">
+                            <div class="coa-qr-caption">
+                                <strong>@Localizer["Manage & Verify"]</strong>
+                                <span>licenses.anduinos.com</span>
+                                <span>@Localizer["Scan for portal & support"]</span>
+                            </div>
+                            @Html.Raw(Model.VerificationQrSvg)
+                        </div>
+                    </footer>
+
+                    <div class="coa-legal-note">
+                        @Localizer["This Certificate of Authenticity confirms official software license issuance by AIURSOFT LIMITED. It is not a tax invoice — for payment receipts and VAT/GST invoices, please refer to your Paddle checkout confirmation email. Open-source components remain licensed under GPLv3 and their respective licenses."]
+                    </div>
+                </div>
+            </article>
+
+            @* Cut-out 70mm x 21mm Case Sticker + Minimal Notes *@
+            <section class="coa-cutout-section" aria-label="@Localizer["Cut-out Case Label"]">
+                <div class="coa-cut-line">
+                    <span>&#9986; @Localizer["Case Label · 70mm × 21mm"]</span>
+                </div>
+
+                <div class="coa-cutout-row">
+                    <div class="coa-sticker">
+                        <div class="coa-sticker-holo" aria-hidden="true"></div>
+                        <div class="coa-sticker-main">
+                            <div class="coa-sticker-top">
+                                <div class="coa-sticker-brand">
+                                    <img src="~/images/anduinos-logo.svg" asp-append-version="true" alt="" />
+                                    <span>AnduinOS 2 Pro</span>
+                                </div>
+                                <span class="coa-sticker-tag">@Model.CertificateNumber</span>
+                            </div>
+
+                            <div class="coa-sticker-key">@Model.FormattedCode</div>
+
+                            <div>@Html.Raw(Model.StickerBarcodeSvg)</div>
+
+                            <div class="coa-sticker-foot">
+                                <span>AIURSOFT LIMITED</span>
+                                <span>2.x</span>
+                            </div>
+                        </div>
+                        <div class="coa-sticker-qr-wrap">
+                            @Html.Raw(Model.StickerQrSvg)
+                            <span class="coa-sticker-qr-url">anduinos.com</span>
+                        </div>
+                    </div>
+
+                    <div class="coa-notes-card">
+                        <div class="coa-notes-title">@Localizer["Notes"]</div>
+                        <div class="coa-notes-lines">
+                            <div class="coa-notes-line">@Localizer["Device"]:</div>
+                            <div class="coa-notes-line">@Localizer["Backup"]:</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        (() => {
+            const printBtn = document.getElementById('coaPrintBtn');
+            if (printBtn) {
+                printBtn.addEventListener('click', () => window.print());
+            }
+
+            const copyBtn = document.getElementById('coaCopyKeyBtn');
+            const copyLabel = document.getElementById('coaCopyKeyLabel');
+            if (copyBtn && copyLabel) {
+                copyBtn.addEventListener('click', async () => {
+                    const key = copyBtn.dataset.key || '';
+                    if (!key) return;
+                    try {
+                        await navigator.clipboard.writeText(key);
+                        copyLabel.textContent = copyBtn.dataset.labelCopied || 'Copied!';
+                        window.setTimeout(() => {
+                            copyLabel.textContent = copyBtn.dataset.labelDefault || 'Copy Key';
+                        }, 1800);
+                    } catch {
+                        // Clipboard API may be blocked in non-secure contexts.
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

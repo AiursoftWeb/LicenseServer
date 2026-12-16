@@ -11,6 +11,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -22,7 +23,8 @@ public class MyLicensesController(
     TemplateDbContext db,
     LicenseManagementService licenseService,
     IPaddleSettingsProvider paddleSettingsProvider,
-    PaddleWebhookService paddleWebhookService) : Controller
+    PaddleWebhookService paddleWebhookService,
+    IOptions<LicensePoolOptions> poolOptions) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -211,5 +213,42 @@ public class MyLicensesController(
             ? "Device name updated."
             : "Could not update device name.";
         return RedirectToAction(nameof(Index));
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> Certificate(int id, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var license = await db.LicenseCodes
+            .AsNoTracking()
+            .Include(c => c.CommerceOrder)
+            .FirstOrDefaultAsync(
+                c => c.Id == id && c.OwnerUserId == user.Id,
+                cancellationToken);
+
+        if (license == null || license.Status != LicenseCodeStatus.Issued)
+        {
+            return NotFound();
+        }
+
+        var holderName = !string.IsNullOrWhiteSpace(user.DisplayName)
+            ? user.DisplayName
+            : user.Email;
+        var isSandbox = license.CommerceOrder?.Environment == CommerceEnvironment.Sandbox;
+
+        var model = CertificateViewModel.FromLicense(
+            license: license,
+            poolOptions: poolOptions.Value,
+            holderName: holderName,
+            isSandboxOrder: isSandbox,
+            backUrl: Url.Action(nameof(Index), "MyLicenses") ?? "/MyLicenses",
+            backLabel: "Back to My Licenses");
+
+        return View("~/Views/Shared/LicenseCertificate.cshtml", model);
     }
 }

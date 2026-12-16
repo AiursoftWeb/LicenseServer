@@ -24,5 +24,11 @@ public class LicensePoolOptions
 
     public int PreviewDurationDays { get; set; } = 30;
 
+    public decimal CertificateNumberScale { get; set; } = 1.0m;
+
+    public long CertificateNumberOffset { get; set; }
+
+    public string CertificateNumberSalt { get; set; } = string.Empty;
+
     public bool AutoInitializeOnStartup { get; set; } = true;
 }

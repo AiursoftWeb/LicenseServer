@@ -1,0 +1,882 @@
+/* AnduinOS 2 Pro — Certificate of Authenticity (Style B: Modern Ice-Blue / Cyan-Violet Geek) */
+
+:root {
+    --coa-bg-screen: #0b1222;
+    --coa-paper-top: #fbfdff;
+    --coa-paper-mid: #f4f9ff;
+    --coa-paper-bot: #eef5fe;
+    --coa-ink-deep: #0b1c3d;
+    --coa-ink-primary: #143062;
+    --coa-ink-muted: #4b6186;
+    --coa-blue: #2563eb;
+    --coa-ice: #38bdf8;
+    --coa-cyan: #06b6d4;
+    --coa-violet: #7c3aed;
+    --coa-border: #bfdbfe;
+    --coa-border-strong: #1d4ed8;
+    --coa-font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+    --coa-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--coa-font-sans);
+    color: var(--coa-ink-deep);
+    background:
+        radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.18), transparent 44%),
+        radial-gradient(circle at 82% 88%, rgba(124, 58, 237, 0.2), transparent 46%),
+        linear-gradient(160deg, #091021 0%, #0f1b36 55%, #0c1428 100%);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Screen-only Floating Toolbar ---------- */
+
+.coa-toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 24px;
+    background: rgba(11, 18, 34, 0.84);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    color: #e2e8f0;
+}
+
+.coa-toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.coa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: rgba(30, 41, 59, 0.72);
+    color: #f1f5f9;
+    transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+
+.coa-btn:hover {
+    background: rgba(51, 65, 85, 0.88);
+    border-color: rgba(125, 211, 252, 0.55);
+}
+
+.coa-btn-primary {
+    background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
+    border-color: rgba(125, 211, 252, 0.45);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
+
+.coa-btn-primary:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #0e7490 100%);
+    border-color: rgba(186, 230, 253, 0.75);
+}
+
+/* ---------- Print Canvas Wrapper ---------- */
+
+.coa-stage {
+    padding: 28px 20px 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.coa-sheet {
+    width: 100%;
+    max-width: 1040px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow:
+        0 30px 80px rgba(2, 6, 23, 0.6),
+        0 0 0 1px rgba(186, 230, 253, 0.25);
+}
+
+/* ---------- Main Certificate Frame ---------- */
+
+.coa-certificate {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    background:
+        radial-gradient(ellipse at 50% 42%, rgba(255, 255, 255, 0.96) 0%, rgba(241, 247, 255, 0.94) 55%, rgba(226, 239, 254, 0.95) 100%);
+    border: 1.5px solid #93c5fd;
+    padding: 24px 28px 20px 58px;
+    color: var(--coa-ink-deep);
+}
+
+/* Subtle Guilloche & Micro-Grid Security Paper Layer */
+.coa-bg-pattern {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.72;
+}
+
+/* Outer Double Guilloche Vector Border */
+.coa-border-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Centered Ghost Watermark */
+.coa-watermark {
+    position: absolute;
+    left: 52%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 340px;
+    height: 340px;
+    opacity: 0.045;
+    pointer-events: none;
+    z-index: 1;
+    filter: saturate(0.8);
+}
+
+/* ---------- Iridescent Holographic Security Ribbon (Left Edge) ---------- */
+
+.coa-holo-ribbon {
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 16px;
+    width: 24px;
+    z-index: 3;
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid rgba(56, 189, 248, 0.6);
+    background:
+        repeating-linear-gradient(
+            -35deg,
+            rgba(255, 255, 255, 0.32) 0px,
+            rgba(255, 255, 255, 0.32) 4px,
+            rgba(255, 255, 255, 0) 4px,
+            rgba(255, 255, 255, 0) 11px
+        ),
+        linear-gradient(
+            180deg,
+            #0284c7 0%,
+            #38bdf8 16%,
+            #a78bfa 32%,
+            #22d3ee 48%,
+            #60a5fa 64%,
+            #c084fc 80%,
+            #0ea5e9 100%
+        );
+    background-size: 100% 100%, 100% 220%;
+    box-shadow:
+        inset 0 0 8px rgba(255, 255, 255, 0.65),
+        0 0 12px rgba(56, 189, 248, 0.28);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .coa-holo-ribbon {
+        animation: coaHoloShift 9s ease-in-out infinite alternate;
+    }
+}
+
+@keyframes coaHoloShift {
+    0% {
+        background-position: 0 0, 0 0%;
+    }
+    100% {
+        background-position: 0 0, 0 100%;
+    }
+}
+
+.coa-holo-ribbon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.28) 0px,
+        rgba(255, 255, 255, 0.28) 14px,
+        rgba(15, 23, 42, 0.14) 14px,
+        rgba(15, 23, 42, 0.14) 28px
+    );
+    mix-blend-mode: overlay;
+}
+
+.coa-holo-microtext {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: var(--coa-font-mono);
+    font-size: 7.5px;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 2px rgba(15, 23, 42, 0.45);
+    white-space: nowrap;
+    overflow: hidden;
+    user-select: none;
+}
+
+/* ---------- Sandbox Watermark Banner (only for Sandbox orders) ---------- */
+
+.coa-sandbox-banner {
+    position: relative;
+    z-index: 4;
+    margin-bottom: 12px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px dashed #d97706;
+    color: #92400e;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* ---------- Inner Content Layer ---------- */
+
+.coa-content {
+    position: relative;
+    z-index: 4;
+}
+
+/* Header */
+.coa-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(37, 99, 235, 0.22);
+}
+
+.coa-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.coa-brand-logo {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 3px 8px rgba(37, 99, 235, 0.22));
+}
+
+.coa-kicker {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: #0284c7;
+    margin-bottom: 3px;
+}
+
+.coa-title-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.coa-title {
+    margin: 0;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--coa-ink-deep);
+    line-height: 1.05;
+}
+
+.coa-pro-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: linear-gradient(135deg, #2563eb 0%, #06b6d4 55%, #7c3aed 100%);
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+}
+
+.coa-subtitle {
+    margin: 4px 0 0;
+    font-size: 11.5px;
+    color: var(--coa-ink-muted);
+    letter-spacing: 0.02em;
+}
+
+/* Right Registry Stamp */
+.coa-registry {
+    text-align: right;
+    flex-shrink: 0;
+    padding-top: 2px;
+}
+
+.coa-reg-no {
+    font-family: var(--coa-font-mono);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--coa-ink-deep);
+}
+
+.coa-reg-date {
+    margin-top: 3px;
+    font-family: var(--coa-font-mono);
+    font-size: 11px;
+    color: var(--coa-ink-muted);
+    letter-spacing: 0.06em;
+}
+
+/* ---------- Center Hero Key Vault ---------- */
+
+.coa-vault {
+    position: relative;
+    margin: 20px 0 18px;
+    padding: 18px 24px 14px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    box-shadow:
+        inset 0 0 0 3px rgba(219, 234, 254, 0.55),
+        0 6px 20px rgba(15, 42, 92, 0.06);
+    text-align: center;
+}
+
+/* Precision corner brackets on the vault */
+.coa-vault::before,
+.coa-vault::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-color: #2563eb;
+    border-style: solid;
+    pointer-events: none;
+}
+
+.coa-vault::before {
+    top: -1px;
+    left: -1px;
+    border-width: 2.5px 0 0 2.5px;
+    border-top-left-radius: 10px;
+}
+
+.coa-vault::after {
+    bottom: -1px;
+    right: -1px;
+    border-width: 0 2.5px 2.5px 0;
+    border-bottom-right-radius: 10px;
+}
+
+.coa-vault-label {
+    margin-bottom: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #2563eb;
+}
+
+.coa-key-display {
+    font-family: var(--coa-font-mono);
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--coa-ink-deep);
+    padding: 4px 8px 10px;
+    user-select: all;
+    line-height: 1.15;
+    word-break: break-all;
+}
+
+.coa-barcode-wrap {
+    max-width: 460px;
+    margin: 2px auto 8px;
+    padding: 4px 10px;
+    background: #ffffff;
+    border-radius: 4px;
+}
+
+.coa-barcode-svg {
+    display: block;
+    width: 100%;
+    height: 44px;
+    color: #0b1936;
+}
+
+.coa-vault-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(147, 197, 253, 0.7);
+    font-family: var(--coa-font-mono);
+    font-size: 9.5px;
+    color: var(--coa-ink-muted);
+    letter-spacing: 0.05em;
+}
+
+/* ---------- Airy 3-Column Metadata Strip ---------- */
+
+.coa-specs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0 4px 18px;
+    padding: 10px 6px;
+    border-top: 1px solid rgba(147, 197, 253, 0.45);
+    border-bottom: 1px solid rgba(147, 197, 253, 0.45);
+}
+
+.coa-spec-cell {
+    padding: 2px 6px;
+}
+
+.coa-spec-label {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #0284c7;
+    margin-bottom: 4px;
+}
+
+.coa-spec-value {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--coa-ink-deep);
+    line-height: 1.3;
+    word-break: break-word;
+}
+
+/* ---------- Footer: Seal, Issuer Signature & Verification QR ---------- */
+
+.coa-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-top: 4px;
+}
+
+.coa-issuer-block {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.coa-seal-svg {
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+}
+
+.coa-issuer-text {
+    min-width: 0;
+}
+
+.coa-signature-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.coa-sig-svg {
+    height: 28px;
+    width: auto;
+    color: #143062;
+    display: block;
+}
+
+.coa-issuer-name {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--coa-ink-deep);
+}
+
+.coa-issuer-meta {
+    font-size: 10px;
+    color: var(--coa-ink-muted);
+    line-height: 1.45;
+}
+
+.coa-qr-block {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 10px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(147, 197, 253, 0.8);
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.coa-qr-caption {
+    text-align: right;
+    font-size: 10px;
+    line-height: 1.45;
+    color: var(--coa-ink-muted);
+}
+
+.coa-qr-caption strong {
+    display: block;
+    font-size: 10.5px;
+    color: var(--coa-ink-deep);
+}
+
+.coa-qr-caption span {
+    display: block;
+}
+
+.coa-qr-svg {
+    width: 58px;
+    height: 58px;
+    color: var(--coa-ink-deep);
+    display: block;
+    border-radius: 3px;
+}
+
+.coa-legal-note {
+    margin-top: 10px;
+    font-size: 9.2px;
+    color: #5b7297;
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* ---------- Cut-out Strip: Exact 70mm x 21mm Case Sticker + Backup Notes ---------- */
+
+.coa-cutout-section {
+    margin-top: 14px;
+}
+
+.coa-cut-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #64748b;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.coa-cut-line::before,
+.coa-cut-line::after {
+    content: "";
+    flex: 1;
+    border-top: 1.5px dashed #94a3b8;
+}
+
+.coa-cutout-row {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.coa-sticker-shell {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.coa-sticker-dim {
+    font-family: var(--coa-font-mono);
+    font-size: 9px;
+    color: #64748b;
+    letter-spacing: 0.08em;
+}
+
+/* Physical 70mm x 21mm Case Sticker */
+.coa-sticker {
+    position: relative;
+    width: 70mm;
+    height: 21mm;
+    border-radius: 2mm;
+    overflow: hidden;
+    border: 0.35mm solid #60a5fa;
+    background:
+        radial-gradient(circle at 80% 25%, rgba(124, 58, 237, 0.12), transparent 55%),
+        linear-gradient(135deg, #f8fbff 0%, #e0f2fe 52%, #ede9fe 100%);
+    display: flex;
+    align-items: stretch;
+    padding: 1.3mm 1.8mm 1.3mm 6.2mm;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+}
+
+.coa-sticker-holo {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 4.5mm;
+    background:
+        repeating-linear-gradient(
+            -35deg,
+            rgba(255, 255, 255, 0.35) 0mm,
+            rgba(255, 255, 255, 0.35) 0.9mm,
+            transparent 0.9mm,
+            transparent 2mm
+        ),
+        linear-gradient(180deg, #0284c7, #38bdf8, #a78bfa, #22d3ee, #2563eb);
+    border-right: 0.25mm solid rgba(255, 255, 255, 0.7);
+}
+
+.coa-sticker-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-right: 1.4mm;
+}
+
+.coa-sticker-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1mm;
+}
+
+.coa-sticker-brand {
+    display: flex;
+    align-items: center;
+    gap: 1mm;
+    font-size: 2.6mm;
+    font-weight: 800;
+    color: var(--coa-ink-deep);
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+
+.coa-sticker-brand img {
+    width: 3.2mm;
+    height: 3.2mm;
+}
+
+.coa-sticker-tag {
+    font-family: var(--coa-font-mono);
+    font-size: 1.75mm;
+    font-weight: 700;
+    color: #0369a1;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.coa-sticker-key {
+    font-family: var(--coa-font-mono);
+    font-size: 2.55mm;
+    font-weight: 800;
+    color: #0b1936;
+    letter-spacing: 0.04em;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 0.45mm 1mm;
+    border-radius: 0.7mm;
+    border: 0.2mm solid rgba(96, 165, 250, 0.65);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.coa-sticker-barcode-svg {
+    display: block;
+    width: 100%;
+    height: 3.8mm;
+    color: #0b1936;
+}
+
+.coa-sticker-foot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.55mm;
+    color: #475569;
+    font-family: var(--coa-font-mono);
+    white-space: nowrap;
+}
+
+.coa-sticker-qr-wrap {
+    width: 12.2mm;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5mm;
+}
+
+.coa-sticker-qr-svg {
+    width: 11.4mm;
+    height: 11.4mm;
+    color: #0b1936;
+    border-radius: 0.6mm;
+    border: 0.2mm solid rgba(147, 197, 253, 0.8);
+}
+
+.coa-sticker-qr-url {
+    font-size: 1.45mm;
+    font-family: var(--coa-font-mono);
+    color: #0369a1;
+    font-weight: 700;
+}
+
+/* Physical Backup Notes Card next to the sticker */
+.coa-notes-card {
+    flex: 1;
+    min-width: 240px;
+    border: 1px dashed #93c5fd;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background: #f8fbff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.coa-notes-title {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #0284c7;
+}
+
+.coa-notes-lines {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 18px;
+}
+
+.coa-notes-line {
+    border-bottom: 1px dotted #94a3b8;
+    padding-bottom: 4px;
+    font-size: 9.5px;
+    color: #64748b;
+}
+
+/* ---------- Responsive Screen Layout ---------- */
+
+@media (max-width: 780px) {
+    .coa-certificate {
+        padding: 18px 16px 16px 46px;
+    }
+
+    .coa-key-display {
+        font-size: 20px;
+        letter-spacing: 0.08em;
+    }
+
+    .coa-specs {
+        grid-template-columns: 1fr;
+    }
+
+    .coa-header,
+    .coa-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coa-registry {
+        text-align: left;
+    }
+}
+
+/* ---------- Exact Single-Page A4 / Letter Landscape Print Styles ---------- */
+
+@page {
+    size: A4 landscape;
+    margin: 9mm;
+}
+
+@media print {
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    html,
+    body {
+        background: #ffffff !important;
+        min-height: auto;
+    }
+
+    .coa-toolbar {
+        display: none !important;
+    }
+
+    .coa-stage {
+        padding: 0 !important;
+        display: block;
+    }
+
+    .coa-sheet {
+        max-width: none !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .coa-holo-ribbon {
+        animation: none !important;
+    }
+
+    .coa-certificate {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .coa-cutout-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}

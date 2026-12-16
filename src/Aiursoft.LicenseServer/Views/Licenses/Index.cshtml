@@ -377,7 +377,13 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
                                     <span>-</span>
                                 }
                             </td>
-                            <td class="text-end">
+                            <td class="text-end text-nowrap">
+                                @if (item.Status == LicenseCodeStatus.Issued)
+                                {
+                                    <a asp-action="Certificate" asp-route-id="@item.Id" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-info me-1" title="@Localizer["Print Certificate of Authenticity"]">
+                                        <i class="align-middle" data-lucide="award" style="width: 14px; height: 14px;"></i>
+                                    </a>
+                                }
                                 <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary">
                                     <i class="align-middle me-1" data-lucide="arrow-right" style="width: 14px; height: 14px;"></i> @Localizer["Details"]
                                 </a>
