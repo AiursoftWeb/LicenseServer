@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>Aktivierungen</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>Nur aktiv</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>Aktive Vorschauen</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Alle Status</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Geschlossen</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>Geräte-ID kopieren</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Gerät</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Dauer</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Abgelaufen</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>Nur abgelaufen</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>Abgelaufene Vorschauen</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>Läuft ab am</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>Erstmals aktiviert</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Letzte</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>Letzte 24 Std.</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>Letzte 7 T</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Letzte IP</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Lizenzpool</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>Mainboard / Hardware</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Nächste</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>Keine Vorschauaktivierungen gefunden.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Offen</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Seite</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>Vorschau-Aktivierungen</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>Vorschau-Programm</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>Schreibgeschützter Überblick über eindeutige Geräte, die über den AnduinOS 2 Pro Public Preview-Code aktiviert wurden. Verbraucht keine Lizenzen des bezahlten Bestands und gewährt keine offiziellen Support-Tickets.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Aktualisieren</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>Hostname, Mainboard, IP oder Geräte-Hash durchsuchen...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>Anzeige</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>Top-Hardwaremodelle</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>Gesamtanzahl der Aktivierungsereignisse</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>Eindeutige Vorschau-Geräte</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>Eindeutige Geräte</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>Tage übrig</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>Tage</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>eindeutiger Geräte</value>
+  </data>
+
+</root>
