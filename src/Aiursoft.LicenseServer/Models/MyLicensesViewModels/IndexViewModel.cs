@@ -36,6 +36,8 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public bool AutoOpenCheckout { get; set; }
 
+    public bool AutoOpenRedeem { get; set; }
+
     [Display(Name = "Activation Code")]
     [MaxLength(64)]
     public string? RedeemCodeInput { get; set; }

@@ -21,7 +21,7 @@ public class CertificateGraphicsTests
         Assert.Contains("viewBox=", barcode);
         Assert.Contains("<path fill=\"currentColor\" d=\"M", barcode);
 
-        var qr = CertificateGraphicsService.GenerateQrCodeSvg("https://licenses.anduinos.com/MyLicenses");
+        var qr = CertificateGraphicsService.GenerateQrCodeSvg("https://licenses.anduinos.com/MyLicenses?redeem=true");
         Assert.Contains("<svg", qr);
         Assert.Contains("shape-rendering=\"crispEdges\"", qr);
         Assert.Contains("<path fill=\"currentColor\" d=\"M", qr);
@@ -321,5 +321,24 @@ public class LicenseCertificateTests : TestBase
         await RegisterAndLoginAsync();
         var deniedResp = await Http.GetAsync($"/Licenses/Certificate/{giftLicense.Id}");
         Assert.AreEqual(HttpStatusCode.Redirect, deniedResp.StatusCode);
+    }
+
+    [TestMethod]
+    public async Task TestQrRedeemDeepLinkPreservesReturnUrlAndAutoOpensModal()
+    {
+        // 1. Anonymous visitor scanning QR (?redeem=true) is redirected to login with ReturnUrl preserved
+        var anonResp = await Http.GetAsync("/MyLicenses?redeem=true");
+        Assert.AreEqual(HttpStatusCode.Redirect, anonResp.StatusCode);
+        var location = anonResp.Headers.Location?.OriginalString ?? string.Empty;
+        Assert.Contains("ReturnUrl=%2FMyLicenses%3Fredeem%3Dtrue", location);
+
+        // 2. Signed-in user visiting /MyLicenses?redeem=true gets data-lp-auto-open="true" on redeemCodeModal
+        await LoginAsAdmin();
+        var autoHtml = await (await Http.GetAsync("/MyLicenses?redeem=true")).Content.ReadAsStringAsync();
+        Assert.Contains("id=\"redeemCodeModal\" data-lp-auto-open=\"true\"", autoHtml);
+
+        // 3. Signed-in user visiting plain /MyLicenses does not auto-open the modal
+        var normalHtml = await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync();
+        Assert.Contains("id=\"redeemCodeModal\" data-lp-auto-open=\"false\"", normalHtml);
     }
 }

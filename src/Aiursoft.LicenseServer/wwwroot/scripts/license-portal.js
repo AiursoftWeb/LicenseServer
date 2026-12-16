@@ -140,6 +140,9 @@
                 const input = redeemModal.querySelector('input[name="redeemCodeInput"]');
                 if (input) input.focus();
             });
+            if (redeemModal.dataset.lpAutoOpen === 'true' && window.bootstrap && window.bootstrap.Modal) {
+                window.bootstrap.Modal.getOrCreateInstance(redeemModal).show();
+            }
         }
     });
 

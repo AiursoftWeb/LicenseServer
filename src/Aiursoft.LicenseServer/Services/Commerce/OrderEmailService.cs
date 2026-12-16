@@ -154,9 +154,10 @@ public class OrderEmailService(
         var supportExpiryText = supportExpiry != default
             ? supportExpiry.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + " UTC"
             : "1 year from purchase";
-        var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
-        const string docsUrl = "https://docs.anduinos.com";
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
+        var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
+        var certificatePortalUrl = isBound ? myLicensesUrl : $"{myLicensesUrl}?redeem=true";
+        const string docsUrl = "https://docs.anduinos.com";
 
         // Plain-text version
         var text = new StringBuilder();
@@ -179,6 +180,7 @@ public class OrderEmailService(
         text.AppendLine();
         text.AppendLine($"Installation Guide: {docsUrl}");
         text.AppendLine($"Manage Devices & Support: {myLicensesUrl}");
+        text.AppendLine($"Printable Certificate of Authenticity: {certificatePortalUrl}");
         if (isBound)
         {
             text.AppendLine("Account: Linked to your Aiursoft account.");
@@ -276,6 +278,9 @@ public class OrderEmailService(
                       </td>
                     </tr>
                   </table>
+                  <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
+                    Want to print your official <strong>Certificate of Authenticity</strong> &amp; 70&times;21mm case label? <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">Open your license portal</a> to view or print anytime.
+                  </p>
                   <h2 style="margin:0 0 10px;font-size:14px;line-height:1.5;color:#102a43;">Order Summary</h2>
                   <table width="100%" cellspacing="0" cellpadding="0" style="width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6;">
                     {{summaryRows}}

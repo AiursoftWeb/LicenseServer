@@ -595,7 +595,7 @@ else
 }
 
 <!-- Redeem Activation Code Modal -->
-<div class="modal fade" id="redeemCodeModal" tabindex="-1" aria-labelledby="redeemCodeModalLabel" aria-hidden="true">
+<div class="modal fade" id="redeemCodeModal" data-lp-auto-open="@(Model.AutoOpenRedeem ? "true" : "false")" tabindex="-1" aria-labelledby="redeemCodeModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
             <form asp-action="Redeem" method="post">
