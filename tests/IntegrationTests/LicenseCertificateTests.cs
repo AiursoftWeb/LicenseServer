@@ -173,7 +173,8 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains("coa-barcode-svg", certHtml);
         Assert.Contains("coa-qr-svg", certHtml);
         Assert.Contains("70mm", certHtml);
-        Assert.Contains("Not a tax invoice", certHtml);
+        Assert.Contains("not a tax invoice", certHtml);
+        Assert.Contains("GPLv3", certHtml);
         Assert.DoesNotContain("coaShareSafeToggle", certHtml);
 
         // 3. Refunded license cannot render a genuine certificate
@@ -267,7 +268,8 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains(codeText, certHtml);
         Assert.Contains("guest-cert@example.com", certHtml);
         Assert.Contains($"AOS2-{licenseId:D6}", certHtml);
-        Assert.Contains("Not a tax invoice", certHtml);
+        Assert.Contains("not a tax invoice", certHtml);
+        Assert.Contains("GPLv3", certHtml);
 
         // 3. Guest with wrong claimToken gets 404
         var badClaimResp = await PostForm("/Buy/Certificate", new Dictionary<string, string>
