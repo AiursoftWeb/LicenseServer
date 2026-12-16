@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>التفعيلات</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>النشطة فقط</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>المعاينات النشطة</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>جميع الحالات</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>مغلق</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>نسخ معرف الجهاز</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>الجهاز</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>المدة</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>منتهي الصلاحية</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>المنتهية فقط</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>المعاينات المنتهية</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>تنتهي في</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>تصفية</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>أول تفعيل</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>آخر</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>آخر 24 ساعة</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>آخر ٧ أيام</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>آخر عنوان IP</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>مجموعة التراخيص</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>اللوحة الأم / العتاد</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>التالي</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>لم يتم العثور على أي تفعيلات معاينة.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>مفتوح</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>صفحة</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>معاينة التفعيلات</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>برنامج المعاينة</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>السابق</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>نظرة عامة للقراءة فقط على الأجهزة الفريدة التي تم تفعيلها عبر رمز معاينة AnduinOS 2 Pro العامة. لا يستهلك مخزون تراخيص الدفع ولا يمنح تذاكر دعم رسمية.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>إعادة تعيين</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>ابحث عن اسم المضيف، أو اللوحة الأم، أو عنوان IP، أو تجزئة الجهاز...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>عرض</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>أعلى نماذج الأجهزة</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>إجمالي أحداث التفعيل</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>أجهزة المعاينة الفريدة</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>أجهزة فريدة</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>يوم متبقٍ</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>أيام</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>لأجهزة فريدة</value>
+  </data>
+
+</root>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>Ενεργοποιήσεις</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργό</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>Μόνο Ενεργά</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>Ενεργές Προεπισκοπήσεις</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Όλες οι Καταστάσεις</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Κλειστό</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>Αντιγραφή αναγνωριστικού συσκευής</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Συσκευή</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Διάρκεια</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Ληγμενο</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>Μόνο ληγμένες</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>Ληγμένες Προεπισκοπήσεις</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>Λήξη</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Φίλτρο</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>Πρώτη Ενεργοποίηση</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Τελευταία</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>Τελευταίες 24 ώρες</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>Τελευταίες 7 ημέρες</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Τελευταίο IP</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Πηγή Αδειών</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>Κοινοβόριο / Υλικό</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>Δεν βρέθηκαν προεπισκοπήσεις ενεργοποιήσεων.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Ανοιχτό</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Σελίδα</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>Προεπισκοπήσεις Ενεργοποιήσεων</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>Πρόγραμμα Προεπισκόπησης</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Προηγούμενο</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>Μόνο για ανάγνωση: επισκόπηση των μοναδικών συσκευών που ενεργοποιήθηκαν μέσω του κωδικού δημόσιας προεπισκόπησης AnduinOS 2 Pro. Δεν καταναλώνει αποθέματα πληρωμένων αδειών ούτε χορηγεί επίσημα εισιτήρια υποστήριξης.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Ανανέωση</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>Αναζήτηση ονόματος υπολογιστή, mainboard, IP ή hash συσκευής...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>Κορυφαία Μοντέλα Υλικού</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>Συνολικά συμβάντα ενεργοποίησης</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>Μοναδικές Συσκευές Προεπισκόπησης</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>Μοναδικές συσκευές</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>μέρες απομένουν</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>ημέρες</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>μοναδικών συσκευών</value>
+  </data>
+
+</root>
