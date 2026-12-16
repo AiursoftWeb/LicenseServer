@@ -443,11 +443,19 @@ body {
     color: #0b1936;
 }
 
-.coa-vault-id {
+.coa-vault-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(147, 197, 253, 0.7);
     font-family: var(--coa-font-mono);
     font-size: 9.5px;
     color: var(--coa-ink-muted);
-    letter-spacing: 0.12em;
+    letter-spacing: 0.05em;
 }
 
 /* ---------- Airy 3-Column Metadata Strip ---------- */

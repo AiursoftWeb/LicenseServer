@@ -53,7 +53,7 @@ public class CertificateGraphicsTests
         // Consecutive gaps vary unpredictably rather than staying constant
         Assert.IsGreaterThanOrEqualTo(4, seenGaps.Count);
         // Scale ratio stays tightly centered around 3.3x
-        var ratio = (double)(prev - 10) / 5000.0;
+        var ratio = (prev - 10) / 5000.0;
         Assert.IsTrue(ratio is >= 3.25 and <= 3.35, $"Unexpected average ratio: {ratio}");
     }
 }

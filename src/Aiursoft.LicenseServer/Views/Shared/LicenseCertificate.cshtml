@@ -125,7 +125,10 @@
                         <div class="coa-barcode-wrap">
                             @Html.Raw(Model.BarcodeSvg)
                         </div>
-                        <div class="coa-vault-id">@Model.CertificateNumber &middot; @Model.VerificationDigest</div>
+                        <div class="coa-vault-foot">
+                            <span>@Model.CertificateNumber &middot; @Model.VerificationDigest</span>
+                            <span>@Localizer["Activate once inside AnduinOS 2 Pro setup or About AnduinOS — works offline forever"]</span>
+                        </div>
                     </section>
 
                     @* Airy Borderless 3-Column Metadata Strip *@
@@ -200,7 +203,9 @@
 
                         <div class="coa-qr-block">
                             <div class="coa-qr-caption">
-                                <strong>licenses.anduinos.com</strong>
+                                <strong>@Localizer["Manage & Verify"]</strong>
+                                <span>licenses.anduinos.com</span>
+                                <span>@Localizer["Scan for portal & support"]</span>
                             </div>
                             @Html.Raw(Model.VerificationQrSvg)
                         </div>
