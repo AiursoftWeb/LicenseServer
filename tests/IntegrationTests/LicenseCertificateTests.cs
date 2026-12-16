@@ -280,4 +280,46 @@ public class LicenseCertificateTests : TestBase
         }, tokenUrl: "/Buy");
         Assert.AreEqual(HttpStatusCode.NotFound, badClaimResp.StatusCode);
     }
+
+    [TestMethod]
+    public async Task TestAdminCanPrintCertificateForUnboundGiftCodeAndNonAdminIsDenied()
+    {
+        await LoginAsAdmin();
+
+        LicenseCode giftLicense;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.SingleAsync(u => u.UserName == "admin");
+
+            giftLicense = await licenseService.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Gift,
+                issuedByUserId: admin.Id,
+                ownerUserId: null,
+                recipientNote: "Community Friend",
+                issueReason: "Community giveaway",
+                ipAddress: "127.0.0.1");
+        }
+
+        // 1. Admin sees Certificate link on both /Licenses and /Licenses/Details/{id}
+        var poolHtml = await (await Http.GetAsync("/Licenses")).Content.ReadAsStringAsync();
+        Assert.Contains($"/Licenses/Certificate/{giftLicense.Id}", poolHtml);
+
+        var detailsHtml = await (await Http.GetAsync($"/Licenses/Details/{giftLicense.Id}")).Content.ReadAsStringAsync();
+        Assert.Contains($"/Licenses/Certificate/{giftLicense.Id}", detailsHtml);
+
+        // 2. Admin can open and print COA for the unbound gift code with RecipientNote as HolderName
+        var certResp = await Http.GetAsync($"/Licenses/Certificate/{giftLicense.Id}");
+        Assert.AreEqual(HttpStatusCode.OK, certResp.StatusCode);
+        var certHtml = await certResp.Content.ReadAsStringAsync();
+        Assert.Contains("Certificate of Authenticity", certHtml);
+        Assert.Contains("Community Friend", certHtml);
+        Assert.Contains(LicenseCodeFormatter.FormatDisplay(giftLicense.Code), certHtml);
+
+        // 3. Non-admin user cannot access /Licenses/Certificate/{id}
+        await RegisterAndLoginAsync();
+        var deniedResp = await Http.GetAsync($"/Licenses/Certificate/{giftLicense.Id}");
+        Assert.AreEqual(HttpStatusCode.Redirect, deniedResp.StatusCode);
+    }
 }
