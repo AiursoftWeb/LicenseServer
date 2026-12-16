@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>Aktiveringer</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>Kun aktive</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>Aktive previews</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Alle statusser</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Lukket</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>Kopiér enheds-ID</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Enhed</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Varighed</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>Kun udløbet</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>Udløbte forhåndsvisninger</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>Udløber den</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>Første aktivering</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Sidste</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>Sidste 24 timer</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>Seneste 7 d</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>Seneste IP</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Licenspulje</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>Moderkort / Hardware</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>Ingen preview-aktiveringer fundet.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Åben</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Side</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>Forhåndsvisning af aktiveringer</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>Forhåndsvisningsprogram</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Forrige</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>Læsekort oversigt over unikke enheder aktiveret via AnduinOS 2 Pro Public Preview-koden. Forbruger ikke betalt licenslager eller giver officielle supporttickets.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Opdater</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Nulstil</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>Søg på værtsnavn, moderkort, IP eller enheds-hash...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>Viser</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>Top hardwaremodeller</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>Aktiveringshændelser i alt</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>Unikke preview-enheder</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>Unikke enheder</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>d. tilbage</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>dage</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>af unikke enheder</value>
+  </data>
+
+</root>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>Aktivasi</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>Hanya Aktif</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>Pratinjau Aktif</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>Semua Status</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>Salin ID Perangkat</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>Perangkat</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Durasi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>Hanya Kedaluwarsa</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>Pratinjau Kedaluwarsa</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>Berlaku Hingga</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>Aktivasi Pertama</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Terakhir</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>24 jam terakhir</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>7 hari terakhir</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>IP Terakhir</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>Kolam Lisensi</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>Motherboard / Perangkat Keras</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>Tidak ada aktivasi pratinjau yang ditemukan.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Halaman</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>Pratinjau Aktivasi</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>Program Pratinjau</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>Ringkasan hanya-baca tentang perangkat unik yang diaktifkan melalui kode Pratinjau Publik AnduinOS 2 Pro. Tidak menggunakan inventaris lisensi berbayar atau memberikan tiket dukungan resmi.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Segarkan</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>Cari hostname, motherboard, IP, atau hash perangkat...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>Menampilkan</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>Model Perangkat Keras Teratas</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>Total peristiwa aktivasi</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>Perangkat Pratinjau Unik</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>Perangkat unik</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>hari tersisa</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>hari</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>dari perangkat unik</value>
+  </data>
+
+</root>
