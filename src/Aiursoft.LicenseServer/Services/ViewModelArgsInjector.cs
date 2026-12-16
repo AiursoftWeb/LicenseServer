@@ -98,6 +98,7 @@ public class ViewModelArgsInjector(
         _ = localizer["Support Ticket Details"];
         _ = localizer["Buy AnduinOS 2 Pro"];
         _ = localizer["Commerce & Orders"];
+        _ = localizer["Preview Activations"];
     }
 
     public void InjectSimple(

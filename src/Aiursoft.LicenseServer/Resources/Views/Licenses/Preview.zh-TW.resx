@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activations" xml:space="preserve">
+    <value>啟用</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>使用中</value>
+  </data>
+  <data name="Active Only" xml:space="preserve">
+    <value>僅顯示啟用中</value>
+  </data>
+  <data name="Active Previews" xml:space="preserve">
+    <value>活躍預覽</value>
+  </data>
+  <data name="All Statuses" xml:space="preserve">
+    <value>所有狀態</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>已關閉</value>
+  </data>
+  <data name="Copy Device ID" xml:space="preserve">
+    <value>複製裝置 ID</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>裝置</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>期間</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="Expired Only" xml:space="preserve">
+    <value>僅顯示已過期</value>
+  </data>
+  <data name="Expired Previews" xml:space="preserve">
+    <value>已過期的預覽</value>
+  </data>
+  <data name="Expires At" xml:space="preserve">
+    <value>到期時間</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>篩選</value>
+  </data>
+  <data name="First Activated" xml:space="preserve">
+    <value>首次啟用</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>最後</value>
+  </data>
+  <data name="Last 24h" xml:space="preserve">
+    <value>最近 24 小時</value>
+  </data>
+  <data name="Last 7d" xml:space="preserve">
+    <value>最近 7 天</value>
+  </data>
+  <data name="Last IP" xml:space="preserve">
+    <value>最後 IP</value>
+  </data>
+  <data name="License Pool" xml:space="preserve">
+    <value>授權池</value>
+  </data>
+  <data name="Motherboard / Hardware" xml:space="preserve">
+    <value>主機板 / 硬體</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="No preview activations found." xml:space="preserve">
+    <value>找不到預覽啟用項目。</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>開放</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>頁</value>
+  </data>
+  <data name="Preview Activations" xml:space="preserve">
+    <value>預覽啟用</value>
+  </data>
+  <data name="Preview Program" xml:space="preserve">
+    <value>預覽計畫</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一頁</value>
+  </data>
+  <data name="Read-only overview of unique devices activated via the AnduinOS 2 Pro Public Preview code. Does not consume paid license inventory or grant official support tickets." xml:space="preserve">
+    <value>僅供閱讀的概觀，顯示透過 AnduinOS 2 Pro 公開預覽碼激活的獨立裝置。不會消耗付費授權庫存，也不提供正式支援工單。</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>重新整理</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重設</value>
+  </data>
+  <data name="Search hostname, motherboard, IP, or device hash..." xml:space="preserve">
+    <value>搜尋主機名稱、主機板、IP 或裝置雜湊值...</value>
+  </data>
+  <data name="Showing" xml:space="preserve">
+    <value>顯示中</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Top Hardware Models" xml:space="preserve">
+    <value>熱門硬體型號</value>
+  </data>
+  <data name="Total activation events" xml:space="preserve">
+    <value>總啟用次數</value>
+  </data>
+  <data name="Unique Preview Devices" xml:space="preserve">
+    <value>獨立的預覽裝置</value>
+  </data>
+  <data name="Unique devices" xml:space="preserve">
+    <value>獨立裝置</value>
+  </data>
+  <data name="d left" xml:space="preserve">
+    <value>天後到期</value>
+  </data>
+  <data name="days" xml:space="preserve">
+    <value>天</value>
+  </data>
+  <data name="of unique devices" xml:space="preserve">
+    <value>的獨特裝置</value>
+  </data>
+
+</root>
