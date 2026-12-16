@@ -237,13 +237,11 @@ public class MyLicensesController(
         var holderName = !string.IsNullOrWhiteSpace(user.DisplayName)
             ? user.DisplayName
             : user.Email;
-        var orderRef = license.CommerceOrder?.ProviderTransactionId ?? license.ExternalOrderId;
         var isSandbox = license.CommerceOrder?.Environment == CommerceEnvironment.Sandbox;
 
         var model = CertificateViewModel.FromLicense(
             license: license,
             holderName: holderName,
-            orderReference: orderRef,
             isSandboxOrder: isSandbox,
             backUrl: Url.Action(nameof(Index), "MyLicenses") ?? "/MyLicenses",
             backLabel: "Back to My Licenses");

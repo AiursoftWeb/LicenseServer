@@ -279,7 +279,6 @@ public class BuyController(
         var model = CertificateViewModel.FromLicense(
             license: license,
             holderName: holderName,
-            orderReference: order.ProviderTransactionId,
             isSandboxOrder: order.Environment == CommerceEnvironment.Sandbox,
             backUrl: Url.Action(nameof(Index), "Buy") ?? "/Buy",
             backLabel: "Back to Checkout");

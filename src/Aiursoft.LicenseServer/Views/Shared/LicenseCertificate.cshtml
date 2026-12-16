@@ -29,24 +29,6 @@
         </div>
 
         <div class="coa-toolbar-group">
-            <label class="coa-toggle" id="coaShareSafeLabel" title="@Localizer["Mask your activation key and barcode so you can safely share screenshots online"]">
-                <input type="checkbox" id="coaShareSafeToggle" />
-                <span>@Localizer["Share-Safe Mode (Hide Key)"]</span>
-            </label>
-
-            @if (!string.IsNullOrWhiteSpace(Model.HolderName))
-            {
-                <label class="coa-toggle is-active" id="coaHolderLabel">
-                    <input type="checkbox" id="coaHolderToggle" checked />
-                    <span>@Localizer["Show Holder Name"]</span>
-                </label>
-            }
-
-            <label class="coa-toggle is-active" id="coaCutoutLabel">
-                <input type="checkbox" id="coaCutoutToggle" checked />
-                <span>@Localizer["70×21mm Case Label"]</span>
-            </label>
-
             <button type="button" class="coa-btn coa-btn-primary" id="coaPrintBtn">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
                 <span>@Localizer["Print / Save PDF"]</span>
@@ -58,7 +40,7 @@
         <div class="coa-sheet">
             <article class="coa-certificate" aria-label="@Localizer["AnduinOS 2 Pro Certificate of Authenticity"]">
                 @* Layer 1: Micro-security guilloche background mesh *@
-                <svg class="coa-bg-pattern" viewBox="0 0 1000 580" preserveAspectRatio="none" aria-hidden="true">
+                <svg class="coa-bg-pattern" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
                     <defs>
                         <pattern id="coaMicroWeave" width="40" height="40" patternUnits="userSpaceOnUse">
                             <path d="M0 20 Q10 10 20 20 T40 20" fill="none" stroke="#93c5fd" stroke-width="0.55" stroke-opacity="0.34" />
@@ -72,15 +54,15 @@
                             <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.16" />
                         </linearGradient>
                     </defs>
-                    <rect width="1000" height="580" fill="url(#coaMicroWeave)" />
+                    <rect width="1000" height="560" fill="url(#coaMicroWeave)" />
                     <path d="M0 95 C220 45, 420 145, 650 85 S900 55, 1000 105" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.4" />
                     <path d="M0 103 C220 53, 420 153, 650 93 S900 63, 1000 113" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.0" />
-                    <path d="M0 470 C240 520, 460 420, 700 485 S900 510, 1000 460" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.4" />
-                    <path d="M0 478 C240 528, 460 428, 700 493 S900 518, 1000 468" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.0" />
+                    <path d="M0 455 C240 505, 460 405, 700 470 S900 495, 1000 445" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.4" />
+                    <path d="M0 463 C240 513, 460 413, 700 478 S900 503, 1000 453" fill="none" stroke="url(#coaWaveGrad)" stroke-width="1.0" />
                 </svg>
 
                 @* Layer 2: Precision Double Security Border & Corner Medallions *@
-                <svg class="coa-border-svg" viewBox="0 0 1000 580" preserveAspectRatio="none" aria-hidden="true">
+                <svg class="coa-border-svg" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
                     <defs>
                         <linearGradient id="coaFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                             <stop offset="0%" stop-color="#0284c7" />
@@ -88,14 +70,13 @@
                             <stop offset="100%" stop-color="#7c3aed" />
                         </linearGradient>
                     </defs>
-                    <rect x="5" y="5" width="990" height="570" rx="5" fill="none" stroke="url(#coaFrameGrad)" stroke-width="1.5" stroke-opacity="0.65" />
-                    <rect x="9.5" y="9.5" width="981" height="561" rx="3" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-dasharray="4 3" stroke-opacity="0.65" />
-                    @* Corner geometric rosettes *@
+                    <rect x="5" y="5" width="990" height="550" rx="5" fill="none" stroke="url(#coaFrameGrad)" stroke-width="1.5" stroke-opacity="0.65" />
+                    <rect x="9.5" y="9.5" width="981" height="541" rx="3" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-dasharray="4 3" stroke-opacity="0.65" />
                     <g stroke="url(#coaFrameGrad)" stroke-width="1.2" fill="none" stroke-opacity="0.7">
                         <path d="M5 24 L24 5 M5 16 L16 5" />
                         <path d="M995 24 L976 5 M995 16 L984 5" />
-                        <path d="M5 556 L24 575 M5 564 L16 575" />
-                        <path d="M995 556 L976 575 M995 564 L984 575" />
+                        <path d="M5 536 L24 555 M5 544 L16 555" />
+                        <path d="M995 536 L976 555 M995 544 L984 555" />
                     </g>
                 </svg>
 
@@ -110,7 +91,7 @@
                 @if (Model.IsSandboxOrder)
                 {
                     <div class="coa-sandbox-banner">
-                        @Localizer["Sandbox Test Certificate — Issued in Paddle Sandbox Verification Mode (Not a Live Commercial License)"]
+                        @Localizer["Sandbox Test Certificate — Verification Mode Only"]
                     </div>
                 }
 
@@ -128,96 +109,57 @@
                                     <h1 class="coa-title">AnduinOS 2</h1>
                                     <span class="coa-pro-pill">Pro</span>
                                 </div>
-                                <p class="coa-subtitle">
-                                    @Localizer["Official Software License · Perpetual Local Activation · Zero Telemetry"]
-                                </p>
                             </div>
                         </div>
 
                         <div class="coa-registry">
                             <div class="coa-genuine-badge">
                                 <span class="coa-genuine-dot"></span>
-                                <span>@(Model.IsSandboxOrder ? Localizer["Sandbox Sample"] : Localizer["Genuine License"])</span>
+                                <span>@(Model.IsSandboxOrder ? Localizer["Sandbox"] : Localizer["Genuine"])</span>
                             </div>
                             <div class="coa-reg-meta">
-                                <div>@Localizer["CERT NO."]: <strong>@Model.CertificateNumber</strong></div>
-                                <div>@Localizer["ISSUED"]: <strong>@issuedDateText UTC</strong></div>
-                                <div>@Localizer["SERIES"]: <strong>AnduinOS 2.x</strong></div>
+                                <div><strong>@Model.CertificateNumber</strong> &middot; @issuedDateText</div>
                             </div>
                         </div>
                     </div>
 
                     @* Center Hero Vault: Product Key & Code 128B Barcode *@
-                    <section class="coa-vault" aria-label="@Localizer["Product Activation Key"]">
-                        <div class="coa-vault-header">
-                            <span>@Localizer["Product Activation Key"]</span>
-                            <span class="coa-share-pill">@Localizer["Share-Safe Redacted"]</span>
-                            <span>@Localizer["20-Char Crockford Base32"]</span>
+                    <section class="coa-vault" aria-label="@Localizer["Product Key"]">
+                        <div class="coa-vault-label">@Localizer["Product Key"]</div>
+                        <div class="coa-key-display">@Model.FormattedCode</div>
+                        <div class="coa-barcode-wrap">
+                            @Html.Raw(Model.BarcodeSvg)
                         </div>
-
-                        <div class="coa-key-display" data-coa-full>@Model.FormattedCode</div>
-                        <div class="coa-key-display" data-coa-masked>@Model.MaskedCode</div>
-
-                        <div class="coa-barcode-wrap" data-coa-full>
-                            @Html.Raw(Model.FullBarcodeSvg)
-                        </div>
-                        <div class="coa-barcode-wrap" data-coa-masked>
-                            @Html.Raw(Model.MaskedBarcodeSvg)
-                        </div>
-
-                        <div class="coa-vault-foot">
-                            <span>ID: @Model.CertificateNumber &middot; DIGEST: @Model.VerificationDigest</span>
-                            <span>@Localizer["Activate once inside AnduinOS 2 Pro setup or About AnduinOS — works offline forever"]</span>
-                        </div>
+                        <div class="coa-vault-id">@Model.CertificateNumber &middot; @Model.VerificationDigest</div>
                     </section>
 
-                    @* 3-Column Swiss Entitlements Grid *@
-                    <section class="coa-specs" aria-label="@Localizer["License Entitlements"]">
+                    @* Airy Borderless 3-Column Metadata Strip *@
+                    <section class="coa-specs" aria-label="@Localizer["License Details"]">
                         <div class="coa-spec-cell">
                             <div class="coa-spec-label">@Localizer["Licensed To"]</div>
-                            @if (!string.IsNullOrWhiteSpace(Model.HolderName))
-                            {
-                                <div class="coa-spec-value" data-coa-holder-value>@Model.HolderName</div>
-                                <div class="coa-spec-value" data-coa-holder-anon>@Localizer["Authorized Individual Holder"]</div>
-                            }
-                            else
-                            {
-                                <div class="coa-spec-value">@Localizer["Authorized Individual Holder"]</div>
-                            }
-                            <div class="coa-spec-sub">
-                                @if (!string.IsNullOrWhiteSpace(Model.OrderReference))
-                                {
-                                    <span>@Localizer["Ref"]: @Model.OrderReference</span>
-                                }
-                                else
-                                {
-                                    <span>@Localizer["Channel"]: @Model.ChannelLabel</span>
-                                }
+                            <div class="coa-spec-value">
+                                @(!string.IsNullOrWhiteSpace(Model.HolderName) ? Model.HolderName : Localizer["Authorized Holder"].Value)
                             </div>
                         </div>
 
                         <div class="coa-spec-cell">
-                            <div class="coa-spec-label">@Localizer["License Scope & Rights"]</div>
-                            <div class="coa-spec-value">@Localizer["Up to {0} Active Personal Devices", Model.MaxActiveDevices]</div>
-                            <div class="coa-spec-sub">
-                                @Localizer["Covers the entire AnduinOS 2.x series. Includes full-disk encryption, offline updates, and exclusive Pro wallpapers."]
+                            <div class="coa-spec-label">@Localizer["Entitlement"]</div>
+                            <div class="coa-spec-value">
+                                @Localizer["AnduinOS 2.x · Up to {0} Devices", Model.MaxActiveDevices]
                             </div>
                         </div>
 
                         <div class="coa-spec-cell">
-                            <div class="coa-spec-label">@Localizer["Official Support & Channel"]</div>
+                            <div class="coa-spec-label">@Localizer["Official Support"]</div>
                             <div class="coa-spec-value">
                                 @if (!string.IsNullOrWhiteSpace(supportExpiryText))
                                 {
-                                    @Localizer["Support through {0}", supportExpiryText]
+                                    @Localizer["Through {0}", supportExpiryText]
                                 }
                                 else
                                 {
-                                    @Localizer["1-Year Official Team Support"]
+                                    @Localizer["1 Year Included"]
                                 }
-                            </div>
-                            <div class="coa-spec-sub">
-                                @Localizer["Issued via {0}. Manage devices or submit tickets at licenses.anduinos.com.", Model.ChannelLabel]
                             </div>
                         </div>
                     </section>
@@ -225,7 +167,6 @@
                     @* Footer: Guilloche Authenticity Seal + Signature + Scannable Verification QR *@
                     <footer class="coa-footer">
                         <div class="coa-issuer-block">
-                            @* Pure Vector Authenticity Seal *@
                             <svg class="coa-seal-svg" viewBox="0 0 120 120" aria-hidden="true">
                                 <defs>
                                     <linearGradient id="coaSealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -252,84 +193,68 @@
                             </svg>
 
                             <div class="coa-issuer-text">
-                                <div class="coa-signature-row">
-                                    <svg class="coa-sig-svg" viewBox="0 0 190 36" fill="none" aria-hidden="true">
-                                        <path d="M8 29 C14 14, 21 5, 25 6 C29 7, 26 24, 31 27 C34 29, 39 18, 43 18 C46 18, 46 26, 50 26 C55 26, 61 13, 65 8 C66 6, 62 25, 67 26 C72 27, 76 18, 80 19 C83 20, 82 26, 86 26 C91 26, 94 18, 97 19 C100 20, 100 26, 105 26 C111 26, 118 17, 126 17 C131 17, 128 26, 134 26 C140 26, 149 20, 162 19 C171 18, 178 19, 184 18"
-                                              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                                        <path d="M12 22 C24 20, 35 20, 44 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-                                    </svg>
-                                    <div>
-                                        <div class="coa-issuer-name">AIURSOFT LIMITED</div>
-                                        <div class="coa-issuer-meta">Anduin Xue &middot; @Localizer["Founder, AnduinOS"]</div>
-                                    </div>
-                                </div>
-                                <div class="coa-issuer-meta">
-                                    @Localizer["Registered in Hong Kong (BR No. 79541265) · Official AnduinOS Maintainer · www.anduinos.com"]
-                                </div>
+                                <svg class="coa-sig-svg" viewBox="0 0 190 36" fill="none" aria-hidden="true">
+                                    <path d="M8 29 C14 14, 21 5, 25 6 C29 7, 26 24, 31 27 C34 29, 39 18, 43 18 C46 18, 46 26, 50 26 C55 26, 61 13, 65 8 C66 6, 62 25, 67 26 C72 27, 76 18, 80 19 C83 20, 82 26, 86 26 C91 26, 94 18, 97 19 C100 20, 100 26, 105 26 C111 26, 118 17, 126 17 C131 17, 128 26, 134 26 C140 26, 149 20, 162 19 C171 18, 178 19, 184 18"
+                                          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M12 22 C24 20, 35 20, 44 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                                </svg>
+                                <div class="coa-issuer-name">AIURSOFT LIMITED</div>
+                                <div class="coa-issuer-meta">Anduin Xue &middot; @Localizer["Founder, AnduinOS"]</div>
                             </div>
                         </div>
 
                         <div class="coa-qr-block">
                             <div class="coa-qr-caption">
-                                <strong>@Localizer["Manage & Verify"]</strong>
-                                <span>licenses.anduinos.com</span>
-                                <span>@Localizer["Scan for portal & support"]</span>
+                                <strong>licenses.anduinos.com</strong>
                             </div>
                             @Html.Raw(Model.VerificationQrSvg)
                         </div>
                     </footer>
 
                     <div class="coa-legal-note">
-                        @Localizer["This Certificate of Authenticity confirms official software license issuance by AIURSOFT LIMITED. It is not a tax invoice — for payment receipts and VAT/GST invoices, please refer to your Paddle checkout confirmation email. Open-source components remain licensed under GPLv3 and their respective licenses."]
+                        @Localizer["Official software license certificate by AIURSOFT LIMITED (Hong Kong BR 79541265). Not a tax invoice — see your Paddle receipt."]
                     </div>
                 </div>
             </article>
 
-            @* Cut-out 70mm x 21mm Case Sticker + Physical Backup Card *@
+            @* Cut-out 70mm x 21mm Case Sticker + Minimal Notes *@
             <section class="coa-cutout-section" aria-label="@Localizer["Cut-out Case Label"]">
                 <div class="coa-cut-line">
-                    <span>&#9986; @Localizer["Optional Cut-Out Case Label (Exact 70mm × 21mm) & Physical Backup Notes"]</span>
+                    <span>&#9986; @Localizer["Case Label · 70mm × 21mm"]</span>
                 </div>
 
                 <div class="coa-cutout-row">
-                    <div class="coa-sticker-shell">
-                        <div class="coa-sticker">
-                            <div class="coa-sticker-holo" aria-hidden="true"></div>
-                            <div class="coa-sticker-main">
-                                <div class="coa-sticker-top">
-                                    <div class="coa-sticker-brand">
-                                        <img src="~/images/anduinos-logo.svg" asp-append-version="true" alt="" />
-                                        <span>AnduinOS 2 Pro</span>
-                                    </div>
-                                    <span class="coa-sticker-tag">COA &middot; @Model.CertificateNumber</span>
+                    <div class="coa-sticker">
+                        <div class="coa-sticker-holo" aria-hidden="true"></div>
+                        <div class="coa-sticker-main">
+                            <div class="coa-sticker-top">
+                                <div class="coa-sticker-brand">
+                                    <img src="~/images/anduinos-logo.svg" asp-append-version="true" alt="" />
+                                    <span>AnduinOS 2 Pro</span>
                                 </div>
-
-                                <div class="coa-sticker-key" data-coa-full>@Model.FormattedCode</div>
-                                <div class="coa-sticker-key" data-coa-masked>@Model.MaskedCode</div>
-
-                                <div data-coa-full>@Html.Raw(Model.StickerFullBarcodeSvg)</div>
-                                <div data-coa-masked>@Html.Raw(Model.StickerMaskedBarcodeSvg)</div>
-
-                                <div class="coa-sticker-foot">
-                                    <span>AIURSOFT LIMITED</span>
-                                    <span>PERPETUAL &middot; 2.x</span>
-                                </div>
+                                <span class="coa-sticker-tag">@Model.CertificateNumber</span>
                             </div>
-                            <div class="coa-sticker-qr-wrap">
-                                @Html.Raw(Model.StickerQrSvg)
-                                <span class="coa-sticker-qr-url">anduinos.com</span>
+
+                            <div class="coa-sticker-key">@Model.FormattedCode</div>
+
+                            <div>@Html.Raw(Model.StickerBarcodeSvg)</div>
+
+                            <div class="coa-sticker-foot">
+                                <span>AIURSOFT LIMITED</span>
+                                <span>2.x</span>
                             </div>
                         </div>
-                        <div class="coa-sticker-dim">70mm &times; 21mm &middot; @Localizer["Print at 100% scale to affix to chassis or storage sleeve"]</div>
+                        <div class="coa-sticker-qr-wrap">
+                            @Html.Raw(Model.StickerQrSvg)
+                            <span class="coa-sticker-qr-url">anduinos.com</span>
+                        </div>
                     </div>
 
                     <div class="coa-notes-card">
-                        <div class="coa-notes-title">@Localizer["Handwritten Machine & Recovery Notes (Optional)"]</div>
+                        <div class="coa-notes-title">@Localizer["Notes"]</div>
                         <div class="coa-notes-lines">
-                            <div class="coa-notes-line">@Localizer["Primary Computer"]:</div>
-                            <div class="coa-notes-line">@Localizer["Install Date"]:</div>
-                            <div class="coa-notes-line">@Localizer["Recovery Key Storage"]:</div>
-                            <div class="coa-notes-line">@Localizer["Additional Notes"]:</div>
+                            <div class="coa-notes-line">@Localizer["Device"]:</div>
+                            <div class="coa-notes-line">@Localizer["Backup"]:</div>
                         </div>
                     </div>
                 </div>
@@ -339,39 +264,6 @@
 
     <script>
         (() => {
-            const shareToggle = document.getElementById('coaShareSafeToggle');
-            const shareLabel = document.getElementById('coaShareSafeLabel');
-            if (shareToggle) {
-                shareToggle.addEventListener('change', () => {
-                    document.body.classList.toggle('coa-share-safe', shareToggle.checked);
-                    if (shareLabel) {
-                        shareLabel.classList.toggle('is-active', shareToggle.checked);
-                    }
-                });
-            }
-
-            const holderToggle = document.getElementById('coaHolderToggle');
-            const holderLabel = document.getElementById('coaHolderLabel');
-            if (holderToggle) {
-                holderToggle.addEventListener('change', () => {
-                    document.body.classList.toggle('coa-hide-holder', !holderToggle.checked);
-                    if (holderLabel) {
-                        holderLabel.classList.toggle('is-active', holderToggle.checked);
-                    }
-                });
-            }
-
-            const cutoutToggle = document.getElementById('coaCutoutToggle');
-            const cutoutLabel = document.getElementById('coaCutoutLabel');
-            if (cutoutToggle) {
-                cutoutToggle.addEventListener('change', () => {
-                    document.body.classList.toggle('coa-hide-cutout', !cutoutToggle.checked);
-                    if (cutoutLabel) {
-                        cutoutLabel.classList.toggle('is-active', cutoutToggle.checked);
-                    }
-                });
-            }
-
             const printBtn = document.getElementById('coaPrintBtn');
             if (printBtn) {
                 printBtn.addEventListener('click', () => window.print());

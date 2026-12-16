@@ -136,15 +136,14 @@ public class LicenseCertificateTests : TestBase
         Assert.AreEqual(HttpStatusCode.OK, certResp.StatusCode);
         var certHtml = await certResp.Content.ReadAsStringAsync();
         var formattedKey = LicenseCodeFormatter.FormatDisplay(activeLicense.Code);
-        var maskedKey = LicenseCodeFormatter.FormatMasked(activeLicense.Code);
         Assert.Contains("Certificate of Authenticity", certHtml);
         Assert.Contains($"AOS2-{activeLicense.Id:D6}", certHtml);
         Assert.Contains(formattedKey, certHtml);
-        Assert.Contains(maskedKey, certHtml);
         Assert.Contains("coa-barcode-svg", certHtml);
         Assert.Contains("coa-qr-svg", certHtml);
         Assert.Contains("70mm", certHtml);
-        Assert.Contains("not a tax invoice", certHtml);
+        Assert.Contains("Not a tax invoice", certHtml);
+        Assert.DoesNotContain("coaShareSafeToggle", certHtml);
 
         // 3. Refunded license cannot render a genuine certificate
         var refundedResp = await Http.GetAsync($"/MyLicenses/Certificate/{refundedLicense.Id}");
@@ -236,7 +235,8 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains("Certificate of Authenticity", certHtml);
         Assert.Contains(codeText, certHtml);
         Assert.Contains("guest-cert@example.com", certHtml);
-        Assert.Contains(txId, certHtml);
+        Assert.Contains($"AOS2-{licenseId:D6}", certHtml);
+        Assert.Contains("Not a tax invoice", certHtml);
 
         // 3. Guest with wrong claimToken gets 404
         var badClaimResp = await PostForm("/Buy/Certificate", new Dictionary<string, string>

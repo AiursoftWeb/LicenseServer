@@ -355,8 +355,8 @@ public static class CertificateGraphicsService
 
     private static void DrawFormatBits(bool[,] modules, bool[,] isFunction, int mask)
     {
-        // ECC Level M format indicator bits = 00
-        var data = (0b00 << 3) | mask;
+        // ECC Level M format indicator bits are 00, so the 5-bit format data equals the 3-bit mask index.
+        var data = mask;
         var rem = data;
         for (var i = 0; i < 10; i++)
         {
