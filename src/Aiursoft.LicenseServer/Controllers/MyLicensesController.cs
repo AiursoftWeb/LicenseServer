@@ -34,7 +34,7 @@ public class MyLicensesController(
         CascadedLinksOrder = 2,
         LinkText = "My Devices & Licenses",
         LinkOrder = 1)]
-    public async Task<IActionResult> Index(bool buy = false, CancellationToken cancellationToken = default)
+    public async Task<IActionResult> Index(bool buy = false, bool redeem = false, CancellationToken cancellationToken = default)
     {
         var user = await userManager.GetUserAsync(User);
         if (user == null)
@@ -78,6 +78,7 @@ public class MyLicensesController(
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = user.Email,
             AutoOpenCheckout = buy && checkoutEnabled,
+            AutoOpenRedeem = redeem && !buy && TempData["StatusMessage"] == null && TempData["ErrorMessage"] == null,
             StatusMessage = TempData["StatusMessage"] as string,
             ErrorMessage = TempData["ErrorMessage"] as string
         };

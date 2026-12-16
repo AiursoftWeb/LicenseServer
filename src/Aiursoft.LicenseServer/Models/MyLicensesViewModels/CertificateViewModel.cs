@@ -96,7 +96,7 @@ public sealed class CertificateViewModel
         var digestSource = $"AnduinOS-COA-v1:{license.Id}:{license.Code}";
         var digestHex = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(digestSource)))[..12];
 
-        const string verifyUrl = "https://licenses.anduinos.com/MyLicenses";
+        const string verifyUrl = "https://licenses.anduinos.com/MyLicenses?redeem=true";
 
         return new CertificateViewModel
         {
