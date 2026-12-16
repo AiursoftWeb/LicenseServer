@@ -347,41 +347,23 @@ body {
 .coa-registry {
     text-align: right;
     flex-shrink: 0;
+    padding-top: 2px;
 }
 
-.coa-genuine-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(37, 99, 235, 0.12));
-    border: 1px solid rgba(14, 165, 233, 0.45);
-    color: #0369a1;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    margin-bottom: 7px;
+.coa-reg-no {
+    font-family: var(--coa-font-mono);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--coa-ink-deep);
 }
 
-.coa-genuine-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #06b6d4;
-    box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.25);
-}
-
-.coa-reg-meta {
+.coa-reg-date {
+    margin-top: 3px;
     font-family: var(--coa-font-mono);
     font-size: 11px;
-    line-height: 1.55;
-    color: var(--coa-ink-primary);
-}
-
-.coa-reg-meta strong {
-    color: var(--coa-ink-deep);
+    color: var(--coa-ink-muted);
+    letter-spacing: 0.06em;
 }
 
 /* ---------- Center Hero Key Vault ---------- */

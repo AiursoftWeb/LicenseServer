@@ -1,6 +1,7 @@
 using System.Net;
 using System.Text;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Models.MyLicensesViewModels;
 using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Microsoft.EntityFrameworkCore;
@@ -24,6 +25,36 @@ public class CertificateGraphicsTests
         Assert.Contains("<svg", qr);
         Assert.Contains("shape-rendering=\"crispEdges\"", qr);
         Assert.Contains("<path fill=\"currentColor\" d=\"M", qr);
+    }
+
+    [TestMethod]
+    public void TestDisplayCertificateSequenceIsStrictlyMonotonicAndDeterministic()
+    {
+        // Default scale=1, offset=0 is exact identity
+        Assert.AreEqual(1L, CertificateViewModel.ComputeDisplayCertificateSequence(1, 1.0m, 0, ""));
+        Assert.AreEqual(42L, CertificateViewModel.ComputeDisplayCertificateSequence(42, 1.0m, 0, ""));
+
+        // Scaled sequence (e.g. 3.3x with offset and secret salt) is strictly increasing, deterministic, and jittered
+        long prev = 0;
+        var seenGaps = new HashSet<long>();
+        for (var n = 1; n <= 5000; n++)
+        {
+            var val = CertificateViewModel.ComputeDisplayCertificateSequence(n, 3.3m, 10, "secret-salt-2026");
+            var valAgain = CertificateViewModel.ComputeDisplayCertificateSequence(n, 3.3m, 10, "secret-salt-2026");
+            Assert.AreEqual(val, valAgain);
+            Assert.IsGreaterThan(prev, val, $"Expected strictly increasing sequence at n={n}: prev={prev}, val={val}");
+            if (n > 1)
+            {
+                seenGaps.Add(val - prev);
+            }
+            prev = val;
+        }
+
+        // Consecutive gaps vary unpredictably rather than staying constant
+        Assert.IsGreaterThanOrEqualTo(4, seenGaps.Count);
+        // Scale ratio stays tightly centered around 3.3x
+        var ratio = (double)(prev - 10) / 5000.0;
+        Assert.IsTrue(ratio is >= 3.25 and <= 3.35, $"Unexpected average ratio: {ratio}");
     }
 }
 

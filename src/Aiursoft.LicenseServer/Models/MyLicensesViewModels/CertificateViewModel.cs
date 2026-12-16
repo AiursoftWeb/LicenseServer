@@ -1,6 +1,8 @@
+using System.Buffers.Binary;
 using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
+using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Licensing;
 
@@ -38,8 +40,42 @@ public sealed class CertificateViewModel
 
     public required string StickerQrSvg { get; init; }
 
+    /// <summary>
+    /// Stateless, strictly monotonic, collision-free order-preserving sequence mapping.
+    /// Partitions N+ into disjoint buckets [floor(S*(n-1))+1, floor(S*n)] and selects a
+    /// deterministic SHA-256 jittered point inside bucket n, then adds the configured offset.
+    /// </summary>
+    public static long ComputeDisplayCertificateSequence(
+        int licenseId,
+        decimal scale,
+        long offset,
+        string? salt)
+    {
+        var n = Math.Max(1, licenseId);
+        var safeScale = Math.Clamp(scale, 1.0m, 100.0m);
+        var safeOffset = Math.Clamp(offset, 0L, 10_000_000L);
+
+        var lower = (long)decimal.Floor(safeScale * (n - 1)) + 1;
+        var upper = (long)decimal.Floor(safeScale * n);
+        var width = Math.Max(1L, upper - lower + 1);
+
+        long jitter = 0;
+        if (width > 1)
+        {
+            var payload = string.Create(
+                CultureInfo.InvariantCulture,
+                $"{salt ?? string.Empty}:AnduinOS-COA-Seq:{n}");
+            var hash = SHA256.HashData(Encoding.UTF8.GetBytes(payload));
+            var hashVal = BinaryPrimitives.ReadUInt64LittleEndian(hash);
+            jitter = (long)(hashVal % (ulong)width);
+        }
+
+        return safeOffset + lower + jitter;
+    }
+
     public static CertificateViewModel FromLicense(
         LicenseCode license,
+        LicensePoolOptions poolOptions,
         string? holderName,
         bool isSandboxOrder,
         string backUrl,
@@ -51,7 +87,12 @@ public sealed class CertificateViewModel
             ? EnsureUtc(license.SupportExpiresAtUtc.Value)
             : null;
 
-        var certNumber = string.Create(CultureInfo.InvariantCulture, $"AOS2-{license.Id:D6}");
+        var displaySeq = ComputeDisplayCertificateSequence(
+            license.Id,
+            poolOptions.CertificateNumberScale,
+            poolOptions.CertificateNumberOffset,
+            poolOptions.CertificateNumberSalt);
+        var certNumber = string.Create(CultureInfo.InvariantCulture, $"AOS2-{displaySeq:D6}");
         var digestSource = $"AnduinOS-COA-v1:{license.Id}:{license.Code}";
         var digestHex = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(digestSource)))[..12];
 

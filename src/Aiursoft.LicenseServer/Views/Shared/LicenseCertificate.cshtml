@@ -113,13 +113,8 @@
                         </div>
 
                         <div class="coa-registry">
-                            <div class="coa-genuine-badge">
-                                <span class="coa-genuine-dot"></span>
-                                <span>@(Model.IsSandboxOrder ? Localizer["Sandbox"] : Localizer["Genuine"])</span>
-                            </div>
-                            <div class="coa-reg-meta">
-                                <div><strong>@Model.CertificateNumber</strong> &middot; @issuedDateText</div>
-                            </div>
+                            <div class="coa-reg-no">@Model.CertificateNumber</div>
+                            <div class="coa-reg-date">@issuedDateText</div>
                         </div>
                     </div>
 

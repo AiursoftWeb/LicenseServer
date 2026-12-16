@@ -12,6 +12,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -38,7 +39,8 @@ public class BuyController(
     IAuthorizationService authorizationService,
     TemplateDbContext db,
     IPaddleSettingsProvider paddleSettingsProvider,
-    PaddleWebhookService paddleWebhookService) : Controller
+    PaddleWebhookService paddleWebhookService,
+    IOptions<LicensePoolOptions> poolOptions) : Controller
 {
     [HttpGet]
     public async Task<IActionResult> Index(bool autoOpen = false)
@@ -278,6 +280,7 @@ public class BuyController(
 
         var model = CertificateViewModel.FromLicense(
             license: license,
+            poolOptions: poolOptions.Value,
             holderName: holderName,
             isSandboxOrder: order.Environment == CommerceEnvironment.Sandbox,
             backUrl: Url.Action(nameof(Index), "Buy") ?? "/Buy",

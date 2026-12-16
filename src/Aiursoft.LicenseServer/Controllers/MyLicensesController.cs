@@ -11,6 +11,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -22,7 +23,8 @@ public class MyLicensesController(
     TemplateDbContext db,
     LicenseManagementService licenseService,
     IPaddleSettingsProvider paddleSettingsProvider,
-    PaddleWebhookService paddleWebhookService) : Controller
+    PaddleWebhookService paddleWebhookService,
+    IOptions<LicensePoolOptions> poolOptions) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -241,6 +243,7 @@ public class MyLicensesController(
 
         var model = CertificateViewModel.FromLicense(
             license: license,
+            poolOptions: poolOptions.Value,
             holderName: holderName,
             isSandboxOrder: isSandbox,
             backUrl: Url.Action(nameof(Index), "MyLicenses") ?? "/MyLicenses",
