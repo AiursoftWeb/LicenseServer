@@ -427,7 +427,7 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
                             </div>
                             <div class="col-12 col-md-4">
                                 <label asp-for="RecipientNote" class="form-label"></label>
-                                <input asp-for="RecipientNote" class="form-control" placeholder="user@example.com" />
+                                <input asp-for="RecipientNote" class="form-control" placeholder="@Localizer["Recipient name or email (printed on COA)"]" />
                             </div>
                             <div class="col-12">
                                 <label asp-for="IssueReason" class="form-label"></label>

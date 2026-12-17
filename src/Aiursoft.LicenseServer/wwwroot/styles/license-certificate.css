@@ -829,11 +829,11 @@ body {
     }
 }
 
-/* ---------- Exact Single-Page Print Styles (Landscape AND Mobile Portrait A4/Letter) ---------- */
+/* ---------- Exact Single-Page Print Styles (Full-Sheet Landscape A4 + Mobile Portrait A4/Letter) ---------- */
 
 @page {
     size: A4 landscape;
-    margin: 9mm;
+    margin: 0;
 }
 
 @media print {
@@ -846,6 +846,8 @@ body {
     body {
         background: #ffffff !important;
         min-height: auto;
+        margin: 0 !important;
+        padding: 0 !important;
     }
 
     .coa-toolbar {
@@ -860,7 +862,7 @@ body {
     .coa-sheet {
         max-width: none !important;
         width: 100% !important;
-        padding: 0 !important;
+        padding: 9mm 10mm !important;
         margin: 0 !important;
         border-radius: 0 !important;
         box-shadow: none !important;
@@ -880,6 +882,132 @@ body {
     .coa-cutout-section {
         break-inside: avoid;
         page-break-inside: avoid;
+    }
+}
+
+/* Fill the full A4 Landscape sheet gracefully with balanced margins and larger print typography */
+@media print and (min-width: 781px) {
+    .coa-sheet {
+        height: 209mm;
+        padding: 10mm 11mm !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .coa-certificate {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 26px 34px 20px 64px;
+    }
+
+    .coa-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .coa-brand-logo {
+        width: 58px;
+        height: 58px;
+    }
+
+    .coa-title {
+        font-size: 31px;
+    }
+
+    .coa-pro-pill {
+        font-size: 14px;
+        padding: 3px 10px;
+    }
+
+    .coa-reg-no {
+        font-size: 14.5px;
+    }
+
+    .coa-reg-date {
+        font-size: 12px;
+    }
+
+    .coa-vault {
+        margin: 0;
+        padding: 24px 28px 18px;
+    }
+
+    .coa-key-display {
+        font-size: 38px;
+        letter-spacing: 0.14em;
+        padding: 6px 8px 12px;
+    }
+
+    .coa-barcode-wrap {
+        max-width: 540px;
+        margin: 4px auto 10px;
+    }
+
+    .coa-barcode-svg {
+        height: 54px;
+    }
+
+    .coa-vault-foot {
+        font-size: 10.5px;
+        margin-top: 10px;
+        padding-top: 8px;
+    }
+
+    .coa-specs {
+        margin: 0 4px;
+        padding: 14px 6px;
+    }
+
+    .coa-spec-label {
+        font-size: 10.5px;
+    }
+
+    .coa-spec-value {
+        font-size: 15px;
+    }
+
+    .coa-seal-svg {
+        width: 82px;
+        height: 82px;
+    }
+
+    .coa-sig-svg {
+        height: 32px;
+    }
+
+    .coa-issuer-name {
+        font-size: 13px;
+    }
+
+    .coa-issuer-meta {
+        font-size: 11px;
+    }
+
+    .coa-qr-svg {
+        width: 66px;
+        height: 66px;
+    }
+
+    .coa-qr-caption {
+        font-size: 10.5px;
+    }
+
+    .coa-qr-caption strong {
+        font-size: 11.5px;
+    }
+
+    .coa-legal-note {
+        margin-top: 6px;
+        font-size: 9.8px;
+    }
+
+    .coa-cutout-section {
+        margin-top: 12px;
+        flex-shrink: 0;
     }
 }
 
