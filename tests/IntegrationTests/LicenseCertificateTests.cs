@@ -172,6 +172,8 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains(formattedKey, certHtml);
         Assert.Contains("coa-barcode-svg", certHtml);
         Assert.Contains("coa-qr-svg", certHtml);
+        Assert.Contains("https://www.anduinos.com/#download-links", certHtml);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses?redeem=true", certHtml);
         Assert.Contains("70mm", certHtml);
         Assert.Contains("not a tax invoice", certHtml);
         Assert.Contains("GPLv3", certHtml);
