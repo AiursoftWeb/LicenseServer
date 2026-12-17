@@ -38,7 +38,9 @@ public class LicensesController(
     public async Task<IActionResult> Index(
         string? searchQuery,
         LicenseCodeStatus? statusFilter,
-        CancellationToken cancellationToken)
+        int page = 1,
+        int pageSize = 50,
+        CancellationToken cancellationToken = default)
     {
         var poolState = await poolService.GetPoolStateAsync(cancellationToken);
         var issuedCount = await db.LicenseCodes.CountAsync(c => c.Status == LicenseCodeStatus.Issued, cancellationToken);
@@ -101,12 +103,39 @@ public class LicensesController(
             query = query.Where(c => c.Status != LicenseCodeStatus.InStock);
         }
 
-        licenses = skipQuery
+        var safePageSize = pageSize is 25 or 50 or 100 ? pageSize : 50;
+        int filteredCount;
+        if (skipQuery)
+        {
+            filteredCount = 0;
+        }
+        else if (string.IsNullOrWhiteSpace(searchQuery))
+        {
+            filteredCount = statusFilter switch
+            {
+                null => issuedCount + revokedOrRefundedCount,
+                LicenseCodeStatus.Issued => issuedCount,
+                LicenseCodeStatus.InStock => inStockCount,
+                _ => await query.CountAsync(cancellationToken)
+            };
+        }
+        else
+        {
+            filteredCount = await query.CountAsync(cancellationToken);
+        }
+
+        var totalPages = Math.Max(1, (int)Math.Ceiling((double)filteredCount / safePageSize));
+        var safePage = Math.Clamp(page, 1, totalPages);
+
+        var orderedQuery = statusFilter == LicenseCodeStatus.InStock
+            ? query.OrderBy(c => c.Id)
+            : query.OrderByDescending(c => c.IssuedAtUtc).ThenByDescending(c => c.Id);
+
+        licenses = skipQuery || filteredCount == 0
             ? []
-            : await query
-                .OrderByDescending(c => c.IssuedAtUtc)
-                .ThenBy(c => c.Id)
-                .Take(100)
+            : await orderedQuery
+                .Skip((safePage - 1) * safePageSize)
+                .Take(safePageSize)
                 .ToListAsync(cancellationToken);
 
         var canIssue = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
@@ -128,6 +157,9 @@ public class LicensesController(
             Licenses = licenses,
             SearchQuery = searchQuery,
             StatusFilter = statusFilter,
+            CurrentPage = safePage,
+            PageSize = safePageSize,
+            FilteredCount = filteredCount,
             CanIssueLicenses = canIssue,
             CanManageLimitsAndStatus = canManage,
             NewlyIssuedCodeDisplay = TempData["NewlyIssuedCodeDisplay"] as string,

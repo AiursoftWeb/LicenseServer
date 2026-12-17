@@ -467,4 +467,92 @@ public class LicenseServerTests : TestBase
         }, tokenUrl: "/Licenses/Verify");
         Assert.AreEqual(HttpStatusCode.OK, verifyPostResp.StatusCode);
     }
+
+    [TestMethod]
+    public async Task AdminLicensesIndexServerSidePaginationWorks()
+    {
+        await EnsurePoolReadyAsync();
+        await LoginAsAdmin();
+
+        const string tag = "PAGETEST-TAG-2026";
+        var issuedIds = new List<int>();
+        var issuedDisplayCodes = new List<string>();
+
+        try
+        {
+            using (var scope = Server!.Services.CreateScope())
+            {
+                var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+                var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+                var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+                for (var i = 0; i < 28; i++)
+                {
+                    var code = await licenseService.IssueNextCodeAsync(
+                        LicenseIssueChannel.Gift,
+                        issuedByUserId: admin.Id,
+                        recipientNote: $"Friend {i:D2}",
+                        issueReason: tag,
+                        maxActiveDevices: 7,
+                        maxLifetimeDevices: 45);
+                    Assert.IsNotNull(code);
+                    issuedIds.Add(code.Id);
+                    issuedDisplayCodes.Add(LicenseCodeFormatter.FormatDisplay(code.Code));
+                }
+            }
+
+            // Page 1 (25 items)
+            var p1Resp = await Http.GetAsync($"/Licenses?searchQuery={tag}&pageSize=25&page=1");
+            Assert.AreEqual(HttpStatusCode.OK, p1Resp.StatusCode);
+            var p1Html = await p1Resp.Content.ReadAsStringAsync();
+            Assert.Contains("1–25 / 28", p1Html);
+            Assert.Contains("Page 1 / 2", p1Html);
+
+            // Page 2 (remaining 3 items)
+            var p2Resp = await Http.GetAsync($"/Licenses?searchQuery={tag}&pageSize=25&page=2");
+            Assert.AreEqual(HttpStatusCode.OK, p2Resp.StatusCode);
+            var p2Html = await p2Resp.Content.ReadAsStringAsync();
+            Assert.Contains("26–28 / 28", p2Html);
+            Assert.Contains("Page 2 / 2", p2Html);
+
+            var p1Matches = issuedDisplayCodes.Where(c => p1Html.Contains(c, StringComparison.Ordinal)).ToHashSet();
+            var p2Matches = issuedDisplayCodes.Where(c => p2Html.Contains(c, StringComparison.Ordinal)).ToHashSet();
+            Assert.HasCount(25, p1Matches);
+            Assert.HasCount(3, p2Matches);
+            Assert.IsEmpty(p1Matches.Intersect(p2Matches).ToList());
+
+            // Out-of-range page clamps cleanly to last page
+            var p999Resp = await Http.GetAsync($"/Licenses?searchQuery={tag}&pageSize=25&page=999");
+            Assert.AreEqual(HttpStatusCode.OK, p999Resp.StatusCode);
+            var p999Html = await p999Resp.Content.ReadAsStringAsync();
+            Assert.Contains("26–28 / 28", p999Html);
+
+            // InStock filter pagination works across pages
+            var stockP1Html = await (await Http.GetAsync("/Licenses?statusFilter=InStock&pageSize=25&page=1")).Content.ReadAsStringAsync();
+            var stockP2Html = await (await Http.GetAsync("/Licenses?statusFilter=InStock&pageSize=25&page=2")).Content.ReadAsStringAsync();
+            Assert.Contains("1–25 /", stockP1Html);
+            Assert.Contains("26–50 /", stockP2Html);
+        }
+        finally
+        {
+            if (issuedIds.Count > 0)
+            {
+                using var scope = Server!.Services.CreateScope();
+                var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+                var rows = await db.LicenseCodes.Where(c => issuedIds.Contains(c.Id)).ToListAsync();
+                foreach (var row in rows)
+                {
+                    row.Status = LicenseCodeStatus.InStock;
+                    row.IssuedAtUtc = null;
+                    row.IssuedByUserId = null;
+                    row.RecipientNote = null;
+                    row.IssueReason = null;
+                    row.ExternalOrderId = null;
+                    row.OwnerUserId = null;
+                    row.BoundAtUtc = null;
+                }
+                await db.SaveChangesAsync();
+            }
+        }
+    }
 }
