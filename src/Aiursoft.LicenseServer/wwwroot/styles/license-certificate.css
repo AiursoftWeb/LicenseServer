@@ -308,8 +308,8 @@ body {
 
 .coa-title-row {
     display: flex;
-    align-items: baseline;
-    gap: 8px;
+    align-items: center;
+    gap: 10px;
     flex-wrap: wrap;
 }
 
@@ -325,10 +325,12 @@ body {
 .coa-pro-pill {
     display: inline-flex;
     align-items: center;
-    padding: 2px 9px;
+    justify-content: center;
+    padding: 3px 10px;
     border-radius: 999px;
     font-size: 13px;
     font-weight: 800;
+    line-height: 1.1;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: #ffffff;
