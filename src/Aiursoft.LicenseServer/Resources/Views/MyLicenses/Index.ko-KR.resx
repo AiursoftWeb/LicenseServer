@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>추가됨</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>모든 장치</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>제거하시겠습니까</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>기기 사용</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>AnduinOS 2 Pro 설치 중 또는 시스템 설정에서 활성화 코드를 입력하세요. 라이선스에 포함된 모든 활성화된 컴퓨터가 여기에 표시됩니다.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>AnduinOS 2 Pro 설치 또는 시스템 설정에서 이 활성화 코드를 입력하세요. 컴퓨터가 여기에 자동으로 표시됩니다.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>마지막 활성화</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>라이선스</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드를 계정에 연결하여 장치를 관리하고 공식 지원 상태를 확인하세요.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드를 관리하고, 인증서를 인쇄하며, 각 라이선스에 연결된 컴퓨터를 정리하세요.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>내 장치 및 라이선스</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>내 라이선스</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>아직 활성화된 컴퓨터가 없습니다</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>아직 연결된 라이선스가 없습니다</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>아직 주문이 없습니다</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>아직 활성화되지 않음</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>온라인 체크아웃은 현재 Paddle Sandbox에 연결되어 있으며, 끝에서 끝까지(end-to-end) 테스트를 위해 사용됩니다. 실제 금액은 청구되지 않으며, 테스트 주문은 프로덕션 청구 기록과 분리됩니다.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>로그인状态下에서 완료된 온라인 구매 내역이 여기에 표시됩니다. 수동으로 등록하거나 선물로 받은 라이선스는 &apos;내 라이선스&apos; 섹션에 표시됩니다.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>주문 내역</value>

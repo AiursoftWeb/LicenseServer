@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Προστέθηκε</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Όλες οι Συσκευές</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Είστε βέβαιοι ότι θέλετε να αφαιρέσετε</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Χρήση Συσκευής</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Εισάγετε έναν κωδικό ενεργοποίησης κατά την εγκατάσταση του AnduinOS 2 Pro ή στις ρυθμίσεις συστήματος. Κάθε υπολογιστής που έχει ενεργοποιηθεί σε όλες τις άδειες χρήσης σας θα εμφανίζεται εδώ.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Εισαγάγετε αυτόν τον κωδικό ενεργοποίησης κατά την εγκατάσταση του AnduinOS 2 Pro ή στις ρυθμίσεις συστήματος. Ο υπολογιστής σας θα εμφανιστεί εδώ αυτόματα.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Τελευταία ενεργοποίηση</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Άδεια</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Συζευξτε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro με τον λογαριασμό σας για να διαχειρίζεστε τις συσκευές σας και να βλέπετε την επίσημη κατάσταση υποστήριξής σας.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Διαχειριστείτε τους κωδικούς ενεργοποίησης AnduinOS 2 Pro, εκτυπώστε πιστοποιητικά και οργάνωσε τους υπολογιστές που συνδέονται με κάθε άδεια.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Οι Συσκευές &amp; Άδειες Χρήσης</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Οι Άδειές μου</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Δεν έχει ενεργοποιηθεί ακόμα καμία συσκευή</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Δεν έχουν συνδεθεί άδειες ακόμα</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Καμία παραγγελία ακόμα</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Δεν είναι ενεργό ακόμη</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Η online πληρωμή είναι αυτή τη στιγμή συνδεδεμένη με το Paddle Sandbox για δοκιμές από άκρο σε άκρο. Δεν χρεώνεται πραγματικό χρήμα και οι δοκιμαστικές παραγγελίες είναι απομονωμένες από τα αρχεία χρεώσεων παραγωγής.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Οι διαδικτυακές αγορές που ολοκληρώθηκαν ενώ είστε συνδεδεμένοι εμφανίζονται εδώ. Οι άδειες που εξαργυρώθηκαν χειροκίνητα ή που δόθηκαν ως δώρα εμφανίζονται στην ενότητα «Οι Άδειές μου».</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Ιστορικό Παραγγελιών</value>

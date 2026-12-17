@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Dodano</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Svi uređaji</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Jeste li sigurni da želite ukloniti</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Korištenje uređaja</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Unesite aktivacijski kod tijekom postavljanja AnduinOS 2 Pro sustava ili u postavkama sustava. Svaki aktivirani računalni uređaj unutar vaših licenci pojavit će se ovdje.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Unesite ovaj aktivacijski kod tijekom postavljanja AnduinOS 2 Pro ili u postavkama sustava. Vaše računalo će se ovdje automatski prikazati.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Zadnje aktivirano</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Licenca</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Povežite aktivacijski kod AnduinOS 2 Pro sa svojim računom kako biste upravljali svojim uređajima i pregledali status svoje službene podrške.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Upravljajte svojim aktivacijskim kodovima za AnduinOS 2 Pro, ispisujte certifikate i organizirajte računalo povezane s svakom licencom.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Moji uređaji i licence</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Moje licence</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Još nema aktiviranih računala</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Još nema povezanih licenci</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Još nema narudžbi</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Još nije aktivno</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Online plaćanje je trenutno povezano s Paddle Sandboxom za testiranje od kraja do kraja. Ne naplaćuje se stvarni novac, a testne narudžbe odvojene su od produkcijskih zapisa o naplati.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Online kupnje završene dok ste bili prijavljeni prikazuju se ovdje. Licence otkupljene ručno ili primljene kao pokloni prikazuju se pod Moje licence.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Povijest narudžbi</value>
