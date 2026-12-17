@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Добавлено</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Все устройства</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Вы уверены, что хотите удалить</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Использование устройств</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Введите код активации при установке AnduinOS 2 Pro или в системных настройках. Все активированные компьютеры по вашим лицензиям появятся здесь.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Введите этот код активации при установке AnduinOS 2 Pro или в настройках системы. Ваш компьютер появится здесь автоматически.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Последняя активация</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Лицензия</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Свяжите код активации AnduinOS 2 Pro со своим аккаунтом, чтобы управлять своими устройствами и просматривать официальный статус поддержки.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Управляйте кодами активации AnduinOS 2 Pro, печатайте сертификаты и организуйте компьютеры, связанные с каждой лицензией.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Мои устройства и лицензии</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Мои лицензии</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Компьютеры ещё не активированы</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Лицензии пока не привязаны</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Заказов пока нет</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Пока не активен</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Онлайн-оплата в настоящее время подключена к Paddle Sandbox для сквозного тестирования. Реальные средства не списываются, а тестовые заказы изолированы от производственных записей об оплате.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Онлайн-покупки, завершённые при входе в аккаунт, отображаются здесь. Лицензии, активированные вручную или полученные в подарок, отображаются в разделе «Мои лицензии».</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>История заказов</value>

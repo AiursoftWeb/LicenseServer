@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Eklendi</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Tüm Cihazlar</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Emin misiniz kaldırmak istediğinizden</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Cihaz Kullanımı</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>AnduinOS 2 Pro kurulumu sırasında veya sistem ayarlarında bir etkinleştirme kodu girin. Lisanslarınız kapsamındaki tüm etkinleştirilmiş bilgisayarlar burada görünecektir.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Bu etkinleştirme kodunu AnduinOS 2 Pro kurulumu sırasında veya sistem ayarlarında girin. Bilgisayarınız burada otomatik olarak görünecektir.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Son Etkinleştirilme</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Lisans</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Cihazlarınızı yönetmek ve resmi destek durumunuzu görüntülemek için bir AnduinOS 2 Pro etkinleştirme kodunu hesabınıza bağlayın.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodlarınızı yönetin, sertifikaları yazdırın ve her lisansa bağlı bilgisayarları düzenleyin.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Cihazlarım ve Lisanslarım</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Lisanslarım</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Henüz Etkinleştirilen Bilgisayar Yok</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Henüz Bağlı Lisans Yok</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Henüz Sipariş Yok</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Henüz Aktif Değil</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox&apos;a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Oturum açılmışken tamamlanan çevrimiçi satın alımlar burada görüntülenir. Manuel olarak kullanıma alınan veya hediye olarak alınan lisanslar, Lisanslarım altında görüntülenir.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Sipariş Geçmişi</value>

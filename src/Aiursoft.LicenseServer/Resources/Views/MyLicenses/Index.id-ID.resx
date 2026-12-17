@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Ditambahkan</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Semua Perangkat</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Apakah Anda yakin ingin menghapus</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Penggunaan Perangkat</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Masukkan kode aktivasi saat instalasi AnduinOS 2 Pro atau di pengaturan sistem. Setiap komputer yang diaktifkan di seluruh lisensi Anda akan muncul di sini.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Masukkan kode aktivasi ini saat pengaturan AnduinOS 2 Pro atau di pengaturan sistem. Komputer Anda akan muncul di sini secara otomatis.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Aktivasi Terakhir</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Lisensi</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Hubungkan kode aktivasi AnduinOS 2 Pro ke akun Anda untuk mengelola perangkat Anda dan melihat status dukungan resmi Anda.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Kelola kode aktivasi AnduinOS 2 Pro Anda, cetak sertifikat, dan atur komputer yang terhubung ke setiap lisensi.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Perangkat &amp; Lisensi Saya</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Lisensi Saya</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Belum Ada Komputer yang Diaktifkan</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Belum Ada Lisensi yang Terhubung</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Belum Ada Pesanan</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Belum Aktif</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Pengecekan daring saat ini terhubung ke Paddle Sandbox untuk pengujian dari ujung ke ujung. Tidak ada uang sungguhan yang dibebankan, dan pesanan pengujian terisolasi dari catatan penagihan produksi.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Pembelian online yang diselesaikan saat masuk muncul di sini. Lisensi yang ditebus secara manual atau diterima sebagai hadiah muncul di Lisensi Saya.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Riwayat Pesanan</value>

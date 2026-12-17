@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>追加済み</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>すべてのデバイス</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>削除してもよろしいですか</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>デバイスの使用状況</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>AnduinOS 2 Proのセットアップ中またはシステム設定でアクティベーションコードを入力してください。ライセンス全体でアクティベーションされたすべてのコンピューターがここに表示されます。</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ中またはシステム設定で、このアクティベーションコードを入力してください。お使いのコンピューターは自動的にここに表示されます。</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>最終アクティベーション</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>ライセンス</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>AnduinOS 2 Proのアクティベーションコードをアカウントにリンクして、デバイスを管理し、公式サポートのステータスを確認してください。</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>AnduinOS 2 Proのアクティベーションコードを管理し、証明書を印刷して、各ライセンスにリンクされたコンピューターを整理します。</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>マイデバイスとライセンス</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>マイライセンス</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>まだアクティベーションされたコンピューターはありません</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>ライセンスがまだリンクされていません</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>まだ注文はありません</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>未開始</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>オンライン決済は現在、エンドツーエンドのテスト用にPaddle Sandboxに接続されています。実際の請求は行われず、テスト注文は本番環境の請求記録から分離されています。</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>サインイン中に完了したオンライン購入はここに表示されます。手動で引き換えたライセンスや、ギフトとして受け取ったライセンスは「マイライセンス」に表示されます。</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>注文履歴</value>

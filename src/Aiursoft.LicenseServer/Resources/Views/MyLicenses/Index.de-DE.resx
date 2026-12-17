@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Hinzugefügt</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Alle Geräte</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Möchten Sie wirklich entfernen</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Geräteverwendung</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Geben Sie während der Einrichtung von AnduinOS 2 Pro oder in den Systemeinstellungen einen Aktivierungscode ein. Jeder aktivierte Computer über Ihre Lizenzen hinweg wird hier angezeigt.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Geben Sie diesen Aktivierungscode während der AnduinOS 2 Pro-Einrichtung oder in den Systemeinstellungen ein. Ihr Computer wird hier automatisch angezeigt.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Zuletzt aktiviert</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Lizenz</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Verknüpfen Sie einen AnduinOS 2 Pro-Aktivierungscode mit Ihrem Konto, um Ihre Geräte zu verwalten und Ihren offiziellen Supportstatus anzuzeigen.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Verwalten Sie Ihre AnduinOS 2 Pro-Aktivierungscodes, drucken Sie Zertifikate aus und organisieren Sie die mit jeder Lizenz verknüpften Computer.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Meine Geräte &amp; Lizenzen</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Meine Lizenzen</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Noch keine Computer aktiviert</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Noch keine Lizenzen verknüpft</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Noch keine Bestellungen</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Noch nicht aktiv</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Die Online-Bestellabwicklung ist derzeit mit Paddle Sandbox für End-to-End-Tests verbunden. Es werden keine echten Beträge berechnet, und Testbestellungen sind von den Produktionsabrechnungsdaten getrennt.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Onlinekäufe, die während der Anmeldung getätigt wurden, erscheinen hier. Manuell eingelöste oder als Geschenke erhaltene Lizenzen erscheinen unter Meine Lizenzen.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Bestellverlauf</value>

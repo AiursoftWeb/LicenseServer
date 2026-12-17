@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Đã thêm</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Tất cả thiết bị</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Bạn có chắc chắn muốn gỡ bỏ</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Sử dụng thiết bị</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Nhập mã kích hoạt trong quá trình cài đặt AnduinOS 2 Pro hoặc trong cài đặt hệ thống. Mọi máy tính đã được kích hoạt trong các giấy phép của bạn sẽ xuất hiện ở đây.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Nhập mã kích hoạt này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong cài đặt hệ thống. Máy tính của bạn sẽ tự động hiển thị ở đây.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Kích hoạt lần cuối</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Liên kết mã kích hoạt AnduinOS 2 Pro với tài khoản của bạn để quản lý các thiết bị và xem trạng thái hỗ trợ chính thức.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Quản lý mã kích hoạt AnduinOS 2 Pro của bạn, in chứng chỉ và tổ chức các máy tính liên kết với mỗi giấy phép.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Thiết bị &amp; Giấy phép của tôi</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Giấy phép của tôi</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Chưa có máy tính nào được kích hoạt</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Chưa có giấy phép nào được liên kết</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Chưa có đơn hàng nào</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Chưa hoạt động</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Thanh toán trực tuyến hiện đang được kết nối với Paddle Sandbox để kiểm thử đầu-cuối. Không có khoản tiền thực nào được thanh toán, và các đơn hàng kiểm thử được tách biệt khỏi các bản ghi hóa đơn sản xuất.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Các giao dịch mua trực tuyến hoàn tất khi bạn đã đăng nhập sẽ hiển thị tại đây. Các giấy phép được đổi thủ công hoặc nhận được dưới dạng quà tặng sẽ hiển thị trong mục Giấy phép của tôi.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Lịch sử đơn hàng</value>

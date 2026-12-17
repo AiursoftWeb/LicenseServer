@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Tilføjet</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Alle enheder</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Er du sikker på, at du vil fjerne</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Enhedsbrug</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Indtast en aktiveringskode under AnduinOS 2 Pro-installationen eller i systemindstillingerne. Alle aktiverede computere under dine licenser vises her.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Indtast denne aktiveringskode under AnduinOS 2 Pro-installationen eller i systemindstillingerne. Din computer vises automatisk her.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Sidst aktiveret</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Licens</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Knyt en AnduinOS 2 Pro-aktiveringskode til din konto for at administrere dine enheder og se din officielle supportstatus.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Administrer dine AnduinOS 2 Pro-aktiveringskoder, udskriv certifikater og organisér de computere, der er knyttet til hver licens.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Mine enheder og licenser</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Mine licenser</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Ingen computere aktiveret endnu</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Ingen licenser er endnu koblet til</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Ingen ordrer endnu</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Ikke aktiv endnu</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Online checkout er i øjeblikket tilsluttet Paddle Sandbox til end-to-end-testning. Der debiteres ikke rigtige penge, og testordrer er adskilt fra produktionsfakturaer.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Onlinekøb, der er gennemført, mens du er logget ind, vises her. Licenser, der er indløst manuelt eller modtaget som gaver, vises under Mine licenser.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Ordrehistorik</value>

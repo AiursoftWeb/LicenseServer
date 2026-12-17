@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>Lisätty</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>Kaikki laitteet</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Haluatko varmasti poistaa</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>Laitteiden käyttö</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Syötä aktivoimiskoodi AnduinOS 2 Pro -asennuksen aikana tai järjestelmän asetuksissa. Kaikki lisensseissäsi aktivoitut tietokoneet näkyvät täällä.</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Syötä tämä aktivoimiskoodi AnduinOS 2 Pro -asennuksen aikana tai järjestelmäasetuksissa. Tietokoneesi näkyy täällä automaattisesti.</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>Viimeksi aktivoitu</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>Lisenssi</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>Liitä AnduinOS 2 Pro -aktivoimiskoodi tilisiin hallitaksesi laitteitasi ja nähdäksesi virallisen tukitilanteesi.</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>Hallitse AnduinOS 2 Pro -aktivoimiskoodisi, tulosta todistukset ja järjestä lisenseihin liitetyt tietokoneet.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Laitteeni ja lisenssini</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>Lisenssini</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>Ei aktivoituja tietokoneita vielä</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>Lisenssejä ei ole vielä liitetty</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>Ei tilauksia vielä</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Ei vielä aktiivinen</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Verkkokassa on tällä hetkellä yhdistetty Paddle Sandbox -ympäristöön päästä päähän -testaukseen. Todellista rahaa ei veloiteta, ja testaukset ovat erillisiä tuotannon laskutustiedoista.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Täällä näkyvät kirjautuneena tehdyt verkkokauppa-ostokset. Käsin lunastetut tai lahjoina saadut lisenssit näkyvät kohdassa Lisenssini.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Tilaushistoria</value>

@@ -39,6 +39,9 @@
   <data name="Added" xml:space="preserve">
     <value>新增</value>
   </data>
+  <data name="All Devices" xml:space="preserve">
+    <value>所有裝置</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>您確定要移除</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Device Usage" xml:space="preserve">
     <value>裝置使用</value>
   </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>在 AnduinOS 2 Pro 設定期間或系統設定中輸入啟用碼。您所有授權下已啟用的電腦都會顯示在這裡。</value>
+  </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或系統設定中輸入此啟用碼。您的電腦將自動顯示在這裡。</value>
   </data>
@@ -108,14 +114,29 @@
   <data name="Last Activated" xml:space="preserve">
     <value>最後啟用</value>
   </data>
+  <data name="License" xml:space="preserve">
+    <value>授權</value>
+  </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>將 AnduinOS 2 Pro 啟用碼連結到您的帳戶，以管理您的裝置並查看您的官方支援狀態。</value>
+  </data>
+  <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
+    <value>管理您的 AnduinOS 2 Pro 啟用碼、列印證書，並整理與每個授權連結的電腦。</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>我的裝置與授權</value>
   </data>
+  <data name="My Licenses" xml:space="preserve">
+    <value>我的授權</value>
+  </data>
+  <data name="No Computers Activated Yet" xml:space="preserve">
+    <value>尚無已啟用的電腦</value>
+  </data>
   <data name="No Licenses Linked Yet" xml:space="preserve">
     <value>尚未連結任何授權</value>
+  </data>
+  <data name="No Orders Yet" xml:space="preserve">
+    <value>尚無訂單</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>尚未啟用</value>
@@ -125,6 +146,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>線上結帳目前已連接至 Paddle Sandbox，以進行端到端測試。不會扣除實際金額，且測試訂單與正式環境的帳務記錄相互隔離。</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>登入狀態下完成的線上購買項目會顯示在此處。手動兌換或作為禮物收到的授權將顯示在「我的授權」中。</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>訂單歷史</value>
