@@ -32,9 +32,15 @@ public sealed class CertificateViewModel
 
     public required string BackLabel { get; init; }
 
+    public required string DownloadUrl { get; init; }
+
+    public required string VerificationUrl { get; init; }
+
     public required string BarcodeSvg { get; init; }
 
     public required string StickerBarcodeSvg { get; init; }
+
+    public required string DownloadQrSvg { get; init; }
 
     public required string VerificationQrSvg { get; init; }
 
@@ -96,6 +102,7 @@ public sealed class CertificateViewModel
         var digestSource = $"AnduinOS-COA-v1:{license.Id}:{license.Code}";
         var digestHex = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(digestSource)))[..12];
 
+        const string downloadUrl = "https://www.anduinos.com/#download-links";
         const string verifyUrl = "https://licenses.anduinos.com/MyLicenses?redeem=true";
 
         return new CertificateViewModel
@@ -111,8 +118,11 @@ public sealed class CertificateViewModel
             IsSandboxOrder = isSandboxOrder,
             BackUrl = backUrl,
             BackLabel = backLabel,
+            DownloadUrl = downloadUrl,
+            VerificationUrl = verifyUrl,
             BarcodeSvg = CertificateGraphicsService.GenerateCode128BSvg(formattedCode, barHeight: 46, quietZoneModules: 10, cssClass: "coa-barcode-svg"),
             StickerBarcodeSvg = CertificateGraphicsService.GenerateCode128BSvg(formattedCode, barHeight: 22, quietZoneModules: 6, cssClass: "coa-sticker-barcode-svg"),
+            DownloadQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(downloadUrl, quietZone: 2, cssClass: "coa-qr-svg"),
             VerificationQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(verifyUrl, quietZone: 2, cssClass: "coa-qr-svg"),
             StickerQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(verifyUrl, quietZone: 1, cssClass: "coa-sticker-qr-svg")
         };

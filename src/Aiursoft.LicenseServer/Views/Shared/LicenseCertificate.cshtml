@@ -201,13 +201,30 @@
                             </div>
                         </div>
 
-                        <div class="coa-qr-block">
-                            <div class="coa-qr-caption">
-                                <strong>@Localizer["Manage & Verify"]</strong>
-                                <span>licenses.anduinos.com</span>
-                                <span>@Localizer["Scan for portal & support"]</span>
-                            </div>
-                            @Html.Raw(Model.VerificationQrSvg)
+                        <div class="coa-qr-group">
+                            <a class="coa-qr-block"
+                               href="@Model.DownloadUrl"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <div class="coa-qr-caption">
+                                    <strong>@Localizer["Download AnduinOS"]</strong>
+                                    <span>anduinos.com</span>
+                                    <span>@Localizer["Scan to download ISO"]</span>
+                                </div>
+                                @Html.Raw(Model.DownloadQrSvg)
+                            </a>
+
+                            <a class="coa-qr-block"
+                               href="@Model.VerificationUrl"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <div class="coa-qr-caption">
+                                    <strong>@Localizer["Manage & Verify"]</strong>
+                                    <span>licenses.anduinos.com</span>
+                                    <span>@Localizer["Scan for portal & support"]</span>
+                                </div>
+                                @Html.Raw(Model.VerificationQrSvg)
+                            </a>
                         </div>
                     </footer>
 

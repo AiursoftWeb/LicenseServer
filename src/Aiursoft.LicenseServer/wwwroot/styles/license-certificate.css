@@ -548,6 +548,13 @@ body {
     line-height: 1.45;
 }
 
+.coa-qr-group {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
 .coa-qr-block {
     display: flex;
     align-items: center;
@@ -557,6 +564,14 @@ body {
     border: 1px solid rgba(147, 197, 253, 0.8);
     border-radius: 8px;
     flex-shrink: 0;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.coa-qr-block:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 2px 10px rgba(37, 99, 235, 0.14);
 }
 
 .coa-qr-caption {
@@ -829,6 +844,11 @@ body {
     .coa-registry {
         text-align: left;
     }
+
+    .coa-qr-group {
+        flex-wrap: wrap;
+        width: 100%;
+    }
 }
 
 /* ---------- Exact Single-Page Print Styles (Full-Sheet Landscape A4 + Mobile Portrait A4/Letter) ---------- */
@@ -887,8 +907,8 @@ body {
     }
 }
 
-/* Fill the full A4 Landscape sheet gracefully with balanced margins and larger print typography */
-@media print and (min-width: 781px) {
+/* Fill the full A4 / US Letter Landscape sheet gracefully with balanced margins and larger print typography */
+@media print and (orientation: landscape) {
     .coa-sheet {
         height: 209mm;
         padding: 10mm 11mm !important;
@@ -989,9 +1009,13 @@ body {
         font-size: 11px;
     }
 
+    .coa-qr-group {
+        gap: 12px;
+    }
+
     .coa-qr-svg {
-        width: 66px;
-        height: 66px;
+        width: 64px;
+        height: 64px;
     }
 
     .coa-qr-caption {
@@ -1014,7 +1038,7 @@ body {
 }
 
 /* Compact proportional scaling when printed on Portrait A4 / Letter (e.g., Android & iOS default Save as PDF) */
-@media print and (max-width: 780px) {
+@media print and (orientation: portrait) {
     .coa-certificate {
         padding: 16px 18px 14px 48px;
     }
@@ -1069,26 +1093,52 @@ body {
         font-size: 11.5px;
     }
 
+    .coa-footer {
+        gap: 10px;
+    }
+
+    .coa-issuer-block {
+        gap: 8px;
+    }
+
     .coa-seal-svg {
-        width: 56px;
-        height: 56px;
+        width: 50px;
+        height: 50px;
     }
 
     .coa-sig-svg {
-        height: 22px;
+        height: 20px;
     }
 
-    .coa-qr-svg {
-        width: 48px;
-        height: 48px;
+    .coa-issuer-name {
+        font-size: 10px;
     }
 
-    .coa-qr-caption {
+    .coa-issuer-meta {
         font-size: 8.5px;
     }
 
+    .coa-qr-group {
+        gap: 6px;
+    }
+
+    .coa-qr-block {
+        gap: 6px;
+        padding: 5px 7px;
+    }
+
+    .coa-qr-svg {
+        width: 42px;
+        height: 42px;
+    }
+
+    .coa-qr-caption {
+        font-size: 7.5px;
+        line-height: 1.35;
+    }
+
     .coa-qr-caption strong {
-        font-size: 9px;
+        font-size: 8px;
     }
 
     .coa-legal-note {
