@@ -1,18 +1,37 @@
 (() => {
-    const VIEW_STORAGE_KEY = 'anduinos_license_devices_view';
+    const VALID_TABS = new Set(['licenses', 'devices', 'orders']);
 
-    function applyDevicesView(mode) {
-        const normalized = mode === 'table' ? 'table' : 'grid';
-        const gridContainers = document.querySelectorAll('[data-lp-view-pane="grid"]');
-        const tableContainers = document.querySelectorAll('[data-lp-view-pane="table"]');
-        gridContainers.forEach(el => el.classList.toggle('d-none', normalized !== 'grid'));
-        tableContainers.forEach(el => el.classList.toggle('d-none', normalized !== 'table'));
-
-        document.querySelectorAll('[data-lp-set-view]').forEach(btn => {
-            const isActive = btn.dataset.lpSetView === normalized;
-            btn.classList.toggle('active', isActive);
-            btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    function applyPortalTab(tabName, updateUrl) {
+        const normalized = VALID_TABS.has(tabName) ? tabName : 'licenses';
+        document.querySelectorAll('[data-lp-tab-pane]').forEach(pane => {
+            pane.classList.toggle('d-none', pane.dataset.lpTabPane !== normalized);
         });
+
+        document.querySelectorAll('[data-lp-tab]').forEach(btn => {
+            const isActive = btn.dataset.lpTab === normalized;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        });
+
+        if (updateUrl && window.history && window.history.replaceState) {
+            const url = new URL(window.location.href);
+            if (normalized === 'licenses') {
+                url.searchParams.delete('tab');
+            } else {
+                url.searchParams.set('tab', normalized);
+            }
+            window.history.replaceState(null, '', url.toString());
+        }
+    }
+
+    function jumpToLicenseCard(cardId) {
+        applyPortalTab('licenses', true);
+        const card = document.getElementById(cardId);
+        if (!card) return;
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.remove('lp-license-highlight');
+        void card.offsetWidth;
+        card.classList.add('lp-license-highlight');
     }
 
     function copyText(text, button) {
@@ -121,9 +140,9 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-        if (document.querySelector('[data-lp-view-pane]')) {
-            const saved = window.localStorage.getItem(VIEW_STORAGE_KEY) || 'grid';
-            applyDevicesView(saved);
+        if (document.querySelector('[data-lp-tab-pane]')) {
+            const urlTab = new URLSearchParams(window.location.search).get('tab') || 'licenses';
+            applyPortalTab(urlTab, false);
         }
 
         document.querySelectorAll('[data-lp-format-code]').forEach(input => {
@@ -147,11 +166,15 @@
     });
 
     document.addEventListener('click', event => {
-        const viewBtn = event.target.closest('[data-lp-set-view]');
-        if (viewBtn) {
-            const mode = viewBtn.dataset.lpSetView;
-            window.localStorage.setItem(VIEW_STORAGE_KEY, mode);
-            applyDevicesView(mode);
+        const tabBtn = event.target.closest('[data-lp-tab]');
+        if (tabBtn) {
+            applyPortalTab(tabBtn.dataset.lpTab, true);
+            return;
+        }
+
+        const jumpBtn = event.target.closest('[data-lp-jump-license]');
+        if (jumpBtn) {
+            jumpToLicenseCard(jumpBtn.dataset.lpJumpLicense);
             return;
         }
 

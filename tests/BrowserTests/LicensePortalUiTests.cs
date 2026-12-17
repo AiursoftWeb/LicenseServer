@@ -140,14 +140,15 @@ public class LicensePortalUiTests : BrowserTestBase
         await AssertNoHorizontalOverflowAsync("Dashboard desktop");
         await MaybeShotAsync(captureDir, "02-dashboard-light.png");
 
-        // 4. My Devices & Licenses — Card Grid + Code Reveal + Table Switch
+        // 4. My Devices & Licenses — 3-Tab Layout (My Licenses / All Devices / Order History) + Code Reveal
         await GotoOkAsync("/MyLicenses");
-        await Expect(Page.Locator("[data-lp-view-pane='grid']")).ToBeVisibleAsync();
-        await Expect(Page.Locator("[data-lp-view-pane='table']")).ToBeHiddenAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='licenses']")).ToBeVisibleAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='devices']")).ToBeHiddenAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='orders']")).ToBeHiddenAsync();
         var iconSvgs = await Page.Locator(".lp-device-icon svg").CountAsync();
         Assert.IsTrue(iconSvgs >= 3, $"Expected Lucide SVGs inside .lp-device-icon, found {iconSvgs}");
-        await AssertNoHorizontalOverflowAsync("MyLicenses grid desktop");
-        await MaybeShotAsync(captureDir, "03-mylicenses-grid-light.png");
+        await AssertNoHorizontalOverflowAsync("MyLicenses licenses tab desktop");
+        await MaybeShotAsync(captureDir, "03-mylicenses-licenses-light.png");
 
         // Code reveal/mask toggle
         var codeDisplay = Page.Locator("[data-lp-code-display]").First;
@@ -157,27 +158,35 @@ public class LicensePortalUiTests : BrowserTestBase
         await Page.Locator("[data-lp-toggle-code]").First.ClickAsync();
         await Expect(codeDisplay).ToContainTextAsync("****-****-****-");
 
-        // Switch to Table View
-        await Page.Locator("[data-lp-set-view='table']").ClickAsync();
-        await Expect(Page.Locator("[data-lp-view-pane='table']")).ToBeVisibleAsync();
-        await Expect(Page.Locator("[data-lp-view-pane='grid']")).ToBeHiddenAsync();
-        await MaybeShotAsync(captureDir, "04-mylicenses-table-light.png");
+        // Switch to All Devices List Tab & verify explicit License ownership chip
+        await Page.Locator("[data-lp-tab='devices']").ClickAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='devices']")).ToBeVisibleAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='licenses']")).ToBeHiddenAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='devices'] .lp-license-chip").First).ToBeVisibleAsync();
+        await AssertNoHorizontalOverflowAsync("MyLicenses devices tab desktop");
+        await MaybeShotAsync(captureDir, "04-mylicenses-devices-light.png");
 
-        // Switch back to Grid View
-        await Page.Locator("[data-lp-set-view='grid']").ClickAsync();
-        await Expect(Page.Locator("[data-lp-view-pane='grid']")).ToBeVisibleAsync();
+        // Switch to Order History Tab
+        await Page.Locator("[data-lp-tab='orders']").ClickAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='orders']")).ToBeVisibleAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='devices']")).ToBeHiddenAsync();
+
+        // Click back to All Devices and test clicking the License ownership chip to jump to My Licenses
+        await Page.Locator("[data-lp-tab='devices']").ClickAsync();
+        await Page.Locator("[data-lp-tab-pane='devices'] .lp-license-chip").First.ClickAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='licenses']")).ToBeVisibleAsync();
 
         // Capture Dark Mode screenshot of MyLicenses and verify dark theme applied
         await SwitchThemeAsync(dark: true);
         await GotoOkAsync("/MyLicenses");
-        await Expect(Page.Locator("[data-lp-view-pane='grid']")).ToBeVisibleAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='licenses']")).ToBeVisibleAsync();
         var isDarkApplied = await Page.EvaluateAsync<bool>(@"() => {
             const htmlTheme = document.documentElement.getAttribute('data-bs-theme') || document.documentElement.getAttribute('data-theme');
             const bodyTheme = document.body.getAttribute('data-bs-theme') || document.body.getAttribute('data-theme');
             return htmlTheme === 'dark' || bodyTheme === 'dark';
         }");
         Assert.IsTrue(isDarkApplied, "Expected dark theme attribute to be applied after switching theme.");
-        await MaybeShotAsync(captureDir, "05-mylicenses-grid-dark.png");
+        await MaybeShotAsync(captureDir, "05-mylicenses-licenses-dark.png");
         await SwitchThemeAsync(dark: false);
 
         // Mobile overflow check on MyLicenses
@@ -193,7 +202,7 @@ public class LicensePortalUiTests : BrowserTestBase
         await Expect(Page.Locator("#renameDeviceModal")).ToBeVisibleAsync();
         await Page.Locator("#renameNicknameInput").FillAsync("Main Studio PC");
         await Page.Locator("#renameDeviceModal button[type='submit']").ClickAsync();
-        await Expect(Page.Locator("[data-lp-view-pane='grid']").GetByText("Main Studio PC")).ToBeVisibleAsync();
+        await Expect(Page.Locator("[data-lp-tab-pane='licenses']").GetByText("Main Studio PC")).ToBeVisibleAsync();
 
         // 6. Remove device via confirmation modal
         var vmCard = Page.Locator(".lp-device-card").Filter(new() { HasText = "Dev Sandbox VM" });
