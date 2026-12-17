@@ -800,3 +800,124 @@
     color: #64748b;
     text-decoration: none;
 }
+
+/* =========================================
+   My Licenses — 3-Tab Portal Navigation
+   ========================================= */
+
+.lp-portal-tabs {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-bottom: 1px solid rgba(128, 138, 158, 0.22);
+    margin-bottom: 1.5rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.lp-portal-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.lp-portal-tab {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    padding: 0.72rem 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: var(--bs-secondary-color, #64748b);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.lp-portal-tab:hover {
+    color: var(--bs-body-color, #1e293b);
+}
+
+.lp-portal-tab.active {
+    color: #3b7ddd;
+    font-weight: 600;
+    border-bottom-color: #3b7ddd;
+}
+
+.lp-portal-tab svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.lp-tab-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.35rem;
+    height: 1.35rem;
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    background-color: rgba(128, 138, 158, 0.15);
+    color: inherit;
+}
+
+.lp-portal-tab.active .lp-tab-count {
+    background-color: rgba(59, 125, 221, 0.14);
+    color: #3b7ddd;
+}
+
+/* Clickable license ownership badge inside All Devices list */
+.lp-license-chip {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid rgba(59, 125, 221, 0.25);
+    background-color: rgba(59, 125, 221, 0.08);
+    color: #3b7ddd;
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.lp-license-chip:hover {
+    background-color: rgba(59, 125, 221, 0.16);
+    border-color: rgba(59, 125, 221, 0.45);
+    color: #2c67be;
+}
+
+[data-bs-theme="dark"] .lp-license-chip {
+    color: #93c5fd;
+    border-color: rgba(147, 197, 253, 0.28);
+    background-color: rgba(59, 125, 221, 0.16);
+}
+
+[data-bs-theme="dark"] .lp-license-chip:hover {
+    background-color: rgba(59, 125, 221, 0.26);
+    color: #bfdbfe;
+}
+
+.lp-license-chip svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
+
+@keyframes lpLicensePulse {
+    0% { box-shadow: 0 0 0 0 rgba(59, 125, 221, 0.45); border-color: #3b7ddd; }
+    70% { box-shadow: 0 0 0 8px rgba(59, 125, 221, 0); border-color: #3b7ddd; }
+    100% { box-shadow: 0 0 0 0 rgba(59, 125, 221, 0); }
+}
+
+.lp-license-highlight {
+    animation: lpLicensePulse 1.3s ease-out;
+}

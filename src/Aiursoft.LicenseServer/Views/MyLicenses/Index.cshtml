@@ -18,17 +18,12 @@
 }
 
 @{
-    var activeLicenses = Model.Licenses.Where(l => l.Status == LicenseCodeStatus.Issued).ToList();
-    var totalActiveDevices = Model.Licenses.Sum(l => l.Activations.Count(a => a.IsActive));
-    var totalSlots = activeLicenses.Sum(l => l.MaxActiveDevices);
-    var totalUsagePct = DevicePresentationHelper.GetUsagePercent(totalActiveDevices, totalSlots);
-    var totalUsageBarClass = DevicePresentationHelper.GetUsageBarClass(totalActiveDevices, totalSlots);
-    var remainingDays = Model.SupportSummary.SupportExpiresAtUtc.HasValue
-        ? Math.Max(0, (int)Math.Ceiling((Model.SupportSummary.SupportExpiresAtUtc.Value - DateTime.UtcNow).TotalDays))
-        : 0;
-    var supportProgressPct = Model.SupportSummary.HasActiveSupport
-        ? Math.Clamp((int)Math.Round(remainingDays * 100.0 / 365.0), 4, 100)
-        : 0;
+    var allActiveDevices = Model.Licenses
+        .SelectMany(license => license.Activations
+            .Where(a => a.IsActive)
+            .Select(device => new { License = license, Device = device }))
+        .OrderByDescending(x => x.Device.LastActivatedAtUtc)
+        .ToList();
 }
 
 @if (Model.PaddleCheckoutEnabled)
@@ -56,28 +51,20 @@
     </div>
 }
 
-<div class="row mb-4 align-items-center g-3">
+<div class="row mb-3 align-items-center g-3">
     <div class="col">
         <h3 class="mb-1 fw-semibold">@Localizer["My Devices & Licenses"]</h3>
         <p class="text-muted mb-0">
-            @Localizer["See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime."]
+            @Localizer["Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license."]
         </p>
     </div>
     <div class="col-auto d-flex align-items-center gap-2 flex-wrap">
-        @if (Model.Licenses.Any())
-        {
-            <div class="btn-group lp-view-toggle" role="group" aria-label="@Localizer["Switch view"]">
-                <button type="button" class="btn btn-outline-secondary active" data-lp-set-view="grid" title="@Localizer["Card View"]">
-                    <i class="align-middle" data-lucide="layout-grid" style="width: 16px; height: 16px;"></i>
-                </button>
-                <button type="button" class="btn btn-outline-secondary" data-lp-set-view="table" title="@Localizer["Table View"]">
-                    <i class="align-middle" data-lucide="list" style="width: 16px; height: 16px;"></i>
-                </button>
-            </div>
-        }
+        <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
+            <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
+        </button>
         @if (Model.PaddleCheckoutEnabled)
         {
-            <button type="button" class="btn btn-success shadow-sm" data-paddle-buy-btn>
+            <button type="button" class="btn btn-outline-success" data-paddle-buy-btn>
                 <i class="align-middle me-1" data-lucide="shopping-cart"></i>
                 @Localizer["Buy AnduinOS 2 Pro ($29)"]
                 @if (Model.PaddleIsSandbox)
@@ -86,15 +73,12 @@
                 }
             </button>
         }
-        <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
-            <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
-        </button>
     </div>
 </div>
 
 @if (Model.PaddleCheckoutEnabled && Model.PaddleIsSandbox)
 {
-    <div class="alert alert-warning d-flex align-items-center gap-2 mb-4" role="alert">
+    <div class="alert alert-warning d-flex align-items-center gap-2 mb-3" role="alert">
         <i data-lucide="flask-conical" class="flex-shrink-0"></i>
         <div class="alert-message mb-0">
             <strong>@Localizer["Paddle Sandbox Test Mode"]</strong>:
@@ -103,7 +87,7 @@
     </div>
 }
 
-<div id="paddleFulfillmentBanner" class="alert alert-info d-none mb-4" role="status">
+<div id="paddleFulfillmentBanner" class="alert alert-info d-none mb-3" role="status">
     <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap">
         <div class="d-flex align-items-center gap-2">
             <div id="paddleFulfillmentSpinner" class="spinner-border spinner-border-sm flex-shrink-0" role="status" aria-hidden="true"></div>
@@ -130,238 +114,171 @@
     </div>
 }
 
-<div class="row g-3 mb-4">
-    <div class="col-12 col-lg-6 d-flex">
-        <div class="card lp-card w-100">
-            <div class="card-body p-4">
-                <div class="d-flex justify-content-between align-items-start mb-3">
-                    <div>
-                        <div class="text-muted small mb-1">@Localizer["Activated Computers"]</div>
-                        <div class="d-flex align-items-baseline gap-2">
-                            <h3 class="mb-0 fw-semibold">@totalActiveDevices</h3>
-                            @if (totalSlots > 0)
-                            {
-                                <span class="text-muted">@Localizer["of"] @totalSlots @Localizer["device slots"]</span>
-                            }
-                        </div>
-                    </div>
-                    <span class="lp-stat-icon lp-icon-laptop">
-                        <i data-lucide="laptop"></i>
-                    </span>
+<!-- 3 Clean Portal Page Tabs -->
+<div class="lp-portal-tabs" role="tablist" aria-label="@Localizer["My Devices & Licenses"]">
+    <button type="button"
+            class="lp-portal-tab active"
+            role="tab"
+            aria-selected="true"
+            data-lp-tab="licenses">
+        <i data-lucide="key-round"></i>
+        <span>@Localizer["My Licenses"]</span>
+        <span class="lp-tab-count">@Model.Licenses.Count</span>
+    </button>
+    <button type="button"
+            class="lp-portal-tab"
+            role="tab"
+            aria-selected="false"
+            data-lp-tab="devices">
+        <i data-lucide="laptop"></i>
+        <span>@Localizer["All Devices"]</span>
+        <span class="lp-tab-count">@allActiveDevices.Count</span>
+    </button>
+    <button type="button"
+            class="lp-portal-tab"
+            role="tab"
+            aria-selected="false"
+            data-lp-tab="orders">
+        <i data-lucide="receipt"></i>
+        <span>@Localizer["Order History"]</span>
+        <span class="lp-tab-count">@Model.Orders.Count</span>
+    </button>
+</div>
+
+<!-- Tab 1: My Licenses (grouped by license, highlighting that each device belongs to a license) -->
+<div data-lp-tab-pane="licenses">
+    @if (!Model.Licenses.Any())
+    {
+        <div class="card lp-card mb-4">
+            <div class="card-body text-center py-5 px-4">
+                <div class="lp-empty-icon mb-3">
+                    <i data-lucide="key-round"></i>
                 </div>
-                @if (totalSlots > 0)
-                {
-                    <div class="progress lp-progress mb-2">
-                        <div class="progress-bar @totalUsageBarClass" role="progressbar" style="width: @totalUsagePct%;" aria-valuenow="@totalUsagePct" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <div class="d-flex justify-content-between small text-muted">
-                        <span>@activeLicenses.Count @Localizer["active license(s)"]</span>
-                        <span>@(Math.Max(0, totalSlots - totalActiveDevices)) @Localizer["slots available"]</span>
-                    </div>
-                }
-                else
-                {
-                    <p class="text-muted small mb-0">@Localizer["Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots."]</p>
-                }
+                <h4 class="mb-2">@Localizer["No Licenses Linked Yet"]</h4>
+                <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
+                    @Localizer["Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits."]
+                </p>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                    @if (Model.PaddleCheckoutEnabled)
+                    {
+                        <button type="button" class="btn btn-success btn-lg px-4" data-paddle-buy-btn>
+                            <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro ($29)"]
+                        </button>
+                    }
+                    <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
+                        <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
+                    </button>
+                </div>
             </div>
         </div>
-    </div>
+    }
+    else
+    {
+        @foreach (var license in Model.Licenses)
+        {
+            var activeDevices = license.Activations.Where(a => a.IsActive).ToList();
+            var formattedCode = LicenseCodeFormatter.FormatDisplay(license.Code);
+            var maskedCode = LicenseCodeFormatter.FormatMasked(license.Code);
+            var editionName = DevicePresentationHelper.GetEditionDisplayName(license.ProductEdition);
+            var licenseUsagePct = DevicePresentationHelper.GetUsagePercent(activeDevices.Count, license.MaxActiveDevices);
+            var licenseUsageBarClass = DevicePresentationHelper.GetUsageBarClass(activeDevices.Count, license.MaxActiveDevices);
 
-    <div class="col-12 col-lg-6 d-flex">
-        <div class="card lp-card w-100">
-            <div class="card-body p-4">
-                <div class="d-flex justify-content-between align-items-start mb-3">
-                    <div>
-                        <div class="text-muted small mb-1">@Localizer["Official Support Plan"]</div>
-                        @if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
-                        {
-                            <div class="d-flex align-items-center gap-2 flex-wrap">
-                                @if (Model.SupportSummary.HasActiveSupport)
+            <div class="card lp-card mb-4" id="license-card-@license.Id">
+                <div class="card-header py-3">
+                    <div class="row align-items-center g-3">
+                        <div class="col-12 col-lg-7">
+                            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                                <span class="badge bg-primary-subtle text-primary px-2 py-1 fw-medium">@editionName</span>
+                                @if (license.Status == LicenseCodeStatus.Issued)
                                 {
-                                    <h3 class="mb-0 fw-semibold text-success">@Localizer["Active"]</h3>
-                                    <span class="badge bg-success-subtle text-success">@remainingDays @Localizer["days remaining"]</span>
+                                    <span class="badge bg-success-subtle text-success px-2 py-1">
+                                        <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
+                                    </span>
+                                }
+                                else if (license.Status == LicenseCodeStatus.Refunded)
+                                {
+                                    <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Refunded"]</span>
                                 }
                                 else
                                 {
-                                    <h3 class="mb-0 fw-semibold text-muted">@Localizer["Expired"]</h3>
+                                    <span class="badge bg-danger-subtle text-danger px-2 py-1">@Localizer["Inactive"]</span>
+                                }
+                                @if (license.BoundAtUtc.HasValue)
+                                {
+                                    <span class="small text-muted">
+                                        @Localizer["Added"] <span data-utc-time="@license.BoundAtUtc.Value.ToHtmlDateTime()"></span>
+                                    </span>
                                 }
                             </div>
-                        }
-                        else
-                        {
-                            <h3 class="mb-0 fw-semibold text-muted">@Localizer["Not Active Yet"]</h3>
-                        }
-                    </div>
-                    <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : "lp-icon-server")">
-                        <i data-lucide="headphones"></i>
-                    </span>
-                </div>
 
-                @if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
-                {
-                    <div class="progress lp-progress mb-2">
-                        <div class="progress-bar @(Model.SupportSummary.HasActiveSupport ? "bg-success" : "bg-secondary")" role="progressbar" style="width: @supportProgressPct%;" aria-valuenow="@supportProgressPct" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small">
-                        <span class="text-muted">
-                            @Localizer["Valid through"]
-                            <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
-                        </span>
-                        <div class="d-flex align-items-center gap-2 flex-wrap">
-                            <span class="badge bg-primary-subtle text-primary">@Localizer["4 Urgent / yr"]</span>
-                            <span class="badge bg-secondary-subtle text-secondary">@Localizer["25 Standard / yr"]</span>
-                            <a asp-controller="MySupport" asp-action="Index" class="btn btn-sm btn-outline-primary py-0 px-2">
-                                <i class="align-middle me-1" data-lucide="message-square" style="width: 13px; height: 13px;"></i>@Localizer["Support Tickets"]
-                            </a>
-                        </div>
-                    </div>
-                }
-                else
-                {
-                    <p class="text-muted small mb-0">@Localizer["Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed."]</p>
-                }
-            </div>
-        </div>
-    </div>
-</div>
-
-@if (!Model.Licenses.Any())
-{
-    <div class="card lp-card mb-4">
-        <div class="card-body text-center py-5 px-4">
-            <div class="lp-empty-icon mb-3">
-                <i data-lucide="key-round"></i>
-            </div>
-            <h4 class="mb-2">@Localizer["No Licenses Linked Yet"]</h4>
-            <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
-                @Localizer["Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits."]
-            </p>
-            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                @if (Model.PaddleCheckoutEnabled)
-                {
-                    <button type="button" class="btn btn-success btn-lg px-4" data-paddle-buy-btn>
-                        <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro ($29)"]
-                    </button>
-                }
-                <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
-                    <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
-                </button>
-                <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg">
-                    @Localizer["Explore AnduinOS 2 Pro"]
-                </a>
-            </div>
-        </div>
-    </div>
-}
-else
-{
-    @foreach (var license in Model.Licenses)
-    {
-        var activeDevices = license.Activations.Where(a => a.IsActive).ToList();
-        var formattedCode = LicenseCodeFormatter.FormatDisplay(license.Code);
-        var maskedCode = LicenseCodeFormatter.FormatMasked(license.Code);
-        var editionName = DevicePresentationHelper.GetEditionDisplayName(license.ProductEdition);
-        var licenseUsagePct = DevicePresentationHelper.GetUsagePercent(activeDevices.Count, license.MaxActiveDevices);
-        var licenseUsageBarClass = DevicePresentationHelper.GetUsageBarClass(activeDevices.Count, license.MaxActiveDevices);
-
-        <div class="card lp-card mb-4">
-            <div class="card-header py-3">
-                <div class="row align-items-center g-3">
-                    <div class="col-12 col-lg-7">
-                        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                            <span class="badge bg-primary-subtle text-primary px-2 py-1 fw-medium">@editionName</span>
-                            @if (license.Status == LicenseCodeStatus.Issued)
-                            {
-                                <span class="badge bg-success-subtle text-success px-2 py-1">
-                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
-                                </span>
-                            }
-                            else if (license.Status == LicenseCodeStatus.Refunded)
-                            {
-                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Refunded"]</span>
-                            }
-                            else
-                            {
-                                <span class="badge bg-danger-subtle text-danger px-2 py-1">@Localizer["Inactive"]</span>
-                            }
-                            @if (license.BoundAtUtc.HasValue)
-                            {
-                                <span class="small text-muted">
-                                    @Localizer["Added"] <span data-utc-time="@license.BoundAtUtc.Value.ToHtmlDateTime()"></span>
-                                </span>
-                            }
-                        </div>
-
-                        <div class="d-flex flex-wrap align-items-center gap-2">
-                            <div class="lp-code-pill font-monospace"
-                                 data-lp-code-pill
-                                 data-lp-masked-code="@maskedCode"
-                                 data-lp-full-code="@formattedCode"
-                                 data-lp-revealed="false">
-                                <span data-lp-code-display>@maskedCode</span>
-                                <button type="button"
-                                        class="btn-icon"
-                                        data-lp-toggle-code
-                                        title="@Localizer["Show or hide full code"]"
-                                        aria-label="@Localizer["Show or hide full code"]"
-                                        aria-pressed="false">
-                                    <span data-lp-icon="show"><i data-lucide="eye" style="width: 15px; height: 15px;"></i></span>
-                                    <span data-lp-icon="hide" class="d-none"><i data-lucide="eye-off" style="width: 15px; height: 15px;"></i></span>
-                                </button>
-                                <button type="button"
-                                        class="btn-icon"
-                                        data-lp-copy="@formattedCode"
-                                        data-lp-copied-text="@Localizer["Copied"]"
-                                        title="@Localizer["Copy activation code"]"
-                                        aria-label="@Localizer["Copy activation code"]">
-                                    <span data-lp-icon="copy"><i data-lucide="copy" style="width: 15px; height: 15px;"></i></span>
-                                    <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 15px; height: 15px;"></i></span>
-                                </button>
+                            <div class="d-flex flex-wrap align-items-center gap-2">
+                                <div class="lp-code-pill font-monospace"
+                                     data-lp-code-pill
+                                     data-lp-masked-code="@maskedCode"
+                                     data-lp-full-code="@formattedCode"
+                                     data-lp-revealed="false">
+                                    <span data-lp-code-display>@maskedCode</span>
+                                    <button type="button"
+                                            class="btn-icon"
+                                            data-lp-toggle-code
+                                            title="@Localizer["Show or hide full code"]"
+                                            aria-label="@Localizer["Show or hide full code"]"
+                                            aria-pressed="false">
+                                        <span data-lp-icon="show"><i data-lucide="eye" style="width: 15px; height: 15px;"></i></span>
+                                        <span data-lp-icon="hide" class="d-none"><i data-lucide="eye-off" style="width: 15px; height: 15px;"></i></span>
+                                    </button>
+                                    <button type="button"
+                                            class="btn-icon"
+                                            data-lp-copy="@formattedCode"
+                                            data-lp-copied-text="@Localizer["Copied"]"
+                                            title="@Localizer["Copy activation code"]"
+                                            aria-label="@Localizer["Copy activation code"]">
+                                        <span data-lp-icon="copy"><i data-lucide="copy" style="width: 15px; height: 15px;"></i></span>
+                                        <span data-lp-icon="check" class="d-none text-success"><i data-lucide="check" style="width: 15px; height: 15px;"></i></span>
+                                    </button>
+                                </div>
+                                @if (license.Status == LicenseCodeStatus.Issued)
+                                {
+                                    <a asp-action="Certificate"
+                                       asp-route-id="@license.Id"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 rounded-pill px-3"
+                                       title="@Localizer["View or print official Certificate of Authenticity"]">
+                                        <i data-lucide="award" style="width: 14px; height: 14px;"></i>
+                                        <span>@Localizer["Certificate"]</span>
+                                    </a>
+                                }
                             </div>
-                            @if (license.Status == LicenseCodeStatus.Issued)
-                            {
-                                <a asp-action="Certificate"
-                                   asp-route-id="@license.Id"
-                                   target="_blank"
-                                   rel="noopener noreferrer"
-                                   class="btn btn-sm btn-outline-primary d-inline-flex align-items-center gap-1 rounded-pill px-3"
-                                   title="@Localizer["View or print official Certificate of Authenticity"]">
-                                    <i data-lucide="award" style="width: 14px; height: 14px;"></i>
-                                    <span>@Localizer["Certificate"]</span>
-                                </a>
-                            }
                         </div>
-                    </div>
 
-                    <div class="col-12 col-lg-5">
-                        <div class="d-flex justify-content-between align-items-center small mb-1">
-                            <span class="text-muted">@Localizer["Device Usage"]</span>
-                            <span class="fw-semibold">@activeDevices.Count / @license.MaxActiveDevices @Localizer["active"]</span>
-                        </div>
-                        <div class="progress lp-progress">
-                            <div class="progress-bar @licenseUsageBarClass" role="progressbar" style="width: @licenseUsagePct%;" aria-valuenow="@licenseUsagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                        <div class="col-12 col-lg-5">
+                            <div class="d-flex justify-content-between align-items-center small mb-1">
+                                <span class="text-muted">@Localizer["Device Usage"]</span>
+                                <span class="fw-semibold">@activeDevices.Count / @license.MaxActiveDevices @Localizer["active"]</span>
+                            </div>
+                            <div class="progress lp-progress">
+                                <div class="progress-bar @licenseUsageBarClass" role="progressbar" style="width: @licenseUsagePct%;" aria-valuenow="@licenseUsagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="card-body p-4">
-                @if (!activeDevices.Any())
-                {
-                    <div class="text-center py-4">
-                        <div class="lp-device-icon lp-icon-desktop mx-auto mb-3">
-                            <i data-lucide="monitor"></i>
+                <div class="card-body p-4">
+                    @if (!activeDevices.Any())
+                    {
+                        <div class="text-center py-3">
+                            <div class="lp-device-icon lp-icon-desktop mx-auto mb-2">
+                                <i data-lucide="monitor"></i>
+                            </div>
+                            <h6 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h6>
+                            <p class="text-muted small mb-0 mx-auto" style="max-width: 460px;">
+                                @Localizer["Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically."]
+                            </p>
                         </div>
-                        <h6 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h6>
-                        <p class="text-muted small mb-0 mx-auto" style="max-width: 460px;">
-                            @Localizer["Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically."]
-                        </p>
-                    </div>
-                }
-                else
-                {
-                    <!-- Card Grid View (Default — Microsoft / Apple Devices style) -->
-                    <div data-lp-view-pane="grid">
+                    }
+                    else
+                    {
                         <div class="row g-3">
                             @foreach (var device in activeDevices)
                             {
@@ -444,155 +361,200 @@ else
                                 </div>
                             }
                         </div>
-                    </div>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
 
-                    <!-- Compact Table View (AiurDrive-style clean table) -->
-                    <div data-lp-view-pane="table" class="d-none">
-                        <div class="table-responsive">
-                            <table class="table table-hover align-middle mb-0">
-                                <thead>
-                                    <tr>
-                                        <th>@Localizer["Device"]</th>
-                                        <th>@Localizer["Hardware"]</th>
-                                        <th>@Localizer["Status"]</th>
-                                        <th>@Localizer["Last Activated"]</th>
-                                        <th class="text-end">@Localizer["Actions"]</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    @foreach (var device in activeDevices)
-                                    {
-                                        var category = DevicePresentationHelper.ClassifyDevice(device.MotherboardModel, device.Hostname);
-                                        var iconName = DevicePresentationHelper.GetLucideIcon(category);
-                                        var iconClass = DevicePresentationHelper.GetCategoryIconClass(category);
-                                        var displayName = DevicePresentationHelper.GetDisplayName(device);
-                                        var hardwareSummary = DevicePresentationHelper.GetHardwareSummary(device);
-                                        <tr>
-                                            <td>
-                                                <div class="d-flex align-items-center gap-2">
-                                                    <span class="lp-device-icon-sm @iconClass">
-                                                        <i data-lucide="@iconName"></i>
-                                                    </span>
-                                                    <div>
-                                                        <div class="fw-semibold">@displayName</div>
-                                                        @if (!string.IsNullOrWhiteSpace(device.Hostname) && !string.Equals(device.Hostname.Trim(), displayName, StringComparison.OrdinalIgnoreCase))
-                                                        {
-                                                            <div class="small text-muted">@device.Hostname</div>
-                                                        }
-                                                    </div>
-                                                </div>
-                                            </td>
-                                            <td class="text-muted">@hardwareSummary</td>
-                                            <td>
-                                                <span class="badge bg-success-subtle text-success">
-                                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
-                                                </span>
-                                            </td>
-                                            <td class="text-muted">
-                                                <span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span>
-                                            </td>
-                                            <td class="text-end">
-                                                <div class="d-inline-flex gap-1">
-                                                    <button type="button"
-                                                            class="lp-action-btn"
-                                                            data-lp-rename-device
-                                                            data-license-id="@license.Id"
-                                                            data-activation-id="@device.Id"
-                                                            data-current-nickname="@(device.Nickname ?? displayName)"
-                                                            data-hardware-summary="@hardwareSummary"
-                                                            title="@Localizer["Rename device"]">
-                                                        <i data-lucide="pencil"></i>
-                                                    </button>
-                                                    <button type="button"
-                                                            class="lp-action-btn lp-action-btn-danger"
-                                                            data-lp-remove-device
-                                                            data-license-id="@license.Id"
-                                                            data-activation-id="@device.Id"
-                                                            data-device-name="@displayName"
-                                                            data-hardware-summary="@hardwareSummary"
-                                                            title="@Localizer["Remove device"]">
-                                                        <i data-lucide="trash-2"></i>
-                                                    </button>
-                                                </div>
-                                            </td>
-                                        </tr>
-                                    }
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                }
+<!-- Tab 2: All Devices List (flat overview across all licenses, with explicit license ownership chip) -->
+<div data-lp-tab-pane="devices" class="d-none">
+    @if (!allActiveDevices.Any())
+    {
+        <div class="card lp-card mb-4">
+            <div class="card-body text-center py-5 px-4">
+                <div class="lp-empty-icon mb-3">
+                    <i data-lucide="laptop"></i>
+                </div>
+                <h4 class="mb-2">@Localizer["No Computers Activated Yet"]</h4>
+                <p class="text-muted mx-auto mb-0" style="max-width: 480px;">
+                    @Localizer["Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here."]
+                </p>
             </div>
         </div>
     }
-}
+    else
+    {
+        <div class="card lp-card mb-4">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th>@Localizer["Device"]</th>
+                            <th>@Localizer["License"]</th>
+                            <th>@Localizer["Hardware"]</th>
+                            <th>@Localizer["Last Activated"]</th>
+                            <th class="text-end">@Localizer["Actions"]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var entry in allActiveDevices)
+                        {
+                            var license = entry.License;
+                            var device = entry.Device;
+                            var category = DevicePresentationHelper.ClassifyDevice(device.MotherboardModel, device.Hostname);
+                            var iconName = DevicePresentationHelper.GetLucideIcon(category);
+                            var iconClass = DevicePresentationHelper.GetCategoryIconClass(category);
+                            var displayName = DevicePresentationHelper.GetDisplayName(device);
+                            var hardwareSummary = DevicePresentationHelper.GetHardwareSummary(device);
+                            var maskedCode = LicenseCodeFormatter.FormatMasked(license.Code);
+                            var editionName = DevicePresentationHelper.GetEditionDisplayName(license.ProductEdition);
 
-@if (Model.Orders.Any())
-{
-    <div class="card lp-card mb-4">
-        <div class="card-header py-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
-            <div>
-                <h5 class="card-title mb-0">@Localizer["Order History"]</h5>
-                <div class="text-muted small">@Localizer["Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record."]</div>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="lp-device-icon-sm @iconClass">
+                                            <i data-lucide="@iconName"></i>
+                                        </span>
+                                        <div>
+                                            <div class="fw-semibold">@displayName</div>
+                                            @if (!string.IsNullOrWhiteSpace(device.Hostname) && !string.Equals(device.Hostname.Trim(), displayName, StringComparison.OrdinalIgnoreCase))
+                                            {
+                                                <div class="small text-muted">@device.Hostname</div>
+                                            }
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button type="button"
+                                            class="lp-license-chip"
+                                            data-lp-jump-license="license-card-@license.Id"
+                                            title="@editionName · @maskedCode">
+                                        <i data-lucide="key-round"></i>
+                                        <span class="font-monospace">@maskedCode</span>
+                                    </button>
+                                </td>
+                                <td class="text-muted">@hardwareSummary</td>
+                                <td class="text-muted small">
+                                    <span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span>
+                                </td>
+                                <td class="text-end">
+                                    <div class="d-inline-flex gap-1">
+                                        <button type="button"
+                                                class="lp-action-btn"
+                                                data-lp-rename-device
+                                                data-license-id="@license.Id"
+                                                data-activation-id="@device.Id"
+                                                data-current-nickname="@(device.Nickname ?? displayName)"
+                                                data-hardware-summary="@hardwareSummary"
+                                                title="@Localizer["Rename device"]">
+                                            <i data-lucide="pencil"></i>
+                                        </button>
+                                        <button type="button"
+                                                class="lp-action-btn lp-action-btn-danger"
+                                                data-lp-remove-device
+                                                data-license-id="@license.Id"
+                                                data-activation-id="@device.Id"
+                                                data-device-name="@displayName"
+                                                data-hardware-summary="@hardwareSummary"
+                                                title="@Localizer["Remove device"]">
+                                            <i data-lucide="trash-2"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
             </div>
         </div>
-        <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
-                <thead>
-                    <tr>
-                        <th>@Localizer["Transaction"]</th>
-                        <th>@Localizer["Seller"]</th>
-                        <th>@Localizer["Quantity"]</th>
-                        <th>@Localizer["Total"]</th>
-                        <th>@Localizer["Status"]</th>
-                        <th>@Localizer["Date"]</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach (var order in Model.Orders)
-                    {
-                        var statusBadge = order.Status switch
-                        {
-                            CommerceOrderStatus.Fulfilled => "bg-success-subtle text-success",
-                            CommerceOrderStatus.Refunded => "bg-secondary-subtle text-secondary",
-                            CommerceOrderStatus.PartiallyRefunded => "bg-warning-subtle text-warning",
-                            CommerceOrderStatus.FulfillmentFailed => "bg-danger-subtle text-danger",
-                            _ => "bg-info-subtle text-info"
-                        };
-                        <tr>
-                            <td>
-                                <div class="font-monospace small">@order.ProviderTransactionId</div>
-                                @if (order.Environment == CommerceEnvironment.Sandbox)
-                                {
-                                    <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
-                                }
-                                @if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
-                                {
-                                    <span class="small text-muted ms-1">#@order.ProviderInvoiceNumber</span>
-                                }
-                            </td>
-                            <td class="small">@order.SellerParty</td>
-                            <td>@order.Quantity</td>
-                            <td>
-                                <div class="fw-medium">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode)</div>
-                                @if (order.TaxMinor > 0)
-                                {
-                                    <div class="small text-muted">@Localizer["incl. tax"] @CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</div>
-                                }
-                            </td>
-                            <td>
-                                <span class="badge @statusBadge">@order.Status</span>
-                            </td>
-                            <td class="text-muted small">
-                                <span data-utc-time="@order.CreatedAtUtc.ToHtmlDateTime()"></span>
-                            </td>
-                        </tr>
-                    }
-                </tbody>
-            </table>
+    }
+</div>
+
+<!-- Tab 3: Order History -->
+<div data-lp-tab-pane="orders" class="d-none">
+    @if (!Model.Orders.Any())
+    {
+        <div class="card lp-card mb-4">
+            <div class="card-body text-center py-5 px-4">
+                <div class="lp-empty-icon mb-3">
+                    <i data-lucide="receipt"></i>
+                </div>
+                <h4 class="mb-2">@Localizer["No Orders Yet"]</h4>
+                <p class="text-muted mx-auto mb-0" style="max-width: 480px;">
+                    @Localizer["Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses."]
+                </p>
+            </div>
         </div>
-    </div>
-}
+    }
+    else
+    {
+        <div class="card lp-card mb-4">
+            <div class="card-header py-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div>
+                    <h5 class="card-title mb-0">@Localizer["Order History"]</h5>
+                    <div class="text-muted small">@Localizer["Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record."]</div>
+                </div>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th>@Localizer["Transaction"]</th>
+                            <th>@Localizer["Seller"]</th>
+                            <th>@Localizer["Quantity"]</th>
+                            <th>@Localizer["Total"]</th>
+                            <th>@Localizer["Status"]</th>
+                            <th>@Localizer["Date"]</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var order in Model.Orders)
+                        {
+                            var statusBadge = order.Status switch
+                            {
+                                CommerceOrderStatus.Fulfilled => "bg-success-subtle text-success",
+                                CommerceOrderStatus.Refunded => "bg-secondary-subtle text-secondary",
+                                CommerceOrderStatus.PartiallyRefunded => "bg-warning-subtle text-warning",
+                                CommerceOrderStatus.FulfillmentFailed => "bg-danger-subtle text-danger",
+                                _ => "bg-info-subtle text-info"
+                            };
+                            <tr>
+                                <td>
+                                    <div class="font-monospace small">@order.ProviderTransactionId</div>
+                                    @if (order.Environment == CommerceEnvironment.Sandbox)
+                                    {
+                                        <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                    }
+                                    @if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
+                                    {
+                                        <span class="small text-muted ms-1">#@order.ProviderInvoiceNumber</span>
+                                    }
+                                </td>
+                                <td class="small">@order.SellerParty</td>
+                                <td>@order.Quantity</td>
+                                <td>
+                                    <div class="fw-medium">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode)</div>
+                                    @if (order.TaxMinor > 0)
+                                    {
+                                        <div class="small text-muted">@Localizer["incl. tax"] @CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</div>
+                                    }
+                                </td>
+                                <td>
+                                    <span class="badge @statusBadge">@order.Status</span>
+                                </td>
+                                <td class="text-muted small">
+                                    <span data-utc-time="@order.CreatedAtUtc.ToHtmlDateTime()"></span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+</div>
 
 <!-- Redeem Activation Code Modal -->
 <div class="modal fade" id="redeemCodeModal" data-lp-auto-open="@(Model.AutoOpenRedeem ? "true" : "false")" tabindex="-1" aria-labelledby="redeemCodeModalLabel" aria-hidden="true">
