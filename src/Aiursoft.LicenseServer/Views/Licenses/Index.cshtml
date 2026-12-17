@@ -240,11 +240,18 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
                     <option value="@LicenseCodeStatus.InStock" selected="@(Model.StatusFilter == LicenseCodeStatus.InStock)">@Localizer["In Stock"]</option>
                 </select>
             </div>
+            <div class="col-6 col-md-2 col-lg-2">
+                <select name="pageSize" class="form-select" aria-label="@Localizer["Per page"]" onchange="this.form.submit()">
+                    <option value="25" selected="@(Model.PageSize == 25)">25 / @Localizer["Page"]</option>
+                    <option value="50" selected="@(Model.PageSize == 50)">50 / @Localizer["Page"]</option>
+                    <option value="100" selected="@(Model.PageSize == 100)">100 / @Localizer["Page"]</option>
+                </select>
+            </div>
             <div class="col-auto">
                 <button type="submit" class="btn btn-outline-primary">
                     <i class="align-middle me-1" data-lucide="filter" style="width: 15px; height: 15px;"></i> @Localizer["Filter"]
                 </button>
-                @if (!string.IsNullOrWhiteSpace(Model.SearchQuery) || Model.StatusFilter.HasValue)
+                @if (!string.IsNullOrWhiteSpace(Model.SearchQuery) || Model.StatusFilter.HasValue || Model.PageSize != 50)
                 {
                     <a asp-action="Index" class="btn btn-outline-secondary ms-1">@Localizer["Reset"]</a>
                 }
@@ -394,6 +401,95 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
             </tbody>
         </table>
     </div>
+
+    @if (Model.FilteredCount > 0)
+    {
+        var startRow = ((Model.CurrentPage - 1) * Model.PageSize) + 1;
+        var endRow = Math.Min(Model.FilteredCount, startRow + Model.Licenses.Count - 1);
+        var windowStart = Math.Max(1, Model.CurrentPage - 2);
+        var windowEnd = Math.Min(Model.TotalPages, Model.CurrentPage + 2);
+
+        <div class="card-footer d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+            <div class="small text-muted">
+                @startRow.ToString("N0", CultureInfo.InvariantCulture)–@endRow.ToString("N0", CultureInfo.InvariantCulture) / @Model.FilteredCount.ToString("N0", CultureInfo.InvariantCulture)
+                &middot;
+                @Localizer["Page"] @Model.CurrentPage.ToString("N0", CultureInfo.InvariantCulture) / @Model.TotalPages.ToString("N0", CultureInfo.InvariantCulture)
+            </div>
+
+            @if (Model.TotalPages > 1)
+            {
+                <nav aria-label="@Localizer["Pagination"]">
+                    <ul class="pagination pagination-sm mb-0">
+                        <li class="page-item @(Model.CurrentPage <= 1 ? "disabled" : "")">
+                            <a class="page-link"
+                               asp-action="Index"
+                               asp-route-searchQuery="@Model.SearchQuery"
+                               asp-route-statusFilter="@Model.StatusFilter"
+                               asp-route-pageSize="@Model.PageSize"
+                               asp-route-page="@(Model.CurrentPage - 1)">
+                                @Localizer["Previous"]
+                            </a>
+                        </li>
+
+                        @if (windowStart > 1)
+                        {
+                            <li class="page-item">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-searchQuery="@Model.SearchQuery"
+                                   asp-route-statusFilter="@Model.StatusFilter"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-page="1">1</a>
+                            </li>
+                            @if (windowStart > 2)
+                            {
+                                <li class="page-item disabled"><span class="page-link">&hellip;</span></li>
+                            }
+                        }
+
+                        @for (var p = windowStart; p <= windowEnd; p++)
+                        {
+                            <li class="page-item @(p == Model.CurrentPage ? "active" : "")">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-searchQuery="@Model.SearchQuery"
+                                   asp-route-statusFilter="@Model.StatusFilter"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-page="@p">@p</a>
+                            </li>
+                        }
+
+                        @if (windowEnd < Model.TotalPages)
+                        {
+                            @if (windowEnd < Model.TotalPages - 1)
+                            {
+                                <li class="page-item disabled"><span class="page-link">&hellip;</span></li>
+                            }
+                            <li class="page-item">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-searchQuery="@Model.SearchQuery"
+                                   asp-route-statusFilter="@Model.StatusFilter"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-page="@Model.TotalPages">@Model.TotalPages.ToString("N0", CultureInfo.InvariantCulture)</a>
+                            </li>
+                        }
+
+                        <li class="page-item @(Model.CurrentPage >= Model.TotalPages ? "disabled" : "")">
+                            <a class="page-link"
+                               asp-action="Index"
+                               asp-route-searchQuery="@Model.SearchQuery"
+                               asp-route-statusFilter="@Model.StatusFilter"
+                               asp-route-pageSize="@Model.PageSize"
+                               asp-route-page="@(Model.CurrentPage + 1)">
+                                @Localizer["Next"]
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            }
+        </div>
+    }
 </div>
 
 @if (Model.CanIssueLicenses)

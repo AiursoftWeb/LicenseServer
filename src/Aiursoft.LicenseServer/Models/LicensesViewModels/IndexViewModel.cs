@@ -39,6 +39,14 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public LicenseCodeStatus? StatusFilter { get; set; }
 
+    public int CurrentPage { get; set; } = 1;
+
+    public int PageSize { get; set; } = 50;
+
+    public int FilteredCount { get; set; }
+
+    public int TotalPages => Math.Max(1, (int)Math.Ceiling((double)FilteredCount / Math.Max(1, PageSize)));
+
     public bool CanIssueLicenses { get; set; }
 
     public bool CanManageLimitsAndStatus { get; set; }
