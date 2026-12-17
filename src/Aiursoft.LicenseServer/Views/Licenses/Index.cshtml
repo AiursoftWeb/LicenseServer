@@ -447,15 +447,15 @@ else if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
                             }
                         }
 
-                        @for (var p = windowStart; p <= windowEnd; p++)
+                        @foreach (var pageNumber in Enumerable.Range(windowStart, windowEnd - windowStart + 1))
                         {
-                            <li class="page-item @(p == Model.CurrentPage ? "active" : "")">
+                            <li class="page-item @(pageNumber == Model.CurrentPage ? "active" : "")">
                                 <a class="page-link"
                                    asp-action="Index"
                                    asp-route-searchQuery="@Model.SearchQuery"
                                    asp-route-statusFilter="@Model.StatusFilter"
                                    asp-route-pageSize="@Model.PageSize"
-                                   asp-route-page="@p">@p</a>
+                                   asp-route-page="@pageNumber">@pageNumber</a>
                             </li>
                         }
 
