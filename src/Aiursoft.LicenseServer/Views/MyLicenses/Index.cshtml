@@ -306,7 +306,7 @@
                                                                     <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
                                                                 </span>
                                                                 <span class="text-muted">&middot;</span>
-                                                                <span class="text-muted">@Localizer[DevicePresentationHelper.GetCategoryLabel(category)]</span>
+                                                                <span class="text-muted">@(category switch { DeviceCategory.Laptop => Localizer["Laptop"], DeviceCategory.VirtualMachine => Localizer["Virtual Machine"], DeviceCategory.Server => Localizer["Server"], _ => Localizer["Desktop"] })</span>
                                                             </div>
                                                         </div>
                                                     </div>
