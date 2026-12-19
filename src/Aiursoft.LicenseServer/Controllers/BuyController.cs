@@ -111,7 +111,6 @@ public class BuyController(
 
         var order = await db.CommerceOrders
             .AsNoTracking()
-            .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(
                 o => o.Environment == paddle.Environment &&
                      o.Channel == LicenseIssueChannel.Paddle &&
@@ -135,7 +134,6 @@ public class BuyController(
             {
                 order = await db.CommerceOrders
                     .AsNoTracking()
-                    .Include(o => o.LicenseCodes)
                     .FirstOrDefaultAsync(
                         o => o.Environment == paddle.Environment &&
                              o.Channel == LicenseIssueChannel.Paddle &&
@@ -174,10 +172,15 @@ public class BuyController(
             });
         }
 
+        var orderLicenseCodes = await db.LicenseCodes
+            .AsNoTracking()
+            .Where(c => c.CommerceOrderId == order.Id)
+            .OrderBy(c => c.Id)
+            .ToListAsync(cancellationToken);
+
         var activeLicenses = order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded
-            ? order.LicenseCodes
+            ? orderLicenseCodes
                 .Where(c => c.Status == LicenseCodeStatus.Issued)
-                .OrderBy(c => c.Id)
                 .Select(c => new
                 {
                     id = c.Id,
@@ -187,7 +190,7 @@ public class BuyController(
             : [];
         var activeCodes = activeLicenses.Select(c => c.code).ToArray();
 
-        var supportExpiry = order.LicenseCodes
+        var supportExpiry = orderLicenseCodes
             .Where(c => c.Status == LicenseCodeStatus.Issued && c.SupportExpiresAtUtc.HasValue)
             .Select(c => c.SupportExpiresAtUtc!.Value)
             .OrderByDescending(d => d)
@@ -232,7 +235,6 @@ public class BuyController(
         var trimmedTxId = request.TransactionId.Trim();
         var order = await db.CommerceOrders
             .AsNoTracking()
-            .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(
                 o => o.Environment == paddle.Environment &&
                      o.Channel == LicenseIssueChannel.Paddle &&
@@ -261,10 +263,11 @@ public class BuyController(
             return NotFound();
         }
 
-        var activeLicenses = order.LicenseCodes
-            .Where(c => c.Status == LicenseCodeStatus.Issued)
+        var activeLicenses = await db.LicenseCodes
+            .AsNoTracking()
+            .Where(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued)
             .OrderBy(c => c.Id)
-            .ToList();
+            .ToListAsync(cancellationToken);
         var license = request.LicenseId > 0
             ? activeLicenses.FirstOrDefault(c => c.Id == request.LicenseId)
             : activeLicenses.FirstOrDefault();

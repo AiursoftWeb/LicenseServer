@@ -385,7 +385,6 @@ public class PaddleWebhookService(
         try
         {
             order = await db.CommerceOrders
-                .Include(o => o.LicenseCodes)
                 .FirstOrDefaultAsync(o => o.Id == orderId, cancellationToken);
 
             if (order == null)
@@ -434,7 +433,6 @@ public class PaddleWebhookService(
         CancellationToken cancellationToken = default)
     {
         var order = await db.CommerceOrders
-            .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(o => o.Id == orderId, cancellationToken);
 
         if (order == null)
@@ -447,9 +445,15 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, $"Cannot send activation email while order is in status '{order.Status}'.");
         }
 
+        var orderLicenseCodes = await db.LicenseCodes
+            .AsNoTracking()
+            .Where(c => c.CommerceOrderId == order.Id)
+            .OrderBy(c => c.Id)
+            .ToListAsync(cancellationToken);
+
         var result = await orderEmailService.TrySendOrderFulfillmentEmailAsync(
             order,
-            order.LicenseCodes.ToList(),
+            orderLicenseCodes,
             cancellationToken);
         order.UpdatedAtUtc = DateTime.UtcNow;
         await db.SaveChangesAsync(cancellationToken);
@@ -577,7 +581,6 @@ public class PaddleWebhookService(
         {
             var now = DateTime.UtcNow;
             var existingOrder = await db.CommerceOrders
-                .Include(o => o.LicenseCodes)
                 .FirstOrDefaultAsync(
                     o => o.Environment == settings.Environment &&
                          o.Channel == LicenseIssueChannel.Paddle &&
@@ -628,7 +631,6 @@ public class PaddleWebhookService(
                     // Multi-replica concurrent insert hit the unique index; detach and reload winner.
                     db.Entry(candidate).State = EntityState.Detached;
                     order = await db.CommerceOrders
-                        .Include(o => o.LicenseCodes)
                         .FirstAsync(
                             o => o.Environment == settings.Environment &&
                                  o.Channel == LicenseIssueChannel.Paddle &&
@@ -920,7 +922,6 @@ public class PaddleWebhookService(
         }
 
         var order = await db.CommerceOrders
-            .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(
                 o => o.Environment == settings.Environment &&
                      o.Channel == LicenseIssueChannel.Paddle &&
@@ -933,6 +934,11 @@ public class PaddleWebhookService(
                 $"No matching order found for refunded transaction {transactionId} in {settings.EnvironmentName}.",
                 null);
         }
+
+        var orderLicenseCodes = await db.LicenseCodes
+            .Where(c => c.CommerceOrderId == order.Id)
+            .OrderBy(c => c.Id)
+            .ToListAsync(cancellationToken);
 
         var adjustmentTotals = GetObject(data, "totals") ?? GetObject(GetObject(data, "details"), "totals");
         var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(adjustmentTotals?["total"]));
@@ -957,7 +963,7 @@ public class PaddleWebhookService(
         {
             var revokedCodes = 0;
             var reason = $"Paddle {action} ({adjustmentId}) for transaction {transactionId}";
-            foreach (var code in order.LicenseCodes)
+            foreach (var code in orderLicenseCodes)
             {
                 if (code.Status == LicenseCodeStatus.Issued)
                 {
@@ -994,7 +1000,7 @@ public class PaddleWebhookService(
 
         if (!isSameAdjustmentReplay)
         {
-            foreach (var code in order.LicenseCodes)
+            foreach (var code in orderLicenseCodes)
             {
                 db.LicenseAuditLogs.Add(new LicenseAuditLog
                 {
