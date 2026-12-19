@@ -51,7 +51,6 @@ public class CommerceAdminController(
         var orderQuery = db.CommerceOrders
             .AsNoTracking()
             .Include(o => o.User)
-            .Include(o => o.LicenseCodes)
             .AsQueryable();
 
         if (environmentFilter.HasValue)
@@ -78,6 +77,29 @@ public class CommerceAdminController(
             .OrderByDescending(o => o.CreatedAtUtc)
             .Take(100)
             .ToListAsync(cancellationToken);
+
+        if (orders.Count > 0)
+        {
+            // Avoid LEFT JOIN LicenseCodes via .Include(o => o.LicenseCodes): LicenseCodes has 2M+ rows with
+            // sparse nullable CommerceOrderId, so InnoDB's nulls_equal stats plan a full-table hash join.
+            // A separate WHERE CommerceOrderId IN (...) query triggers an IX_LicenseCodes_CommerceOrderId range scan.
+            var orderIds = orders.Select(o => (int?)o.Id).ToList();
+            var linkedCodes = await db.LicenseCodes
+                .AsNoTracking()
+                .Where(c => orderIds.Contains(c.CommerceOrderId))
+                .OrderBy(c => c.Id)
+                .ToListAsync(cancellationToken);
+            var codesByOrderId = linkedCodes
+                .Where(c => c.CommerceOrderId.HasValue)
+                .ToLookup(c => c.CommerceOrderId!.Value);
+            foreach (var order in orders)
+            {
+                foreach (var code in codesByOrderId[order.Id])
+                {
+                    order.LicenseCodes.Add(code);
+                }
+            }
+        }
 
         var eventQuery = db.CommerceWebhookEvents
             .AsNoTracking()

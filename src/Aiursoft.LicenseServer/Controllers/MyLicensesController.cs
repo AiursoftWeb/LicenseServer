@@ -51,7 +51,6 @@ public class MyLicensesController(
 
         var orders = await db.CommerceOrders
             .AsNoTracking()
-            .Include(o => o.LicenseCodes)
             .Where(o => o.UserId == user.Id)
             .OrderByDescending(o => o.CreatedAtUtc)
             .Take(50)
@@ -103,7 +102,6 @@ public class MyLicensesController(
         var paddle = await paddleSettingsProvider.GetAsync();
         var order = await db.CommerceOrders
             .AsNoTracking()
-            .Include(o => o.LicenseCodes)
             .FirstOrDefaultAsync(
                 o => o.UserId == user.Id && o.ProviderTransactionId == trimmed,
                 cancellationToken);
@@ -122,7 +120,6 @@ public class MyLicensesController(
             {
                 order = await db.CommerceOrders
                     .AsNoTracking()
-                    .Include(o => o.LicenseCodes)
                     .FirstOrDefaultAsync(
                         o => o.UserId == user.Id && o.ProviderTransactionId == trimmed,
                         cancellationToken);
@@ -140,12 +137,15 @@ public class MyLicensesController(
             });
         }
 
+        var licenseCount = await db.LicenseCodes
+            .CountAsync(c => c.CommerceOrderId == order.Id, cancellationToken);
+
         return Json(new
         {
             found = true,
             fulfilled = order.Status == CommerceOrderStatus.Fulfilled,
             status = order.Status.ToString(),
-            licenseCount = order.LicenseCodes.Count,
+            licenseCount,
             customerEmail = order.CustomerEmail,
             emailSent = order.DeliveryEmailSentAtUtc.HasValue
         });

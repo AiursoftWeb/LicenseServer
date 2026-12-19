@@ -495,6 +495,7 @@ public class PaddleBillingTests : TestBase
             tokenUrl: "/CommerceAdmin");
         AssertRedirect(retryResp, "/CommerceAdmin");
 
+        List<int> issuedLicenseIds;
         using (var scope = Server!.Services.CreateScope())
         {
             var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
@@ -502,6 +503,16 @@ public class PaddleBillingTests : TestBase
             Assert.AreEqual(CommerceOrderStatus.Fulfilled, order.Status);
             Assert.HasCount(2, order.LicenseCodes);
             Assert.IsTrue(order.LicenseCodes.All(c => c.OwnerUserId == null));
+            issuedLicenseIds = order.LicenseCodes.Select(c => c.Id).ToList();
+        }
+
+        // Verify CommerceAdmin renders all linked license codes loaded via indexed CommerceOrderId lookup.
+        var fulfilledAdminPageResp = await Http.GetAsync("/CommerceAdmin");
+        Assert.AreEqual(HttpStatusCode.OK, fulfilledAdminPageResp.StatusCode);
+        var fulfilledAdminHtml = await fulfilledAdminPageResp.Content.ReadAsStringAsync();
+        foreach (var licenseId in issuedLicenseIds)
+        {
+            Assert.Contains($"/Licenses/Details/{licenseId}", fulfilledAdminHtml);
         }
 
         // ResendEmail gracefully handles unconfigured SMTP in tests and redirects cleanly back to CommerceAdmin.
