@@ -53,7 +53,7 @@ public class SettingsMap
             Name = Localizer["Project Name"],
             Description = Localizer["The name of the project displayed in the frontend."],
             Type = SettingType.Text,
-            DefaultValue = "AnduinOS License Center"
+            DefaultValue = "Licensing Center"
         },
         new GlobalSettingDefinition
         {
