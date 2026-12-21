@@ -54,9 +54,6 @@
   <data name="Last Updated" xml:space="preserve">
     <value>Senast uppdaterad</value>
   </data>
-  <data name="left" xml:space="preserve">
-    <value>kvar</value>
-  </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Mina licenser</value>
   </data>
@@ -117,11 +114,11 @@
   <data name="Ticket" xml:space="preserve">
     <value>Ticket</value>
   </data>
-  <data name="Ticket allowance renews" xml:space="preserve">
-    <value>Biljettkrediten förnyas</value>
-  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Tickethistorik</value>
+  </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Biljettkrediten förnyas</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Akut</value>
@@ -140,6 +137,9 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Väntar på ditt svar</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>kvar</value>
   </data>
 
 </root>

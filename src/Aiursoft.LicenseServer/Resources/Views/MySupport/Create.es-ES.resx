@@ -39,12 +39,6 @@
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Describa el problema que está experimentando y, opcionalmente, adjunte registros o capturas de pantalla.</value>
   </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>p. ej., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
-    <value>p. ej., AnduinOS 2.0.7 Pro</value>
-  </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Carga privada cifrada (hasta 25 MB). Admite capturas de pantalla, archivos de registro, PDF y archivos ZIP/TAR.</value>
   </data>
@@ -65,9 +59,6 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Canjear una licencia</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>restantes</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA y cuota anual</value>
@@ -110,6 +101,15 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Necesita un plan de soporte de AnduinOS 2 Pro activo para enviar nuevos tickets de soporte.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>p. ej., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>p. ej., AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>restantes</value>
   </data>
 
 </root>

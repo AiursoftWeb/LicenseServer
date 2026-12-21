@@ -81,18 +81,6 @@
   <data name="Device" xml:space="preserve">
     <value>Laite</value>
   </data>
-  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
-    <value>esim., asiakas vuosi koodin vahingossa julkisesti (lipas #...)</value>
-  </data>
-  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
-    <value>esim., Asiakas lunasti virheelliseen tiliin (lipun numero #...)</value>
-  </data>
-  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
-    <value>esim., Asiakas pyysi tilin vapauttamista (Ticket #...)</value>
-  </data>
-  <data name="e.g., customer@example.com" xml:space="preserve">
-    <value>esim. asiakas@esimerkki.com</value>
-  </data>
   <data name="Edition" xml:space="preserve">
     <value>Painos</value>
   </data>
@@ -105,11 +93,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>Laitteen sormenjäljen tauluke</value>
   </data>
-  <data name="In Stock" xml:space="preserve">
-    <value>Varastossa</value>
-  </data>
   <data name="IP" xml:space="preserve">
     <value>IP</value>
+  </data>
+  <data name="In Stock" xml:space="preserve">
+    <value>Varastossa</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>Myöntämisen syy</value>
@@ -215,6 +203,18 @@
   </data>
   <data name="Unbound" xml:space="preserve">
     <value>Sitoutamaton</value>
+  </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>esim., asiakas vuosi koodin vahingossa julkisesti (lipas #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>esim., Asiakas lunasti virheelliseen tiliin (lipun numero #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>esim., Asiakas pyysi tilin vapauttamista (Ticket #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>esim. asiakas@esimerkki.com</value>
   </data>
 
 </root>

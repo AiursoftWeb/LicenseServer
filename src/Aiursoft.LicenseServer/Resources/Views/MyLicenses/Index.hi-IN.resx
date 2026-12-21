@@ -18,13 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} सक्रिय</value>
-  </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} स्लॉट उपलब्ध</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 मानक / वर्ष</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -41,9 +35,6 @@
   </data>
   <data name="Active" xml:space="preserve">
     <value>सक्रिय</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>सक्रिय लाइसेंस(स)</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>सक्रिय प्रो लाइसेंस</value>
@@ -90,9 +81,6 @@
   <data name="Date" xml:space="preserve">
     <value>तारीख़</value>
   </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>दिन शेष</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>डेस्कटॉप</value>
   </data>
@@ -102,14 +90,8 @@
   <data name="Device Name" xml:space="preserve">
     <value>डिवाइस का नाम</value>
   </data>
-  <data name="device slots" xml:space="preserve">
-    <value>डिवाइस स्लॉट</value>
-  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>डिवाइस उपयोग</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>जैसे, स्टूडियो वर्कस्टेशन, वर्क लैपटॉप</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>AnduinOS 2 Pro सेटअप के दौरान या About AnduinOS में एक सक्रियता कोड दर्ज करें। आपके लाइसेंसों के तहत सक्रिय किए गए सभी कंप्यूटर यहाँ दिखाई देंगे।</value>
@@ -146,9 +128,6 @@
   </data>
   <data name="Inactive" xml:space="preserve">
     <value>निष्क्रिय</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>कर सहित</value>
   </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Pro लाइसेंस का इस्तेमाल करने के बाद, प्रति सक्रिय सहायता वर्ष 4 आपातकालीन और 25 मानक आधिकारिक सहायता अनुरोध शामिल हैं।</value>
@@ -195,9 +174,6 @@
   <data name="Not Active Yet" xml:space="preserve">
     <value>अभी सक्रिय नहीं</value>
   </data>
-  <data name="of" xml:space="preserve">
-    <value>का</value>
-  </data>
   <data name="Official Support" xml:space="preserve">
     <value>आधिकारिक समर्थन</value>
   </data>
@@ -216,11 +192,11 @@
   <data name="Order ID" xml:space="preserve">
     <value>ऑर्डर आईडी</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle चेकआउट स्क्रिप्ट अभी भी लोड हो रही है। कृपया कुछ देर बाद फिर से प्रयास करें।</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>पैडल सैंडबॉक्स टेस्ट मोड</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle चेकआउट स्क्रिप्ट अभी भी लोड हो रही है। कृपया कुछ देर बाद फिर से प्रयास करें।</value>
   </data>
   <data name="Partially Refunded" xml:space="preserve">
     <value>आंशिक रूप से रिफंड किया गया</value>
@@ -258,11 +234,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>सक्रियण कोड का उपयोग करें</value>
   </data>
-  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
-    <value>AnduinOS 2 Pro सक्रियण कोड का उपयोग करके अधिकतम 7 सक्रिय डिवाइस स्लॉट अनलॉक करें।</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>कोड रिडीम करें</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>AnduinOS 2 Pro सक्रियण कोड का उपयोग करके अधिकतम 7 सक्रिय डिवाइस स्लॉट अनलॉक करें।</value>
   </data>
   <data name="Refunded" xml:space="preserve">
     <value>वापसी हुई</value>
@@ -300,9 +276,6 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>पूर्ण कोड दिखाएं या छिपाएं</value>
   </data>
-  <data name="slots available" xml:space="preserve">
-    <value>उपलब्ध स्लॉट</value>
-  </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>
   </data>
@@ -333,11 +306,11 @@
   <data name="Valid through" xml:space="preserve">
     <value>मान्य है</value>
   </data>
-  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>आधिकारिक प्रामाणिकता प्रमाणपत्र देखें या प्रिंट करें</value>
-  </data>
   <data name="View Support" xml:space="preserve">
     <value>सहायता देखें</value>
+  </data>
+  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
+    <value>आधिकारिक प्रामाणिकता प्रमाणपत्र देखें या प्रिंट करें</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>वर्चुअल मशीन</value>
@@ -347,6 +320,33 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>आपका AnduinOS 2 Pro सक्रियण कोड जारी कर दिया गया है! रीलोड हो रहा है...</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>सक्रिय लाइसेंस(स)</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>दिन शेष</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>डिवाइस स्लॉट</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>जैसे, स्टूडियो वर्कस्टेशन, वर्क लैपटॉप</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>कर सहित</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>का</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>उपलब्ध स्लॉट</value>
+  </data>
+  <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} सक्रिय</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} स्लॉट उपलब्ध</value>
   </data>
 
 </root>

@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>أساس حديث، غني بالميزات، وقابل للتوسعة بشكل كبير لتطبيق الويب القادم الخاص بك.</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>رمز التفعيل</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>الأجهزة النشطة</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>جميع حواسيب AnduinOS 2 Pro في مكان واحد</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>يتم تسجيل جميع التبعيات تلقائيًا وهي متاحة دائمًا عبر حقن المُنشئ.</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>جميع حواسيب AnduinOS 2 Pro في مكان واحد</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>التحقق من الاتساق</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>أيام متبقية</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>حاسوب مكتبي</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>طور بشكل حصري باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل وتظهر التواريخ بالتوقيت المحلي للمستخدم.</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>فتحات أجهزة متاحة</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>مُحَضَّرٌ باستخدام Docker للنشر</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>استرداد رمز التفعيل</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>استبدل رمز التفعيل لربط أجهزة الكمبيوتر الخاصة بك.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>استبدال الرمز</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>استبدل رمز التفعيل لربط أجهزة الكمبيوتر الخاصة بك.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>أجهزتك</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>أيام متبقية</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>فتحات أجهزة متاحة</value>
   </data>
 
 </root>

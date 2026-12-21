@@ -39,12 +39,6 @@
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>अपने सामने आ रहे समस्या का विवरण दें और वैकल्पिक रूप से लॉग या स्क्रीनशॉट संलग्न करें।</value>
   </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>उदा., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
-    <value>जैसे, AnduinOS 2.0.7 Pro</value>
-  </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>एन्क्रिप्टेड निजी अपलोड (25 MB तक)। स्क्रीनशॉट, लॉग फ़ाइलें, PDF और ZIP/TAR आर्काइव का समर्थन करता है।</value>
   </data>
@@ -65,9 +59,6 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>लाइसेंस का उपयोग करें</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>शेष</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA व वार्षिक कोटा</value>
@@ -110,6 +101,15 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>नए सपोर्ट टिकट सबमिट करने के लिए आपको सक्रिय AnduinOS 2 Pro सपोर्ट प्लान की आवश्यकता है।</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>उदा., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>जैसे, AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>शेष</value>
   </data>
 
 </root>

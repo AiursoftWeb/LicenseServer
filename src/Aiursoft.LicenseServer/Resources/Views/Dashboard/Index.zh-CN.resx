@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>一个现代化、功能丰富且高度可扩展的基础框架，为您的下一个Web应用程序奠定坚实基础。</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AI驱动翻译</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>激活码</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>激活设备</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI驱动翻译</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>一站式管理您的所有 AnduinOS 2 Pro 计算机</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依赖项都会自动注册，并始终可通过构造函数注入方式使用。</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>一站式管理您的所有 AnduinOS 2 Pro 计算机</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>一致性验证</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>天剩余</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>台式机</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>在开发时仅使用 UTC，系统会自动将日期转换并显示为用户的本地时间。</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>可用设备插槽</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>容器化部署</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>兑换激活码</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>兑换激活码以关联您的电脑。</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>兑换代码</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>兑换激活码以关联您的电脑。</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>响应式设计</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>您的设备</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>天剩余</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>可用设备插槽</value>
   </data>
 
 </root>

@@ -54,9 +54,6 @@
   <data name="Last Updated" xml:space="preserve">
     <value>最後更新</value>
   </data>
-  <data name="left" xml:space="preserve">
-    <value>剩餘</value>
-  </data>
   <data name="My Licenses" xml:space="preserve">
     <value>我的授權</value>
   </data>
@@ -117,11 +114,11 @@
   <data name="Ticket" xml:space="preserve">
     <value>工單</value>
   </data>
-  <data name="Ticket allowance renews" xml:space="preserve">
-    <value>工單額度更新</value>
-  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>工單歷史</value>
+  </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>工單額度更新</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>緊急</value>
@@ -140,6 +137,9 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>等待您回覆</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>剩餘</value>
   </data>
 
 </root>

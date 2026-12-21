@@ -39,12 +39,6 @@
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Opišite problem s kojim se susrećete i po potrebi priložite dnevnik ili snimke zaslona.</value>
   </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>npr., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
-    <value>npr., AnduinOS 2.0.7 Pro</value>
-  </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Šifrirano privatno otpremanje (do 25 MB). Podržava snimke ekrana, datoteke s dnevnicima, PDF-ove i ZIP/TAR arhive.</value>
   </data>
@@ -65,9 +59,6 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Iskoristi licencu</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>preostalo</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA i godišnji kvota</value>
@@ -110,6 +101,15 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Za slanje novih zahtjeva za podršku potrebna vam je aktivna AnduinOS 2 Pro plan podrške.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>npr., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>npr., AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>preostalo</value>
   </data>
 
 </root>

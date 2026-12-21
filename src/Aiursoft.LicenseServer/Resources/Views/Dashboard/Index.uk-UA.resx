@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Сучасна, багатофункціональна та високо розширювана основа для вашої наступної веб-програми.</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Переклади на основі ШІ</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Код активації</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Активні пристрої</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Переклади на основі ШІ</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Усі ваші комп’ютери AnduinOS 2 Pro в одному місці</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Усі залежності автоматично реєструються та завжди доступні через ін&apos;єкцію в конструктор.</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Усі ваші комп’ютери AnduinOS 2 Pro в одному місці</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Перевірка сумісності</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>днів залишилось</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Настільний ПК</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Розробляйте виключно в UTC, тоді як система автоматично перетворює та відображає дати у часовому поясі користувача.</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>слотів пристроїв доступно</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Підготовлено для розгортання в Docker</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Активувати код активації</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Активуйте код активації, щоб пов&apos;язати свої ПК.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Активувати код</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Активуйте код активації, щоб пов&apos;язати свої ПК.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Адаптивний дизайн</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Ваші пристрої</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>днів залишилось</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>слотів пристроїв доступно</value>
   </data>
 
 </root>

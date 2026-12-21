@@ -54,9 +54,6 @@
   <data name="Last Updated" xml:space="preserve">
     <value>อัปเดตล่าสุด</value>
   </data>
-  <data name="left" xml:space="preserve">
-    <value>คงเหลือ</value>
-  </data>
   <data name="My Licenses" xml:space="preserve">
     <value>ใบอนุญาตของฉัน</value>
   </data>
@@ -117,11 +114,11 @@
   <data name="Ticket" xml:space="preserve">
     <value>ใบสั่ง</value>
   </data>
-  <data name="Ticket allowance renews" xml:space="preserve">
-    <value>สิทธิ์การออกตั๋วจะได้รับการต่ออายุ</value>
-  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>ประวัติใบคำขอ</value>
+  </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>สิทธิ์การออกตั๋วจะได้รับการต่ออายุ</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>เร่งด่วน</value>
@@ -140,6 +137,9 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>รอการตอบกลับของคุณ</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>คงเหลือ</value>
   </data>
 
 </root>

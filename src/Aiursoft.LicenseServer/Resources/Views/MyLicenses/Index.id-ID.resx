@@ -18,13 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} aktif</value>
-  </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} slot tersedia</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standar / thn</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -41,9 +35,6 @@
   </data>
   <data name="Active" xml:space="preserve">
     <value>aktif</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>lisensi aktif</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Lisensi Pro Aktif</value>
@@ -90,9 +81,6 @@
   <data name="Date" xml:space="preserve">
     <value>Tanggal</value>
   </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>hari tersisa</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
@@ -102,14 +90,8 @@
   <data name="Device Name" xml:space="preserve">
     <value>Nama Perangkat</value>
   </data>
-  <data name="device slots" xml:space="preserve">
-    <value>slot perangkat</value>
-  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Penggunaan Perangkat</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>mis., Stasiun Kerja Studio, Laptop Kerja</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Masukkan kode aktivasi saat instalasi AnduinOS 2 Pro atau di Tentang AnduinOS. Setiap komputer yang diaktifkan di seluruh lisensi Anda akan muncul di sini.</value>
@@ -146,9 +128,6 @@
   </data>
   <data name="Inactive" xml:space="preserve">
     <value>Tidak Aktif</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>termasuk pajak</value>
   </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Termasuk 4 permintaan dukungan resmi mendesak dan 25 permintaan dukungan resmi standar per tahun dukungan aktif setelah lisensi Pro ditebus.</value>
@@ -195,9 +174,6 @@
   <data name="Not Active Yet" xml:space="preserve">
     <value>Belum Aktif</value>
   </data>
-  <data name="of" xml:space="preserve">
-    <value>dari</value>
-  </data>
   <data name="Official Support" xml:space="preserve">
     <value>Dukungan Resmi</value>
   </data>
@@ -216,11 +192,11 @@
   <data name="Order ID" xml:space="preserve">
     <value>ID Pesanan</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Skrip checkout Paddle masih dimuat. Silakan coba lagi dalam sejenak.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mode Uji Sandbox Paddle</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Skrip checkout Paddle masih dimuat. Silakan coba lagi dalam sejenak.</value>
   </data>
   <data name="Partially Refunded" xml:space="preserve">
     <value>Dikembalikan Sebagian</value>
@@ -258,11 +234,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Tukarkan Kode Aktivasi</value>
   </data>
-  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
-    <value>Tukarkan kode aktivasi AnduinOS 2 Pro untuk membuka hingga 7 slot perangkat aktif.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Tukar Kode</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>Tukarkan kode aktivasi AnduinOS 2 Pro untuk membuka hingga 7 slot perangkat aktif.</value>
   </data>
   <data name="Refunded" xml:space="preserve">
     <value>Dikembalikan</value>
@@ -300,9 +276,6 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>Tampilkan atau sembunyikan kode lengkap</value>
   </data>
-  <data name="slots available" xml:space="preserve">
-    <value>slot tersedia</value>
-  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -333,11 +306,11 @@
   <data name="Valid through" xml:space="preserve">
     <value>Berlaku hingga</value>
   </data>
-  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>Lihat atau cetak Sertifikat Keaslian resmi</value>
-  </data>
   <data name="View Support" xml:space="preserve">
     <value>Lihat Dukungan</value>
+  </data>
+  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
+    <value>Lihat atau cetak Sertifikat Keaslian resmi</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Mesin Virtual</value>
@@ -347,6 +320,33 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Kode aktivasi AnduinOS 2 Pro Anda telah diterbitkan! Memuat ulang...</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>lisensi aktif</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>hari tersisa</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>slot perangkat</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>mis., Stasiun Kerja Studio, Laptop Kerja</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>termasuk pajak</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>dari</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>slot tersedia</value>
+  </data>
+  <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} aktif</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} slot tersedia</value>
   </data>
 
 </root>
