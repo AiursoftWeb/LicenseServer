@@ -82,6 +82,13 @@
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
 }
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
 
 <div class="row g-3 mb-4">
     <div class="col-12 col-lg-7 d-flex">
@@ -139,6 +146,33 @@
                         }
                     </dd>
                 </dl>
+
+                @if (Model.CanManageLimitsAndStatus && Model.License.Status != LicenseCodeStatus.InStock)
+                {
+                    <div class="border-top mt-4 pt-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <div class="small text-muted">
+                            <strong class="text-body">@Localizer["Account Ownership"]</strong>
+                            <span class="ms-1">
+                                @(Model.License.OwnerUser != null
+                                    ? $"{Model.License.OwnerUser.DisplayName} ({Model.License.OwnerUser.Email})"
+                                    : Localizer["Unbound"].Value)
+                            </span>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <button type="button" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#bindOwnerModal">
+                                <i class="align-middle me-1" data-lucide="user-check"></i>
+                                @(Model.License.OwnerUser != null ? Localizer["Transfer Owner"] : Localizer["Bind to Account"])
+                            </button>
+                            @if (Model.License.OwnerUser != null)
+                            {
+                                <button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#unbindOwnerModal">
+                                    <i class="align-middle me-1" data-lucide="user-minus"></i>
+                                    @Localizer["Unbind Owner"]
+                                </button>
+                            }
+                        </div>
+                    </div>
+                }
             </div>
         </div>
     </div>
@@ -179,9 +213,15 @@
                             <i class="align-middle me-1" data-lucide="save"></i> @Localizer["Save Changes"]
                         </button>
                     </form>
-                    <button type="button" class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#resetDevicesModal">
+                    <button type="button" class="btn btn-outline-danger w-100 @(Model.CanIssueLicenses && Model.License.Status == LicenseCodeStatus.Issued ? "mb-2" : "")" data-bs-toggle="modal" data-bs-target="#resetDevicesModal">
                         <i class="align-middle me-1" data-lucide="rotate-ccw"></i> @Localizer["Reset All Active Devices"]
                     </button>
+                    @if (Model.CanIssueLicenses && Model.License.Status == LicenseCodeStatus.Issued)
+                    {
+                        <button type="button" class="btn btn-outline-warning w-100" data-bs-toggle="modal" data-bs-target="#revokeAndReplaceModal">
+                            <i class="align-middle me-1" data-lucide="refresh-cw"></i> @Localizer["Revoke & Issue Replacement"]
+                        </button>
+                    }
                 </div>
             </div>
         </div>
@@ -343,4 +383,140 @@
             </div>
         </div>
     </div>
+
+    @if (Model.License.Status != LicenseCodeStatus.InStock)
+    {
+        <div class="modal fade" id="bindOwnerModal" tabindex="-1" aria-labelledby="bindOwnerModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <form asp-action="BindOwner" asp-route-id="@Model.License.Id" method="post">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="bindOwnerModalLabel">
+                                <i class="align-middle me-1 text-primary" data-lucide="user-check"></i>
+                                @(Model.License.OwnerUser != null ? Localizer["Transfer License Ownership"] : Localizer["Bind License to Account"])
+                            </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="text-muted small mb-3">
+                                @Localizer["Enter the target customer's email address or username. The existing support window will be preserved if it has already started."]
+                            </p>
+                            <div class="mb-3">
+                                <label for="targetUserIdentifier" class="form-label fw-medium">@Localizer["Target User Email or Username"]</label>
+                                <input id="targetUserIdentifier"
+                                       name="targetUserIdentifier"
+                                       type="text"
+                                       class="form-control"
+                                       placeholder="@Localizer["e.g., customer@example.com"]"
+                                       required />
+                            </div>
+                            <div class="mb-0">
+                                <label for="bindOwnerReason" class="form-label fw-medium">@Localizer["Audit reason"]</label>
+                                <input id="bindOwnerReason"
+                                       name="ownerReason"
+                                       type="text"
+                                       class="form-control"
+                                       maxlength="500"
+                                       placeholder="@Localizer["e.g., Customer redeemed on wrong account (Ticket #...)"]" />
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                            <button type="submit" class="btn btn-primary">
+                                @(Model.License.OwnerUser != null ? Localizer["Transfer Owner"] : Localizer["Bind to Account"])
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
+
+    @if (Model.License.OwnerUser != null)
+    {
+        <div class="modal fade" id="unbindOwnerModal" tabindex="-1" aria-labelledby="unbindOwnerModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <form asp-action="UnbindOwner" asp-route-id="@Model.License.Id" method="post">
+                        <div class="modal-header">
+                            <h5 class="modal-title text-danger" id="unbindOwnerModalLabel">
+                                <i class="align-middle me-1" data-lucide="user-minus"></i> @Localizer["Unbind License Owner"]
+                            </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p class="mb-3">
+                                @Localizer["Unbind this license from"]
+                                <strong>@Model.License.OwnerUser.DisplayName (@Model.License.OwnerUser.Email)</strong>?
+                            </p>
+                            <div class="alert alert-light border small mb-3">
+                                <div class="alert-message">
+                                    @Localizer["After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset."]
+                                </div>
+                            </div>
+                            <div class="mb-0">
+                                <label for="unbindOwnerReason" class="form-label fw-medium">@Localizer["Audit reason"]</label>
+                                <input id="unbindOwnerReason"
+                                       name="ownerReason"
+                                       type="text"
+                                       class="form-control"
+                                       maxlength="500"
+                                       placeholder="@Localizer["e.g., Customer requested account release (Ticket #...)"]" />
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                            <button type="submit" class="btn btn-danger">@Localizer["Unbind Owner"]</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
+
+    @if (Model.CanIssueLicenses && Model.License.Status == LicenseCodeStatus.Issued)
+    {
+        <div class="modal fade" id="revokeAndReplaceModal" tabindex="-1" aria-labelledby="revokeAndReplaceModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <form asp-action="RevokeAndReplace" asp-route-id="@Model.License.Id" method="post">
+                        <div class="modal-header">
+                            <h5 class="modal-title text-danger" id="revokeAndReplaceModalLabel">
+                                <i class="align-middle me-1" data-lucide="refresh-cw"></i> @Localizer["Revoke & Issue Replacement"]
+                            </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="alert alert-warning small mb-3">
+                                <div class="alert-message">
+                                    @Localizer["This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically."]
+                                </div>
+                            </div>
+                            <div class="mb-0">
+                                <label for="replaceReason" class="form-label fw-medium">@Localizer["Audit reason"]</label>
+                                <input id="replaceReason"
+                                       name="replaceReason"
+                                       type="text"
+                                       class="form-control"
+                                       maxlength="500"
+                                       placeholder="@Localizer["e.g., Customer accidentally leaked code publicly (Ticket #...)"]" />
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                            <button type="submit" class="btn btn-danger">@Localizer["Revoke & Issue Replacement"]</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
 }
+
+@* Localization keys referenced inside C# expressions so dotlang extracts them:
+   @Localizer["Unbound"]
+   @Localizer["Transfer Owner"]
+   @Localizer["Bind to Account"]
+   @Localizer["Transfer License Ownership"]
+   @Localizer["Bind License to Account"]
+*@

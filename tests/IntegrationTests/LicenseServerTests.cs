@@ -621,4 +621,194 @@ public class LicenseServerTests : TestBase
             await Http.GetAsync("/Culture/Set?culture=en-US&returnUrl=/");
         }
     }
+
+    [TestMethod]
+    public async Task AdminCanBindTransferUnbindAndRevokeReplaceLicense()
+    {
+        await EnsurePoolReadyAsync();
+
+        // Create two regular customer accounts
+        await RegisterAndLoginAsync();
+        string userAId;
+        string userAEmail;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var userA = await db.Users.OrderByDescending(u => u.CreationTime).FirstAsync();
+            userAId = userA.Id;
+            userAEmail = userA.Email!;
+        }
+
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        await RegisterAndLoginAsync();
+        string userBId;
+        string userBEmail;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var userB = await db.Users.OrderByDescending(u => u.CreationTime).FirstAsync();
+            userBId = userB.Id;
+            userBEmail = userB.Email!;
+        }
+
+        // Issue an unbound Gift license as admin via service
+        int originalLicenseId;
+        string originalCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+            var issued = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Gift,
+                issuedByUserId: admin.Id,
+                ownerUserId: null,
+                recipientNote: "Support escalation test",
+                externalOrderId: "SUP-ORD-999",
+                issueReason: "Testing support ownership control",
+                maxActiveDevices: 9,
+                maxLifetimeDevices: 50,
+                ipAddress: "127.0.0.1");
+            originalLicenseId = issued.Id;
+            originalCode = issued.Code;
+        }
+
+        // Non-admin regular user (User B) cannot invoke admin ownership or replace endpoints
+        var forbiddenBind = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", userBEmail }
+        }, tokenUrl: "/MyLicenses");
+        Assert.AreEqual(HttpStatusCode.Redirect, forbiddenBind.StatusCode);
+        Assert.Contains("Code403", forbiddenBind.Headers.Location?.OriginalString ?? string.Empty);
+
+        var forbiddenReplace = await PostForm($"/Licenses/RevokeAndReplace/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "replaceReason", "Unauthorized" }
+        }, tokenUrl: "/MyLicenses");
+        Assert.AreEqual(HttpStatusCode.Redirect, forbiddenReplace.StatusCode);
+        Assert.Contains("Code403", forbiddenReplace.Headers.Location?.OriginalString ?? string.Empty);
+
+        // Log in as Admin and exercise Bind -> Transfer -> Unbind -> Bind -> RevokeAndReplace
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        await LoginAsAdmin();
+
+        // 1. Unknown user fails cleanly with ErrorMessage
+        var badBindResp = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", "nobody-exists@example.invalid" },
+            { "ownerReason", "Typo check" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        AssertRedirect(badBindResp, $"/Licenses/Details/{originalLicenseId}");
+        var badBindHtml = await (await Http.GetAsync($"/Licenses/Details/{originalLicenseId}")).Content.ReadAsStringAsync();
+        Assert.Contains("No user account matched", badBindHtml);
+
+        // 2. Bind unbound license to User A
+        var bindAResp = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", userAEmail },
+            { "ownerReason", "Ticket #1001 bind" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        AssertRedirect(bindAResp, $"/Licenses/Details/{originalLicenseId}");
+
+        DateTime initialSupportStart;
+        DateTime initialSupportExpiry;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.Include(c => c.AuditLogs).SingleAsync(c => c.Id == originalLicenseId);
+            Assert.AreEqual(userAId, lic.OwnerUserId);
+            Assert.IsNotNull(lic.SupportStartAtUtc);
+            Assert.IsNotNull(lic.SupportExpiresAtUtc);
+            initialSupportStart = lic.SupportStartAtUtc.Value;
+            initialSupportExpiry = lic.SupportExpiresAtUtc.Value;
+            Assert.IsTrue(lic.AuditLogs.Any(l => l.Action == "OwnerBound" && l.Detail.Contains("Ticket #1001 bind")));
+        }
+
+        // 3. Transfer license from User A to User B (preserving support window)
+        var transferBResp = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", userBEmail },
+            { "ownerReason", "Ticket #1002 wrong account" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        AssertRedirect(transferBResp, $"/Licenses/Details/{originalLicenseId}");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.Include(c => c.AuditLogs).SingleAsync(c => c.Id == originalLicenseId);
+            Assert.AreEqual(userBId, lic.OwnerUserId);
+            Assert.AreEqual(initialSupportStart, lic.SupportStartAtUtc);
+            Assert.AreEqual(initialSupportExpiry, lic.SupportExpiresAtUtc);
+            Assert.IsTrue(lic.AuditLogs.Any(l => l.Action == "OwnerTransferred" && l.Detail.Contains("Ticket #1002 wrong account")));
+        }
+
+        // 4. Unbind license from User B (preserving support window)
+        var unbindResp = await PostForm($"/Licenses/UnbindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "ownerReason", "Ticket #1003 release" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        AssertRedirect(unbindResp, $"/Licenses/Details/{originalLicenseId}");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.Include(c => c.AuditLogs).SingleAsync(c => c.Id == originalLicenseId);
+            Assert.IsNull(lic.OwnerUserId);
+            Assert.IsNull(lic.BoundAtUtc);
+            Assert.AreEqual(initialSupportStart, lic.SupportStartAtUtc);
+            Assert.AreEqual(initialSupportExpiry, lic.SupportExpiresAtUtc);
+            Assert.IsTrue(lic.AuditLogs.Any(l => l.Action == "OwnerUnbound" && l.Detail.Contains("Ticket #1003 release")));
+        }
+
+        // Re-bind to User A, then Revoke & Issue Replacement
+        var rebindAResp = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", userAEmail },
+            { "ownerReason", "Re-bind before replacement" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        AssertRedirect(rebindAResp, $"/Licenses/Details/{originalLicenseId}");
+
+        // 5. Revoke & Replace
+        var replaceResp = await PostForm($"/Licenses/RevokeAndReplace/{originalLicenseId}", new Dictionary<string, string>
+        {
+            { "replaceReason", "Ticket #1004 key leaked publicly" }
+        }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
+        Assert.AreEqual(HttpStatusCode.Redirect, replaceResp.StatusCode);
+        var replaceLocation = replaceResp.Headers.Location?.OriginalString ?? string.Empty;
+        Assert.Contains("/Licenses/Details/", replaceLocation);
+        var replacementLicenseId = int.Parse(replaceLocation.Split('/').Last(), System.Globalization.CultureInfo.InvariantCulture);
+        Assert.AreNotEqual(originalLicenseId, replacementLicenseId);
+
+        string replacementCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var oldLic = await db.LicenseCodes.Include(c => c.AuditLogs).SingleAsync(c => c.Id == originalLicenseId);
+            var newLic = await db.LicenseCodes.Include(c => c.AuditLogs).SingleAsync(c => c.Id == replacementLicenseId);
+
+            Assert.AreEqual(LicenseCodeStatus.Revoked, oldLic.Status);
+            Assert.IsNotNull(oldLic.RevokedAtUtc);
+            Assert.IsTrue(oldLic.AuditLogs.Any(l => l.Action == "RevokedAndReplaced"));
+
+            Assert.AreEqual(LicenseCodeStatus.Issued, newLic.Status);
+            Assert.AreEqual(userAId, newLic.OwnerUserId);
+            Assert.AreEqual("SUP-ORD-999", newLic.ExternalOrderId);
+            Assert.AreEqual(9, newLic.MaxActiveDevices);
+            Assert.AreEqual(50, newLic.MaxLifetimeDevices);
+            Assert.AreEqual(initialSupportStart, newLic.SupportStartAtUtc);
+            Assert.AreEqual(initialSupportExpiry, newLic.SupportExpiresAtUtc);
+            Assert.IsTrue(newLic.AuditLogs.Any(l => l.Action == "IssuedAsReplacement"));
+            replacementCode = newLic.Code;
+        }
+
+        // Old code precheck is REVOKED; replacement code precheck is eligible!
+        var oldPrecheck = await PostJsonAsync("/api/pro/precheck", new { code = originalCode });
+        var oldPrecheckJson = JObject.Parse(await oldPrecheck.Content.ReadAsStringAsync());
+        Assert.IsFalse(oldPrecheckJson["eligible"]!.Value<bool>());
+        Assert.AreEqual(LicenseErrorCodes.Revoked, oldPrecheckJson["error_code"]!.Value<string>());
+
+        var newPrecheck = await PostJsonAsync("/api/pro/precheck", new { code = replacementCode });
+        var newPrecheckJson = JObject.Parse(await newPrecheck.Content.ReadAsStringAsync());
+        Assert.IsTrue(newPrecheckJson["eligible"]!.Value<bool>());
+    }
 }

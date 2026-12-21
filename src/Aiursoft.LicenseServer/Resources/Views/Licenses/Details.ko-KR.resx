@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>계정 소유권</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>작업</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>실행자</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>해제 후 이 활성화 코드는 다른 사용자가 사용하거나 다른 계정에 바인딩할 수 있습니다. 기존 1년 지원 기간은 유지되며 재설정되지 않습니다.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>이 라이선스의 현재 활성 기기를 모두 제거로 표시하시겠습니까? 이 작업은 감사 로그에 기록됩니다.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>풀로 돌아가기</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>라이센스를 계정에 연결</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>계정에 연결</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>바인딩된 기기</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>기기</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>예: 고객이 실수로 코드를 공개적으로 유출한 경우 (티켓 #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>예: 고객이 잘못된 계정에 등록함 (티켓 #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>예: 고객이 계정 해제를 요청함 (티켓 #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>예: customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>에디션</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>대상 고객의 이메일 주소 또는 사용자 이름을 입력하십시오. 이미 시작된 경우 기존 지원 기간은 유지됩니다.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>외부 주문 ID</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>하드웨어 지문 해시</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>재고 있음</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>발급 사유</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>모든 활성 기기 초기화</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>취소 및 대체 발급</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>취소됨</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>지원 기간</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>대상 사용자 이메일 또는 사용자 이름</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>검증/활성화 테스트</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>현재 활성화 코드가 영구적으로 폐기되고 재고에서 즉시 새로운 대체 코드가 발급됩니다. 소유자 바인딩, 장치 제한, 주문 참조 번호 및 기존 지원 기간은 자동으로 이관됩니다.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>시간</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>전체</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>라이선스 소유권 이전</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>소유자 이전</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>라이선스 소유자 연결 해제</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>소유자 연결 해제</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>이 라이선스를 다음에서 해지</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>미결합</value>
   </data>
 
 </root>

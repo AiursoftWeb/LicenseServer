@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>การเป็นเจ้าของบัญชี</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>การดำเนินการ</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>ผู้กระทำ</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>หลังจากยกเลิกการผูกแล้ว รหัสการเปิดใช้งานนี้สามารถถูกแลกโดยผู้ใช้รายอื่นหรือผูกกับบัญชีอื่นได้ ระยะเวลาการสนับสนุน 1 ปีที่มีอยู่เดิมจะยังคงอยู่และไม่ถูกรีเซ็ต</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการกำหนดให้อุปกรณ์ทั้งหมดที่ใช้งานอยู่ในปัจจุบันบนใบอนุญาตนี้ถูกลบออก? การดำเนินการนี้จะถูกบันทึกในบันทึกการตรวจสอบ</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>กลับสู่คลัง</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>ผูกไลเซนส์กับบัญชี</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>ผูกกับบัญชี</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>อุปกรณ์ที่ผูกแล้ว</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>อุปกรณ์</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>เช่น ลูกค้าเผยแพร่วีโค้ดออกสู่สาธารณะโดยไม่ได้ตั้งใจ (หมายเลขใบงาน #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>เช่น ลูกค้าใช้สิทธิ์กับบัญชีผิด (หมายเลขตั๋ว #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>เช่น ลูกค้าขอปลดล็อกบัญชี (ใบงาน #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>เช่น customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>รุ่น</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>กรอกที่อยู่อีเมลหรือชื่อผู้ใช้ของลูกค้าเป้าหมาย หากหน้าต่างการสนับสนุนเดิมได้เริ่มต้นขึ้นแล้ว จะยังคงถูกเก็บรักษาไว้</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>รหัสคำสั่งซื้อภายนอก</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>แฮชลายนิ้วมือฮาร์ดแวร์</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>มีสินค้า</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>เหตุผลในการออก</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>รีเซ็ตอุปกรณ์ที่ใช้งานอยู่ทั้งหมด</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>เพิกถอนและออกใบอนุญาตทดแทน</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>ถูกเพิกถอน</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>ระยะเวลาสนับสนุน</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>อีเมลหรือชื่อผู้ใช้ของผู้ใช้ปลายทาง</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>ทดสอบยืนยัน / กระตุ้นใช้งาน</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>การดำเนินการนี้จะเพิกถอนรหัสกระตุ้นใช้งานปัจจุบันอย่างถาวร และออกโค้ดทดแทนใหม่จากสต็อกทันที การผูกกับเจ้าของ ข้อจำกัดอุปกรณ์ หมายเลขอ้างอิงคำสั่งซื้อ และระยะเวลาสนับสนุนที่มีอยู่จะโอนย้ายไปโดยอัตโนมัติ</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>เวลา</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>ทั้งหมด</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>โอนสิทธิ์ความเป็นเจ้าของใบอนุญาต</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>โอนสิทธิ์ความเป็นเจ้าของ</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>ยกเลิกการผูกเจ้าของใบอนุญาต</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>ยกเลิกการผูกเจ้าของ</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>ยกเลิกการผูกไลเซ้นส์นี้จาก</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>ยังไม่ได้ผูก</value>
   </data>
 
 </root>

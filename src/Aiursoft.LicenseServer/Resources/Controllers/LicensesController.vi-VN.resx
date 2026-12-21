@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+    <value>Không thể liên kết giấy phép kho chưa phát hành. Hãy phát hành giấy phép trước.</value>
+  </data>
+  <data name="Could not revoke and replace this license." xml:space="preserve">
+    <value>Không thể thu hồi và thay thế giấy phép này.</value>
+  </data>
+  <data name="Could not unbind license ownership." xml:space="preserve">
+    <value>Không thể gỡ liên kết quyền sở hữu giấy phép.</value>
+  </data>
+  <data name="Could not update license ownership." xml:space="preserve">
+    <value>Không thể cập nhật quyền sở hữu giấy phép.</value>
+  </data>
+  <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
+    <value>Giấy phép #{0} đã bị thu hồi và thay thế bằng mã kích hoạt mới này ({1}).</value>
+  </data>
+  <data name="License ownership updated to {0}." xml:space="preserve">
+    <value>Quyền sở hữu giấy phép đã được cập nhật thành {0}.</value>
+  </data>
+  <data name="License pool is not initiated yet." xml:space="preserve">
+    <value>Hàng đợi giấy phép chưa được khởi tạo.</value>
+  </data>
+  <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
+    <value>Giấy phép đã được gỡ liên kết khỏi {0}. Giấy phép này giờ có thể được đổi hoặc liên kết với một tài khoản khác.</value>
+  </data>
+  <data name="No available activation codes left in stock." xml:space="preserve">
+    <value>Không còn mã kích hoạt khả dụng trong kho.</value>
+  </data>
+  <data name="No user account matched that email or username." xml:space="preserve">
+    <value>Không có tài khoản người dùng nào khớp với email hoặc tên người dùng đó.</value>
+  </data>
+  <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
+    <value>Chỉ có giấy phép đã phát hành và đang hoạt động mới có thể bị thu hồi và thay thế.</value>
+  </data>
+  <data name="This license is already bound to {0}." xml:space="preserve">
+    <value>Giấy phép này đã được liên kết với {0}.</value>
+  </data>
+  <data name="This license is not bound to any account." xml:space="preserve">
+    <value>Giấy phép này không được liên kết với bất kỳ tài khoản nào.</value>
+  </data>
+
+</root>

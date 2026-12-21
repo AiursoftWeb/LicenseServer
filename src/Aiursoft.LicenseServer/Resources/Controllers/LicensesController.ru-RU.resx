@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+    <value>Нельзя привязать неиспользованную лицензию из запаса. Сначала выдайте лицензию.</value>
+  </data>
+  <data name="Could not revoke and replace this license." xml:space="preserve">
+    <value>Не удалось отозвать и заменить эту лицензию.</value>
+  </data>
+  <data name="Could not unbind license ownership." xml:space="preserve">
+    <value>Не удалось отвязать право собственности на лицензию.</value>
+  </data>
+  <data name="Could not update license ownership." xml:space="preserve">
+    <value>Не удалось обновить владельца лицензии.</value>
+  </data>
+  <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
+    <value>Лицензия #{0} была отозвана и заменена на этот новый код активации ({1}).</value>
+  </data>
+  <data name="License ownership updated to {0}." xml:space="preserve">
+    <value>Владение лицензией обновлено: {0}.</value>
+  </data>
+  <data name="License pool is not initiated yet." xml:space="preserve">
+    <value>Пул лицензий ещё не инициализирован.</value>
+  </data>
+  <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
+    <value>Лицензия отвязана от {0}. Теперь её можно активировать или привязать к другому аккаунту.</value>
+  </data>
+  <data name="No available activation codes left in stock." xml:space="preserve">
+    <value>Нет доступных кодов активации на складе.</value>
+  </data>
+  <data name="No user account matched that email or username." xml:space="preserve">
+    <value>Не найдена учётная запись пользователя с таким адресом электронной почты или именем пользователя.</value>
+  </data>
+  <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
+    <value>Отозвать и заменить можно только активную выданную лицензию.</value>
+  </data>
+  <data name="This license is already bound to {0}." xml:space="preserve">
+    <value>Эта лицензия уже привязана к {0}.</value>
+  </data>
+  <data name="This license is not bound to any account." xml:space="preserve">
+    <value>Эта лицензия не привязана ни к одному аккаунту.</value>
+  </data>
+
+</root>

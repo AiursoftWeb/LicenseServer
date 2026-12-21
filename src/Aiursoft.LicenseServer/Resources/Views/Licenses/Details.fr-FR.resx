@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>Propriété du compte</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>Action</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>Acteur</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>Après le désassociation, ce code d&apos;activation peut être utilisé par un autre utilisateur ou associé à un autre compte. La période de support existante d&apos;une année est conservée et ne sera pas réinitialisée.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>Voulez-vous vraiment marquer tous les appareils actuellement actifs sur cette licence comme supprimés ? Cette action est enregistrée dans le journal d&apos;audit.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>Retour au pool</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>Lier la licence au compte</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>Lier au compte</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>Appareils liés</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>Appareil</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>p. ex., le client a accidentellement divulgué le code publiquement (Ticket n°...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>ex. : Le client a utilisé le code sur le mauvais compte (Ticket n°...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>p. ex., le client a demandé la libération du compte (Ticket n°...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>p. ex. : client@exemple.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>Édition</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>Saisissez l&apos;adresse e-mail ou le nom d&apos;utilisateur du client cible. La fenêtre de prise en charge existante sera conservée si elle a déjà commencé.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>ID de commande externe</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>Empreinte matérielle (hash)</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>En stock</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>Motif d&apos;émission</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>Réinitialiser tous les appareils actifs</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>Révoquer et émettre un remplacement</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>Révoqué</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>Période de prise en charge</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>E-mail ou nom d&apos;utilisateur de l&apos;utilisateur cible</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>Tester Vérifier / Activer</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>Cela révoquera définitivement le code d&apos;activation actuel et émettra immédiatement un code de remplacement neuf depuis le stock. L&apos;association au propriétaire, les limites d&apos;appareils, la référence de commande et la fenêtre de support existante seront reportées automatiquement.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>Temps</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Total</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>Transférer la propriété de la licence</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>Transférer le propriétaire</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>Détacher le propriétaire de la licence</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>Détacher le propriétaire</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>Détacher cette licence de</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Non associé</value>
   </data>
 
 </root>
