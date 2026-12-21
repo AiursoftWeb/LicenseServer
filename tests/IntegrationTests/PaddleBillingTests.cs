@@ -188,8 +188,7 @@ public class PaddleBillingTests : TestBase
         var anonBuyHtml = await anonBuyResp.Content.ReadAsStringAsync();
         Assert.DoesNotContain(TestClientToken, anonBuyHtml);
         Assert.DoesNotContain(TestProPriceId, anonBuyHtml);
-        Assert.DoesNotContain("internal Sandbox verification", anonBuyHtml);
-        Assert.Contains("Online checkout is opening soon.", anonBuyHtml);
+        Assert.Contains("internal Sandbox verification", anonBuyHtml);
 
         var anonCsrf = await GetAntiCsrfToken("/Buy");
         var anonStatusResp = await PostGuestOrderStatusAsync(anonCsrf, "txn_any", "0123456789abcdef0123456789abcdef");

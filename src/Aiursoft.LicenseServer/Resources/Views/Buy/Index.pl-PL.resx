@@ -21,9 +21,6 @@
       <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktywuj raz. Działa offline na zawsze. Zero telemetrii, zero znaków wodnych.</value>
   </data>
-  <data name="{0} days free" xml:space="preserve">
-    <value>{0} dni za darmo</value>
-  </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ obowiązujące podatki</value>
   </data>
@@ -68,9 +65,6 @@
   </data>
   <data name="Copied!" xml:space="preserve">
     <value>Skopiowano!</value>
-  </data>
-  <data name="Copy" xml:space="preserve">
-    <value>Kopiuj</value>
   </data>
   <data name="Copy Code" xml:space="preserve">
     <value>Kopiuj kod</value>
@@ -117,9 +111,6 @@
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>Jak otrzymam swój kod aktywacyjny? Czy odświeżenie lub zamknięcie strony spowoduje jego utratę?</value>
   </data>
-  <data name="How to activate" xml:space="preserve">
-    <value>Jak aktywować</value>
-  </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Niezależne środowisko odzyskiwania.</value>
   </data>
@@ -153,11 +144,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Moje urządzenia</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>Brak konieczności zakładania konta — natychmiastowy kod na ekranie</value>
-  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Nie wymagane konto.</value>
+  </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Brak konieczności zakładania konta — natychmiastowy kod na ekranie</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Nie pobierane są prawdziwe pieniądze. Zamówienia testowe są izolowane od rzeczywistych rekordów rozliczeniowych.</value>
@@ -174,17 +165,11 @@
   <data name="One-time payment" xml:space="preserve">
     <value>Płatność jednorazowa</value>
   </data>
-  <data name="Online checkout is opening soon." xml:space="preserve">
-    <value>Online checkout wkrótce zostanie uruchomiony.</value>
-  </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>Płatność online jest tymczasowo niedostępna.</value>
   </data>
   <data name="Only" xml:space="preserve">
     <value>Tylko</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Skrypt Paddle checkout jest nadal ładowany. Spróbuj ponownie za chwilę.</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Tryb testowy piaskownicy Paddle</value>
@@ -192,8 +177,8 @@
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox Test Mode — Brak pobierania realnych pieniędzy</value>
   </data>
-  <data name="Paid licenses open right after the preview. Try all Pro features free for {0} days right now — no account or payment required." xml:space="preserve">
-    <value>Licencje płatne zostaną udostępnione tuż po zakończeniu podglądu. Wypróbuj wszystkie funkcje Pro bezpłatnie przez {0} dni już teraz — bez konieczności zakładania konta lub dokonywania płatności.</value>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Skrypt Paddle checkout jest nadal ładowany. Spróbuj ponownie za chwilę.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Płatność (__TX__) została zakończona, ale potwierdzenie trwa dłużej niż oczekiwano. Po wystawieniu kodu zostanie on również wysłany na adres __EMAIL__, a odświeżenie strony nie spowoduje jego utraty. Możesz ponownie sprawdzić status teraz lub skontaktować się z pomocą techniczną, podając ten identyfikator transakcji.</value>
@@ -224,9 +209,6 @@
   </data>
   <data name="Product by" xml:space="preserve">
     <value>Produkt od</value>
-  </data>
-  <data name="Public Preview" xml:space="preserve">
-    <value>Publiczna wersja próbna</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Odbierz swój kod aktywacyjny natychmiast na ekranie i e-mailem.</value>
@@ -270,23 +252,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Testuj gościa (bez konta)</value>
   </data>
-  <data name="Up to 7 active computers" xml:space="preserve">
-    <value>Do 7 aktywnych komputerów</value>
-  </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>Do 7 aktywnych komputerów PC.</value>
+  </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>Do 7 aktywnych komputerów</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Zobacz certyfikat</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Kod aktywacji pojawia się na tej stronie kilka sekund po dokonaniu płatności, a kopia zapasowa jest wysyłana na adres e-mail podany przy zakupie — odświeżenie lub zamknięcie strony nie spowoduje jego utraty. Jeśli jesteś zalogowany, kod zostanie również automatycznie zapisany w sekcji Moje urządzenia.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Kod aktywacji AnduinOS 2 Pro jest gotowy</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Kod aktywacji Twojego AnduinOS 2 Pro został wydany!</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Kod aktywacji AnduinOS 2 Pro jest gotowy</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Kod aktywacji pojawia się na tej stronie kilka sekund po dokonaniu płatności, a kopia zapasowa jest wysyłana na adres e-mail podany przy zakupie — odświeżenie lub zamknięcie strony nie spowoduje jego utraty. Jeśli jesteś zalogowany, kod zostanie również automatycznie zapisany w sekcji Moje urządzenia.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Twój adres e-mail zamówienia (__EMAIL__) został zarejestrowany. Dostarczenie e-maila może chwilę potrwać — skopiuj i zapisz swój kod powyżej.</value>

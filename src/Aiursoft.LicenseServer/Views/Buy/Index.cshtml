@@ -15,26 +15,6 @@
         <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
         <script src="~/scripts/paddle-checkout.js" asp-append-version="true" defer></script>
     }
-    @if (!Model.PaddleCheckoutEnabled && Model.PreviewEnabled)
-    {
-        <script>
-            document.addEventListener('DOMContentLoaded', function () {
-                document.querySelectorAll('[data-preview-copy-btn]').forEach(function (btn) {
-                    btn.addEventListener('click', function () {
-                        var code = btn.getAttribute('data-preview-copy-code') || '';
-                        var copied = btn.getAttribute('data-label-copied') || 'Copied';
-                        var orig = btn.getAttribute('data-label-copy') || 'Copy';
-                        if (navigator.clipboard && code) {
-                            navigator.clipboard.writeText(code).then(function () {
-                                btn.textContent = copied;
-                                setTimeout(function () { btn.textContent = orig; }, 2000);
-                            });
-                        }
-                    });
-                });
-            });
-        </script>
-    }
 }
 
 <div class="pro-buy-shell">
@@ -202,41 +182,12 @@
                                 }
                             </div>
                         }
-                        else if (Model.PreviewEnabled)
-                        {
-                            <div class="pro-buy-preview-card mt-3" id="proBuyPreviewCard">
-                                <div class="pro-buy-preview-header">
-                                    <span class="pro-buy-preview-badge">@Localizer["Public Preview"]</span>
-                                    <span class="pro-buy-preview-sub">@string.Format(@Localizer["{0} days free"].Value, Model.PreviewDurationDays)</span>
-                                </div>
-                                <p class="pro-buy-preview-desc mb-2">
-                                    @string.Format(@Localizer["Paid licenses open right after the preview. Try all Pro features free for {0} days right now — no account or payment required."].Value, Model.PreviewDurationDays)
-                                </p>
-                                <div class="pro-buy-preview-code-row">
-                                    <code class="pro-buy-preview-code">@Model.PreviewActivationCode</code>
-                                    <button type="button"
-                                            class="btn btn-sm btn-primary rounded-3 flex-shrink-0"
-                                            data-preview-copy-btn
-                                            data-preview-copy-code="@Model.PreviewActivationCode"
-                                            data-label-copy="@Localizer["Copy"]"
-                                            data-label-copied="@Localizer["Copied!"]">@Localizer["Copy"]</button>
-                                </div>
-                                <div class="pro-buy-preview-links">
-                                    <a href="https://www.anduinos.com/pro#pro-preview" target="_blank" rel="noopener noreferrer" class="fw-semibold text-decoration-none">
-                                        @Localizer["How to activate"] &rsaquo;
-                                    </a>
-                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none">
-                                        @Localizer["Sign in or Redeem"] &rsaquo;
-                                    </a>
-                                </div>
-                            </div>
-                        }
                         else if (Model.SandboxRestrictedForPublic)
                         {
                             <div class="pro-buy-sandbox-pill mt-3">
-                                <i data-lucide="clock" style="width: 16px; height: 16px;"></i>
+                                <i data-lucide="flask-conical" style="width: 16px; height: 16px;"></i>
                                 <span>
-                                    @Localizer["Online checkout is opening soon."]
+                                    @Localizer["Checkout is in internal Sandbox verification."]
                                     <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Sign in or Redeem"] &rsaquo;</a>
                                 </span>
                             </div>

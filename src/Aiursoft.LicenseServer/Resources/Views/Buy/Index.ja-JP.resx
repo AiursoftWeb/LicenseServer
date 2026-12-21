@@ -21,9 +21,6 @@
       <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>一度だけアクティベーション。オフラインでも永久に動作。テレメトリなし、ウォーターマークなし。</value>
   </data>
-  <data name="{0} days free" xml:space="preserve">
-    <value>{0}日間無料</value>
-  </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ 適用税</value>
   </data>
@@ -68,9 +65,6 @@
   </data>
   <data name="Copied!" xml:space="preserve">
     <value>コピーしました！</value>
-  </data>
-  <data name="Copy" xml:space="preserve">
-    <value>コピー</value>
   </data>
   <data name="Copy Code" xml:space="preserve">
     <value>コードをコピー</value>
@@ -117,9 +111,6 @@
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>アクティベーションコードはどのように受け取れますか？ページをリフレッシュしたり閉じたりしても失われませんか？</value>
   </data>
-  <data name="How to activate" xml:space="preserve">
-    <value>アクティベーション方法</value>
-  </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>独立したリカバリー環境。</value>
   </data>
@@ -153,11 +144,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>マイデバイス</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>アカウント不要 — コードをその場で画面に表示</value>
-  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>アカウント不要。</value>
+  </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>アカウント不要 — コードをその場で画面に表示</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>実際の請求は行われません。テスト注文は本番の請求記録から分離されています。</value>
@@ -174,17 +165,11 @@
   <data name="One-time payment" xml:space="preserve">
     <value>一括払い</value>
   </data>
-  <data name="Online checkout is opening soon." xml:space="preserve">
-    <value>オンライン決済はまもなく開始されます。</value>
-  </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>オンライン決済は一時的にご利用いただけません。</value>
   </data>
   <data name="Only" xml:space="preserve">
     <value>たった</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddleのチェックアウトスクリプトを読み込んでいます。しばらくしてからもう一度お試しください。</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddleサンドボックステストモード</value>
@@ -192,8 +177,8 @@
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle サンドボックス テストモード — 実際の課金は発生しません</value>
   </data>
-  <data name="Paid licenses open right after the preview. Try all Pro features free for {0} days right now — no account or payment required." xml:space="preserve">
-    <value>有料ライセンスはプレビュー終了後に販売を開始します。今すぐすべてのPro機能を{0}日間無料でお試しください — アカウント登録や支払いも不要です。</value>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddleのチェックアウトスクリプトを読み込んでいます。しばらくしてからもう一度お試しください。</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>支払い（__TX__）が完了しました。確認に通常より時間がかかっています。発行されると、コードは__EMAIL__にもメールで送信されます。ページを更新しても失われません。今すぐ確認を再試行するか、この取引IDを添えてサポートにお問い合わせください。</value>
@@ -224,9 +209,6 @@
   </data>
   <data name="Product by" xml:space="preserve">
     <value>プロダクトは</value>
-  </data>
-  <data name="Public Preview" xml:space="preserve">
-    <value>パブリックプレビュー</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>アクティベーションコードは、画面とメールですぐにお届けします。</value>
@@ -270,23 +252,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>ゲストチェックアウト（未紐付け）のテスト</value>
   </data>
-  <data name="Up to 7 active computers" xml:space="preserve">
-    <value>最大7台のアクティブなコンピュータ</value>
-  </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>最大7台のPCで有効。</value>
+  </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>最大7台のアクティブなコンピュータ</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>証明書を表示</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>アクティベーションコードは支払い完了後数秒でこのページに表示され、バックアップとしてチェックアウト時に使用したメールアドレスにも送信されます。ページを更新しても閉じても失われることはありません。ログイン中の場合は、「マイデバイス」に自動保存されます。</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>AnduinOS 2 Pro のアクティベーションコードの準備ができました</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>AnduinOS 2 Pro のアクティベーションコードが発行されました！</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>AnduinOS 2 Pro のアクティベーションコードの準備ができました</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>アクティベーションコードは支払い完了後数秒でこのページに表示され、バックアップとしてチェックアウト時に使用したメールアドレスにも送信されます。ページを更新しても閉じても失われることはありません。ログイン中の場合は、「マイデバイス」に自動保存されます。</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
