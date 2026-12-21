@@ -16,7 +16,7 @@
     {
         <div class="row mb-4 align-items-center g-3">
             <div class="col">
-                <h1 class="display-4 h2 mb-1">@Localizer["AnduinOS License Center"]</h1>
+                <h1 class="h2 fw-semibold mb-1">@Localizer["AnduinOS License Center"]</h1>
                 <p class="text-muted mb-0">
                     @Localizer["Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan."]
                 </p>
@@ -98,10 +98,10 @@
 
         <div class="row mb-4 align-items-center g-3">
             <div class="col">
-                <h1 class="display-4 h2 mb-1">
+                <h1 class="h2 fw-semibold mb-1">
                     @if (!string.IsNullOrWhiteSpace(Model.UserDisplayName))
                     {
-                        @Localizer["Welcome back,"] @Model.UserDisplayName
+                        @Localizer["Welcome back,"]<text> </text>@Model.UserDisplayName
                     }
                     else
                     {
@@ -216,10 +216,14 @@
                         </div>
                         @if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
                         {
-                            <div class="small text-muted">
-                                @Localizer["Valid through"]
-                                <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
-                                &middot; @Localizer["4 Urgent · 25 Standard / yr"]
+                            <div class="d-flex align-items-center justify-content-between gap-2 small">
+                                <span class="text-muted">
+                                    @Localizer["Valid through"]
+                                    <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                                </span>
+                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium flex-shrink-0">
+                                    @Localizer["Get Help"] &rarr;
+                                </a>
                             </div>
                         }
                         else
@@ -272,6 +276,23 @@
                                     <span>@(category switch { DeviceCategory.Laptop => Localizer["Laptop"], DeviceCategory.VirtualMachine => Localizer["Virtual Machine"], DeviceCategory.Server => Localizer["Server"], _ => Localizer["Desktop"] })</span>
                                     <span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span>
                                 </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            }
+
+            @if (!Model.ActiveDevices.Any() && Model.Licenses.Any())
+            {
+                <div class="col-12 col-md-6 col-xl-4 d-flex">
+                    <a asp-controller="MyLicenses" asp-action="Index" class="text-decoration-none text-reset w-100">
+                        <div class="card lp-device-card h-100">
+                            <div class="card-body p-4 d-flex flex-column justify-content-center align-items-center text-center">
+                                <span class="lp-device-icon lp-icon-success mb-3">
+                                    <i data-lucide="monitor"></i>
+                                </span>
+                                <h5 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h5>
+                                <span class="small text-muted">@Localizer["Open About AnduinOS on your PC and enter your code to activate."]</span>
                             </div>
                         </div>
                     </a>

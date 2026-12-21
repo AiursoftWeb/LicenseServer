@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>Для создания новых обращений в службу поддержки требуется действующий план поддержки AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>Описание не может превышать 8000 символов.</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>Пожалуйста, опишите проблему, с которой вы столкнулись.</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>Введите текст ответа перед отправкой.</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>Введите тему вашего обращения.</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>Текст ответа не может превышать 8000 символов.</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>Что-то пошло не так при обновлении вашего обращения в службу поддержки. Пожалуйста, попробуйте снова.</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>Тема не может превышать 200 символов.</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>Обращение в службу поддержки {0} создано.</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>Обращение в службу поддержки не найдено.</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>Выбранный компьютер не был найден в вашем аккаунте.</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>Загруженный вложение недействителен. Пожалуйста, загрузите файл снова.</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>Этот тикет закрыт и больше не может быть обновлён.</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>Обращение отмечено как решённое.</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>Не удалось найти ваш загруженный вложение. Пожалуйста, загрузите его снова.</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>Вы использовали все {0} стандартных обращений в службу поддержки за текущий год поддержки.</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>Вы исчерпали все {0} срочных обращений в службу поддержки за текущий год поддержки.</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>Ваш ответ отправлен.</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>Ваш запрос выполнен.</value>
+  </data>
+
+</root>

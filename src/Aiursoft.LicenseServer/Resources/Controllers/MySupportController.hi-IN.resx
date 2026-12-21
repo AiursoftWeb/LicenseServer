@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>नए सपोर्ट टिकट खोलने के लिए सक्रिय AnduinOS 2 Pro सपोर्ट प्लान आवश्यक है।</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>विवरण 8000 अक्षरों से अधिक नहीं हो सकता।</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>कृपया उस समस्या का वर्णन करें जिसका आप सामना कर रहे हैं।</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>भेजने से पहले कृपया एक उत्तर संदेश दर्ज करें।</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>कृपया अपनी अनुरोध के लिए एक विषय दर्ज करें।</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>उत्तर संदेश 8000 अक्षरों से अधिक नहीं हो सकता।</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>आपके सहायता टिकट को अपडेट करने के दौरान कुछ गलत हो गया। कृपया पुनः प्रयास करें।</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>विषय 200 अक्षरों से अधिक नहीं हो सकता।</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>सपोर्ट टिकट {0} बनाया गया है।</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>सहायता टिकट नहीं मिला।</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>आपके खाते के तहत चयनित कंप्यूटर नहीं मिला।</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>अपलोड किया गया संलग्नक अमान्य है। कृपया फ़ाइल को फिर से अपलोड करें।</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>यह टिकट बंद है और अब इसे अपडेट नहीं किया जा सकता।</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>टिकट को संकटमुक्त के रूप में चिह्नित किया गया है।</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>हम आपका अपलोड किया गया संलग्नक नहीं ढूंढ पाए। कृपया इसे फिर से अपलोड करें।</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>आपने अपने वर्तमान सपोर्ट वर्ष के लिए सभी {0} मानक सपोर्ट टिकट उपयोग कर लिए हैं।</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>आपने अपने वर्तमान सपोर्ट वर्ष के लिए सभी {0} आपातकालीन सपोर्ट टिकट उपयोग कर लिए हैं।</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>आपका उत्तर भेज दिया गया है।</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>आपका अनुरोध पूर्ण हो गया है।</value>
+  </data>
+
+</root>

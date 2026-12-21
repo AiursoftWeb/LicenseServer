@@ -81,11 +81,17 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>การเปิดใช้งานต้องใช้อินเทอร์เน็ตหรือไม่? หากติดตั้งใหม่หรือเปลี่ยนคอมพิวเตอร์ล่ะ?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>กรอกโค้ดนี้ระหว่างติดตั้ง AnduinOS 2 Pro หรือในหน้า About AnduinOS — ไม่ต้องใช้บัญชี Aiursoft</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>กรอกโค้ดนี้ระหว่างติดตั้ง AnduinOS 2 Pro หรือภายในเครื่องมือเปิดใช้งานในตัวระบบของ AnduinOS — ไม่ต้องใช้บัญชี Aiursoft</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>ป้อนโค้ดนี้ระหว่างติดตั้ง AnduinOS 2 Pro หรือภายใน aosver — ไม่จำเป็นต้องมีบัญชี Aiursoft</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>ป้อนรหัสของคุณระหว่างการตั้งค่า AnduinOS 2 Pro หรือในหน้าเกี่ยวกับ AnduinOS เพื่อเปิดใช้งานออนไลน์ครั้งเดียว; หลังจากนั้น ระบบของคุณจะยังคงเปิดใช้งานแบบออฟไลน์โดยไม่มีข้อมูลโทรมาตรในพื้นหลังเลย การติดตั้งใหม่บนเครื่องเดิมจะใช้งานช่องที่มีอยู่เดิม และหากคุณเปลี่ยนคอมพิวเตอร์ คุณสามารถลบอุปกรณ์ที่เลิกใช้งานแล้วในอุปกรณ์ของฉันได้</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>กรอกโค้ดของคุณระหว่างตั้งค่า AnduinOS 2 Pro หรือภายในเครื่องมือเปิดใช้งานที่ฝังอยู่ใน AnduinOS เพื่อเปิดใช้งานออนไลน์ครั้งเดียว; หลังจากนั้น ระบบของคุณจะยังคงเปิดใช้งานแบบออฟไลน์โดยไม่มีข้อมูลโทรมาตรพื้นหลังใด ๆ การติดตั้งใหม่บนเครื่องเดิมจะใช้สล็อตที่มีอยู่ และหากคุณเปลี่ยนคอมพิวเตอร์ คุณสามารถลบอุปกรณ์ที่เลิกใช้งานใน My Devices ได้</value>
@@ -144,11 +150,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>อุปกรณ์ของฉัน</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>ไม่ต้องมีบัญชี</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>ไม่ต้องมีบัญชี — รับโค้ดทันทีบนหน้าจอ</value>
+  </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>ไม่ต้องมีบัญชี</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>ไม่มีการเรียกเก็บเงินจริง คำสั่งซื้อสำหรับการทดสอบจะแยกออกจากบันทึกการเรียกเก็บเงินจริง</value>
@@ -171,14 +177,14 @@
   <data name="Only" xml:space="preserve">
     <value>เพียง</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>สคริปต์ Paddle checkout ยังกำลังโหลดอยู่ กรุณาลองใหม่อีกครั้งในอีกสักครู่</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>โหมดทดสอบ Sandbox ของ Paddle</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>โหมดทดสอบ Paddle Sandbox — ไม่มีการเรียกเก็บเงินจริง</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>สคริปต์ Paddle checkout ยังกำลังโหลดอยู่ กรุณาลองใหม่อีกครั้งในอีกสักครู่</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>การชำระเงิน (__TX__) เสร็จสมบูรณ์แล้ว แต่การยืนยันกำลังใช้เวลานานกว่าที่คาดไว้ เมื่อออกแล้ว โค้ดของคุณจะถูกส่งทางอีเมลไปยัง __EMAIL__ ด้วย และการรีเฟรชหน้าจะไม่ทำให้โค้ดสูญหาย คุณสามารถลองตรวจสอบอีกครั้งได้ตอนนี้หรือติดต่อฝ่ายสนับสนุนพร้อมหมายเลขธุรกรรมนี้</value>
@@ -252,23 +258,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>ทดสอบการชำระเงินแบบผู้เยี่ยมชม (ไม่ผูกบัญชี)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>สูงสุด 7 PC ที่ใช้งานอยู่</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>คอมพิวเตอร์ที่ใช้งานพร้อมกันได้สูงสุด 7 เครื่อง</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>สูงสุด 7 PC ที่ใช้งานอยู่</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>ดูใบรับรอง</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>รหัสการเปิดใช้งาน AnduinOS 2 Pro ของคุณพร้อมใช้งานแล้ว</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>รหัสเปิดใช้งานของคุณจะแสดงบนหน้านี้ทันทีหลังจากชำระเงินไม่กี่วินาที และสำเนาสำรองจะถูกส่งทางอีเมลไปยังที่อยู่อีเมลที่คุณระบุไว้ — การรีเฟรชหรือปิดหน้าจะไม่ทำให้รหัสสูญหาย หากคุณเข้าสู่ระบบ รหัสจะถูกบันทึกอัตโนมัติไว้ในส่วน My Devices ด้วย</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณถูกออกแล้ว!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>รหัสเปิดใช้งานของคุณจะแสดงบนหน้านี้ทันทีหลังจากชำระเงินไม่กี่วินาที และสำเนาสำรองจะถูกส่งทางอีเมลไปยังที่อยู่อีเมลที่คุณระบุไว้ — การรีเฟรชหรือปิดหน้าจะไม่ทำให้รหัสสูญหาย หากคุณเข้าสู่ระบบ รหัสจะถูกบันทึกอัตโนมัติไว้ในส่วน My Devices ด้วย</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>รหัสการเปิดใช้งาน AnduinOS 2 Pro ของคุณพร้อมใช้งานแล้ว</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>อีเมลคำสั่งซื้อของคุณ (__EMAIL__) ถูกบันทึกแล้ว การจัดส่งอีเมลอาจใช้เวลาสักครู่ — กรุณาคัดลอกและบันทึกโค้ดด้านบนของคุณ</value>

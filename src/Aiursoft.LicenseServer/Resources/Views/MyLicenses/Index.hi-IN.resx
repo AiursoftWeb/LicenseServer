@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} सक्रिय</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} स्लॉट उपलब्ध</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 मानक / वर्ष</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -36,14 +42,26 @@
   <data name="Active" xml:space="preserve">
     <value>सक्रिय</value>
   </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>सक्रिय लाइसेंस(स)</value>
+  </data>
+  <data name="Active Pro Licenses" xml:space="preserve">
+    <value>सक्रिय प्रो लाइसेंस</value>
+  </data>
   <data name="Added" xml:space="preserve">
     <value>जोड़ा गया</value>
   </data>
   <data name="All Devices" xml:space="preserve">
     <value>सभी डिवाइस</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>क्या आप वाक़ई हटाना चाहते हैं</value>
+  </data>
+  <data name="Billing Partner" xml:space="preserve">
+    <value>बिलिंग पार्टनर</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro ($29) खरीदें</value>
@@ -60,6 +78,9 @@
   <data name="Check Again" xml:space="preserve">
     <value>फिर से जाँचें</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>पूर्ण</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>कॉपी किया गया</value>
   </data>
@@ -68,6 +89,9 @@
   </data>
   <data name="Date" xml:space="preserve">
     <value>तारीख़</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>दिन शेष</value>
   </data>
   <data name="Desktop" xml:space="preserve">
     <value>डेस्कटॉप</value>
@@ -78,11 +102,23 @@
   <data name="Device Name" xml:space="preserve">
     <value>डिवाइस का नाम</value>
   </data>
+  <data name="device slots" xml:space="preserve">
+    <value>डिवाइस स्लॉट</value>
+  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>डिवाइस उपयोग</value>
   </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>जैसे, स्टूडियो वर्कस्टेशन, वर्क लैपटॉप</value>
+  </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>AnduinOS 2 Pro सेटअप के दौरान या About AnduinOS में एक सक्रियता कोड दर्ज करें। आपके लाइसेंसों के तहत सक्रिय किए गए सभी कंप्यूटर यहाँ दिखाई देंगे।</value>
+  </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>AnduinOS 2 Pro सेटअप के दौरान या सिस्टम सेटिंग्स में एक एक्टिवेशन कोड दर्ज करें। आपके लाइसेंस के तहत सक्रिय किया गया हर कंप्यूटर यहाँ दिखाई देगा।</value>
+  </data>
+  <data name="Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically." xml:space="preserve">
+    <value>AnduinOS 2 Pro की स्थापना के दौरान या About AnduinOS में यह सक्रियण कोड दर्ज करें। आपका कंप्यूटर यहाँ स्वतः प्रकट होगा।</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>AnduinOS 2 Pro सेटअप के दौरान या सिस्टम सेटिंग्स में इस एक्टिवेशन कोड का प्रवेश करें। आपका कंप्यूटर यहाँ स्वतः प्रकट होगा।</value>
@@ -96,6 +132,9 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>AnduinOS Pro को देखें</value>
   </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>सहायता प्राप्त करें</value>
+  </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>इस कंप्यूटर को एक सरल नाम दें ताकि आप इसे आसानी से पहचान सकें।</value>
   </data>
@@ -108,11 +147,17 @@
   <data name="Inactive" xml:space="preserve">
     <value>निष्क्रिय</value>
   </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>कर सहित</value>
+  </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Pro लाइसेंस का इस्तेमाल करने के बाद, प्रति सक्रिय सहायता वर्ष 4 आपातकालीन और 25 मानक आधिकारिक सहायता अनुरोध शामिल हैं।</value>
   </data>
   <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
     <value>Paddle ऑर्डरों के लिए इनवॉइस और रसीदें Merchant of Record के रूप में Paddle द्वारा सीधे जारी की जाती हैं।</value>
+  </data>
+  <data name="Invoices and tax receipts for online purchases are emailed directly by Paddle." xml:space="preserve">
+    <value>ऑनलाइन खरीदारी के लिए इनवॉइस और कर रसीदें Paddle द्वारा सीधे ईमेल की जाती हैं।</value>
   </data>
   <data name="Laptop" xml:space="preserve">
     <value>लैपटॉप</value>
@@ -144,8 +189,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>अभी तक कोई ऑर्डर नहीं</value>
   </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>गैर-सक्रिय</value>
+  </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>अभी सक्रिय नहीं</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>का</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>आधिकारिक समर्थन</value>
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>आधिकारिक सपोर्ट प्लान</value>
@@ -159,11 +213,17 @@
   <data name="Order History" xml:space="preserve">
     <value>ऑर्डर इतिहास</value>
   </data>
-  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
-    <value>पैडल सैंडबॉक्स टेस्ट मोड</value>
+  <data name="Order ID" xml:space="preserve">
+    <value>ऑर्डर आईडी</value>
   </data>
   <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
     <value>Paddle चेकआउट स्क्रिप्ट अभी भी लोड हो रही है। कृपया कुछ देर बाद फिर से प्रयास करें।</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>पैडल सैंडबॉक्स टेस्ट मोड</value>
+  </data>
+  <data name="Partially Refunded" xml:space="preserve">
+    <value>आंशिक रूप से रिफंड किया गया</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>भुगतान (__TX__) पूरा हो गया, लेकिन पुष्टि अपेक्षा से अधिक समय ले रही है। जारी होने के बाद, आपका कोड __EMAIL__ पर ईमेल भी किया जाएगा, और रिफ्रेश करने से यह खो नहीं जाएगा। आप अभी दोबारा जांच कर सकते हैं या इस लेन-देन ID के साथ सहायता से संपर्क कर सकते हैं।</value>
@@ -183,6 +243,12 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>भुगतान प्राप्त हुआ (__TX__)। आपका सक्रियण कोड जारी किया जा रहा है और एक प्रति आपके चेकआउट ईमेल पर भेजी जा रही है। इस पेज को रीफ्रेश करना या बंद करना आपके कोड को नहीं खोएगा।</value>
   </data>
+  <data name="Processing" xml:space="preserve">
+    <value>प्रोसेसिंग</value>
+  </data>
+  <data name="Processing Issue" xml:space="preserve">
+    <value>प्रोसेसिंग समस्या</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>मात्रा</value>
   </data>
@@ -192,20 +258,26 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>सक्रियण कोड का उपयोग करें</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>कोड रिडीम करें</value>
-  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>AnduinOS 2 Pro सक्रियण कोड का उपयोग करके अधिकतम 7 सक्रिय डिवाइस स्लॉट अनलॉक करें।</value>
   </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>कोड रिडीम करें</value>
+  </data>
   <data name="Refunded" xml:space="preserve">
     <value>वापसी हुई</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>हटाएं</value>
   </data>
   <data name="Remove device" xml:space="preserve">
     <value>डिवाइस हटाएँ</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
     <value>डिवाइस हटाने से तुरंत एक डिवाइस स्लॉट किसी अन्य कंप्यूटर के लिए खाली हो जाता है। हटाए गए PC पर आपके फ़ाइलें और ऑपरेटिंग सिस्टम कभी लॉक या मिटाए नहीं जाएंगे।</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>पुनर्नामकरण</value>
   </data>
   <data name="Rename device" xml:space="preserve">
     <value>डिवाइस का नाम बदलें</value>
@@ -228,6 +300,9 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>पूर्ण कोड दिखाएं या छिपाएं</value>
   </data>
+  <data name="slots available" xml:space="preserve">
+    <value>उपलब्ध स्लॉट</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>
   </data>
@@ -239,6 +314,9 @@
   </data>
   <data name="Table View" xml:space="preserve">
     <value>टेबल दृश्य</value>
+  </data>
+  <data name="Through" xml:space="preserve">
+    <value>तक</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>कुल</value>
@@ -252,6 +330,9 @@
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
     <value>आधिकारिक प्रामाणिकता प्रमाणपत्र देखें या प्रिंट करें</value>
   </data>
+  <data name="View Support" xml:space="preserve">
+    <value>सहायता देखें</value>
+  </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>वर्चुअल मशीन</value>
   </data>
@@ -260,27 +341,6 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>आपका AnduinOS 2 Pro सक्रियण कोड जारी कर दिया गया है! रीलोड हो रहा है...</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>सक्रिय लाइसेंस(स)</value>
-  </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>दिन शेष</value>
-  </data>
-  <data name="device slots" xml:space="preserve">
-    <value>डिवाइस स्लॉट</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>जैसे, स्टूडियो वर्कस्टेशन, वर्क लैपटॉप</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>कर सहित</value>
-  </data>
-  <data name="of" xml:space="preserve">
-    <value>का</value>
-  </data>
-  <data name="slots available" xml:space="preserve">
-    <value>उपलब्ध स्लॉट</value>
   </data>
 
 </root>

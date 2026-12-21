@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>人工智能翻譯</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>啟用碼</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>啟用裝置</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>所有 AnduinOS 2 Pro 電腦一覽無遺</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>人工智能翻譯</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>所有 AnduinOS 2 Pro 電腦一覽無遺</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>一致性驗證</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>日</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>桌面電腦</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>在開發時一律使用 UTC，系統會自動將日期轉換並以用戶的本地時間顯示。</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>可用裝置插槽</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>已容器化以便部署</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>內置檔案管理系統，具備自動頭像壓縮功能。</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>取得協助</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>處理重複執行的工作，例如清理及同步，並透過全面的圖形介面監控執行歷史記錄及日誌。</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>官方支援已包含</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>喺你嘅電腦上開啟 AnduinOS 嘅「關於」，然後輸入你嘅代碼以啟用。</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 整合</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>閱讀文件</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>準備好你的第一台電腦</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>兌換啟用碼</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>兌換代碼</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>輸入激活碼以連結您的電腦。</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>兌換代碼</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>自適應設計</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>你的裝置</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>日</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>可用裝置插槽</value>
   </data>
 
 </root>

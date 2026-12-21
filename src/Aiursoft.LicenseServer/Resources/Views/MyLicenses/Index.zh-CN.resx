@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} 个设备已激活</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} 个可用席位</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 标准 / 年</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -36,14 +42,26 @@
   <data name="Active" xml:space="preserve">
     <value>激活</value>
   </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>有效许可证</value>
+  </data>
+  <data name="Active Pro Licenses" xml:space="preserve">
+    <value>已激活的专业版许可证</value>
+  </data>
   <data name="Added" xml:space="preserve">
     <value>已添加</value>
   </data>
   <data name="All Devices" xml:space="preserve">
     <value>所有设备</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>您确定要移除</value>
+  </data>
+  <data name="Billing Partner" xml:space="preserve">
+    <value>计费合作伙伴</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>购买 AnduinOS 2 Pro（29 美元）</value>
@@ -60,6 +78,9 @@
   <data name="Check Again" xml:space="preserve">
     <value>立即重试查询</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>已复制</value>
   </data>
@@ -68,6 +89,9 @@
   </data>
   <data name="Date" xml:space="preserve">
     <value>日期</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>天剩余</value>
   </data>
   <data name="Desktop" xml:space="preserve">
     <value>台式机</value>
@@ -78,11 +102,23 @@
   <data name="Device Name" xml:space="preserve">
     <value>设备名称</value>
   </data>
+  <data name="device slots" xml:space="preserve">
+    <value>设备插槽</value>
+  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>设备使用情况</value>
   </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>例如，工作室工作站、办公笔记本</value>
+  </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>请在 AnduinOS 2 Pro 安装过程中或在“关于 AnduinOS”中输入激活码。您所有许可证下已激活的计算机都将显示在此处。</value>
+  </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>请在 AnduinOS 2 Pro 安装过程中或系统设置中输入激活码。您所有许可证下已激活的计算机都会显示在此处。</value>
+  </data>
+  <data name="Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically." xml:space="preserve">
+    <value>请在 AnduinOS 2 Pro 安装过程中或“关于 AnduinOS”中输入此激活码。您的计算机将自动显示在此处。</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>请在 AnduinOS 2 Pro 安装过程中或系统设置中输入此激活码。您的计算机将自动显示在此处。</value>
@@ -96,6 +132,9 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>探索 AnduinOS Pro</value>
   </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>获取帮助</value>
+  </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>为此计算机设置一个友好的名称，以便您轻松识别它。</value>
   </data>
@@ -108,11 +147,17 @@
   <data name="Inactive" xml:space="preserve">
     <value>未激活</value>
   </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>含税费</value>
+  </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>兑换 Pro 许可证后，每个有效支持年度包含 4 次紧急和 25 次标准官方支持请求。</value>
   </data>
   <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
     <value>Paddle 订单的发票和收据由 Paddle 作为记录商户直接开具。</value>
+  </data>
+  <data name="Invoices and tax receipts for online purchases are emailed directly by Paddle." xml:space="preserve">
+    <value>在线购买的发票和税务收据将由 Paddle 直接通过电子邮件发送。</value>
   </data>
   <data name="Laptop" xml:space="preserve">
     <value>笔记本电脑</value>
@@ -144,8 +189,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>暂无订单</value>
   </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>未激活</value>
+  </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>尚未激活</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>的</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>官方支持</value>
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>官方支持计划</value>
@@ -159,11 +213,17 @@
   <data name="Order History" xml:space="preserve">
     <value>订单历史</value>
   </data>
-  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
-    <value>Paddle 沙盒测试模式</value>
+  <data name="Order ID" xml:space="preserve">
+    <value>订单 ID</value>
   </data>
   <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
     <value>Paddle 结账脚本仍在加载中，请稍候重试。</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle 沙盒测试模式</value>
+  </data>
+  <data name="Partially Refunded" xml:space="preserve">
+    <value>部分退款</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>付款（__TX__）已完成，签发确认比预期略慢。签发后激活码也会同步发送至 __EMAIL__，刷新或关闭页面不会丢失；您可点击右侧按钮立即重试查询，或凭此交易号联系客服。</value>
@@ -183,6 +243,12 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>已收到付款（__TX__），正在签发激活码并同步发送至您的结账邮箱。刷新或关闭页面不会丢失，请稍候…</value>
   </data>
+  <data name="Processing" xml:space="preserve">
+    <value>处理中</value>
+  </data>
+  <data name="Processing Issue" xml:space="preserve">
+    <value>处理问题</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>数量</value>
   </data>
@@ -192,20 +258,26 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>兑换激活码</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>兑换代码</value>
-  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兑换 AnduinOS 2 Pro 激活码，以解锁最多 7 个活动设备槽位。</value>
   </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>兑换代码</value>
+  </data>
   <data name="Refunded" xml:space="preserve">
     <value>已退款</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>移除</value>
   </data>
   <data name="Remove device" xml:space="preserve">
     <value>移除设备</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
     <value>移除设备后，可立即为另一台电脑释放 1 个设备槽位。被移除电脑上的文件和操作系统永远不会被锁定或擦除。</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
   </data>
   <data name="Rename device" xml:space="preserve">
     <value>重命名设备</value>
@@ -228,6 +300,9 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>显示或隐藏完整代码</value>
   </data>
+  <data name="slots available" xml:space="preserve">
+    <value>可用槽位</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
   </data>
@@ -239,6 +314,9 @@
   </data>
   <data name="Table View" xml:space="preserve">
     <value>表格视图</value>
+  </data>
+  <data name="Through" xml:space="preserve">
+    <value>有效期至</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>总计</value>
@@ -252,6 +330,9 @@
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
     <value>查看或打印官方真实性证书</value>
   </data>
+  <data name="View Support" xml:space="preserve">
+    <value>查看支持</value>
+  </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>虚拟机</value>
   </data>
@@ -260,27 +341,6 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发！正在刷新页面…</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>有效许可证</value>
-  </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>天剩余</value>
-  </data>
-  <data name="device slots" xml:space="preserve">
-    <value>设备插槽</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>例如，工作室工作站、办公笔记本</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>含税费</value>
-  </data>
-  <data name="of" xml:space="preserve">
-    <value>的</value>
-  </data>
-  <data name="slots available" xml:space="preserve">
-    <value>可用槽位</value>
   </data>
 
 </root>

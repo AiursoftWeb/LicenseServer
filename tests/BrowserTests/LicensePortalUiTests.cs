@@ -133,7 +133,7 @@ public class LicensePortalUiTests : BrowserTestBase
 
         // 3. Consumer Personal Dashboard
         await GotoOkAsync("/Dashboard/Index");
-        await Expect(Page.Locator("h1.display-4")).ToBeVisibleAsync();
+        await Expect(Page.Locator("h1").First).ToBeVisibleAsync();
         await Expect(Page.GetByText("Studio Workstation")).ToBeVisibleAsync();
         await Expect(Page.GetByText("Work ThinkPad")).ToBeVisibleAsync();
         await Expect(Page.GetByText("Dev Sandbox VM")).ToBeVisibleAsync();

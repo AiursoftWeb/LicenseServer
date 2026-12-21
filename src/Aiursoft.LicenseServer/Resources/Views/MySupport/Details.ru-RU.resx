@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>К списку тикетов</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Закрыт</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Создано</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>Скачать вложение</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>В работе</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Последнее обновление</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Официальная поддержка</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Открыт (ожидает поддержки)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Решено</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Отправить ответ</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Срочно</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Ожидание вашего ответа</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>Вы</value>

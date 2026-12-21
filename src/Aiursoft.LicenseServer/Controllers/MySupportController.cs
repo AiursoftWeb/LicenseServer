@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Models.MySupportViewModels;
@@ -9,6 +10,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -18,7 +20,8 @@ public class MySupportController(
     UserManager<User> userManager,
     TemplateDbContext db,
     SupportTicketService supportTicketService,
-    IAlertCenterSettingsProvider alertCenterSettings) : Controller
+    IAlertCenterSettingsProvider alertCenterSettings,
+    IStringLocalizer<MySupportController> localizer) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -98,12 +101,12 @@ public class MySupportController(
 
         if (!result.Success || result.Ticket == null)
         {
-            model.ErrorMessage = result.Message;
+            model.ErrorMessage = FormatSupportMessage(result);
             await BuildCreateViewModelAsync(user.Id, model, cancellationToken);
             return this.StackView(model);
         }
 
-        TempData["StatusMessage"] = result.Message;
+        TempData["StatusMessage"] = FormatSupportMessage(result);
         return RedirectToAction(nameof(Details), new { id = result.Ticket.Id });
     }
 
@@ -159,7 +162,7 @@ public class MySupportController(
             attachmentPath: attachmentPath,
             cancellationToken: cancellationToken);
 
-        TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = result.Message;
+        TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = FormatSupportMessage(result);
         return result.Ticket == null
             ? RedirectToAction(nameof(Index))
             : RedirectToAction(nameof(Details), new { id });
@@ -176,11 +179,44 @@ public class MySupportController(
         }
 
         var result = await supportTicketService.ResolveByCustomerAsync(id, user, cancellationToken: cancellationToken);
-        TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = result.Message;
+        TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = FormatSupportMessage(result);
         return result.Ticket == null
             ? RedirectToAction(nameof(Index))
             : RedirectToAction(nameof(Details), new { id });
     }
+
+    private string FormatSupportMessage(SupportOperationResult result) => result.Code switch
+    {
+        SupportOperationCode.TicketCreated => string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["Support ticket {0} has been created."].Value,
+            result.Ticket?.TicketNumber ?? string.Empty),
+        SupportOperationCode.ReplySent => localizer["Your reply has been sent."].Value,
+        SupportOperationCode.TicketResolved => localizer["Ticket marked as resolved."].Value,
+        SupportOperationCode.SubjectRequired => localizer["Please enter a subject for your request."].Value,
+        SupportOperationCode.SubjectTooLong => localizer["Subject cannot exceed 200 characters."].Value,
+        SupportOperationCode.DescriptionRequired => localizer["Please describe the issue you are experiencing."].Value,
+        SupportOperationCode.DescriptionTooLong => localizer["Description cannot exceed 8000 characters."].Value,
+        SupportOperationCode.InvalidAttachmentPath => localizer["The uploaded attachment is invalid. Please upload the file again."].Value,
+        SupportOperationCode.AttachmentNotFound => localizer["We couldn't find your uploaded attachment. Please upload it again."].Value,
+        SupportOperationCode.SupportNotActive => localizer["An active AnduinOS 2 Pro support plan is required to open new support tickets."].Value,
+        SupportOperationCode.UrgentQuotaExceeded => string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["You have used all {0} urgent support tickets for your current support year."].Value,
+            result.Limit ?? SupportTicketService.AnnualUrgentQuota),
+        SupportOperationCode.StandardQuotaExceeded => string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["You have used all {0} standard support tickets for your current support year."].Value,
+            result.Limit ?? SupportTicketService.AnnualStandardQuota),
+        SupportOperationCode.DeviceNotFound => localizer["The selected computer was not found under your account."].Value,
+        SupportOperationCode.ReplyRequired => localizer["Please enter a reply message before sending."].Value,
+        SupportOperationCode.ReplyTooLong => localizer["Reply message cannot exceed 8000 characters."].Value,
+        SupportOperationCode.TicketNotFound => localizer["Support ticket not found."].Value,
+        SupportOperationCode.TicketClosed => localizer["This ticket is closed and can no longer be updated."].Value,
+        _ => result.Success
+            ? localizer["Your request has been completed."].Value
+            : localizer["Something went wrong while updating your support ticket. Please try again."].Value
+    };
 
     private async Task<CreateViewModel> BuildCreateViewModelAsync(
         string userId,

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activation code redeemed and added to your account." xml:space="preserve">
+    <value>アクティベーションコードが引き換えられ、アカウントに追加されました。</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
+    <value>デバイス名が更新されました。</value>
+  </data>
+  <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
+    <value>デバイスを削除しました。別のコンピューター用の1つのスロットが利用可能になりました。</value>
+  </data>
+  <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
+    <value>有効な20文字のアクティベーションコードを入力してください（例：XXXXX-XXXXX-XXXXX-XXXXX）。</value>
+  </data>
+  <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
+    <value>プレビューコードは、AnduinOS のセットアップ中または「AnduinOS について」画面で直接入力するだけで、アカウントに紐付けられません。</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
+    <value>このアクティベーションコードは返金済みであるため、もはや引き換えできません。</value>
+  </data>
+  <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
+    <value>このアクティベーションコードは、まだ販売用に有効化されていません。コードを再確認するか、サポートにお問い合わせください。</value>
+  </data>
+  <data name="This activation code is already linked to another account." xml:space="preserve">
+    <value>このアクティベーションコードは、別のアカウントにすでに紐付けられています。</value>
+  </data>
+  <data name="This activation code is already linked to your account." xml:space="preserve">
+    <value>このアクティベーションコードはすでにあなたのアカウントに紐付けられています。</value>
+  </data>
+  <data name="This activation code is no longer valid." xml:space="preserve">
+    <value>このアクティベーションコードはもう有効ではありません。</value>
+  </data>
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>そのアクティベーションコードが見つかりませんでした。タイプミスを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
+    <value>そのアクティベーションコードを引き換えできませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>そのデバイスを削除できませんでした。すでに削除されている可能性があります。</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>デバイス名を更新できませんでした。もう一度お試しください。</value>
+  </data>
+
+</root>

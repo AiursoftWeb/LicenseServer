@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>设备</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>用于阻塞性问题。若在 {0} 小时后仍未得到回复，将自动提升优先级。</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>适用于一般问题和故障排除。若 {0} 小时后仍未回复，将自动提升优先级。</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>前往我的许可证</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>最后更新时间</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>剩余</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>我的许可证</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>标准配额（本年度）</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>标准工单剩余</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>工单</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>工单额度将于以下时间更新</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>工单历史</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>紧急配额（本年度）</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>剩余紧急工单</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>等待您的回复</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>剩余</value>
   </data>
 
 </root>

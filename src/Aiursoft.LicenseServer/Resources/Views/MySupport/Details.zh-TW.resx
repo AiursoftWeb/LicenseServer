@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>返回工單</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>已關閉</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>已建立</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>下載附件</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>進行中</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>最後更新</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>官方支援</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>已開啟（等待支援）</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>已解決</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>傳送回覆</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>緊急</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>等待您的回覆</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>您</value>

@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Συσκευή</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Για κρίσιμα ζητήματα. Αυτοματοποιημένη προτεραιότητα σε περίπτωση μη απάντησης μετά από {0} ώρες.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Για γενικά ερωτήματα και αποκατάσταση σφαλμάτων. Αυτοματοποιημένη προτεραιότητα αν παραμείνει χωρίς απάντηση μετά από {0} ώρες.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Μετάβαση στις Άδειές μου</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Τελευταία Ενημέρωση</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>απομένουν</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Τα Άδειά μου</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Βασικό Όριο (Τρέχον Έτος)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Απομένοντα τυπικά εισιτήρια</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Εντολή</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Το όριο εισιτηρίων ανανεώνεται</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Ιστορικό Εισερχομένων</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Επείγον Όριο (Τρέχον Έτος)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Επείγοντα Tickets Απομένουν</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Επλήρωση ισχύος</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Αναμονή Απάντησής Σας</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>απομένουν</value>
   </data>
 
 </root>

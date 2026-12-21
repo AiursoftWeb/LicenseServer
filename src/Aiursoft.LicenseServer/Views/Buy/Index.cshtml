@@ -85,10 +85,12 @@
             </div>
             <div class="card-body p-4">
                 <p class="text-muted mb-3">
-                    @Localizer["Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required."]
+                    @Localizer["Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required."]
                 </p>
                 <div id="paddleDeliveryCodesList" class="d-flex flex-column gap-2 mb-3"></div>
-                <div id="paddleDeliveryEmailStatus" class="alert alert-light border small mb-3"></div>
+                <div class="alert alert-light border small mb-3">
+                    <div id="paddleDeliveryEmailStatus" class="alert-message"></div>
+                </div>
                 <div class="d-flex flex-wrap gap-2">
                     <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary rounded-3">
                         <i class="align-middle me-1" data-lucide="laptop"></i>
@@ -257,7 +259,7 @@
                         <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
                     </summary>
                     <div class="pro-buy-faq-a">
-                        @Localizer["Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices."]
+                        @Localizer["Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices."]
                     </div>
                 </details>
                 <details class="pro-buy-faq-item">

@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Laite</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Kriittisiin ongelmiin. Priorisoidaan automaattisesti, jos vastaamatta {0} tunnin jälkeen.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Yleisiin kysymyksiin ja vianhakuun. Automaattisesti priorisoitu, jos ei ole vastattu {0} tunnin kuluessa.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Siirry lisensseihini</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Viimeksi päivitetty</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>jäljellä</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Lisenssini</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Vakio-kiintiö (nykyinen vuosi)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Jäljellä olevat standardiliput</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Tila</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Ticket</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Lippukvoot päivittyvät</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Lippuhistoria</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Kiireellinen kiintiö (nykyinen vuosi)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Jäljellä olevat kiireelliset liput</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Voimassa</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Odotamme vastaustasi</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>jäljellä</value>
   </data>
 
 </root>

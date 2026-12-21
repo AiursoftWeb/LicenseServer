@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Пристрій</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Для блокуючих проблем. Автоматично підвищується пріоритет, якщо не отримано відповіді протягом {0} год.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Для загальних питань та усунення проблем. Автоматично підвищується пріоритет, якщо відповідь не надійшла протягом {0} год.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Перейти до моїх ліцензій</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Останнє оновлення</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>залишилось</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Мої ліцензії</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Стандартна квота (поточний рік)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Залишилось стандартних тикетів</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Статус</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Тикет</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Ліміт тикетів оновлюється</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Історія тикетів</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Негайний ліміт (поточний рік)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Залишилося термінових тикетів</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Дійсно до</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Очікуємо вашої відповіді</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>залишилось</value>
   </data>
 
 </root>

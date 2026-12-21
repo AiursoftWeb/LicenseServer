@@ -66,7 +66,7 @@ else
                                     </option>
                                 </select>
                                 <div class="form-text">
-                                    @Localizer["Urgent tickets are prioritized immediately and auto-escalate if unanswered within"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
+                                    @string.Format(CultureInfo.CurrentUICulture, Localizer["Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                                 </div>
                             </div>
 
@@ -86,7 +86,7 @@ else
 
                         <div class="mb-3">
                             <label asp-for="SystemVersion" class="form-label fw-medium"></label>
-                            <input asp-for="SystemVersion" class="form-control" maxlength="128" placeholder="@Localizer["e.g., AnduinOS 2.0.0 Pro (Resolute)"]" />
+                            <input asp-for="SystemVersion" class="form-control" maxlength="128" placeholder="@Localizer["e.g., AnduinOS 2.0.7 Pro"]" />
                             <span asp-validation-for="SystemVersion" class="text-danger small"></span>
                         </div>
 
@@ -104,7 +104,7 @@ else
                                             allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
                                             max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>
                             <div class="form-text">
-                                @Localizer["Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives."]
+                                @Localizer["Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives."]
                             </div>
                         </div>
 
@@ -122,7 +122,7 @@ else
         <div class="col-12 col-lg-4">
             <div class="card">
                 <div class="card-header">
-                    <h5 class="card-title mb-0">@Localizer["SLA & Annual Quota"]</h5>
+                    <h5 class="card-title mb-0">@Localizer["Support Response & Quota"]</h5>
                 </div>
                 <div class="card-body small">
                     <div class="d-flex justify-content-between mb-2">
@@ -136,11 +136,11 @@ else
                     <hr />
                     <p class="mb-2">
                         <strong>@Localizer["Standard Ticket"]</strong>:
-                        @Localizer["Starts at Sev3 and automatically escalates to Sev2 if unhandled for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
+                        @string.Format(CultureInfo.CurrentUICulture, Localizer["Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                     </p>
                     <p class="mb-0">
                         <strong>@Localizer["Urgent Ticket"]</strong>:
-                        @Localizer["Starts at Sev2 and automatically escalates to Sev1 if unhandled for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
+                        @string.Format(CultureInfo.CurrentUICulture, Localizer["For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                     </p>
                 </div>
             </div>
@@ -158,3 +158,9 @@ else
 @section scripts {
     <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
 }
+
+@* Localization keys referenced inside C# expressions so dotlang extracts them:
+   @Localizer["Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours."]
+   @Localizer["Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours."]
+   @Localizer["For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours."]
+*@

@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>टिकट पर वापस जाएँ</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>बंद</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>निर्मित</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>अटैचमेंट डाउनलोड करें</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>प्रगति पर</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>अंतिम अपडेट</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>आधिकारिक समर्थन</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>खुला (सहायता की प्रतीक्षा में)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>समाधान हुआ</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>उत्तर भेजें</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>तत्काल</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>आपके उत्तर का प्रतीक्षा में</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>आप</value>

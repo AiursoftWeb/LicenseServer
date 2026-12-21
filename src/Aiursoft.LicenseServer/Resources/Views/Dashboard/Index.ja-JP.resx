@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>モダンで機能豊富、そして高い拡張性を備えた、次世代のWebアプリケーションの基盤。</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AIによる翻訳</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>アクティベーションコード</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>アクティブデバイス</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>AnduinOS 2 Proのすべてのコンピューターを一元管理</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AIによる翻訳</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>すべての依存関係は自動的に登録され、コンストラクタインジェクションを通じて常に利用可能です。</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>AnduinOS 2 Proのすべてのコンピューターを一元管理</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>整合性検証</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>日残</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>デスクトップ</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>UTCで専用に開発し、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>利用可能なデバイススロット</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Docker化によるデプロイ</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>アバターの自動圧縮機能を備えた組み込みファイル管理システムを搭載しています。</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>ヘルプを取得</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>定期実行されるジョブ（クリーンアップや同期など）を、実行履歴およびログの監視が可能な包括的なGUIで管理します。</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>公式サポート付き</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>PCでAnduinOSの「About」を開き、コードを入力してアクティベートしてください。</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect連携</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>ドキュメントを読む</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>最初のコンピューターへの準備完了</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>アクティベーションコードを適用</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>コードを redeem</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>アクティベーションコードを入力してPCをリンクしてください。</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>コードを redeem</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>お使いのデバイス</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>日残</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>利用可能なデバイススロット</value>
   </data>
 
 </root>

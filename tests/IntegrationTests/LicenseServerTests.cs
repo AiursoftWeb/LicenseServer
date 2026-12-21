@@ -555,4 +555,70 @@ public class LicenseServerTests : TestBase
             }
         }
     }
+
+    [TestMethod]
+    public async Task ConsumerPortalLocalizationInChineseWorks()
+    {
+        await EnsurePoolReadyAsync();
+        await RegisterAndLoginAsync();
+
+        string issuedDisplayCode;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var user = await db.Users.OrderByDescending(u => u.CreationTime).FirstAsync();
+            var issued = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Website,
+                issuedByUserId: user.Id,
+                ownerUserId: user.Id,
+                recipientNote: "Chinese i18n test",
+                ipAddress: "127.0.0.1");
+            issuedDisplayCode = LicenseCodeFormatter.FormatDisplay(issued.Code);
+
+            var duplicateResult = await licenseService.RedeemCodeAsync(issuedDisplayCode, user.Id, "127.0.0.1");
+            Assert.IsTrue(duplicateResult.Success);
+            Assert.AreEqual(LicenseRedeemStatus.AlreadyBoundToCurrentUser, duplicateResult.Status);
+        }
+
+        try
+        {
+            var setZh = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/MyLicenses");
+            Assert.AreEqual(HttpStatusCode.Found, setZh.StatusCode);
+
+            var redeemResp = await PostForm("/MyLicenses/Redeem", new Dictionary<string, string>
+            {
+                { "redeemCodeInput", issuedDisplayCode }
+            }, tokenUrl: "/MyLicenses");
+            AssertRedirect(redeemResp, "/MyLicenses");
+
+            var html = WebUtility.HtmlDecode(
+                await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync());
+            Assert.Contains("此激活码已绑定到您的账户。", html);
+            Assert.DoesNotContain("This activation code is already bound to your account.", html);
+            Assert.DoesNotContain(">Remove Device<", html);
+            Assert.DoesNotContain("system settings", html);
+            Assert.Contains("About AnduinOS", html);
+
+            var zhCn = new System.Globalization.CultureInfo("zh-CN");
+            var viewRm = new System.Resources.ResourceManager(
+                "Aiursoft.LicenseServer.Resources.Views.MyLicenses.Index",
+                typeof(Startup).Assembly);
+            Assert.AreEqual("移除设备", viewRm.GetString("Remove device", zhCn));
+            Assert.AreEqual("已完成", viewRm.GetString("Completed", zhCn));
+            Assert.Contains(
+                "关于 AnduinOS",
+                viewRm.GetString("Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically.", zhCn) ?? string.Empty);
+
+            var createSupportHtml = WebUtility.HtmlDecode(
+                await (await Http.GetAsync("/MySupport/Create")).Content.ReadAsStringAsync());
+            Assert.DoesNotContain("Sev1", createSupportHtml);
+            Assert.DoesNotContain("Sev2", createSupportHtml);
+            Assert.DoesNotContain("Sev3", createSupportHtml);
+        }
+        finally
+        {
+            await Http.GetAsync("/Culture/Set?culture=en-US&returnUrl=/");
+        }
+    }
 }

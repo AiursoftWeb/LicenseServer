@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>티켓 목록으로 돌아가기</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>설치 관련 문의, 하드웨어 조언, 일반 문제 해결에 적합합니다. {0}시간 동안 답변이 없으면 자동으로 상급으로 이관됩니다.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>문제 요약</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>취소</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>이 문제가 일상적인 업무를 방해하고 있다면 긴급(Urgent)을 선택하세요. 답변되지 않은 티켓은 {0}시간 후 자동으로 에스컬레이션됩니다.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>현재 겪고 있는 문제를 설명하고, 필요 시 로그나 스크린샷을 첨부하세요.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>예: AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>예: AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>암호화된 비공개 업로드(최대 25MB). 스크린샷, 로그 파일, PDF, ZIP/TAR 아카이브를 지원합니다.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>일상 업무를 방해하는 시스템 문제를 위한 티켓입니다. 최우선 순위로 처리되며, {0}시간 동안 답변이 없으면 자동으로 에스컬레이션됩니다.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>새로운 지원 티켓</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>라이선스 등록</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>남음</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA 및 연간 할당량</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>티켓 제출</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>지원 응답 및 할당량</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>티켓 정보</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>새로운 지원 티켓을 제출하려면 활성 상태의 AnduinOS 2 Pro 지원 플랜이 필요합니다.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>예: AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>남음</value>
   </data>
 
 </root>

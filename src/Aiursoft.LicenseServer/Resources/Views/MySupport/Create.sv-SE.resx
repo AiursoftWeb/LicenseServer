@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Tillbaka till ärenden</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Bäst för installationsfrågor, hårdvaruråd och allmän felsökning. Eskaleras automatiskt om den inte besvarats efter {0} timmar.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Kort sammanfattning av ditt problem</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Avbryt</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>Välj Brådskande om detta problem hindrar ditt dagliga arbete. Svarslösa ärenden eskaleras automatiskt efter {0} timmar.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Beskriv problemet du har och bifoga gärna loggar eller skärmdumpar.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>t.ex. AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>t.ex. AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Krypterad privat uppladdning (upp till 25 MB). Stöder skärmdumpar, loggfiler, PDF:er och ZIP/TAR-arkiv.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>För systemproblem som blockerar ditt dagliga arbete. Hanteras med högsta prioritet och eskaleras automatiskt om den inte besvaras inom {0} timmar.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Nytt supportärende</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Lösen in en licens</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>återstående</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; årlig kvot</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>Skicka ärende</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>Supportsvarv &amp; kvot</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>Ticketdetaljer</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Du behöver ett aktivt AnduinOS 2 Pro-stödabonnemang för att skicka in nya stödärenden.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>t.ex. AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>återstående</value>
   </data>
 
 </root>

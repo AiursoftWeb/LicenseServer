@@ -302,8 +302,9 @@ public class PreviewLicenseEnabledTests : TestBase
             { "redeemCodeInput", PreviewCode }
         }, tokenUrl: "/MyLicenses");
         AssertRedirect(redeemResp, "/MyLicenses");
-        var myLicensesHtml = await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync();
-        Assert.Contains("Preview activation codes are activated directly inside AnduinOS", myLicensesHtml);
+        var myLicensesHtml = WebUtility.HtmlDecode(
+            await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync());
+        Assert.Contains("Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS", myLicensesHtml);
 
         // 7. Non-admin user is denied access to /Licenses/Preview
         var nonAdminPreviewResp = await Http.GetAsync("/Licenses/Preview");

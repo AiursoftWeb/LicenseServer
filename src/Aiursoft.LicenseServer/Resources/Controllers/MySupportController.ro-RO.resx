@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>Este necesar un plan de suport AnduinOS 2 Pro activ pentru a deschide bilete de suport noi.</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>Descrierea nu poate depăși 8000 de caractere.</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>Vă rugăm să descrieți problema cu care vă confruntați.</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>Vă rugăm să introduceți un mesaj de răspuns înainte de a trimite.</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>Vă rugăm să introduceți un subiect pentru solicitarea dvs.</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>Mesajul de răspuns nu poate depăși 8000 de caractere.</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>A apărut o problemă la actualizarea biletului de asistență. Vă rugăm să încercați din nou.</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>Subiectul nu poate depăși 200 de caractere.</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>Biletul de suport {0} a fost creat.</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>Biletul de suport nu a fost găsit.</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>Computerul selectat nu a fost găsit în contul dumneavoastră.</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>Atașamentul încărcat este invalid. Vă rugăm să încărcați din nou fișierul.</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>Acest bilet este închis și nu mai poate fi actualizat.</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>Biletul a fost marcat ca rezolvat.</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>Nu am putut găsi atașamentul încărcat de dumneavoastră. Vă rugăm să îl încărcați din nou.</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>Ați folosit toate cele {0} bilete de suport standard pentru anul de suport curent.</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>Ați utilizat toate cele {0} tichete de asistență urgente pentru anul de asistență curent.</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>Răspunsul dvs. a fost trimis.</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>Solicitarea dumneavoastră a fost finalizată.</value>
+  </data>
+
+</root>

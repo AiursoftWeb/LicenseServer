@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Вернуться к тикетам</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Подходит для вопросов по настройке, советов по оборудованию и общей диагностики. Автоматически эскалируется, если на него не ответят в течение {0} часов.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Краткое описание вашей проблемы</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>Выберите «Срочно», если эта проблема мешает вашей повседневной работе. Нераспределённые обращения автоматически эскалируются через {0} часов.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Опишите проблему, с которой вы столкнулись, и при необходимости прикрепите журналы или скриншоты.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>напр., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>напр., AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Зашифрованная личная загрузка (до 25 МБ). Поддерживаются скриншоты, файлы журналов, PDF и архивы ZIP/TAR.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Для системных проблем, блокирующих вашу повседневную работу. Обрабатывается с наивысшим приоритетом и автоматически эскалируется, если на него не ответили в течение {0} часов.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Новый запрос в службу поддержки</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Активировать лицензию</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>осталось</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA и годовая квота</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>Отправить заявку</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>Поддержка: ответы и квоты</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>Детали обращения</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Для отправки новых обращений в службу поддержки вам необходим активный план поддержки AnduinOS 2 Pro.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>напр., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>осталось</value>
   </data>
 
 </root>

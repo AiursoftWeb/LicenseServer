@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>يتطلب فتح تذاكر دعم جديدة وجود خطة دعم AnduinOS 2 Pro نشطة.</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>لا يمكن أن يتجاوز الوصف 8000 حرف.</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>يرجى وصف المشكلة التي تواجهها.</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>يرجى إدخال رسالة رد قبل الإرسال.</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>يرجى إدخال موضوع لطلبك.</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>لا يمكن أن يتجاوز نص الرد 8000 حرف.</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>حدث خطأ أثناء تحديث تذكرة الدعم الخاصة بك. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>لا يمكن أن يتجاوز الموضوع 200 حرف.</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>تم إنشاء تذكرة الدعم {0}.</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>لم يتم العثور على تذكرة الدعم.</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>لم يتم العثور على الحاسوب المحدد ضمن حسابك.</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>المرفق المرفوع غير صالح. يرجى رفع الملف مرة أخرى.</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>تم إغلاق هذا التذكرة ولم يعد من الممكن تحديثها.</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>تم تحديد التذكرة كمحسولة.</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>لم نتمكن من العثور على المرفق الذي قمت برفعه. يرجى رفعه مرة أخرى.</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>لقد استخدمت جميع تذاكر الدعم القياسية ({0}) الخاصة بك للسنة الحالية للدعم.</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>لقد استخدمت جميع تذاكر الدعم العاجلة {0} لسنة الدعم الحالية.</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>تم إرسال ردك.</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>تم إتمام طلبك.</value>
+  </data>
+
+</root>

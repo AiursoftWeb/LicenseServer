@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>टिकेट्स पर वापस जाएँ</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>सेटअप प्रश्नों, हार्डवेयर सलाह और सामान्य समस्या निवारण के लिए सबसे उपयुक्त। यदि {0} घंटों के भीतर उत्तर नहीं मिलता, तो स्वतः स्वरूप एस्केलेट किया जाता है।</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>आपके समस्या का संक्षिप्त सारांश</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो &apos;Urgent&apos; का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>अपने सामने आ रहे समस्या का विवरण दें और वैकल्पिक रूप से लॉग या स्क्रीनशॉट संलग्न करें।</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>उदा., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>जैसे, AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>एन्क्रिप्टेड निजी अपलोड (25 MB तक)। स्क्रीनशॉट, लॉग फ़ाइलें, PDF और ZIP/TAR आर्काइव का समर्थन करता है।</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>जिन सिस्टम समस्याओं से आपका दैनिक काम रुका हुआ है। इसे सर्वोच्च प्राथमिकता के साथ संभाला जाता है और यदि {0} घंटों के बाद भी उत्तर नहीं मिला, तो स्वतः एस्केलेट किया जाता है।</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>नया सपोर्ट टिकट</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>लाइसेंस का उपयोग करें</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>शेष</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA व वार्षिक कोटा</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>टिकट सबमिट करें</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>समर्थन प्रतिक्रिया और कोटा</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>टिकट विवरण</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>नए सपोर्ट टिकट सबमिट करने के लिए आपको सक्रिय AnduinOS 2 Pro सपोर्ट प्लान की आवश्यकता है।</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>उदा., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>शेष</value>
   </data>
 
 </root>

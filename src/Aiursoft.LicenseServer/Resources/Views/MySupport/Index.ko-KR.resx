@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>기기</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>차단성 문제를 위한 티켓입니다. {0}시간 동안 응답이 없으면 자동으로 우선순위가 상승합니다.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>일반적인 질문 및 문제 해결을 위한 티켓입니다. {0}시간 동안 답변이 없으면 자동으로 우선순위가 상승합니다.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>내 라이선스로 이동</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>마지막 업데이트</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>남음</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>내 라이선스</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>표준 쿼터 (당해 연도)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>표준 티켓 잔여</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>티켓</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>티켓 허용량 갱신</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>티켓 내역</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>긴급 할당량 (당해 연도)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>긴급 티켓 잔여</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>유효 기간</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>고객님 회신 대기 중</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>남음</value>
   </data>
 
 </root>

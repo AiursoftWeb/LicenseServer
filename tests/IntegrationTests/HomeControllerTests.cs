@@ -49,7 +49,7 @@ public class HomeControllerTests : TestBase
         Assert.DoesNotContain("href=\"https://www.anduinos.com/privacy\"", html, StringComparison.Ordinal);
         Assert.DoesNotContain("href=\"https://www.anduinos.com/refund\"", html, StringComparison.Ordinal);
         Assert.DoesNotContain("aosver", decoded, StringComparison.OrdinalIgnoreCase);
-        Assert.Contains("built-in activation tool", decoded, StringComparison.Ordinal);
+        Assert.Contains("About AnduinOS", decoded, StringComparison.Ordinal);
         Assert.Contains("AnduinOS 2.x release series", decoded, StringComparison.Ordinal);
         Assert.Contains("AnduinOS 3 Pro", decoded, StringComparison.Ordinal);
         Assert.Contains("paddle.net", decoded, StringComparison.Ordinal);

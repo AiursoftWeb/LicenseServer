@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>È necessario un piano di supporto AnduinOS 2 Pro attivo per aprire nuove richieste di assistenza.</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>La descrizione non può superare i 8000 caratteri.</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>Descriva il problema che sta riscontrando.</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>Inserisci un messaggio di risposta prima di inviare.</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>Inserisci un oggetto per la tua richiesta.</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>Il messaggio di risposta non può superare i 8000 caratteri.</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>Qualcosa è andato storto durante l&apos;aggiornamento del tuo ticket di supporto. Riprova.</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>L&apos;oggetto non può superare i 200 caratteri.</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>Il ticket di supporto {0} è stato creato.</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>Ticket di supporto non trovato.</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>Il computer selezionato non è stato trovato nel tuo account.</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>L&apos;allegato caricato non è valido. Carica di nuovo il file.</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>Questo ticket è chiuso e non può più essere aggiornato.</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>Ticket contrassegnato come risolto.</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>Non siamo riusciti a trovare l&apos;allegato caricato. Caricalo di nuovo.</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>Hai utilizzato tutti i {0} ticket di supporto standard per l&apos;anno di supporto corrente.</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>Hai utilizzato tutti i {0} ticket di supporto urgente per l&apos;anno di supporto corrente.</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>La tua risposta è stata inviata.</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>La tua richiesta è stata completata.</value>
+  </data>
+
+</root>

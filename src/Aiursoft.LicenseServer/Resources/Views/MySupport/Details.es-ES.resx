@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Volver a Tickets</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Cerrado</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Creado</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>Descargar adjunto</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>En curso</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Última actualización</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Soporte Oficial</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Abierto (Esperando soporte)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Resuelto</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Enviar respuesta</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgente</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Esperando su respuesta</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>Tú</value>
