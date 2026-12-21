@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Μια σύγχρονη, πλούσια σε λειτουργίες και εξαιρετικά επεκτάσιμη βάση για την επόμενη εφαρμογή σας στον ιστό.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Μεταφράσεις με Τεχνητή Νοημοσύνη</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Κωδικός Ενεργοποίησης</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Ενεργές Συσκευές</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Όλα τα υπολογιστικά σας συστήματα AnduinOS 2 Pro σε ένα μέρος</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Μεταφράσεις με Τεχνητή Νοημοσύνη</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Όλες οι εξαρτήσεις καταχωρούνται αυτόματα και είναι πάντα διαθέσιμες μέσω της εισαγωγής στον κατασκευαστή.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Όλα τα υπολογιστικά σας συστήματα AnduinOS 2 Pro σε ένα μέρος</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>μέρες απομένουν</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Επιτραπέζιος</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει και εμφανίζει αυτόματα τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Σε Docker για Ανάπτυξη</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Λάβετε Βοήθεια</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Διαχείριση επαναλαμβανόμενων εργασιών όπως καθαρισμός και συγχρονισμός με ένα εκτεταμένο GUI για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>Επίσημη υποστήριξη περιλαμβάνεται</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>Ανοίξτε το About AnduinOS στον υπολογιστή σας και εισαγάγετε τον κωδικό σας για ενεργοποίηση.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Ενσωμάτωση OpenID Connect</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>Διαβάστε την τεκμηρίωση</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Έτοιμο για τον πρώτο σας υπολογιστή</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Ενεργοποίηση κωδικού</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Εκκίνηση Κωδικού</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>Εκμεταλλευτείτε έναν κωδικό ενεργοποίησης για να συνδέσετε τους υπολογιστές σας.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Εκκίνηση Κωδικού</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Αποκρισιμό Σχεδιασμό</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Συσκευές σας</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>μέρες απομένουν</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
 
 </root>

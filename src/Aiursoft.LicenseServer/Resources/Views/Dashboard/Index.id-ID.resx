@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Sebuah fondasi yang modern, kaya fitur, dan sangat dapat diperluas untuk aplikasi web Anda berikutnya.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Terjemahan Berbasis AI</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Kode Aktivasi</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Perangkat Aktif</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Semua Komputer AnduinOS 2 Pro Anda di Satu Tempat</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Terjemahan Berbasis AI</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Semua dependensi terdaftar secara otomatis dan selalu tersedia melalui constructor injection.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Semua Komputer AnduinOS 2 Pro Anda di Satu Tempat</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validasi Konsistensi</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>hari tersisa</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Kembangkan secara eksklusif dalam UTC sementara sistem secara otomatis mengonversi dan menampilkan tanggal dalam zona waktu lokal pengguna.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>slot perangkat tersedia</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Terdockerisasi untuk Deployment</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Fitur sistem manajemen file bawaan dengan kompresi avatar otomatis.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Dapatkan Bantuan</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Kelola pekerjaan berulang seperti pembersihan dan sinkronisasi dengan antarmuka grafis komprehensif untuk memantau riwayat eksekusi dan log.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>Dukungan Resmi Termasuk</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>Buka Tentang AnduinOS di PC Anda dan masukkan kode Anda untuk mengaktifkan.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integrasi OpenID Connect</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>Baca dokumen</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Siap untuk Komputer Pertama Anda</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Tukarkan Kode Aktivasi</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Tukarkan Kode</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>Tukarkan kode aktivasi untuk menghubungkan PC Anda.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Tukarkan Kode</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Desain Responsif</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Perangkat Anda</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>hari tersisa</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>slot perangkat tersedia</value>
   </data>
 
 </root>

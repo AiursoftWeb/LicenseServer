@@ -81,11 +81,17 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Je za aktivaciju potreban internetski pristup? Što ako ponovno instaliram ili promijenim računalnik?</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS — nije potreban Aiursoft račun.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u ugrađeno alat za aktivaciju u AnduinOS-u — Aiursoft račun nije potreban.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili unutar aosver — nije potreban Aiursoft račun.</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS radi jednokratne online aktivacije; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi postojeće mjesto, a ako promijenite računalo, možete ukloniti povučene uređaje u odjeljku Moji uređaji.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili unutar ugrađenog alata za aktivaciju u AnduinOS-u za jednokratnu online aktivaciju; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi njegov postojeći slot, a ako promijenite računalo, možete ukloniti povučene uređaje u Mojim uređajima.</value>
@@ -144,11 +150,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Moje uređaji</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Nije potreban račun.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Nije potreban račun — trenutni kod na ekranu</value>
+  </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Nije potreban račun.</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Ne naplaćuje se stvarni novac. Test narudžbe su odvojene od stvarnih zapisa o naplati.</value>
@@ -171,14 +177,14 @@
   <data name="Only" xml:space="preserve">
     <value>Samo</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Skripta za Paddle naplatu se i dalje učitava. Pokušajte ponovno za trenutaak.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox testni način</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox testni način — Ne naplaćuje se stvarni novac</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Skripta za Paddle naplatu se i dalje učitava. Pokušajte ponovno za trenutaak.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Plaćanje (__TX__) je dovršeno, ali potvrda traje duže nego što se očekuje. Nakon izdavanja, vaš kod će također biti poslan e-poštom na __EMAIL__, a osvježavanje stranice ga neće izgubiti. Sada možete ponovno pokušati provjeriti ili kontaktirati podršku s ovim ID-om transakcije.</value>
@@ -252,23 +258,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Testiraj gostovske naplate (Nevezano)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Do 7 aktivnih PC-ova.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Do 7 aktivnih računala</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Do 7 aktivnih PC-ova.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Pogledaj certifikat</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Vaš aktivacijski kod za AnduinOS 2 Pro je spreman</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Vaš aktivacijski kod pojavljuje se na ovoj stranici nekoliko sekundi nakon plaćanja, a rezervna kopija šalje se e-poštom na vašu adresu za naplatu — osvježavanje ili zatvaranje stranice neće ga izgubiti. Ako ste prijavljeni, on se također automatski sprema pod Moji uređaji.</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Vaš aktivacijski kod za AnduinOS 2 Pro je izdan!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Vaš aktivacijski kod pojavljuje se na ovoj stranici nekoliko sekundi nakon plaćanja, a rezervna kopija šalje se e-poštom na vašu adresu za naplatu — osvježavanje ili zatvaranje stranice neće ga izgubiti. Ako ste prijavljeni, on se također automatski sprema pod Moji uređaji.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Vaš aktivacijski kod za AnduinOS 2 Pro je spreman</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>

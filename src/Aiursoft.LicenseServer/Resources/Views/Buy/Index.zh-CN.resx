@@ -66,11 +66,17 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>激活需要联网吗？重装系统或换电脑后还能继续用吗？</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>请在 AnduinOS 2 Pro 安装过程中或“关于 AnduinOS”中输入此代码——无需 Aiursoft 账户。</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>在 AnduinOS 2 Pro 安装过程中或 AnduinOS 内置激活工具中输入此代码 — 无需 Aiursoft 账户。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>在安装 AnduinOS 2 Pro 时或系统 aosver 中直接输入即可激活，无需 Aiursoft 账号。</value>
+  </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>请在 AnduinOS 2 Pro 安装过程中或在“关于 AnduinOS”中输入您的代码以进行一次性在线激活；此后，您的系统将在离线状态下保持激活，且无任何后台遥测数据。在同一台机器上重新安装将复用其现有授权槽位；如果您更换电脑，可以在“我的设备”中移除已退役的设备。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>请在 AnduinOS 2 Pro 安装过程中或在 AnduinOS 内置激活工具中输入您的代码以进行一次性在线激活；之后，您的系统将保持离线激活状态，且无任何后台遥测。在同一台机器上重新安装将复用其现有授权槽位，如果您更换电脑，可以在“我的设备”中移除已退役的设备。</value>
@@ -126,11 +132,11 @@
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>在线结账暂未开启。</value>
   </data>
-  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
-    <value>Paddle 沙盒测试模式 · 不会扣真钱</value>
-  </data>
   <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
     <value>Paddle 结账脚本仍在加载中，请稍候重试。</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
+    <value>Paddle 沙盒测试模式 · 不会扣真钱</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>付款（__TX__）已完成，签发确认比预期略慢。签发后激活码也会同步发送至 __EMAIL__，刷新或关闭页面不会丢失；您可点击右侧按钮立即重试查询，或凭此交易号联系客服。</value>
@@ -198,14 +204,14 @@
   <data name="View Certificate" xml:space="preserve">
     <value>查看证书</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>支付完成后几秒内页面会自动显示激活码，同时系统会发送备份邮件到您的结账邮箱；刷新或关闭页面不会丢失激活码。如果您已登录账户，激活码还会自动保存到「我的设备」。</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发！</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>支付完成后几秒内页面会自动显示激活码，同时系统会发送备份邮件到您的结账邮箱；刷新或关闭页面不会丢失激活码。如果您已登录账户，激活码还会自动保存到「我的设备」。</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>

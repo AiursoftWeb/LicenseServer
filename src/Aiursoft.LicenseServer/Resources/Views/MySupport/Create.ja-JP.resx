@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>チケット一覧に戻る</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>セットアップに関する質問、ハードウェアのアドバイス、一般的なトラブルシューティングに最適です。{0}時間以内に回答がない場合は自動的にエスカレーションされます。</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>問題の簡単な概要</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>キャンセル</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>この問題が日々の作業を妨げている場合は「緊急」を選択してください。未回答のチケットは{0}時間後に自動的にエスカレーションされます。</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>発生している問題について説明し、必要に応じてログやスクリーンショットを添付してください。</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>例: AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>例：AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>暗号化された非公開アップロード（最大25 MB）。スクリーンショット、ログファイル、PDF、ZIP/TARアーカイブに対応しています。</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>日常業務を妨げるシステムの問題向け。最優先で対応し、{0}時間以内に回答がない場合は自動的にエスカレーションされます。</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>新しいサポートチケット</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>ライセンスを登録</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>残り</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; 年間クォータ</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>チケットを送信</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>サポート対応とクォータ</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>チケットの詳細</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>新しいサポートチケットを提出するには、有効な AnduinOS 2 Pro サポートプランが必要です。</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>例: AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>残り</value>
   </data>
 
 </root>

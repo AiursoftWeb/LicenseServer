@@ -27,7 +27,9 @@ public static class DevicePresentationHelper
         "elitebook", "probook", "spectre", "envy", "pavilion", "omen",
         "framework", "matebook", "magicbook", "razer blade", "lg gram",
         "swift", "aspire", "helios", "stealth", "laptop", "notebook",
-        "portable", "chromebook", "thinkbook", "gram 1", "proart p16", "proart px"
+        "portable", "chromebook", "thinkbook", "gram 1", "proart p16", "proart px",
+        "ux54", "ux53", "ux34", "ux42", "um54", "um34", "ga40", "ga50", "g513",
+        "x1 carbon", "t14", "t16", "p14s", "p16s", "x13"
     ];
 
     private static readonly string[] ServerKeywords =

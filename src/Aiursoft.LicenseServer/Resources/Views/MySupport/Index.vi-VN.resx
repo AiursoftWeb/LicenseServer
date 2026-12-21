@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Thiết bị</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Dành cho các vấn đề gây tắc nghẽn. Được tự động ưu tiên nếu không được phản hồi sau {0} giờ.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Dành cho các câu hỏi chung và khắc phục sự cố. Tự động được ưu tiên nếu không được trả lời sau {0} giờ.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Đến Giấy phép của tôi</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Cập nhật lần cuối</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>còn lại</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Giấy phép của tôi</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Hạn mức tiêu chuẩn (Năm hiện tại)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Vé tiêu chuẩn còn lại</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Yêu cầu</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Giới hạn ticket được làm mới</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Lịch sử yêu cầu hỗ trợ</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Hạn mức khẩn cấp (Năm hiện tại)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Số vé khẩn cấp còn lại</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Hiệu lực đến</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Đang chờ phản hồi của bạn</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>còn lại</value>
   </data>
 
 </root>

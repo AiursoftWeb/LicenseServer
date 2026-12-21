@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>An active AnduinOS 2 Pro support plan is required to open new support tickets.</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>Description cannot exceed 8000 characters.</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>Please describe the issue you are experiencing.</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>Please enter a reply message before sending.</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>Please enter a subject for your request.</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>Reply message cannot exceed 8000 characters.</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>Something went wrong while updating your support ticket. Please try again.</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>Subject cannot exceed 200 characters.</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>Support ticket {0} has been created.</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>Support ticket not found.</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>The selected computer was not found under your account.</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>The uploaded attachment is invalid. Please upload the file again.</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>This ticket is closed and can no longer be updated.</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>Ticket marked as resolved.</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>We couldn&apos;t find your uploaded attachment. Please upload it again.</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>You have used all {0} standard support tickets for your current support year.</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>You have used all {0} urgent support tickets for your current support year.</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>Your reply has been sent.</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>Your request has been completed.</value>
+  </data>
+
+</root>

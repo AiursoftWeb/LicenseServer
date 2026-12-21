@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Uma base moderna, rica em recursos e altamente extensível para sua próxima aplicação web.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traduções com IA</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Código de Ativação</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Dispositivos Ativos</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Todos os seus computadores AnduinOS 2 Pro em um só lugar</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Traduções com IA</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Todas as dependências são registradas automaticamente e sempre disponíveis via injeção de construtor.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Todos os seus computadores AnduinOS 2 Pro em um só lugar</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validação de Consistência</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>dias restantes</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Desenvolva exclusivamente em UTC enquanto o sistema converte e exibe automaticamente as datas no fuso horário local do usuário.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>slots de dispositivo disponíveis</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para Implantação</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Possui um sistema de gerenciamento de arquivos integrado com compactação automática de avatares.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Obter Ajuda</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Gerencie tarefas recorrentes, como limpeza e sincronização, com uma interface gráfica abrangente para monitorar o histórico de execução e os logs.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>Suporte Oficial Incluído</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>Abra o Sobre o AnduinOS no seu PC e insira seu código para ativar.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integração OpenID Connect</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>Ler a documentação</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Pronto para seu primeiro computador</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Resgatar Código de Ativação</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Resgatar Código</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>Resgate um código de ativação para vincular seus PCs.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Resgatar Código</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsivo</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Seus Dispositivos</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>dias restantes</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>slots de dispositivo disponíveis</value>
   </data>
 
 </root>

@@ -25,10 +25,34 @@ public sealed record SupportQuotaSummary(
     public int StandardRemaining => Math.Max(0, StandardLimit - StandardUsed);
 }
 
+public enum SupportOperationCode
+{
+    None = 0,
+    TicketCreated = 1,
+    ReplySent = 2,
+    TicketResolved = 3,
+    SubjectRequired = 4,
+    SubjectTooLong = 5,
+    DescriptionRequired = 6,
+    DescriptionTooLong = 7,
+    InvalidAttachmentPath = 8,
+    AttachmentNotFound = 9,
+    SupportNotActive = 10,
+    UrgentQuotaExceeded = 11,
+    StandardQuotaExceeded = 12,
+    DeviceNotFound = 13,
+    ReplyRequired = 14,
+    ReplyTooLong = 15,
+    TicketNotFound = 16,
+    TicketClosed = 17
+}
+
 public sealed record SupportOperationResult(
     bool Success,
     string Message,
-    SupportTicket? Ticket = null);
+    SupportTicket? Ticket = null,
+    SupportOperationCode Code = SupportOperationCode.None,
+    int? Limit = null);
 
 public sealed record SupportEscalationSweepResult(
     int EscalatedCount,
@@ -147,17 +171,17 @@ public class SupportTicketService(
             StandardLimit: AnnualStandardQuota);
     }
 
-    public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage) ValidateAttachmentPath(string? rawAttachmentPath)
+    public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage, SupportOperationCode ErrorCode) ValidateAttachmentPath(string? rawAttachmentPath)
     {
         if (string.IsNullOrWhiteSpace(rawAttachmentPath))
         {
-            return (true, null, null, null);
+            return (true, null, null, null, SupportOperationCode.None);
         }
 
         var trimmed = rawAttachmentPath.Trim().Replace('\\', '/');
         if (!trimmed.StartsWith(AttachmentSubfolder + "/", StringComparison.Ordinal))
         {
-            return (false, null, null, "Invalid attachment path.");
+            return (false, null, null, "Invalid attachment path.", SupportOperationCode.InvalidAttachmentPath);
         }
 
         try
@@ -165,7 +189,7 @@ public class SupportTicketService(
             var physicalPath = storageService.GetVaultSubfolderFilePhysicalPath(trimmed, AttachmentSubfolder);
             if (!File.Exists(physicalPath))
             {
-                return (false, null, null, "The uploaded attachment could not be found. Please upload it again.");
+                return (false, null, null, "The uploaded attachment could not be found. Please upload it again.", SupportOperationCode.AttachmentNotFound);
             }
 
             var fileName = Path.GetFileName(trimmed);
@@ -174,11 +198,11 @@ public class SupportTicketService(
                 fileName = fileName[..256];
             }
 
-            return (true, trimmed, fileName, null);
+            return (true, trimmed, fileName, null, SupportOperationCode.None);
         }
         catch (ArgumentException)
         {
-            return (false, null, null, "Invalid attachment path.");
+            return (false, null, null, "Invalid attachment path.", SupportOperationCode.InvalidAttachmentPath);
         }
     }
 
@@ -197,28 +221,28 @@ public class SupportTicketService(
         var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedSubject))
         {
-            return new SupportOperationResult(false, "Subject is required.");
+            return new SupportOperationResult(false, "Subject is required.", Code: SupportOperationCode.SubjectRequired);
         }
 
         if (trimmedSubject.Length > 200)
         {
-            return new SupportOperationResult(false, "Subject cannot exceed 200 characters.");
+            return new SupportOperationResult(false, "Subject cannot exceed 200 characters.", Code: SupportOperationCode.SubjectTooLong);
         }
 
         if (string.IsNullOrWhiteSpace(trimmedContent))
         {
-            return new SupportOperationResult(false, "Problem description is required.");
+            return new SupportOperationResult(false, "Problem description is required.", Code: SupportOperationCode.DescriptionRequired);
         }
 
         if (trimmedContent.Length > 8000)
         {
-            return new SupportOperationResult(false, "Description cannot exceed 8000 characters.");
+            return new SupportOperationResult(false, "Description cannot exceed 8000 characters.", Code: SupportOperationCode.DescriptionTooLong);
         }
 
         var attachmentCheck = ValidateAttachmentPath(attachmentPath);
         if (!attachmentCheck.Valid)
         {
-            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);
+            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!, Code: attachmentCheck.ErrorCode);
         }
 
         var now = nowUtc ?? DateTime.UtcNow;
@@ -227,21 +251,26 @@ public class SupportTicketService(
         {
             return new SupportOperationResult(
                 false,
-                "An active AnduinOS 2 Pro Official Support plan is required to submit support tickets.");
+                "An active AnduinOS 2 Pro Official Support plan is required to submit support tickets.",
+                Code: SupportOperationCode.SupportNotActive);
         }
 
         if (priority == SupportTicketPriority.Urgent && quota.UrgentRemaining <= 0)
         {
             return new SupportOperationResult(
                 false,
-                $"You have used all {quota.UrgentLimit} urgent support requests for your current support year.");
+                $"You have used all {quota.UrgentLimit} urgent support requests for your current support year.",
+                Code: SupportOperationCode.UrgentQuotaExceeded,
+                Limit: quota.UrgentLimit);
         }
 
         if (priority == SupportTicketPriority.Standard && quota.StandardRemaining <= 0)
         {
             return new SupportOperationResult(
                 false,
-                $"You have used all {quota.StandardLimit} standard support requests for your current support year.");
+                $"You have used all {quota.StandardLimit} standard support requests for your current support year.",
+                Code: SupportOperationCode.StandardQuotaExceeded,
+                Limit: quota.StandardLimit);
         }
 
         LicenseActivation? relatedDevice = null;
@@ -256,7 +285,7 @@ public class SupportTicketService(
 
             if (relatedDevice == null)
             {
-                return new SupportOperationResult(false, "The selected device was not found under your account.");
+                return new SupportOperationResult(false, "The selected device was not found under your account.", Code: SupportOperationCode.DeviceNotFound);
             }
         }
 
@@ -301,7 +330,7 @@ public class SupportTicketService(
 
         await TryCreateAlertCenterIncidentAsync(ticket, trimmedContent, customer, relatedDevice, now, cancellationToken);
 
-        return new SupportOperationResult(true, $"Support ticket {ticket.TicketNumber} has been created.", ticket);
+        return new SupportOperationResult(true, $"Support ticket {ticket.TicketNumber} has been created.", ticket, SupportOperationCode.TicketCreated);
     }
 
     public async Task<SupportOperationResult> AddCustomerReplyAsync(
@@ -315,18 +344,18 @@ public class SupportTicketService(
         var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedContent))
         {
-            return new SupportOperationResult(false, "Reply message cannot be empty.");
+            return new SupportOperationResult(false, "Reply message cannot be empty.", Code: SupportOperationCode.ReplyRequired);
         }
 
         if (trimmedContent.Length > 8000)
         {
-            return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.");
+            return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.", Code: SupportOperationCode.ReplyTooLong);
         }
 
         var attachmentCheck = ValidateAttachmentPath(attachmentPath);
         if (!attachmentCheck.Valid)
         {
-            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);
+            return new SupportOperationResult(false, attachmentCheck.ErrorMessage!, Code: attachmentCheck.ErrorCode);
         }
 
         var ticket = await db.SupportTickets
@@ -336,12 +365,12 @@ public class SupportTicketService(
 
         if (ticket == null)
         {
-            return new SupportOperationResult(false, "Support ticket not found.");
+            return new SupportOperationResult(false, "Support ticket not found.", Code: SupportOperationCode.TicketNotFound);
         }
 
         if (ticket.Status == SupportTicketStatus.Closed)
         {
-            return new SupportOperationResult(false, "This ticket is closed and cannot accept new replies.");
+            return new SupportOperationResult(false, "This ticket is closed and cannot accept new replies.", ticket, SupportOperationCode.TicketClosed);
         }
 
         var now = nowUtc ?? DateTime.UtcNow;
@@ -369,7 +398,7 @@ public class SupportTicketService(
 
         await TrySyncCustomerReplyToAlertCenterAsync(ticket, displayName, trimmedContent, attachmentCheck.FileName, now, cancellationToken);
 
-        return new SupportOperationResult(true, "Your reply has been sent.", ticket);
+        return new SupportOperationResult(true, "Your reply has been sent.", ticket, SupportOperationCode.ReplySent);
     }
 
     public async Task<SupportOperationResult> ResolveByCustomerAsync(
@@ -383,12 +412,12 @@ public class SupportTicketService(
 
         if (ticket == null)
         {
-            return new SupportOperationResult(false, "Support ticket not found.");
+            return new SupportOperationResult(false, "Support ticket not found.", Code: SupportOperationCode.TicketNotFound);
         }
 
         if (ticket.Status == SupportTicketStatus.Closed)
         {
-            return new SupportOperationResult(false, "This ticket is already closed.");
+            return new SupportOperationResult(false, "This ticket is already closed.", ticket, SupportOperationCode.TicketClosed);
         }
 
         var now = nowUtc ?? DateTime.UtcNow;
@@ -406,7 +435,7 @@ public class SupportTicketService(
             now,
             cancellationToken);
 
-        return new SupportOperationResult(true, "Ticket marked as resolved.", ticket);
+        return new SupportOperationResult(true, "Ticket marked as resolved.", ticket, SupportOperationCode.TicketResolved);
     }
 
     public async Task<SupportOperationResult> AddStaffReplyAsync(

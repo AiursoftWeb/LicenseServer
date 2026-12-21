@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Et moderne, funktionsrigt og højgradigt udvideligt fundament til din næste webapplikation.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI-drevne oversættelser</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Aktiveringskode</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Aktive enheder</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Alle dine AnduinOS 2 Pro-computere ét sted</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AI-drevne oversættelser</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle afhængigheder registreres automatisk og er altid tilgængelige via konstruktor-injektion.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Alle dine AnduinOS 2 Pro-computere ét sted</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Konsistensvalidering</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>dage tilbage</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Udvikl udelukkende i UTC, mens systemet automatisk konverterer og viser datoer i brugeren&apos;s lokale tidszone.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>enhedspladser tilgængelige</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockeriseret til implementering</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Har et indbygget filstyringssystem med automatisk avatar-komprimering.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Få hjælp</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Håndtér gentagende opgaver som rydning og synkronisering med en omfattende brugergrænseflade til overvågning af udførelseshistorik og logfiler.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>Officiel support inkluderet</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>Åbn Om AnduinOS på din PC og indtast din kode for at aktivere.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-integration</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>Læs dokumentationen</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Klar til din første computer</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Indløs aktiveringskode</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Indløs kode</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>Indløs en aktiveringskode for at koble dine PC&apos;er.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Indløs kode</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsivt Design</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Dine enheder</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>dage tilbage</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>enhedspladser tilgængelige</value>
   </data>
 
 </root>

@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>डिवाइस</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>ब्लॉकिंग समस्याओं के लिए। {0} घंटों के बाद बिना उत्तर मिलने पर स्वतः प्राथमिकता दी जाती है।</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>सामान्य प्रश्नों और त्रुटि निवारण के लिए। {0} घंटों के बाद अनुत्तरित होने पर स्वतः प्राथमिकता दी जाती है।</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>मेरी लाइसेंस पर जाएँ</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>अंतिम अपडेट</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>बचे</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>मेरे लाइसेंस</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>मानक कोटा (वर्तमान वर्ष)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>मानक टिकट शेष</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>स्थिति</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>टिकट</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>टिकट आवंटन नवीनीकृत होता है</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>टिकेट इतिहास</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>अतिआवश्यक कोटा (वर्तमान वर्ष)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>शेष आपातकालीन टिकट</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>मान्य है</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>आपके उत्तर का इंतज़ार है</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>बचे</value>
   </data>
 
 </root>

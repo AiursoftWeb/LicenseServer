@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>العودة إلى التذاكر</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>مغلق</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>تم الإنشاء</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>تحميل المرفق</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>قيد التنفيذ</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>آخر تحديث</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>الدعم الرسمي</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>مفتوح (بانتظار الدعم)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>تم الحل</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>إرسال الرد</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>عاجل</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>بانتظار ردك</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>أنت</value>

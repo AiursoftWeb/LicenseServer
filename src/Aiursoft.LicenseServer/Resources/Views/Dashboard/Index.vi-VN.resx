@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Một nền tảng hiện đại, đầy đủ tính năng và có khả năng mở rộng cao cho ứng dụng web tiếp theo của bạn.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Bản dịch hỗ trợ bởi AI</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Mã kích hoạt</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Thiết bị đang hoạt động</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Tất cả máy tính AnduinOS 2 Pro của bạn tại một nơi</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Bản dịch hỗ trợ bởi AI</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tất cả các dependency đều được tự động đăng ký và luôn sẵn sàng để sử dụng thông qua constructor injection.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Tất cả máy tính AnduinOS 2 Pro của bạn tại một nơi</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Xác thực tính nhất quán</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>ngày còn lại</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Máy để bàn</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Phát triển riêng biệt bằng múi giờ UTC, trong khi hệ thống tự động chuyển đổi và hiển thị ngày tháng theo múi giờ địa phương của người dùng.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>lượt thiết bị khả dụng</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Đã được Docker hóa để Triển khai</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Tích hợp hệ thống quản lý tập tin với tính năng nén avatar tự động.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Nhận hỗ trợ</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Xử lý các công việc lặp lại như dọn dẹp và đồng bộ hóa với giao diện người dùng toàn diện để theo dõi lịch sử thực thi và nhật ký.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>Đã bao gồm hỗ trợ chính thức</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>Mở About AnduinOS trên PC của bạn và nhập mã của bạn để kích hoạt.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Tích hợp OpenID Connect</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>Đọc tài liệu</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>Sẵn sàng cho máy tính đầu tiên của bạn</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Đổi mã kích hoạt</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Đổi mã</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>Đổi mã kích hoạt để liên kết các PC của bạn.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Đổi mã</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Thiết kế đáp ứng</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Thiết bị của bạn</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>ngày còn lại</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>lượt thiết bị khả dụng</value>
   </data>
 
 </root>

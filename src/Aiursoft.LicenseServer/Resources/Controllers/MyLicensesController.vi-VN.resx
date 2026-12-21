@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activation code redeemed and added to your account." xml:space="preserve">
+    <value>Mã kích hoạt đã được兑换 và thêm vào tài khoản của bạn.</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
+    <value>Đã cập nhật tên thiết bị.</value>
+  </data>
+  <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
+    <value>Thiết bị đã được xóa. Một vị trí giờ đã có sẵn cho một máy tính khác.</value>
+  </data>
+  <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
+    <value>Vui lòng nhập mã kích hoạt hợp lệ gồm 20 ký tự (ví dụ: XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
+    <value>Mã bản xem trước chỉ có thể được nhập trực tiếp trong quá trình cài đặt AnduinOS hoặc trong mục Giới thiệu về AnduinOS, và không thể liên kết với tài khoản.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
+    <value>Mã kích hoạt này đã được hoàn tiền và không thể được đổi nữa.</value>
+  </data>
+  <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
+    <value>Mã kích hoạt này chưa được kích hoạt để bán. Vui lòng kiểm tra lại mã của bạn hoặc liên hệ với bộ phận hỗ trợ.</value>
+  </data>
+  <data name="This activation code is already linked to another account." xml:space="preserve">
+    <value>Mã kích hoạt này đã được liên kết với một tài khoản khác.</value>
+  </data>
+  <data name="This activation code is already linked to your account." xml:space="preserve">
+    <value>Mã kích hoạt này đã được liên kết với tài khoản của bạn.</value>
+  </data>
+  <data name="This activation code is no longer valid." xml:space="preserve">
+    <value>Mã kích hoạt này không còn hiệu lực.</value>
+  </data>
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>Chúng tôi không tìm thấy mã kích hoạt đó. Vui lòng kiểm tra lỗi chính tả và thử lại.</value>
+  </data>
+  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
+    <value>Chúng tôi không thể kích hoạt mã kích hoạt đó. Vui lòng thử lại.</value>
+  </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>Chúng tôi không thể xóa thiết bị đó. Nó có thể đã được xóa trước đó.</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>Chúng tôi không thể cập nhật tên thiết bị. Vui lòng thử lại.</value>
+  </data>
+
+</root>

@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>กลับไปยังตั๋ว</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>ปิดแล้ว</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>สร้างแล้ว</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>ดาวน์โหลดไฟล์แนบ</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>กำลังดำเนินการ</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>อัปเดตล่าสุด</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>การสนับสนุนอย่างเป็นทางการ</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>เปิด (รอการสนับสนุน)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>แก้ไขแล้ว</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>ส่งคำตอบ</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>เร่งด่วน</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>กำลังรอคำตอบจากคุณ</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>คุณ</value>

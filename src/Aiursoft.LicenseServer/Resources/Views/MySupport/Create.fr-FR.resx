@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Retour aux tickets</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Idéal pour les questions de configuration, les conseils sur le matériel et le dépannage général. Escaladé automatiquement en cas de non-réponse après {0} heures.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Résumé bref de votre problème</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuler</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>Choisissez Urgent si ce problème bloque votre travail quotidien. Les tickets sans réponse sont automatiquement escaladés après {0} heures.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Décrivez le problème auquel vous êtes confronté et joignez éventuellement des journaux ou des captures d&apos;écran.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>p. ex., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>par ex. : AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Téléchargement privé chiffré (jusqu&apos;à 25 Mo). Prend en charge les captures d&apos;écran, les fichiers journaux, les PDF et les archives ZIP/TAR.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Pour les problèmes système qui bloquent votre travail quotidien. Traités en priorité absolue et automatiquement escaladés s&apos;ils restent sans réponse après {0} heures.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Nouveau ticket de support</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Réclamer une licence</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>restant</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA et quota annuel</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>Envoyer le ticket</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>Réponse du support et quota</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>Détails du ticket</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Vous devez disposer d&apos;un plan de support AnduinOS 2 Pro actif pour soumettre de nouveaux tickets de support.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>p. ex., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>restant</value>
   </data>
 
 </root>

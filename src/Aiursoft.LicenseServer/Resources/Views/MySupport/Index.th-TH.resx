@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>อุปกรณ์</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>สำหรับปัญหาที่ขัดขวางการทำงาน จะได้รับการจัดลำดับความสำคัญโดยอัตโนมัติหากไม่ได้รับการตอบกลับภายใน {0} ชั่วโมง</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>สำหรับคำถามทั่วไปและการแก้ไขปัญหา ระบบจะจัดลำดับความสำคัญโดยอัตโนมัติหากไม่ได้รับคำตอบภายใน {0} ชั่วโมง</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>ไปที่ใบอนุญาตของฉัน</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>อัปเดตล่าสุด</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>คงเหลือ</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>ใบอนุญาตของฉัน</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>โควตามาตรฐาน (ปีปัจจุบัน)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>ตั๋วมาตรฐานคงเหลือ</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>ใบสั่ง</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>สิทธิ์การออกตั๋วจะได้รับการต่ออายุ</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>ประวัติใบคำขอ</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>โควต้าเร่งด่วน (ปีนี้)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>ตั๋วเร่งด่วนคงเหลือ</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>มีผลจนถึง</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>รอการตอบกลับของคุณ</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>คงเหลือ</value>
   </data>
 
 </root>

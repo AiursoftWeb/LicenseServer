@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Kembali ke Tiket</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Tertutup</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Dibuat</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>Unduh Lampiran</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Sedang Diproses</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Terakhir Diperbarui</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Dukungan Resmi</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Dibuka (Menunggu Dukungan)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Selesai</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Kirim Balasan</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Mendesak</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Menunggu Balasan Anda</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>Anda</value>

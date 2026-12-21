@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} actief</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} beschikbare slots</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standaard / jr</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -36,14 +42,26 @@
   <data name="Active" xml:space="preserve">
     <value>actief</value>
   </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>actieve licentie(s)</value>
+  </data>
+  <data name="Active Pro Licenses" xml:space="preserve">
+    <value>Actieve Pro-licenties</value>
+  </data>
   <data name="Added" xml:space="preserve">
     <value>Toegevoegd</value>
   </data>
   <data name="All Devices" xml:space="preserve">
     <value>Alle apparaten</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
   <data name="Are you sure you want to remove" xml:space="preserve">
     <value>Weet u zeker dat u wilt verwijderen</value>
+  </data>
+  <data name="Billing Partner" xml:space="preserve">
+    <value>Facturatiepartner</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro kopen ($29)</value>
@@ -60,6 +78,9 @@
   <data name="Check Again" xml:space="preserve">
     <value>Opnieuw controleren</value>
   </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Voltooid</value>
+  </data>
   <data name="Copied" xml:space="preserve">
     <value>Gekopieerd</value>
   </data>
@@ -68,6 +89,9 @@
   </data>
   <data name="Date" xml:space="preserve">
     <value>Datum</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>dagen resterend</value>
   </data>
   <data name="Desktop" xml:space="preserve">
     <value>Bureaublad</value>
@@ -78,11 +102,23 @@
   <data name="Device Name" xml:space="preserve">
     <value>Apparaatnaam</value>
   </data>
+  <data name="device slots" xml:space="preserve">
+    <value>apparaatslots</value>
+  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Apparaatgebruik</value>
   </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>bijv. Studio-werkstation, werk-laptop</value>
+  </data>
+  <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
+    <value>Voer een activeringscode in tijdens de installatie van AnduinOS 2 Pro of in Over AnduinOS. Elke geactiveerde computer over al uw licenties heen verschijnt hier.</value>
+  </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Voer een activeringscode in tijdens de installatie van AnduinOS 2 Pro of in de systeeminstellingen. Elke geactiveerde computer binnen uw licenties verschijnt hier.</value>
+  </data>
+  <data name="Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically." xml:space="preserve">
+    <value>Voer deze activeringscode in tijdens de installatie van AnduinOS 2 Pro of in Over AnduinOS. Uw computer verschijnt hier automatisch.</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Voer deze activeringscode in tijdens de installatie van AnduinOS 2 Pro of in de systeeminstellingen. Uw computer verschijnt hier automatisch.</value>
@@ -96,6 +132,9 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Ontdek AnduinOS Pro</value>
   </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>Hulp krijgen</value>
+  </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Geef deze computer een herkenbare naam, zodat u hem makkelijk kunt herkennen.</value>
   </data>
@@ -108,11 +147,17 @@
   <data name="Inactive" xml:space="preserve">
     <value>Inactief</value>
   </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>incl. btw</value>
+  </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Inclusief 4 urgente en 25 standaard officiële ondersteuningsverzoeken per actief ondersteuningsjaar zodra een Pro-licentie is ingewisseld.</value>
   </data>
   <data name="Invoices and receipts for Paddle orders are issued directly by Paddle as Merchant of Record." xml:space="preserve">
     <value>Facturen en kwitanties voor Paddle-bestellingen worden rechtstreeks door Paddle uitgegeven als Merchant of Record.</value>
+  </data>
+  <data name="Invoices and tax receipts for online purchases are emailed directly by Paddle." xml:space="preserve">
+    <value>Facturen en belastingbewijzen voor online aankopen worden rechtstreeks door Paddle per e-mail verzonden.</value>
   </data>
   <data name="Laptop" xml:space="preserve">
     <value>Laptop</value>
@@ -144,8 +189,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Nog geen bestellingen</value>
   </data>
+  <data name="Not Active" xml:space="preserve">
+    <value>Niet actief</value>
+  </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Nog niet actief</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>van</value>
+  </data>
+  <data name="Official Support" xml:space="preserve">
+    <value>Officiële ondersteuning</value>
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Officieel ondersteuningsplan</value>
@@ -159,11 +213,17 @@
   <data name="Order History" xml:space="preserve">
     <value>Bestelgeschiedenis</value>
   </data>
-  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
-    <value>Paddle Sandbox Testmodus</value>
+  <data name="Order ID" xml:space="preserve">
+    <value>Bestel-ID</value>
   </data>
   <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
     <value>Het Paddle-checkoutscript wordt nog geladen. Probeer het over een moment opnieuw.</value>
+  </data>
+  <data name="Paddle Sandbox Test Mode" xml:space="preserve">
+    <value>Paddle Sandbox Testmodus</value>
+  </data>
+  <data name="Partially Refunded" xml:space="preserve">
+    <value>Gedeeltelijk terugbetaald</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Betaling (__TX__) voltooid, maar de bevestiging duurt langer dan verwacht. Zodra deze is uitgegeven, wordt uw code ook per e-mail verstuurd naar __EMAIL__, en bij vernieuwen wordt deze niet verloren. U kunt nu opnieuw controleren of contact opnemen met de ondersteuning met deze transactienummer.</value>
@@ -183,6 +243,12 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Betaling ontvangen (__TX__). Uw activeringscode wordt uitgegeven en een kopie wordt per e-mail verzonden naar uw checkout-e-mailadres. Als u deze pagina vernieuwt of sluit, verliest u uw code niet.</value>
   </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Verwerken</value>
+  </data>
+  <data name="Processing Issue" xml:space="preserve">
+    <value>Verwerkingsprobleem</value>
+  </data>
   <data name="Quantity" xml:space="preserve">
     <value>Aantal</value>
   </data>
@@ -192,20 +258,26 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Activatiecode inwisselen</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Code inwisselen</value>
-  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Los een AnduinOS 2 Pro-activatiecode in om tot 7 actieve apparaatslots te ontgrendelen.</value>
   </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>Code inwisselen</value>
+  </data>
   <data name="Refunded" xml:space="preserve">
     <value>Gerefondeerd</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Verwijderen</value>
   </data>
   <data name="Remove device" xml:space="preserve">
     <value>Apparaat verwijderen</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
     <value>Een apparaat verwijderen maakt direct 1 apparaatplaats vrij voor een andere computer. Uw bestanden en besturingssysteem op de verwijderde PC worden nooit vergrendeld of gewist.</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Hernoemen</value>
   </data>
   <data name="Rename device" xml:space="preserve">
     <value>Apparaat hernoemen</value>
@@ -228,6 +300,9 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>Volledige code tonen of verbergen</value>
   </data>
+  <data name="slots available" xml:space="preserve">
+    <value>vrije slots</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -239,6 +314,9 @@
   </data>
   <data name="Table View" xml:space="preserve">
     <value>Tabelweergave</value>
+  </data>
+  <data name="Through" xml:space="preserve">
+    <value>Tot</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Totaal</value>
@@ -252,6 +330,9 @@
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
     <value>Bekijk of druk het officiële authenticiteitscertificaat af</value>
   </data>
+  <data name="View Support" xml:space="preserve">
+    <value>Bekijk ondersteuning</value>
+  </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtuele machine</value>
   </data>
@@ -260,27 +341,6 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-activatiecode is uitgegeven! Herladen...</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>actieve licentie(s)</value>
-  </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>dagen resterend</value>
-  </data>
-  <data name="device slots" xml:space="preserve">
-    <value>apparaatslots</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>bijv. Studio-werkstation, werk-laptop</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>incl. btw</value>
-  </data>
-  <data name="of" xml:space="preserve">
-    <value>van</value>
-  </data>
-  <data name="slots available" xml:space="preserve">
-    <value>vrije slots</value>
   </data>
 
 </root>

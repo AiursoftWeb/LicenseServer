@@ -46,9 +46,22 @@ public record LicenseActivateResult(
     bool IsPreview = false,
     DateTime? ExpiresAtUtc = null);
 
+public enum LicenseRedeemStatus
+{
+    Redeemed = 0,
+    AlreadyBoundToCurrentUser = 1,
+    InvalidFormat = 2,
+    PreviewCodeNotRedeemable = 3,
+    NotFound = 4,
+    NotIssued = 5,
+    Revoked = 6,
+    Refunded = 7,
+    AlreadyBoundToAnotherAccount = 8
+}
+
 public record LicenseRedeemResult(
     bool Success,
-    string Message);
+    LicenseRedeemStatus Status);
 
 public record LicenseVerifyResult(
     bool Valid,
@@ -728,18 +741,17 @@ public class LicenseManagementService(
     {
         if (!LicenseCodeFormatter.TryNormalize(rawCode, out var normalized))
         {
-            return new LicenseRedeemResult(false, "The activation code format is invalid.");
+            return new LicenseRedeemResult(false, LicenseRedeemStatus.InvalidFormat);
         }
 
         if (IsConfiguredPreviewCode(normalized))
         {
-            return new LicenseRedeemResult(false,
-                "Preview activation codes are activated directly inside AnduinOS or the installer, and cannot be redeemed to an account or used for official support.");
+            return new LicenseRedeemResult(false, LicenseRedeemStatus.PreviewCodeNotRedeemable);
         }
 
         if (hashIndex.IsLoaded && !hashIndex.ContainsCode(normalized))
         {
-            return new LicenseRedeemResult(false, "The activation code was not found.");
+            return new LicenseRedeemResult(false, LicenseRedeemStatus.NotFound);
         }
 
         var license = await db.LicenseCodes
@@ -747,22 +759,28 @@ public class LicenseManagementService(
 
         if (license == null)
         {
-            return new LicenseRedeemResult(false, "The activation code was not found.");
+            return new LicenseRedeemResult(false, LicenseRedeemStatus.NotFound);
         }
 
         if (license.Status != LicenseCodeStatus.Issued)
         {
-            return new LicenseRedeemResult(false, $"This activation code cannot be redeemed (current status: {license.Status}).");
+            var redeemStatus = license.Status switch
+            {
+                LicenseCodeStatus.InStock => LicenseRedeemStatus.NotIssued,
+                LicenseCodeStatus.Refunded => LicenseRedeemStatus.Refunded,
+                _ => LicenseRedeemStatus.Revoked
+            };
+            return new LicenseRedeemResult(false, redeemStatus);
         }
 
         if (license.OwnerUserId != null)
         {
             if (license.OwnerUserId == userId)
             {
-                return new LicenseRedeemResult(true, "This activation code is already bound to your account.");
+                return new LicenseRedeemResult(true, LicenseRedeemStatus.AlreadyBoundToCurrentUser);
             }
 
-            return new LicenseRedeemResult(false, "This activation code has already been bound to another account.");
+            return new LicenseRedeemResult(false, LicenseRedeemStatus.AlreadyBoundToAnotherAccount);
         }
 
         var now = DateTime.UtcNow;
@@ -785,7 +803,7 @@ public class LicenseManagementService(
         });
 
         await db.SaveChangesAsync(cancellationToken);
-        return new LicenseRedeemResult(true, "Activation code redeemed and bound to your account.");
+        return new LicenseRedeemResult(true, LicenseRedeemStatus.Redeemed);
     }
 
     public async Task<bool> RemoveDeviceAsync(

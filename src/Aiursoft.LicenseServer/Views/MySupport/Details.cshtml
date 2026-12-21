@@ -15,6 +15,15 @@
         SupportTicketStatus.Resolved => "bg-success-subtle text-success",
         _ => "bg-secondary-subtle text-secondary"
     };
+    var statusLabel = Model.Ticket.Status switch
+    {
+        SupportTicketStatus.Open => Localizer["Open (Awaiting Support)"].Value,
+        SupportTicketStatus.InProgress => Localizer["In Progress"].Value,
+        SupportTicketStatus.WaitingForCustomer => Localizer["Waiting for Your Reply"].Value,
+        SupportTicketStatus.Resolved => Localizer["Resolved"].Value,
+        SupportTicketStatus.Closed => Localizer["Closed"].Value,
+        _ => Model.Ticket.Status.ToString()
+    };
 }
 
 <div class="row mb-4 align-items-center g-3">
@@ -29,7 +38,7 @@
             {
                 <span class="badge bg-primary-subtle text-primary">@Localizer["Standard"]</span>
             }
-            <span class="badge @statusBadge">@Model.Ticket.Status</span>
+            <span class="badge @statusBadge">@statusLabel</span>
         </div>
         <h3 class="mb-0 fw-semibold">@Model.Ticket.Subject</h3>
     </div>
@@ -187,3 +196,11 @@
 @section scripts {
     <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
 }
+
+@* Localization keys referenced inside C# expressions so dotlang extracts them:
+   @Localizer["Open (Awaiting Support)"]
+   @Localizer["In Progress"]
+   @Localizer["Waiting for Your Reply"]
+   @Localizer["Resolved"]
+   @Localizer["Closed"]
+*@

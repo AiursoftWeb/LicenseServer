@@ -39,15 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>En modern, funktionsrik och mycket utbyggbar grund för din nästa webbapplikation.</value>
   </data>
-  <data name="AI Driven Translation" xml:space="preserve">
-    <value>AI-driven översättning</value>
-  </data>
-  <data name="AI Readable" xml:space="preserve">
-    <value>AI-läsbar</value>
-  </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI-drivna översättningar</value>
-  </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Uppnå mer med Aiursoft Template</value>
   </data>
@@ -68,6 +59,15 @@
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>Admin-sida inbegripen</value>
+  </data>
+  <data name="AI Driven Translation" xml:space="preserve">
+    <value>AI-driven översättning</value>
+  </data>
+  <data name="AI Readable" xml:space="preserve">
+    <value>AI-läsbar</value>
+  </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AI-drivna översättningar</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
@@ -99,11 +99,11 @@
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
   </data>
-  <data name="Auto Deployment" xml:space="preserve">
-    <value>Automatisk distribution</value>
-  </data>
   <data name="Auto compression and privacy" xml:space="preserve">
     <value>Automatisk komprimering och integritet</value>
+  </data>
+  <data name="Auto Deployment" xml:space="preserve">
+    <value>Automatisk distribution</value>
   </data>
   <data name="Automatic AI localization in 29 languages." xml:space="preserve">
     <value>Automatisk AI-lokalisering på 29 språk.</value>
@@ -168,11 +168,17 @@
   <data name="Built-in" xml:space="preserve">
     <value>Inbyggd</value>
   </data>
+  <data name="Built-in administration panel" xml:space="preserve">
+    <value>Inbyggt administrationspanel</value>
+  </data>
   <data name="Built-in Auth" xml:space="preserve">
     <value>Inbyggd autentisering</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
     <value>Inbyggd GUI för jobbkö</value>
+  </data>
+  <data name="Built-in method-level security" xml:space="preserve">
+    <value>Inbyggd metodnivåsäkerhet</value>
   </data>
   <data name="Built-in OAuth2/OIDC client support" xml:space="preserve">
     <value>Inbyggt stöd för OAuth2/OIDC-klient</value>
@@ -186,20 +192,14 @@
   <data name="Built-in Roslyn Analyzers" xml:space="preserve">
     <value>Inbyggda Roslyn-analyser</value>
   </data>
-  <data name="Built-in User Management" xml:space="preserve">
-    <value>Inbyggd användarhantering</value>
-  </data>
-  <data name="Built-in administration panel" xml:space="preserve">
-    <value>Inbyggt administrationspanel</value>
-  </data>
-  <data name="Built-in method-level security" xml:space="preserve">
-    <value>Inbyggd metodnivåsäkerhet</value>
-  </data>
   <data name="Built-in timezone configuration" xml:space="preserve">
     <value>Inbyggd tidszonkonfiguration</value>
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Inbyggt stöd för tidszoner med USE_TZ</value>
+  </data>
+  <data name="Built-in User Management" xml:space="preserve">
+    <value>Inbyggd användarhantering</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Köp AnduinOS 2 Pro</value>
@@ -255,14 +255,14 @@
   <data name="Custom development required" xml:space="preserve">
     <value>Kräver anpassad utveckling</value>
   </data>
-  <data name="Dashboard Website" xml:space="preserve">
-    <value>Instrumentpanelswebbplats</value>
-  </data>
   <data name="Dashboard for background and scheduled tasks" xml:space="preserve">
     <value>Översikt över bakgrunds- och schemalagda uppgifter</value>
   </data>
   <data name="Dashboard for background tasks" xml:space="preserve">
     <value>Dashboard för bakgrundsprocesser</value>
+  </data>
+  <data name="Dashboard Website" xml:space="preserve">
+    <value>Instrumentpanelswebbplats</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
     <value>Dag 1:s kompatibilitet och säkerhet.</value>
@@ -294,14 +294,14 @@
   <data name="Dev Sandbox VM" xml:space="preserve">
     <value>Dev-sandbox-VM</value>
   </data>
-  <data name="DevOps Native" xml:space="preserve">
-    <value>DevOps-vänlig</value>
-  </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Utveckla uteslutande i UTC medan systemet automatiskt konverterar och visar datum i användarens lokala tidszon.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Utvecklarupplevelse</value>
+  </data>
+  <data name="DevOps Native" xml:space="preserve">
+    <value>DevOps-vänlig</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Diskussionssida</value>
@@ -336,6 +336,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Tvingad kvalitetsgräns</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+    <value>Ange din kod under installationen av AnduinOS 2 Pro eller i Om AnduinOS—inget Aiursoft-konto krävs för att aktivera eller för att vara offline för alltid.</value>
+  </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Ange din kod under AnduinOS 2 Pro-installationen eller i AnduinOS inbyggda aktiveringsverktyg – inget Aiursoft-konto krävs för att aktivera eller för att förbli offline för alltid.</value>
   </data>
@@ -366,6 +369,9 @@
   <data name="FAQ" xml:space="preserve">
     <value>Vanliga frågor</value>
   </data>
+  <data name="faster" xml:space="preserve">
+    <value>snabbare</value>
+  </data>
   <data name="Feature tests available" xml:space="preserve">
     <value>Funktionstester tillgängliga</value>
   </data>
@@ -390,6 +396,9 @@
   <data name="Flexible API" xml:space="preserve">
     <value>Flexibel API</value>
   </data>
+  <data name="for any inquiries or to report issues." xml:space="preserve">
+    <value>för frågor eller för att rapportera problem.</value>
+  </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
     <value>Grundare &amp; arkitekt vid Aiursoft</value>
   </data>
@@ -399,11 +408,11 @@
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
   </data>
-  <data name="Free Software" xml:space="preserve">
-    <value>Fri mjukvara</value>
-  </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Gratis för kommersiellt bruk</value>
+  </data>
+  <data name="Free Software" xml:space="preserve">
+    <value>Fri mjukvara</value>
   </data>
   <data name="Frequently asked questions" xml:space="preserve">
     <value>Vanliga frågor</value>
@@ -423,11 +432,11 @@
   <data name="Fully Offline" xml:space="preserve">
     <value>Fullständigt offline</value>
   </data>
-  <data name="Generic Dockerfile only" xml:space="preserve">
-    <value>Endast generisk Dockerfile</value>
-  </data>
   <data name="Generic configuration" xml:space="preserve">
     <value>Generisk konfiguration</value>
+  </data>
+  <data name="Generic Dockerfile only" xml:space="preserve">
+    <value>Endast generisk Dockerfile</value>
   </data>
   <data name="Get Started in Three Easy Steps" xml:space="preserve">
     <value>Kom igång på tre enkla steg</value>
@@ -444,11 +453,11 @@
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Gå global utan extra ansträngning.</value>
   </data>
-  <data name="Go to My Devices" xml:space="preserve">
-    <value>Gå till Mina enheter</value>
-  </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Gå till instrumentpanelen</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Gå till Mina enheter</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Hantera återkommande jobb som rengöring och synkronisering med en omfattande GUI för att övervaka utförande historik och loggar.</value>
@@ -459,14 +468,14 @@
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Manuellt skrivna baserade på Policies</value>
   </data>
+  <data name="Health check package available" xml:space="preserve">
+    <value>Health check-paket tillgängligt</value>
+  </data>
   <data name="Health Checks &amp; Probes" xml:space="preserve">
     <value>Hälsokontroller och sondberedskap</value>
   </data>
   <data name="Health Checks middleware available" xml:space="preserve">
     <value>Health Checks-middleware tillgänglig</value>
-  </data>
-  <data name="Health check package available" xml:space="preserve">
-    <value>Health check-paket tillgängligt</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Hej Världen!</value>
@@ -486,14 +495,14 @@
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon ingår</value>
   </data>
-  <data name="How It Works" xml:space="preserve">
-    <value>Så fungerar det</value>
-  </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Hur får jag support?</value>
   </data>
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Hur distribuerar jag min applikation?</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Så fungerar det</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Jag byggde Aiursoft Template eftersom jag var trött på att ställa in samma Auth, Log och CI/CD-pipelines för varje ny företagsprojekt. Det här är inte bara en mall; det är de kristalliserade bästa metoderna från år av högkonkurrensproduktionsmiljöer. Det låter mitt team hoppa över den tråkiga konfigurationen och direkt börja med affärslogik.</value>
@@ -507,11 +516,11 @@
   <data name="Included" xml:space="preserve">
     <value>Inkluderat</value>
   </data>
-  <data name="Includes Tutorials" xml:space="preserve">
-    <value>Innehåller självstudier</value>
-  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Inkluderar omfattande dokumentation och praktiska exempel för att du snabbt ska komma igång.</value>
+  </data>
+  <data name="Includes Tutorials" xml:space="preserve">
+    <value>Innehåller självstudier</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Integrerad filhantering</value>
@@ -525,8 +534,14 @@
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabilitet</value>
   </data>
+  <data name="is Free Software" xml:space="preserve">
+    <value>är fri programvara</value>
+  </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
     <value>Är det gratis att använda Aiursoft Template?</value>
+  </data>
+  <data name="java.time API available" xml:space="preserve">
+    <value>java.time API tillgänglig</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>Hanteringspanel för jobbkö och schemaläggning</value>
@@ -549,12 +564,6 @@
   <data name="Lint Check" xml:space="preserve">
     <value>Lintkontroll</value>
   </data>
-  <data name="MIT Licence" xml:space="preserve">
-    <value>MIT-licens</value>
-  </data>
-  <data name="MIT License" xml:space="preserve">
-    <value>MIT-licens</value>
-  </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Behåll hög kodkvalitet</value>
   </data>
@@ -566,6 +575,12 @@
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
     <value>Markdown till HTML</value>
+  </data>
+  <data name="MIT Licence" xml:space="preserve">
+    <value>MIT-licens</value>
+  </data>
+  <data name="MIT License" xml:space="preserve">
+    <value>MIT-licens</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modeller valideras på både klient- och serversidan baserat på dataannotationer.</value>
@@ -591,6 +606,15 @@
   <data name="Needs Celery + Flower" xml:space="preserve">
     <value>Kräver Celery + Flower</value>
   </data>
+  <data name="Needs complex authentication logic" xml:space="preserve">
+    <value>Kräver komplex autentiseringslogik</value>
+  </data>
+  <data name="Needs config/plugins" xml:space="preserve">
+    <value>Kräver konfiguration/tillägg</value>
+  </data>
+  <data name="Needs django-health-check package" xml:space="preserve">
+    <value>Kräver django-health-check-paketet</value>
+  </data>
   <data name="Needs ESLint/Prettier setup" xml:space="preserve">
     <value>Kräver inställning av ESLint/Prettier</value>
   </data>
@@ -599,6 +623,9 @@
   </data>
   <data name="Needs Laravel Sail" xml:space="preserve">
     <value>Kräver Laravel Sail</value>
+  </data>
+  <data name="Needs manual configuration" xml:space="preserve">
+    <value>Kräver manuell konfiguration</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
     <value>Kräver Medialibrary</value>
@@ -612,23 +639,11 @@
   <data name="Needs Spring Security config" xml:space="preserve">
     <value>Kräver konfiguration av Spring Security</value>
   </data>
-  <data name="Needs TypeORM or similar" xml:space="preserve">
-    <value>Kräver TypeORM eller liknande</value>
-  </data>
-  <data name="Needs complex authentication logic" xml:space="preserve">
-    <value>Kräver komplex autentiseringslogik</value>
-  </data>
-  <data name="Needs config/plugins" xml:space="preserve">
-    <value>Kräver konfiguration/tillägg</value>
-  </data>
-  <data name="Needs django-health-check package" xml:space="preserve">
-    <value>Kräver django-health-check-paketet</value>
-  </data>
-  <data name="Needs manual configuration" xml:space="preserve">
-    <value>Kräver manuell konfiguration</value>
-  </data>
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Kräver plugins från tredjepart</value>
+  </data>
+  <data name="Needs TypeORM or similar" xml:space="preserve">
+    <value>Kräver TypeORM eller liknande</value>
   </data>
   <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
     <value>Ingen bakgrundstjänst, inget vattenmärke på skrivbordet och inga ständiga internetkontroller. När aktiveringen är genomförd är din AnduinOS 2 Pro-dator permanent redo – även helt offline.</value>
@@ -639,17 +654,14 @@
   <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
     <value>Inga påminnelser, inga låsningar och full kontroll över datorerna du äger.</value>
   </data>
-  <data name="OIDC &amp; SSO" xml:space="preserve">
-    <value>OIDC &amp; SSO</value>
-  </data>
-  <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM &amp; Migrationer</value>
-  </data>
   <data name="Official Support Included" xml:space="preserve">
     <value>Officiell support ingår</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Offline-förmåga</value>
+  </data>
+  <data name="OIDC &amp; SSO" xml:space="preserve">
+    <value>OIDC &amp; SSO</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Enkelt klick för att starta</value>
@@ -672,6 +684,9 @@
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Organisera och få officiellt stöd</value>
   </data>
+  <data name="ORM &amp; Migrations" xml:space="preserve">
+    <value>ORM &amp; Migrationer</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Färdig att använda</value>
   </data>
@@ -687,11 +702,11 @@
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
     <value>Förkonfigurerade /healthz- och beredskapsprober</value>
   </data>
-  <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Förkonfigurerade CI/CD-pipelines specifikt för GitLab.</value>
-  </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>Förkonfigurerat och testat</value>
+  </data>
+  <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
+    <value>Förkonfigurerade CI/CD-pipelines specifikt för GitLab.</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Förkonfigurerade pipelines för utveckling/produktion</value>
@@ -783,17 +798,17 @@
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Smart mörkt läge som automatiskt anpassar sig efter användarens systeminställningar.</value>
   </data>
-  <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
-  </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Standardimplementering. Byt leverantörer utan kompilering.</value>
   </data>
-  <data name="Start Shipping Value." xml:space="preserve">
-    <value>Börja leverera värde.</value>
+  <data name="Standard OpenID" xml:space="preserve">
+    <value>Standard OpenID</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Starta ett nytt projekt</value>
+  </data>
+  <data name="Start Shipping Value." xml:space="preserve">
+    <value>Börja leverera värde.</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
     <value>Starta med ett enda kommando &apos;docker run&apos;.</value>
@@ -807,14 +822,14 @@
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Strikt linterregler</value>
   </data>
-  <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Strikt enhetstestning</value>
-  </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Strikt lint-regler och noll varningar som standard.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>Strikt linteringsregler med 0 varningar i standardprojektet.</value>
+  </data>
+  <data name="Strict Unit Testing" xml:space="preserve">
+    <value>Strikt enhetstestning</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Strängt konsekvent lintering</value>
@@ -822,11 +837,11 @@
   <data name="Studio Workstation" xml:space="preserve">
     <value>Studioarbetsstation</value>
   </data>
-  <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
-    <value>Stödjer JetBrains Rider för enkla korrigeringar av kodstil.</value>
-  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Stöder både miljövariabler och databasbaserade inställningar, med automatisk prioritet till miljövariabler för smidiga åsidosättningar.</value>
+  </data>
+  <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
+    <value>Stödjer JetBrains Rider för enkla korrigeringar av kodstil.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Uppgiftsutförare</value>
@@ -849,14 +864,14 @@
   <data name="Testing module available" xml:space="preserve">
     <value>Testmodul tillgänglig</value>
   </data>
-  <data name="The Philosophy" xml:space="preserve">
-    <value>Filosofin</value>
-  </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>Den definitiva, testade .NET-fundamentet för företag. Från Auth till AI har vi löst de svåra delarna så att du inte behöver göra det.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Navigeringsfältet anpassas automatiskt baserat på användarroller och behörigheter.</value>
+  </data>
+  <data name="The Philosophy" xml:space="preserve">
+    <value>Filosofin</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Mallen är byggd för enkel distribution. Den inkluderar fullt Docker-stöd, så du kan containerisera din app och köra den var som helst. Du kan också distribuera den direkt till IIS, Azure App Service eller vilken server som helst som stöder ASP.NET Core.</value>
@@ -867,11 +882,11 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Det här är ett mallprojekt, där vi startar resan...</value>
   </data>
-  <data name="TimeZoneInfo API available" xml:space="preserve">
-    <value>TimeZoneInfo API tillgänglig</value>
-  </data>
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Fält med tidszonstöd</value>
+  </data>
+  <data name="TimeZoneInfo API available" xml:space="preserve">
+    <value>TimeZoneInfo API tillgänglig</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Tillit av produktionsklara applikationer inklusive AnduinOS, StatHub och Warp. Vi delar inte bara koden; vi kör hela vårt företag på den.</value>
@@ -942,11 +957,11 @@
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>Dina AnduinOS-enheter,</value>
   </data>
-  <data name="Your Files Always Stay Yours" xml:space="preserve">
-    <value>Dina filer förblir alltid dina</value>
-  </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Dina företagsanvändare behöver inte registrera sig upprepade gånger.</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Dina filer förblir alltid dina</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>
@@ -959,18 +974,6 @@
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>Lint med noll tolerans</value>
-  </data>
-  <data name="faster" xml:space="preserve">
-    <value>snabbare</value>
-  </data>
-  <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>för frågor eller för att rapportera problem.</value>
-  </data>
-  <data name="is Free Software" xml:space="preserve">
-    <value>är fri programvara</value>
-  </data>
-  <data name="java.time API available" xml:space="preserve">
-    <value>java.time API tillgänglig</value>
   </data>
 
 </root>

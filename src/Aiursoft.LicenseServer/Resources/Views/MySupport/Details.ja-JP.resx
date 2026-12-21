@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>チケット一覧に戻る</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>クローズ済み</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>作成済み</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>添付ファイルをダウンロード</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>進行中</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>最終更新日</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>公式サポート</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>オープン（サポート待ち）</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>解決済み</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>返信を送信</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>緊急</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>返信待ち</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>あなた</value>

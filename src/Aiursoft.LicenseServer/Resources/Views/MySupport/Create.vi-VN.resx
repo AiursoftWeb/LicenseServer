@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Quay lại danh sách yêu cầu hỗ trợ</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Phù hợp nhất cho các câu hỏi về cài đặt, tư vấn phần cứng và khắc phục sự cố chung. Tự động được nâng cấp nếu không được trả lời sau {0} giờ.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Tóm tắt ngắn gọn về vấn đề của bạn</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>Chọn Khẩn cấp nếu vấn đề này đang cản trở công việc hàng ngày của bạn. Các vé không được trả lời sẽ được tự động nâng cấp sau {0} giờ.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Mô tả vấn đề bạn đang gặp phải và có thể đính kèm nhật ký hoặc ảnh chụp màn hình.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>vd., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>vd., AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Tải lên riêng tư được mã hóa (tối đa 25 MB). Hỗ trợ ảnh chụp màn hình, tệp nhật ký, tệp PDF và tệp nén ZIP/TAR.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Dành cho các vấn đề hệ thống gây cản trở công việc hàng ngày của bạn. Được xử lý với ưu tiên cao nhất và tự động nâng cấp nếu không được phản hồi sau {0} giờ.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Vé hỗ trợ mới</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Đổi giấy phép</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>còn lại</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; Hạn mức hàng năm</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>Gửi yêu cầu hỗ trợ</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>Hỗ trợ phản hồi &amp; Hạn mức</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>Chi tiết yêu cầu hỗ trợ</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Bạn cần một gói hỗ trợ AnduinOS 2 Pro đang hoạt động để gửi các yêu cầu hỗ trợ mới.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>vd., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>còn lại</value>
   </data>
 
 </root>

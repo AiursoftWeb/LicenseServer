@@ -39,9 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>현대적이고, 기능이 풍부하며, 확장성이 뛰어난 기반을 통해 다음 웹 애플리케이션을 구축하세요.</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI 기반 번역</value>
-  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>활성화 코드</value>
   </data>
@@ -51,11 +48,14 @@
   <data name="Active Devices" xml:space="preserve">
     <value>활성 기기</value>
   </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>모든 AnduinOS 2 Pro 컴퓨터를 한곳에서</value>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AI 기반 번역</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>모든 종속성은 자동으로 등록되며 생성자 주입을 통해 항상 사용할 수 있습니다.</value>
+  </data>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>모든 AnduinOS 2 Pro 컴퓨터를 한곳에서</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,11 +105,17 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>일관성 검증</value>
   </data>
+  <data name="days left" xml:space="preserve">
+    <value>일 남음</value>
+  </data>
   <data name="Desktop" xml:space="preserve">
     <value>데스크톱</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>UTC에서만 개발하고 시스템이 사용자의 로컬 시간대에 맞게 날짜를 자동으로 변환하여 표시합니다.</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>사용 가능한 장치 슬롯</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>배포를 위한 Docker화</value>
@@ -140,6 +146,9 @@
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>내장된 파일 관리 시스템과 자동 아바타 압축 기능을 제공합니다.</value>
+  </data>
+  <data name="Get Help" xml:space="preserve">
+    <value>도움말 받기</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>정기적인 작업(예: 정리 및 동기화)을 처리하고 실행 이력 및 로그를 모니터링할 수 있는 포괄적인 GUI를 통해 관리하세요.</value>
@@ -201,6 +210,9 @@
   <data name="Official Support Included" xml:space="preserve">
     <value>공식 지원 포함</value>
   </data>
+  <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
+    <value>PC에서 AnduinOS의 &apos;정보&apos;를 열고 코드를 입력하여 활성화하세요.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 연동</value>
   </data>
@@ -210,14 +222,17 @@
   <data name="Read the document" xml:space="preserve">
     <value>문서 읽기</value>
   </data>
+  <data name="Ready for Your First Computer" xml:space="preserve">
+    <value>첫 번째 컴퓨터 준비 완료</value>
+  </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>활성화 코드 사용</value>
   </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>코드 사용</value>
-  </data>
   <data name="Redeem an activation code to link your PCs." xml:space="preserve">
     <value>활성화 코드를 입력하여 PC를 연결하세요.</value>
+  </data>
+  <data name="Redeem Code" xml:space="preserve">
+    <value>코드 사용</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>반응형 디자인</value>
@@ -299,12 +314,6 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>내 기기</value>
-  </data>
-  <data name="days left" xml:space="preserve">
-    <value>일 남음</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>사용 가능한 장치 슬롯</value>
   </data>
 
 </root>

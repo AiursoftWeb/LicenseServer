@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Επιστροφή στα Tickets</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Κλειστό</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Δημιουργήθηκε</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>Λήψη Σημειώματος</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Σε Εξέλιξη</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Τελευταία Ενημέρωση</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Επίσημη Υποστήριξη</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Ανοιχτό (Περιμένει Υποστήριξη)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Επιλυμένο</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Αποστολή Απάντησης</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Επείγον</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Αναμονή Απάντησής Σας</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>Εσάς</value>

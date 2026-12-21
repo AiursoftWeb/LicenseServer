@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Urządzenie</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Dla problemów blokujących. Automatycznie priorytetyzowane, jeśli nie zostaną odpowiedziane po {0} godzinach.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Do ogólnych pytań i rozwiązywania problemów. Automatycznie podwyższona priorytetowo, jeśli nie zostanie odpowiedziana po {0} godzinach.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Przejdź do Moich licencji</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Ostatnia aktualizacja</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>pozostało</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Moje licencje</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Standardowy limit (bieżący rok)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Pozostałe bilety standardowe</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Zgłoszenie</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Limit biletów odnawia się</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Historia zgłoszeń</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Pilna kwota (bieżący rok)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Pozostałe pilne zgłoszenia</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Ważne do</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Oczekiwanie na Twoją odpowiedź</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>pozostało</value>
   </data>
 
 </root>

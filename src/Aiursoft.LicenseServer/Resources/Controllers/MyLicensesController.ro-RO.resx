@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activation code redeemed and added to your account." xml:space="preserve">
+    <value>Codul de activare a fost răscumpărat și adăugat în contul dvs.</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
+    <value>Numele dispozitivului a fost actualizat.</value>
+  </data>
+  <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
+    <value>Dispozitiv eliminat. Un loc este acum disponibil pentru un alt computer.</value>
+  </data>
+  <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
+    <value>Vă rugăm să introduceți un cod de activare valid de 20 de caractere (de exemplu, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
+    <value>Codurile de previzualizare pot fi introduse doar direct în timpul configurării AnduinOS sau în Despre AnduinOS și nu pot fi asociate cu un cont.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
+    <value>Acest cod de activare a fost rambursat și nu mai poate fi folosit.</value>
+  </data>
+  <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
+    <value>Acest cod de activare nu a fost încă activat pentru vânzare. Vă rugăm să verificați din nou codul sau să contactați serviciul de asistență.</value>
+  </data>
+  <data name="This activation code is already linked to another account." xml:space="preserve">
+    <value>Acest cod de activare este deja asociat cu un alt cont.</value>
+  </data>
+  <data name="This activation code is already linked to your account." xml:space="preserve">
+    <value>Acest cod de activare este deja asociat contului dvs.</value>
+  </data>
+  <data name="This activation code is no longer valid." xml:space="preserve">
+    <value>Acest cod de activare nu mai este valid.</value>
+  </data>
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>Nu am putut găsi acel cod de activare. Vă rugăm să verificați dacă există greșeli de tastare și să încercați din nou.</value>
+  </data>
+  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
+    <value>Nu am putut activa acel cod de activare. Vă rugăm să încercați din nou.</value>
+  </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>Nu am putut elimina acel dispozitiv. Este posibil să fi fost deja eliminat.</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>Nu am putut actualiza numele dispozitivului. Vă rugăm să încercați din nou.</value>
+  </data>
+
+</root>

@@ -24,14 +24,32 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Înapoi la bilete</value>
   </data>
+  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Potrivit pentru întrebări de configurare, sfaturi privind hardware-ul și depanare generală. Este escaladat automat dacă nu primește răspuns după {0} ore.</value>
+  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Rezumat scurt al problemei dvs.</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Anulare</value>
   </data>
+  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
+    <value>Alegeți Urgent dacă această problemă vă blochează munca zilnică. Tichetele nerăspunse sunt escalatate automat după {0} ore.</value>
+  </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Descrieți problema cu care vă confruntați și atașați, opțional, jurnale sau capturi de ecran.</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>de ex., AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>ex.: AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Încărcare privată criptată (până la 25 MB). Suportă capturi de ecran, fișiere de jurnal, PDF-uri și arhive ZIP/TAR.</value>
+  </data>
+  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
+    <value>Pentru probleme de sistem care blochează munca dvs. zilnic. Tratate cu prioritate maximă și escalamate automat dacă nu primesc răspuns după {0} ore.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Bilet de suport nou</value>
@@ -47,6 +65,9 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>Redeamează o licență</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>rămase</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA și cota anuală</value>
@@ -69,6 +90,9 @@
   <data name="Submit Ticket" xml:space="preserve">
     <value>Trimite tichet</value>
   </data>
+  <data name="Support Response &amp; Quota" xml:space="preserve">
+    <value>Răspuns la suport și cota</value>
+  </data>
   <data name="Ticket Details" xml:space="preserve">
     <value>Detalii bilet</value>
   </data>
@@ -86,12 +110,6 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Aveți nevoie de un plan de suport AnduinOS 2 Pro activ pentru a trimite noi bilete de suport.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>de ex., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>rămase</value>
   </data>
 
 </root>

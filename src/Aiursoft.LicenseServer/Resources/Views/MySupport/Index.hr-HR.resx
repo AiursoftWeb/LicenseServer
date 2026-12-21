@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Uređaj</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Za blokirajuće probleme. Automatski se prioritetizira ako ne bude odgovoreno nakon {0} sati.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Za opća pitanja i rješavanje problema. Automatski prioritetno ako ne bude odgovoreno nakon {0} sati.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Idi na Moje licence</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Zadnje ažuriranje</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>preostalo</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Moje licence</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Standardna kvota (Trenutna godina)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Preostalo standardnih zapisa</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Tiket</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Dopuštenje za tikete se obnavlja</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Povijest zapisa</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Hitna kvota (Trenutna godina)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Preostalo hitnih zahtjeva</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Valjdo do</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Čekamo vaš odgovor</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>preostalo</value>
   </data>
 
 </root>

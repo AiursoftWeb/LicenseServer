@@ -39,15 +39,6 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Een moderne, functierijke en zeer uitbreidbare basis voor uw volgende webapplicatie.</value>
   </data>
-  <data name="AI Driven Translation" xml:space="preserve">
-    <value>AI-gedreven vertaling</value>
-  </data>
-  <data name="AI Readable" xml:space="preserve">
-    <value>AI-leesbaar</value>
-  </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>AI-aangedreven vertalingen</value>
-  </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Bereik meer met Aiursoft Template</value>
   </data>
@@ -68,6 +59,15 @@
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>Admin-site inbegrepen</value>
+  </data>
+  <data name="AI Driven Translation" xml:space="preserve">
+    <value>AI-gedreven vertaling</value>
+  </data>
+  <data name="AI Readable" xml:space="preserve">
+    <value>AI-leesbaar</value>
+  </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>AI-aangedreven vertalingen</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
@@ -99,11 +99,11 @@
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
   </data>
-  <data name="Auto Deployment" xml:space="preserve">
-    <value>Automatische implementatie</value>
-  </data>
   <data name="Auto compression and privacy" xml:space="preserve">
     <value>Automatische compressie en privacy</value>
+  </data>
+  <data name="Auto Deployment" xml:space="preserve">
+    <value>Automatische implementatie</value>
   </data>
   <data name="Automatic AI localization in 29 languages." xml:space="preserve">
     <value>Automatische AI-localisatie in 29 talen.</value>
@@ -168,11 +168,17 @@
   <data name="Built-in" xml:space="preserve">
     <value>Ingebouwd</value>
   </data>
+  <data name="Built-in administration panel" xml:space="preserve">
+    <value>Ingebouwde beheerpanel</value>
+  </data>
   <data name="Built-in Auth" xml:space="preserve">
     <value>Ingebouwde Auth</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
     <value>Ingebouwde GUI voor takenwachtlijst</value>
+  </data>
+  <data name="Built-in method-level security" xml:space="preserve">
+    <value>Ingebouwde methodeniveau-beveiliging</value>
   </data>
   <data name="Built-in OAuth2/OIDC client support" xml:space="preserve">
     <value>Ingebouwde OAuth2/OIDC-clientondersteuning</value>
@@ -186,20 +192,14 @@
   <data name="Built-in Roslyn Analyzers" xml:space="preserve">
     <value>Ingebouwde Roslyn-analyse</value>
   </data>
-  <data name="Built-in User Management" xml:space="preserve">
-    <value>Ingebouwd gebruikersbeheer</value>
-  </data>
-  <data name="Built-in administration panel" xml:space="preserve">
-    <value>Ingebouwde beheerpanel</value>
-  </data>
-  <data name="Built-in method-level security" xml:space="preserve">
-    <value>Ingebouwde methodeniveau-beveiliging</value>
-  </data>
   <data name="Built-in timezone configuration" xml:space="preserve">
     <value>Ingebouwde tijdzoneconfiguratie</value>
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Ingebouwde tijdzone-ondersteuning met USE_TZ</value>
+  </data>
+  <data name="Built-in User Management" xml:space="preserve">
+    <value>Ingebouwd gebruikersbeheer</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Koop AnduinOS 2 Pro</value>
@@ -255,14 +255,14 @@
   <data name="Custom development required" xml:space="preserve">
     <value>Op maat ontwikkeling vereist</value>
   </data>
-  <data name="Dashboard Website" xml:space="preserve">
-    <value>Dashboardwebsite</value>
-  </data>
   <data name="Dashboard for background and scheduled tasks" xml:space="preserve">
     <value>Dashboard voor achtergrond- en geplande taken</value>
   </data>
   <data name="Dashboard for background tasks" xml:space="preserve">
     <value>Dashboard voor achtergrondtaken</value>
+  </data>
+  <data name="Dashboard Website" xml:space="preserve">
+    <value>Dashboardwebsite</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
     <value>Dag 1 Compliance &amp; Beveiliging.</value>
@@ -294,14 +294,14 @@
   <data name="Dev Sandbox VM" xml:space="preserve">
     <value>Dev Sandbox VM</value>
   </data>
-  <data name="DevOps Native" xml:space="preserve">
-    <value>DevOps-natief</value>
-  </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Ontwikkel uitsluitend in UTC terwijl het systeem automatisch datums converteert en weergeeft in de lokale tijdzone van de gebruiker.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Ontwikkelaarsexperientie</value>
+  </data>
+  <data name="DevOps Native" xml:space="preserve">
+    <value>DevOps-natief</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Discussiespagina</value>
@@ -336,6 +336,9 @@
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Gedwongen kwaliteitspoort</value>
   </data>
+  <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+    <value>Voer uw code in tijdens de installatie van AnduinOS 2 Pro of in Over AnduinOS—geen Aiursoft-account vereist om te activeren of voor altijd offline te blijven.</value>
+  </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Voer uw code in tijdens de installatie van AnduinOS 2 Pro of in het ingebouwde activatieprogramma van AnduinOS—er is geen Aiursoft-account vereist om te activeren of voor altijd offline te blijven.</value>
   </data>
@@ -366,6 +369,9 @@
   <data name="FAQ" xml:space="preserve">
     <value>Veelgestelde vragen</value>
   </data>
+  <data name="faster" xml:space="preserve">
+    <value>sneller</value>
+  </data>
   <data name="Feature tests available" xml:space="preserve">
     <value>Feature tests beschikbaar</value>
   </data>
@@ -390,6 +396,9 @@
   <data name="Flexible API" xml:space="preserve">
     <value>Flexibele API</value>
   </data>
+  <data name="for any inquiries or to report issues." xml:space="preserve">
+    <value>voor vragen of om problemen te melden.</value>
+  </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
     <value>Stichter &amp; Architect bij Aiursoft</value>
   </data>
@@ -399,11 +408,11 @@
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
   </data>
-  <data name="Free Software" xml:space="preserve">
-    <value>Vrije software</value>
-  </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Gratis voor commercieel gebruik</value>
+  </data>
+  <data name="Free Software" xml:space="preserve">
+    <value>Vrije software</value>
   </data>
   <data name="Frequently asked questions" xml:space="preserve">
     <value>Veelgestelde vragen</value>
@@ -423,11 +432,11 @@
   <data name="Fully Offline" xml:space="preserve">
     <value>Volledig offline</value>
   </data>
-  <data name="Generic Dockerfile only" xml:space="preserve">
-    <value>Alleen een generieke Dockerfile</value>
-  </data>
   <data name="Generic configuration" xml:space="preserve">
     <value>Generieke configuratie</value>
+  </data>
+  <data name="Generic Dockerfile only" xml:space="preserve">
+    <value>Alleen een generieke Dockerfile</value>
   </data>
   <data name="Get Started in Three Easy Steps" xml:space="preserve">
     <value>Kom in drie eenvoudige stappen aan de slag</value>
@@ -444,11 +453,11 @@
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Globaal gaan zonder extra moeite.</value>
   </data>
-  <data name="Go to My Devices" xml:space="preserve">
-    <value>Ga naar Mijn Apparaten</value>
-  </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Ga naar dashboard</value>
+  </data>
+  <data name="Go to My Devices" xml:space="preserve">
+    <value>Ga naar Mijn Apparaten</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Verwerk herhalende taken zoals opschonen en synchronisatie met een uitgebreide GUI voor het monitoren van uitvoeringsgeschiedenis en logs.</value>
@@ -459,14 +468,14 @@
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Handgeschreven op basis van Policies</value>
   </data>
+  <data name="Health check package available" xml:space="preserve">
+    <value>Health check-pakket beschikbaar</value>
+  </data>
   <data name="Health Checks &amp; Probes" xml:space="preserve">
     <value>Gezondheidscontroles &amp; Probes</value>
   </data>
   <data name="Health Checks middleware available" xml:space="preserve">
     <value>Health Checks-middleware beschikbaar</value>
-  </data>
-  <data name="Health check package available" xml:space="preserve">
-    <value>Health check-pakket beschikbaar</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Hallo Wereld!</value>
@@ -486,14 +495,14 @@
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon inbegrepen</value>
   </data>
-  <data name="How It Works" xml:space="preserve">
-    <value>Zo werkt het</value>
-  </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Hoe kan ik ondersteuning krijgen?</value>
   </data>
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Hoe implementeer ik mijn applicatie?</value>
+  </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Zo werkt het</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Ik heb Aiursoft Template gemaakt omdat ik het zat was om steeds dezelfde Auth, Log en CI/CD-pijplijnen in te stellen voor elk nieuwe enterprise-project. Dit is niet zomaar een sjabloon; het is de geconcentreerde beste praktijken uit jaren van productieomgevingen met hoge concurrentie. Het stelt mijn team in staat om de saaie setup over te slaan en direct aan de kern van de businesslogica te beginnen.</value>
@@ -507,11 +516,11 @@
   <data name="Included" xml:space="preserve">
     <value>Inbegrepen</value>
   </data>
-  <data name="Includes Tutorials" xml:space="preserve">
-    <value>Inclusief handleidingen</value>
-  </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Omvat uitgebreide documentatie en praktische voorbeelden om u snel op weg te helpen.</value>
+  </data>
+  <data name="Includes Tutorials" xml:space="preserve">
+    <value>Inclusief handleidingen</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Geïntegreerd Bestandsbeheer</value>
@@ -525,8 +534,14 @@
   <data name="Interoperability" xml:space="preserve">
     <value>Interoperabiliteit</value>
   </data>
+  <data name="is Free Software" xml:space="preserve">
+    <value>is Gratis Software</value>
+  </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
     <value>Is Aiursoft Template gratis te gebruiken?</value>
+  </data>
+  <data name="java.time API available" xml:space="preserve">
+    <value>java.time API beschikbaar</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>Job Queue- en Planning-GUI</value>
@@ -549,12 +564,6 @@
   <data name="Lint Check" xml:space="preserve">
     <value>Lintcontrole</value>
   </data>
-  <data name="MIT Licence" xml:space="preserve">
-    <value>MIT-licentie</value>
-  </data>
-  <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
-  </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Hoog codekwaliteit behouden</value>
   </data>
@@ -566,6 +575,12 @@
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
     <value>Markdown naar HTML</value>
+  </data>
+  <data name="MIT Licence" xml:space="preserve">
+    <value>MIT-licentie</value>
+  </data>
+  <data name="MIT License" xml:space="preserve">
+    <value>MIT License</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modellen worden gevalideerd aan de client- en serverzijde op basis van gegevensannotaties.</value>
@@ -591,6 +606,15 @@
   <data name="Needs Celery + Flower" xml:space="preserve">
     <value>Vereist Celery + Flower</value>
   </data>
+  <data name="Needs complex authentication logic" xml:space="preserve">
+    <value>Vereist complexe authenticatielogica</value>
+  </data>
+  <data name="Needs config/plugins" xml:space="preserve">
+    <value>Vereist configuratie/plugins</value>
+  </data>
+  <data name="Needs django-health-check package" xml:space="preserve">
+    <value>Pakket django-health-check vereist</value>
+  </data>
   <data name="Needs ESLint/Prettier setup" xml:space="preserve">
     <value>Vereist ESLint/Prettier-configuratie</value>
   </data>
@@ -599,6 +623,9 @@
   </data>
   <data name="Needs Laravel Sail" xml:space="preserve">
     <value>Vereist Laravel Sail</value>
+  </data>
+  <data name="Needs manual configuration" xml:space="preserve">
+    <value>Vereist handmatige configuratie</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
     <value>Vereist Medialibrary</value>
@@ -612,23 +639,11 @@
   <data name="Needs Spring Security config" xml:space="preserve">
     <value>Vereist Spring Security-configuratie</value>
   </data>
-  <data name="Needs TypeORM or similar" xml:space="preserve">
-    <value>Vereist TypeORM of vergelijkbaar</value>
-  </data>
-  <data name="Needs complex authentication logic" xml:space="preserve">
-    <value>Vereist complexe authenticatielogica</value>
-  </data>
-  <data name="Needs config/plugins" xml:space="preserve">
-    <value>Vereist configuratie/plugins</value>
-  </data>
-  <data name="Needs django-health-check package" xml:space="preserve">
-    <value>Pakket django-health-check vereist</value>
-  </data>
-  <data name="Needs manual configuration" xml:space="preserve">
-    <value>Vereist handmatige configuratie</value>
-  </data>
   <data name="Needs third-party plugins" xml:space="preserve">
     <value>Vereist plugins van derden</value>
+  </data>
+  <data name="Needs TypeORM or similar" xml:space="preserve">
+    <value>Vereist TypeORM of vergelijkbaar</value>
   </data>
   <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
     <value>Geen achtergrondservice, geen watermerk op uw bureaublad en geen constante internetcontroles. Eenmaal geactiveerd, blijft uw AnduinOS 2 Pro-machine permanent gereed — zelfs volledig offline.</value>
@@ -639,17 +654,14 @@
   <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
     <value>Geen herinneringen, geen blokkades en volledige controle over de computers die van jou zijn.</value>
   </data>
-  <data name="OIDC &amp; SSO" xml:space="preserve">
-    <value>OIDC &amp; SSO</value>
-  </data>
-  <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM &amp; Migraties</value>
-  </data>
   <data name="Official Support Included" xml:space="preserve">
     <value>Officieel support inbegrepen</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Offline Geschikt</value>
+  </data>
+  <data name="OIDC &amp; SSO" xml:space="preserve">
+    <value>OIDC &amp; SSO</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Eén-klik-start</value>
@@ -672,6 +684,9 @@
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Organiseren &amp; Officiële Ondersteuning Krijgen</value>
   </data>
+  <data name="ORM &amp; Migrations" xml:space="preserve">
+    <value>ORM &amp; Migraties</value>
+  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Direct beschikbaar</value>
   </data>
@@ -687,11 +702,11 @@
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
     <value>Voorgeconfigureerde /healthz-en readiness-probes</value>
   </data>
-  <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Voorgeconfigureerde CI/CD-pijpleidingen specifiek voor GitLab.</value>
-  </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>Vooraf geconfigureerd en getest</value>
+  </data>
+  <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
+    <value>Voorgeconfigureerde CI/CD-pijpleidingen specifiek voor GitLab.</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Vooraf geconfigureerde pipelines voor dev/prod</value>
@@ -783,17 +798,17 @@
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Slimme donkere modus die automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
-  <data name="Standard OpenID" xml:space="preserve">
-    <value>Standaard OpenID</value>
-  </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Standaardimplementatie. Providers wisselen zonder compilatie.</value>
   </data>
-  <data name="Start Shipping Value." xml:space="preserve">
-    <value>Start met het leveren van waarde.</value>
+  <data name="Standard OpenID" xml:space="preserve">
+    <value>Standaard OpenID</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Start een nieuw project</value>
+  </data>
+  <data name="Start Shipping Value." xml:space="preserve">
+    <value>Start met het leveren van waarde.</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
     <value>Begin met een enkele &apos;docker run&apos; opdracht.</value>
@@ -807,14 +822,14 @@
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Strikte lintregels</value>
   </data>
-  <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Strikt eenheidstesting</value>
-  </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Strikte lintregels en nul waarschuwingen standaard.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>Strikt lintingregels met 0 waarschuwingen in het standaardproject.</value>
+  </data>
+  <data name="Strict Unit Testing" xml:space="preserve">
+    <value>Strikt eenheidstesting</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Sterk consistente linting</value>
@@ -822,11 +837,11 @@
   <data name="Studio Workstation" xml:space="preserve">
     <value>Studiowerkplek</value>
   </data>
-  <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
-    <value>Ondersteunt JetBrains Rider voor eenvoudige correcties van code-stijl.</value>
-  </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Ondersteunt zowel omgevingsvariabelen als database-gebaseerde instellingen, met automatische prioriteit voor omgevingsvariabelen voor naadloze overschrijvingen.</value>
+  </data>
+  <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
+    <value>Ondersteunt JetBrains Rider voor eenvoudige correcties van code-stijl.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Taakrunner</value>
@@ -849,14 +864,14 @@
   <data name="Testing module available" xml:space="preserve">
     <value>Testmodule beschikbaar</value>
   </data>
-  <data name="The Philosophy" xml:space="preserve">
-    <value>De filosofie</value>
-  </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>De definitieve, bewezen .NET enterprise basis. Van Auth tot AI, hebben we de lastige onderdelen opgelost, zodat u dat niet hoeft te doen.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>De navigatiebalk past zich automatisch aan op basis van gebruikersrollen en machtigingen.</value>
+  </data>
+  <data name="The Philosophy" xml:space="preserve">
+    <value>De filosofie</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>De template is gebouwd voor eenvoudige implementatie. Het bevat volledige Docker-ondersteuning, zodat je je app kunt containeriseren en overal kunt uitvoeren. Je kunt het ook direct implementeren naar IIS, Azure App Service of elke server die ASP.NET Core ondersteunt.</value>
@@ -867,11 +882,11 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Dit is een templateproject, waar we de verkenning beginnen...</value>
   </data>
-  <data name="TimeZoneInfo API available" xml:space="preserve">
-    <value>TimeZoneInfo API beschikbaar</value>
-  </data>
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Velden met tijdzone-informatie</value>
+  </data>
+  <data name="TimeZoneInfo API available" xml:space="preserve">
+    <value>TimeZoneInfo API beschikbaar</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Vertrouwd door productie-gebaseerde toepassingen, waaronder AnduinOS, StatHub en Warp. We delen deze code niet alleen; we draaien onze hele bedrijfsactiviteiten erop.</value>
@@ -942,11 +957,11 @@
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>Uw AnduinOS-apparaten,</value>
   </data>
-  <data name="Your Files Always Stay Yours" xml:space="preserve">
-    <value>Uw bestanden blijven altijd van u</value>
-  </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Uw bedrijfsgebruikers hoeven zich niet herhaaldelijk te registreren.</value>
+  </data>
+  <data name="Your Files Always Stay Yours" xml:space="preserve">
+    <value>Uw bestanden blijven altijd van u</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>
@@ -959,18 +974,6 @@
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>Geen Tolerantie Lint</value>
-  </data>
-  <data name="faster" xml:space="preserve">
-    <value>sneller</value>
-  </data>
-  <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>voor vragen of om problemen te melden.</value>
-  </data>
-  <data name="is Free Software" xml:space="preserve">
-    <value>is Gratis Software</value>
-  </data>
-  <data name="java.time API available" xml:space="preserve">
-    <value>java.time API beschikbaar</value>
   </data>
 
 </root>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Activation code redeemed and added to your account." xml:space="preserve">
+    <value>Код активации погашен и добавлен в ваш аккаунт.</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
+    <value>Название устройства обновлено.</value>
+  </data>
+  <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
+    <value>Устройство удалено. Теперь один слот доступен для другого компьютера.</value>
+  </data>
+  <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
+    <value>Введите действующий код активации из 20 символов (например, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
+    <value>Превью-коды можно вводить только непосредственно при установке AnduinOS или в разделе «О программе AnduinOS», они не могут быть привязаны к аккаунту.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
+    <value>Этот код активации был возвращен и больше не может быть использован.</value>
+  </data>
+  <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
+    <value>Этот код активации ещё не был активирован для продажи. Пожалуйста, проверьте код ещё раз или свяжитесь со службой поддержки.</value>
+  </data>
+  <data name="This activation code is already linked to another account." xml:space="preserve">
+    <value>Этот код активации уже привязан к другому аккаунту.</value>
+  </data>
+  <data name="This activation code is already linked to your account." xml:space="preserve">
+    <value>Этот код активации уже привязан к вашему аккаунту.</value>
+  </data>
+  <data name="This activation code is no longer valid." xml:space="preserve">
+    <value>Этот код активации больше недействителен.</value>
+  </data>
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>Мы не смогли найти этот код активации. Пожалуйста, проверьте правильность ввода и попробуйте снова.</value>
+  </data>
+  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
+    <value>Не удалось активировать этот код. Пожалуйста, попробуйте снова.</value>
+  </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>Не удалось удалить это устройство. Возможно, оно уже было удалено.</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>Не удалось обновить имя устройства. Попробуйте ещё раз.</value>
+  </data>
+
+</root>

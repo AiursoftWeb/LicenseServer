@@ -39,6 +39,12 @@
   <data name="Device" xml:space="preserve">
     <value>Enhed</value>
   </data>
+  <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Til blokerende problemer. Automatisk prioriteret, hvis der ikke er svaret efter {0} timer.</value>
+  </data>
+  <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
+    <value>Til generelle spørgsmål og fejlfinding. Prioriteres automatisk, hvis der ikke gives svar efter {0} timer.</value>
+  </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Gå til Mine licenser</value>
   </data>
@@ -47,6 +53,9 @@
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Sidst opdateret</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>tilbage</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Mine licenser</value>
@@ -93,6 +102,9 @@
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Standardkvota (aktuelle år)</value>
   </data>
+  <data name="Standard Tickets Left" xml:space="preserve">
+    <value>Standardtickets tilbage</value>
+  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -105,6 +117,9 @@
   <data name="Ticket" xml:space="preserve">
     <value>Ticket</value>
   </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Ticketkvoten fornyes</value>
+  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Tickethistorik</value>
   </data>
@@ -114,6 +129,9 @@
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Akut kvote (aktuelle år)</value>
   </data>
+  <data name="Urgent Tickets Left" xml:space="preserve">
+    <value>Kritiske tickets tilbage</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Gyldig frem til</value>
   </data>
@@ -122,9 +140,6 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Venter på dit svar</value>
-  </data>
-  <data name="left" xml:space="preserve">
-    <value>tilbage</value>
   </data>
 
 </root>

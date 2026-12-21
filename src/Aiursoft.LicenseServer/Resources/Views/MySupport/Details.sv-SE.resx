@@ -24,6 +24,9 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Tillbaka till ärenden</value>
   </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Stängd</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Skapad</value>
   </data>
@@ -33,6 +36,9 @@
   <data name="Download Attachment" xml:space="preserve">
     <value>Ladda ner bilaga</value>
   </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Pågår</value>
+  </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Senast uppdaterad</value>
   </data>
@@ -41,6 +47,12 @@
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Officiell support</value>
+  </data>
+  <data name="Open (Awaiting Support)" xml:space="preserve">
+    <value>Öppen (Väntar på support)</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Löst</value>
   </data>
   <data name="Send Reply" xml:space="preserve">
     <value>Skicka svar</value>
@@ -65,6 +77,9 @@
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Akut</value>
+  </data>
+  <data name="Waiting for Your Reply" xml:space="preserve">
+    <value>Väntar på ditt svar</value>
   </data>
   <data name="You" xml:space="preserve">
     <value>Du</value>

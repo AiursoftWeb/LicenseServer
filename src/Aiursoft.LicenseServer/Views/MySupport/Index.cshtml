@@ -3,6 +3,10 @@
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.Licensing
 @model Aiursoft.LicenseServer.Models.MySupportViewModels.IndexViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+}
 
 @{
     var urgentPct = Model.Quota.UrgentLimit > 0
@@ -50,7 +54,7 @@
 
 <div class="row g-3 mb-4">
     <div class="col-12 col-md-4 d-flex">
-        <div class="card w-100 mb-0">
+        <div class="card lp-card w-100 mb-0">
             <div class="card-body">
                 <div class="d-flex justify-content-between align-items-start mb-2">
                     <div>
@@ -64,7 +68,9 @@
                             <h4 class="mb-0 fw-semibold text-muted">@Localizer["Not Active"]</h4>
                         }
                     </div>
-                    <i class="text-primary" data-lucide="headphones"></i>
+                    <span class="lp-stat-icon @(Model.Quota.HasActiveSupport ? "lp-icon-success" : "lp-icon-server")">
+                        <i data-lucide="headphones"></i>
+                    </span>
                 </div>
                 @if (Model.Quota.SupportExpiresAtUtc.HasValue)
                 {
@@ -75,7 +81,7 @@
                     @if (Model.Quota.CurrentYearEndUtc.HasValue)
                     {
                         <div class="small text-muted mt-1">
-                            @Localizer["Current quota cycle ends"]
+                            @Localizer["Ticket allowance renews"]
                             <span class="fw-medium" data-utc-time="@Model.Quota.CurrentYearEndUtc.Value.ToHtmlDateTime()"></span>
                         </div>
                     }
@@ -91,13 +97,13 @@
     </div>
 
     <div class="col-12 col-md-4 d-flex">
-        <div class="card w-100 mb-0">
+        <div class="card lp-card w-100 mb-0">
             <div class="card-body">
                 <div class="d-flex justify-content-between align-items-baseline mb-2">
-                    <div class="text-muted small">@Localizer["Urgent Quota (Current Year)"]</div>
+                    <div class="text-muted small">@Localizer["Urgent Tickets Left"]</div>
                     <span class="fw-semibold">@Model.Quota.UrgentRemaining / @Model.Quota.UrgentLimit @Localizer["left"]</span>
                 </div>
-                <div class="progress mb-2" style="height: 8px;">
+                <div class="progress lp-progress mb-2">
                     <div class="progress-bar @(Model.Quota.UrgentRemaining == 0 ? "bg-danger" : "bg-warning")"
                          role="progressbar"
                          style="width: @urgentPct%;"
@@ -106,20 +112,20 @@
                          aria-valuemax="100"></div>
                 </div>
                 <div class="small text-muted">
-                    @Localizer["Auto-escalates to highest priority if unanswered for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
+                    @string.Format(CultureInfo.CurrentUICulture, Localizer["For blocking issues. Automatically prioritized if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                 </div>
             </div>
         </div>
     </div>
 
     <div class="col-12 col-md-4 d-flex">
-        <div class="card w-100 mb-0">
+        <div class="card lp-card w-100 mb-0">
             <div class="card-body">
                 <div class="d-flex justify-content-between align-items-baseline mb-2">
-                    <div class="text-muted small">@Localizer["Standard Quota (Current Year)"]</div>
+                    <div class="text-muted small">@Localizer["Standard Tickets Left"]</div>
                     <span class="fw-semibold">@Model.Quota.StandardRemaining / @Model.Quota.StandardLimit @Localizer["left"]</span>
                 </div>
-                <div class="progress mb-2" style="height: 8px;">
+                <div class="progress lp-progress mb-2">
                     <div class="progress-bar @(Model.Quota.StandardRemaining == 0 ? "bg-danger" : "bg-primary")"
                          role="progressbar"
                          style="width: @standardPct%;"
@@ -128,7 +134,7 @@
                          aria-valuemax="100"></div>
                 </div>
                 <div class="small text-muted">
-                    @Localizer["Auto-escalates if unanswered for"] @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h.
+                    @string.Format(CultureInfo.CurrentUICulture, Localizer["For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                 </div>
             </div>
         </div>
@@ -242,3 +248,8 @@ else
         </div>
     </div>
 }
+
+@* Localization keys referenced inside C# expressions so dotlang extracts them:
+   @Localizer["For blocking issues. Automatically prioritized if unanswered after {0} hours."]
+   @Localizer["For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours."]
+*@

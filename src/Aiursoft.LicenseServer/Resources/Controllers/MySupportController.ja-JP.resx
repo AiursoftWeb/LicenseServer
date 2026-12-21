@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
+    <value>新しいサポートチケットを開くには、有効な AnduinOS 2 Pro サポートプランが必要です。</value>
+  </data>
+  <data name="Description cannot exceed 8000 characters." xml:space="preserve">
+    <value>説明は8000文字を超えることはできません。</value>
+  </data>
+  <data name="Please describe the issue you are experiencing." xml:space="preserve">
+    <value>発生している問題についてご説明ください。</value>
+  </data>
+  <data name="Please enter a reply message before sending." xml:space="preserve">
+    <value>送信前に返信メッセージを入力してください。</value>
+  </data>
+  <data name="Please enter a subject for your request." xml:space="preserve">
+    <value>リクエストの件名を入力してください。</value>
+  </data>
+  <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
+    <value>返信メッセージは8000文字を超えることはできません。</value>
+  </data>
+  <data name="Something went wrong while updating your support ticket. Please try again." xml:space="preserve">
+    <value>サポートチケットの更新中に問題が発生しました。もう一度お試しください。</value>
+  </data>
+  <data name="Subject cannot exceed 200 characters." xml:space="preserve">
+    <value>件名は200文字を超えることはできません。</value>
+  </data>
+  <data name="Support ticket {0} has been created." xml:space="preserve">
+    <value>サポートチケット {0} が作成されました。</value>
+  </data>
+  <data name="Support ticket not found." xml:space="preserve">
+    <value>サポートチケットが見つかりません。</value>
+  </data>
+  <data name="The selected computer was not found under your account." xml:space="preserve">
+    <value>選択したコンピューターはアカウント内で見つかりませんでした。</value>
+  </data>
+  <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
+    <value>アップロードされた添付ファイルが無効です。ファイルを再度アップロードしてください。</value>
+  </data>
+  <data name="This ticket is closed and can no longer be updated." xml:space="preserve">
+    <value>このチケットはクローズ済みであり、これ以上更新できません。</value>
+  </data>
+  <data name="Ticket marked as resolved." xml:space="preserve">
+    <value>チケットは解決済みとしてマークされました。</value>
+  </data>
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+    <value>アップロードされた添付ファイルが見つかりませんでした。もう一度アップロードしてください。</value>
+  </data>
+  <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
+    <value>現在のサポート年度において、標準サポートチケットの{0}件をすべて使用済みです。</value>
+  </data>
+  <data name="You have used all {0} urgent support tickets for your current support year." xml:space="preserve">
+    <value>現在のサポート年度において、緊急サポートチケットの{0}件をすべて使用しました。</value>
+  </data>
+  <data name="Your reply has been sent." xml:space="preserve">
+    <value>返信が送信されました。</value>
+  </data>
+  <data name="Your request has been completed." xml:space="preserve">
+    <value>ご依頼が完了しました。</value>
+  </data>
+
+</root>

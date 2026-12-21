@@ -12,6 +12,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
@@ -25,7 +26,8 @@ public class MyLicensesController(
     LicenseManagementService licenseService,
     IPaddleSettingsProvider paddleSettingsProvider,
     PaddleWebhookService paddleWebhookService,
-    IOptions<LicensePoolOptions> poolOptions) : Controller
+    IOptions<LicensePoolOptions> poolOptions,
+    IStringLocalizer<MyLicensesController> localizer) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Features",
@@ -165,13 +167,27 @@ public class MyLicensesController(
 
         var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
         var result = await licenseService.RedeemCodeAsync(redeemCodeInput, user.Id, ip, cancellationToken);
+        var message = result.Status switch
+        {
+            LicenseRedeemStatus.Redeemed => localizer["Activation code redeemed and added to your account."].Value,
+            LicenseRedeemStatus.AlreadyBoundToCurrentUser => localizer["This activation code is already linked to your account."].Value,
+            LicenseRedeemStatus.InvalidFormat => localizer["Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)."].Value,
+            LicenseRedeemStatus.PreviewCodeNotRedeemable => localizer["Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account."].Value,
+            LicenseRedeemStatus.NotFound => localizer["We couldn't find that activation code. Please check for typos and try again."].Value,
+            LicenseRedeemStatus.NotIssued => localizer["This activation code has not been activated for sale yet. Please double-check your code or contact support."].Value,
+            LicenseRedeemStatus.Refunded => localizer["This activation code has been refunded and can no longer be redeemed."].Value,
+            LicenseRedeemStatus.Revoked => localizer["This activation code is no longer valid."].Value,
+            LicenseRedeemStatus.AlreadyBoundToAnotherAccount => localizer["This activation code is already linked to another account."].Value,
+            _ => localizer["We couldn't redeem that activation code. Please try again."].Value
+        };
+
         if (result.Success)
         {
-            TempData["StatusMessage"] = result.Message;
+            TempData["StatusMessage"] = message;
         }
         else
         {
-            TempData["ErrorMessage"] = result.Message;
+            TempData["ErrorMessage"] = message;
         }
 
         return RedirectToAction(nameof(Index));
@@ -191,8 +207,8 @@ public class MyLicensesController(
         var ok = await licenseService.RemoveDeviceAsync(
             licenseId, activationId, user.Id, allowAnyOwner: false, ip, cancellationToken);
         TempData[ok ? "StatusMessage" : "ErrorMessage"] = ok
-            ? "Device removed. The slot is now available for another computer."
-            : "Could not remove the specified device.";
+            ? localizer["Device removed. One slot is now available for another computer."].Value
+            : localizer["We couldn't remove that device. It may have already been removed."].Value;
         return RedirectToAction(nameof(Index));
     }
 
@@ -213,8 +229,8 @@ public class MyLicensesController(
         var ok = await licenseService.RenameDeviceAsync(
             licenseId, activationId, nickname, user.Id, allowAnyOwner: false, cancellationToken);
         TempData[ok ? "StatusMessage" : "ErrorMessage"] = ok
-            ? "Device name updated."
-            : "Could not update device name.";
+            ? localizer["Device name updated."].Value
+            : localizer["We couldn't update the device name. Please try again."].Value;
         return RedirectToAction(nameof(Index));
     }
 
