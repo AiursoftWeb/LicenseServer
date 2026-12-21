@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
@@ -73,6 +74,7 @@ public class MyLicensesController(
             PaddleEnvironmentName = paddle.EnvironmentName,
             PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
             PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
+            PaddleLocale = checkoutEnabled ? PaddleLocaleMapper.Resolve(CultureInfo.CurrentUICulture) : null,
             CurrentUserId = checkoutEnabled ? user.Id : null,
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = user.Email,
