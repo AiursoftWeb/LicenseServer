@@ -21,6 +21,9 @@
       <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Bir kez etkinleştirin. Sonsuza kadar çevrimdışı çalışır. Sıfır telemetri, sıfır filigran.</value>
   </data>
+  <data name="{0} days free" xml:space="preserve">
+    <value>{0} gün ücretsiz</value>
+  </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ geçerli vergiler</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Copied!" xml:space="preserve">
     <value>Kopyalandı!</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
   </data>
   <data name="Copy Code" xml:space="preserve">
     <value>Kodu Kopyala</value>
@@ -111,6 +117,9 @@
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>Aktivasyon kodumu nasıl alacağım? Sayfayı yenilemek veya kapatmak kodu kaybettirir mi?</value>
   </data>
+  <data name="How to activate" xml:space="preserve">
+    <value>Nasıl etkinleştirilir</value>
+  </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Bağımsız kurtarma ortamı.</value>
   </data>
@@ -144,11 +153,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Cihazlarım</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Hesap Gerekmez.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Hesap gerekmez — ekranda anında kod</value>
+  </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Hesap Gerekmez.</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Gerçek para tahsil edilmez. Test siparişleri, canlı faturalama kayıtlarından izole edilir.</value>
@@ -165,11 +174,17 @@
   <data name="One-time payment" xml:space="preserve">
     <value>Tek seferlik ödeme</value>
   </data>
+  <data name="Online checkout is opening soon." xml:space="preserve">
+    <value>Çevrimiçi ödeme kısa süre içinde açılacak.</value>
+  </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>Çevrimiçi ödeme geçişi geçici olarak kullanılamıyor.</value>
   </data>
   <data name="Only" xml:space="preserve">
     <value>Sadece</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen bir süre sonra tekrar deneyin.</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Test Modu</value>
@@ -177,8 +192,8 @@
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox Test Modu — Gerçek para tahsil edilmez</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen bir süre sonra tekrar deneyin.</value>
+  <data name="Paid licenses open right after the preview. Try all Pro features free for {0} days right now — no account or payment required." xml:space="preserve">
+    <value>Ücretli lisanslar önizleme bittikten hemen sonra açılıyor. Şimdi {0} gün boyunca tüm Pro özelliklerini ücretsiz deneyin — hesap veya ödeme gerekmez.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Ödeme (__TX__) tamamlandı, ancak onay beklenenden daha uzun sürüyor. Kodunuz çıkarıldığında, __EMAIL__ adresine de e-posta ile gönderilecek ve sayfayı yenilemeniz kodu kaybetmenize neden olmayacaktır. Şimdi kontrolü tekrar deneyebilir veya bu işlem kimliğiyle destek ekibiyle iletişime geçebilirsiniz.</value>
@@ -209,6 +224,9 @@
   </data>
   <data name="Product by" xml:space="preserve">
     <value>Ürün</value>
+  </data>
+  <data name="Public Preview" xml:space="preserve">
+    <value>Herkese Açık Önizleme</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Aktivasyon kodunuzu anında ekranda ve e-posta ile alın.</value>
@@ -252,23 +270,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Misafir Ödeme İşlemini Test Et (Bağlı Değil)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>En fazla 7 Aktif PC.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>En fazla 7 aktif bilgisayar</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>En fazla 7 Aktif PC.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Sertifikayı Görüntüle</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>AnduinOS 2 Pro Etkinleştirme Kodunuz Hazır</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Aktivasyon kodunuz, ödeme yapıldıktan birkaç saniye sonra bu sayfada doğrudan görüntülenir ve bir yedek kopyası ödeme adresinize e-posta ile gönderilir — sayfanın yenilenmesi veya kapatılması kodunuzu kaybettirmez. Giriş yaptıysanız, kod ayrıca Otomatik olarak Cihazlarım bölümünde saklanır.</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Aktivasyon kodunuz, ödeme yapıldıktan birkaç saniye sonra bu sayfada doğrudan görüntülenir ve bir yedek kopyası ödeme adresinize e-posta ile gönderilir — sayfanın yenilenmesi veya kapatılması kodunuzu kaybettirmez. Giriş yaptıysanız, kod ayrıca Otomatik olarak Cihazlarım bölümünde saklanır.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>AnduinOS 2 Pro Etkinleştirme Kodunuz Hazır</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>

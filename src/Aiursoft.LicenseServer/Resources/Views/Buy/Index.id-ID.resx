@@ -21,6 +21,9 @@
       <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktifkan sekali. Berfungsi offline selamanya. Nol telemetri, nol tanda air.</value>
   </data>
+  <data name="{0} days free" xml:space="preserve">
+    <value>{0} hari gratis</value>
+  </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ pajak yang berlaku</value>
   </data>
@@ -65,6 +68,9 @@
   </data>
   <data name="Copied!" xml:space="preserve">
     <value>Disalin!</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
   </data>
   <data name="Copy Code" xml:space="preserve">
     <value>Salin Kode</value>
@@ -111,6 +117,9 @@
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>Bagaimana cara saya menerima kode aktivasi? Apakah memperbarui atau menutup halaman akan membuatnya hilang?</value>
   </data>
+  <data name="How to activate" xml:space="preserve">
+    <value>Cara mengaktifkan</value>
+  </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Lingkungan pemulihan independen.</value>
   </data>
@@ -144,11 +153,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Perangkat Saya</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Tidak Perlu Akun.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Tidak perlu akun — kode instan di layar</value>
+  </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Tidak Perlu Akun.</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Tidak ada uang sungguhan yang dibebankan. Pesanan pengujian terisolasi dari catatan penagihan langsung.</value>
@@ -165,11 +174,17 @@
   <data name="One-time payment" xml:space="preserve">
     <value>Pembayaran sekali</value>
   </data>
+  <data name="Online checkout is opening soon." xml:space="preserve">
+    <value>Checkout online akan segera dibuka.</value>
+  </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>Pembayaran online sementara tidak tersedia.</value>
   </data>
   <data name="Only" xml:space="preserve">
     <value>Hanya</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Skrip checkout Paddle masih dimuat. Silakan coba lagi sebentar lagi.</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mode Uji Sandbox Paddle</value>
@@ -177,8 +192,8 @@
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Mode Uji Sandbox Paddle — Tidak ada uang sungguhan yang dipotong</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Skrip checkout Paddle masih dimuat. Silakan coba lagi sebentar lagi.</value>
+  <data name="Paid licenses open right after the preview. Try all Pro features free for {0} days right now — no account or payment required." xml:space="preserve">
+    <value>Lisensi berbayar dibuka tepat setelah pratinjau. Coba semua fitur Pro secara gratis selama {0} hari sekarang — tanpa perlu akun atau pembayaran.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Pembayaran (__TX__) selesai, tetapi konfirmasi memakan waktu lebih lama dari yang diharapkan. Setelah diterbitkan, kode Anda juga akan dikirimkan melalui email ke __EMAIL__, dan memperbarui halaman tidak akan menghilangkannya. Anda dapat mencoba memeriksa kembali sekarang atau menghubungi dukungan dengan ID transaksi ini.</value>
@@ -209,6 +224,9 @@
   </data>
   <data name="Product by" xml:space="preserve">
     <value>Produk oleh</value>
+  </data>
+  <data name="Public Preview" xml:space="preserve">
+    <value>Pratinjau Publik</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Terima kode aktivasi Anda secara instan di layar dan melalui email.</value>
@@ -252,23 +270,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Uji Checkout Tamu (Tidak Terikat)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Hingga 7 PC Aktif.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Hingga 7 komputer aktif</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Hingga 7 PC Aktif.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Lihat Sertifikat</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Kode Aktivasi AnduinOS 2 Pro Anda Sudah Siap</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Kode aktivasi Anda muncul langsung di halaman ini beberapa detik setelah pembayaran, dan salinan cadangan dikirimkan melalui email ke alamat checkout Anda — menyegarkan atau menutup halaman tidak akan membuatnya hilang. Jika Anda sudah masuk, kode tersebut juga disimpan secara otomatis di bawah Perangkat Saya.</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Kode aktivasi AnduinOS 2 Pro Anda telah diterbitkan!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Kode aktivasi Anda muncul langsung di halaman ini beberapa detik setelah pembayaran, dan salinan cadangan dikirimkan melalui email ke alamat checkout Anda — menyegarkan atau menutup halaman tidak akan membuatnya hilang. Jika Anda sudah masuk, kode tersebut juga disimpan secara otomatis di bawah Perangkat Saya.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Kode Aktivasi AnduinOS 2 Pro Anda Sudah Siap</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email pesanan Anda (__EMAIL__) telah dicatat. Pengiriman email mungkin membutuhkan waktu sebentar — silakan salin dan simpan kode Anda di atas.</value>

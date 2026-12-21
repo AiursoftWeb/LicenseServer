@@ -32,4 +32,10 @@ public class IndexViewModel : UiStackLayoutViewModel
     public string InitialClaimToken { get; set; } = string.Empty;
 
     public bool AutoOpenCheckout { get; set; }
+
+    public bool PreviewEnabled { get; set; }
+
+    public string PreviewActivationCode { get; set; } = string.Empty;
+
+    public int PreviewDurationDays { get; set; } = 30;
 }
