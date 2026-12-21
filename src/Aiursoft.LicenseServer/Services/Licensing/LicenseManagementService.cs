@@ -1047,7 +1047,7 @@ public class LicenseManagementService(
 
         license.OwnerUserId = targetUser.Id;
         license.BoundAtUtc = now;
-        if (!license.SupportStartAtUtc.HasValue)
+        if (license.Status == LicenseCodeStatus.Issued && !license.SupportStartAtUtc.HasValue)
         {
             license.SupportStartAtUtc = now;
             license.SupportExpiresAtUtc = now.AddYears(1);

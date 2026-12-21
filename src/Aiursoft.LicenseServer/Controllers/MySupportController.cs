@@ -227,7 +227,9 @@ public class MySupportController(
         model.Devices = await db.LicenseActivations
             .AsNoTracking()
             .Include(a => a.LicenseCode)
-            .Where(a => a.LicenseCode.OwnerUserId == userId && a.IsActive)
+            .Where(a => a.LicenseCode.OwnerUserId == userId &&
+                        a.LicenseCode.Status == LicenseCodeStatus.Issued &&
+                        a.IsActive)
             .OrderByDescending(a => a.LastActivatedAtUtc)
             .ToListAsync(cancellationToken);
         model.EscalationHours = (await alertCenterSettings.GetAsync()).EscalationThreshold.TotalHours;

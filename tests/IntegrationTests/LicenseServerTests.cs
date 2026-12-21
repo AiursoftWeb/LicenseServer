@@ -760,13 +760,23 @@ public class LicenseServerTests : TestBase
             Assert.IsTrue(lic.AuditLogs.Any(l => l.Action == "OwnerUnbound" && l.Detail.Contains("Ticket #1003 release")));
         }
 
-        // Re-bind to User A, then Revoke & Issue Replacement
+        // Re-bind to User A, activate a device on the old code, then Revoke & Issue Replacement
         var rebindAResp = await PostForm($"/Licenses/BindOwner/{originalLicenseId}", new Dictionary<string, string>
         {
             { "targetUserIdentifier", userAEmail },
             { "ownerReason", "Re-bind before replacement" }
         }, tokenUrl: $"/Licenses/Details/{originalLicenseId}");
         AssertRedirect(rebindAResp, $"/Licenses/Details/{originalLicenseId}");
+
+        var oldActResp = await PostJsonAsync("/api/pro/activate", new
+        {
+            code = originalCode,
+            hw_fingerprint_hash = "hw-revoked-old-device-1",
+            board_model_hash = "board-revoked-old-1",
+            motherboard_model = "ASUSTeK UX5406SA",
+            hostname = "leaked-pc"
+        });
+        Assert.AreEqual(HttpStatusCode.OK, oldActResp.StatusCode);
 
         // 5. Revoke & Replace
         var replaceResp = await PostForm($"/Licenses/RevokeAndReplace/{originalLicenseId}", new Dictionary<string, string>
@@ -810,5 +820,24 @@ public class LicenseServerTests : TestBase
         var newPrecheck = await PostJsonAsync("/api/pro/precheck", new { code = replacementCode });
         var newPrecheckJson = JObject.Parse(await newPrecheck.Content.ReadAsStringAsync());
         Assert.IsTrue(newPrecheckJson["eligible"]!.Value<bool>());
+
+        // 6. Verify User A's Dashboard, MyLicenses, and MySupport do NOT count the revoked key's old device as an active slot
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        var loginA = await PostForm("/Account/Login", new Dictionary<string, string>
+        {
+            { "EmailOrUserName", userAEmail },
+            { "Password", "Test-Password-123" }
+        }, tokenUrl: "/Account/Login");
+        AssertRedirect(loginA, "/Dashboard/Index");
+
+        var userADashHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/Dashboard/Index")).Content.ReadAsStringAsync());
+        Assert.Contains("9 device slots available", userADashHtml);
+        Assert.DoesNotContain("leaked-pc", userADashHtml);
+
+        var userALicHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync());
+        Assert.Contains("9 slots available", userALicHtml);
+
+        var userASupportHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/MySupport/Create")).Content.ReadAsStringAsync());
+        Assert.DoesNotContain("leaked-pc", userASupportHtml);
     }
 }
