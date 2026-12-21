@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>已签发的许可证无法退回库存，请改用“已吊销”或“已退款”。</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>无法绑定未发行的库存许可证。请先发行该许可证。</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>没有与该邮箱或用户名匹配的用户账户。</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>只有已签发且处于激活状态的许可证才能绑定或转移到账户。</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>只有已激活的已签发许可证才能被撤销并替换。</value>

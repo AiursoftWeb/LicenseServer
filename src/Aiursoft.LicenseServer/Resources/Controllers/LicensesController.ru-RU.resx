@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Уже выданный лицензионный ключ нельзя вернуть на склад. Вместо этого используйте статусы «Отозван» или «Возвращен».</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Нельзя привязать неиспользованную лицензию из запаса. Сначала выдайте лицензию.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Не найдена учётная запись пользователя с таким адресом электронной почты или именем пользователя.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Привязать или передать к аккаунту можно только активную выданную лицензию.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Отозвать и заменить можно только активную выданную лицензию.</value>

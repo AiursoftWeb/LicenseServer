@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Već izdana licenca ne može se vratiti na zalihe. Umjesto toga, koristite Opozvana ili Poništena.</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Nije moguće vezati neizdanu licencu iz zaliha. Prvo izdajte licencu.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Nijedan korisnički račun nije odgovarao toj e-mail adresi ili korisničkom imenu.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Samo aktivna izdana licenca može se vezati ili prenijeti na račun.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Samo aktivna izdana licenca može biti opozvana i zamijenjena.</value>

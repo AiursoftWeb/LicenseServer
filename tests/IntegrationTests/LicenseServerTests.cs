@@ -839,5 +839,131 @@ public class LicenseServerTests : TestBase
 
         var userASupportHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/MySupport/Create")).Content.ReadAsStringAsync());
         Assert.DoesNotContain("leaked-pc", userASupportHtml);
+
+        // Replacement (Issued) card appears BEFORE the old Revoked card on /MyLicenses
+        var newCardIdx = userALicHtml.IndexOf($"id=\"license-card-{replacementLicenseId}\"", StringComparison.Ordinal);
+        var oldCardIdx = userALicHtml.IndexOf($"id=\"license-card-{originalLicenseId}\"", StringComparison.Ordinal);
+        Assert.IsTrue(newCardIdx >= 0 && oldCardIdx >= 0 && newCardIdx < oldCardIdx,
+            "Active replacement license card should appear before historical revoked license card.");
+    }
+
+    [TestMethod]
+    public async Task HumanIntuitionInvariantsPreventStockRecyclingAndConfusingRevokedUi()
+    {
+        await EnsurePoolReadyAsync();
+
+        // Create a customer with a single refunded license (0 devices) and a second revoked license (1 device)
+        await RegisterAndLoginAsync();
+        string customerId;
+        string customerEmail;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var user = await db.Users.OrderByDescending(u => u.CreationTime).FirstAsync();
+            customerId = user.Id;
+            customerEmail = user.Email!;
+        }
+
+        int refundedLicenseId;
+        int revokedLicenseId;
+        int revokedActivationId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+            var lic1 = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Website, admin.Id, customerId, "Refund test", ipAddress: "127.0.0.1");
+            refundedLicenseId = lic1.Id;
+            await licenseService.UpdateLicenseControlAsync(
+                refundedLicenseId, LicenseCodeStatus.Refunded, 7, 45, "Customer refunded", admin.Id, "127.0.0.1");
+
+            var lic2 = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Gift, admin.Id, customerId, "Revoke test", ipAddress: "127.0.0.1");
+            revokedLicenseId = lic2.Id;
+            var act = await licenseService.ActivateAsync(lic2.Code, "fp-rev-lock-1", "bm-rev-lock-1", "ThinkPad T14", "rev-pc", "127.0.0.1");
+            Assert.IsTrue(act.Success);
+            revokedActivationId = (await db.LicenseActivations.SingleAsync(a => a.LicenseCodeId == revokedLicenseId)).Id;
+            await licenseService.UpdateLicenseControlAsync(
+                revokedLicenseId, LicenseCodeStatus.Revoked, 7, 45, "Abuse revocation", admin.Id, "127.0.0.1");
+        }
+
+        // 1. Customer with ONLY Refunded/Revoked licenses must NOT see "Ready for Your First Computer" on Dashboard or MyLicenses
+        var dashHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/Dashboard/Index")).Content.ReadAsStringAsync());
+        Assert.DoesNotContain("Ready for Your First Computer", dashHtml);
+
+        var myLicHtml = WebUtility.HtmlDecode(await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync());
+        Assert.DoesNotContain("Ready for Your First Computer", myLicHtml);
+        Assert.Contains("This license has been refunded and can no longer be used for new activations.", myLicHtml);
+
+        // 2. Regular customer CANNOT mutate devices on a Revoked license via crafted POST
+        var craftedRename = await PostForm("/MyLicenses/RenameDevice", new Dictionary<string, string>
+        {
+            { "licenseId", revokedLicenseId.ToString(System.Globalization.CultureInfo.InvariantCulture) },
+            { "activationId", revokedActivationId.ToString(System.Globalization.CultureInfo.InvariantCulture) },
+            { "nickname", "Hacked Name" }
+        }, tokenUrl: "/MyLicenses");
+        AssertRedirect(craftedRename, "/MyLicenses");
+
+        var craftedRemove = await PostForm("/MyLicenses/RemoveDevice", new Dictionary<string, string>
+        {
+            { "licenseId", revokedLicenseId.ToString(System.Globalization.CultureInfo.InvariantCulture) },
+            { "activationId", revokedActivationId.ToString(System.Globalization.CultureInfo.InvariantCulture) }
+        }, tokenUrl: "/MyLicenses");
+        AssertRedirect(craftedRemove, "/MyLicenses");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var actRow = await db.LicenseActivations.SingleAsync(a => a.Id == revokedActivationId);
+            Assert.IsTrue(actRow.IsActive, "Regular user must not be able to remove a device on a revoked license.");
+            Assert.IsNull(actRow.Nickname, "Regular user must not be able to rename a device on a revoked license.");
+        }
+
+        // 3. Admin checks: cannot recycle back to InStock, cannot bind Revoked/Refunded, CAN unbind Revoked, and sees RevokedReason
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/");
+        await LoginAsAdmin();
+
+        var detailsHtml = WebUtility.HtmlDecode(await (await Http.GetAsync($"/Licenses/Details/{revokedLicenseId}")).Content.ReadAsStringAsync());
+        Assert.Contains("Abuse revocation", detailsHtml);
+        Assert.DoesNotContain("value=\"InStock\"", detailsHtml);
+
+        // Returning an issued/revoked code back to InStock must be rejected server-side too
+        var recycleResp = await PostForm($"/Licenses/UpdateControl/{revokedLicenseId}", new Dictionary<string, string>
+        {
+            { "editStatus", nameof(LicenseCodeStatus.InStock) },
+            { "editMaxActiveDevices", "7" },
+            { "editMaxLifetimeDevices", "45" },
+            { "editReason", "Accidental stock return" }
+        }, tokenUrl: $"/Licenses/Details/{revokedLicenseId}");
+        AssertRedirect(recycleResp, $"/Licenses/Details/{revokedLicenseId}");
+        var afterRecycleHtml = WebUtility.HtmlDecode(await (await Http.GetAsync($"/Licenses/Details/{revokedLicenseId}")).Content.ReadAsStringAsync());
+        Assert.Contains("cannot be returned to stock", afterRecycleHtml);
+
+        // Admin cannot bind a Revoked license to a user
+        var bindRevokedResp = await PostForm($"/Licenses/BindOwner/{revokedLicenseId}", new Dictionary<string, string>
+        {
+            { "targetUserIdentifier", customerEmail },
+            { "ownerReason", "Should fail" }
+        }, tokenUrl: $"/Licenses/Details/{revokedLicenseId}");
+        AssertRedirect(bindRevokedResp, $"/Licenses/Details/{revokedLicenseId}");
+        var afterBindRevokedHtml = WebUtility.HtmlDecode(await (await Http.GetAsync($"/Licenses/Details/{revokedLicenseId}")).Content.ReadAsStringAsync());
+        Assert.Contains("Only an active issued license can be bound or transferred", afterBindRevokedHtml);
+
+        // Admin CAN still unbind a Revoked license to clear it from a customer's account
+        var unbindRevokedResp = await PostForm($"/Licenses/UnbindOwner/{revokedLicenseId}", new Dictionary<string, string>
+        {
+            { "ownerReason", "Clear dead license from customer view" }
+        }, tokenUrl: $"/Licenses/Details/{revokedLicenseId}");
+        AssertRedirect(unbindRevokedResp, $"/Licenses/Details/{revokedLicenseId}");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.SingleAsync(c => c.Id == revokedLicenseId);
+            Assert.AreEqual(LicenseCodeStatus.Revoked, lic.Status);
+            Assert.IsNull(lic.OwnerUserId);
+        }
     }
 }

@@ -68,7 +68,7 @@ public enum LicenseOwnerUpdateStatus
     Updated = 0,
     Unbound = 1,
     LicenseNotFound = 2,
-    LicenseInStock = 3,
+    LicenseNotIssued = 3,
     UserNotFound = 4,
     AlreadyUnbound = 5,
     AlreadyBoundToTargetUser = 6
@@ -78,6 +78,13 @@ public record LicenseOwnerUpdateResult(
     bool Success,
     LicenseOwnerUpdateStatus Status,
     string? TargetUserLabel = null);
+
+public enum LicenseControlUpdateStatus
+{
+    Updated = 0,
+    LicenseNotFound = 1,
+    CannotReturnToStock = 2
+}
 
 public enum LicenseReplaceStatus
 {
@@ -154,7 +161,11 @@ public class LicenseManagementService(
         {
             var nextCode = await db.LicenseCodes
                 .OrderBy(c => c.Id)
-                .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken)
+                .FirstOrDefaultAsync(
+                    c => c.Status == LicenseCodeStatus.InStock &&
+                         c.OwnerUserId == null &&
+                         c.IssuedAtUtc == null,
+                    cancellationToken)
                 ?? throw new InvalidOperationException("No available activation codes left in stock.");
 
             var now = DateTime.UtcNow;
@@ -853,7 +864,9 @@ public class LicenseManagementService(
             return false;
         }
 
-        if (!allowAnyOwner && activation.LicenseCode.OwnerUserId != actorUserId)
+        if (!allowAnyOwner &&
+            (activation.LicenseCode.OwnerUserId != actorUserId ||
+             activation.LicenseCode.Status != LicenseCodeStatus.Issued))
         {
             return false;
         }
@@ -898,7 +911,9 @@ public class LicenseManagementService(
             return false;
         }
 
-        if (!allowAnyOwner && activation.LicenseCode.OwnerUserId != actorUserId)
+        if (!allowAnyOwner &&
+            (activation.LicenseCode.OwnerUserId != actorUserId ||
+             activation.LicenseCode.Status != LicenseCodeStatus.Issued))
         {
             return false;
         }
@@ -908,7 +923,7 @@ public class LicenseManagementService(
         return true;
     }
 
-    public async Task<bool> UpdateLicenseControlAsync(
+    public async Task<LicenseControlUpdateStatus> UpdateLicenseControlAsync(
         int licenseId,
         LicenseCodeStatus status,
         int maxActiveDevices,
@@ -921,7 +936,12 @@ public class LicenseManagementService(
         var license = await db.LicenseCodes.FirstOrDefaultAsync(c => c.Id == licenseId, cancellationToken);
         if (license == null)
         {
-            return false;
+            return LicenseControlUpdateStatus.LicenseNotFound;
+        }
+
+        if (license.Status != LicenseCodeStatus.InStock && status == LicenseCodeStatus.InStock)
+        {
+            return LicenseControlUpdateStatus.CannotReturnToStock;
         }
 
         var oldStatus = license.Status;
@@ -958,7 +978,7 @@ public class LicenseManagementService(
         });
 
         await db.SaveChangesAsync(cancellationToken);
-        return true;
+        return LicenseControlUpdateStatus.Updated;
     }
 
     public async Task<int> ResetAllDevicesAsync(
@@ -1008,9 +1028,9 @@ public class LicenseManagementService(
             return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseNotFound);
         }
 
-        if (license.Status == LicenseCodeStatus.InStock)
+        if (license.Status != LicenseCodeStatus.Issued)
         {
-            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseInStock);
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseNotIssued);
         }
 
         var trimmedTarget = targetUserIdentifier?.Trim();
@@ -1141,7 +1161,11 @@ public class LicenseManagementService(
 
             var nextCode = await db.LicenseCodes
                 .OrderBy(c => c.Id)
-                .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
+                .FirstOrDefaultAsync(
+                    c => c.Status == LicenseCodeStatus.InStock &&
+                         c.OwnerUserId == null &&
+                         c.IssuedAtUtc == null,
+                    cancellationToken);
             if (nextCode == null)
             {
                 return new LicenseReplaceResult(false, LicenseReplaceStatus.OutOfStock);

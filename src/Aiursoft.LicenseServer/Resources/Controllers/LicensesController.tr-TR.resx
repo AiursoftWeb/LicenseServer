@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Zaten verilmiş bir lisans stokta geri dönememektedir. Bunun yerine İptal Edilen veya İade Edilen durumunu kullanın.</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Henüz düzenlenmemiş stok lisansı bağlanamaz. Önce lisansı düzenleyin.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>O e-posta veya kullanıcı adıyla eşleşen bir kullanıcı hesabı bulunamadı.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Yalnızca aktif ve çıkarılmış bir lisans bir hesaba bağlanabilir veya aktarılabilir.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Sadece aktif ve verilmiş bir lisans iptal edilip değiştirilebilir.</value>

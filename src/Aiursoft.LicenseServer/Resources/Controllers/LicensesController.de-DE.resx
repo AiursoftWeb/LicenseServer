@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Eine bereits ausgestellte Lizenz kann nicht wieder auf Lager gesetzt werden. Verwenden Sie stattdessen „Rückgängig“ oder „Erstattet“.</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Eine nicht ausgegebene Lagerlizenz kann nicht zugewiesen werden. Geben Sie die Lizenz zuerst aus.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Kein Benutzerkonto entsprach dieser E-Mail-Adresse oder diesem Benutzernamen.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Nur eine aktive, ausgestellte Lizenz kann einem Konto zugeordnet oder übertragen werden.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Nur eine aktive, ausgestellte Lizenz kann widerrufen und ersetzt werden.</value>

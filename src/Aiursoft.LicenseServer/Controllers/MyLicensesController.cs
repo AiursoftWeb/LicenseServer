@@ -49,7 +49,8 @@ public class MyLicensesController(
             .AsNoTracking()
             .Include(c => c.Activations.OrderByDescending(a => a.IsActive).ThenByDescending(a => a.LastActivatedAtUtc))
             .Where(c => c.OwnerUserId == user.Id)
-            .OrderByDescending(c => c.BoundAtUtc)
+            .OrderBy(c => c.Status == LicenseCodeStatus.Issued ? 0 : 1)
+            .ThenByDescending(c => c.BoundAtUtc)
             .ToListAsync(cancellationToken);
 
         var orders = await db.CommerceOrders

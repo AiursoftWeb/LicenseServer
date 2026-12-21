@@ -269,11 +269,17 @@ public class LicensesController(
         }
 
         var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
-        var ok = await licenseService.UpdateLicenseControlAsync(
+        var status = await licenseService.UpdateLicenseControlAsync(
             id, editStatus, editMaxActiveDevices, editMaxLifetimeDevices, editReason, user.Id, ip, cancellationToken);
-        if (!ok)
+        if (status == LicenseControlUpdateStatus.LicenseNotFound)
         {
             return NotFound();
+        }
+
+        if (status == LicenseControlUpdateStatus.CannotReturnToStock)
+        {
+            TempData["ErrorMessage"] = localizer["An already issued license cannot be returned to stock. Use Revoked or Refunded instead."].Value;
+            return RedirectToAction(nameof(Details), new { id });
         }
 
         TempData["StatusMessage"] = "License status and limits updated.";
@@ -346,7 +352,7 @@ public class LicensesController(
         {
             TempData["ErrorMessage"] = result.Status switch
             {
-                LicenseOwnerUpdateStatus.LicenseInStock => localizer["Cannot bind an unissued stock license. Issue the license first."].Value,
+                LicenseOwnerUpdateStatus.LicenseNotIssued => localizer["Only an active issued license can be bound or transferred to an account."].Value,
                 LicenseOwnerUpdateStatus.UserNotFound => localizer["No user account matched that email or username."].Value,
                 _ => localizer["Could not update license ownership."].Value
             };
