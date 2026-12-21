@@ -39,12 +39,6 @@
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>请描述您遇到的问题，并可选择性地附上日志或截图。</value>
   </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>例如：AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
-    <value>例如，AnduinOS 2.0.7 Pro</value>
-  </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>加密私有上传（最大 25 MB）。支持截图、日志文件、PDF 以及 ZIP/TAR 归档文件。</value>
   </data>
@@ -65,9 +59,6 @@
   </data>
   <data name="Redeem a License" xml:space="preserve">
     <value>兑换许可证</value>
-  </data>
-  <data name="remaining" xml:space="preserve">
-    <value>剩余</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA 与年度配额</value>
@@ -110,6 +101,15 @@
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>您需要拥有有效的 AnduinOS 2 Pro 支持计划才能提交新的支持工单。</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
+    <value>例如：AnduinOS 2.0.0 Pro (Resolute)</value>
+  </data>
+  <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
+    <value>例如，AnduinOS 2.0.7 Pro</value>
+  </data>
+  <data name="remaining" xml:space="preserve">
+    <value>剩余</value>
   </data>
 
 </root>

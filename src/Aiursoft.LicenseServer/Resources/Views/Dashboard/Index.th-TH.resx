@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>พื้นฐานที่ทันสมัย อุดมไปด้วยคุณสมบัติ และสามารถขยายได้สูงสำหรับเว็บแอปพลิเคชันถัดไปของคุณ</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>การแปลด้วยพลังปัญญาประดิษฐ์</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>รหัสเปิดใช้งาน</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>อุปกรณ์ที่ใช้งานอยู่</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>การแปลด้วยพลังปัญญาประดิษฐ์</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>คอมพิวเตอร์ AnduinOS 2 Pro ทั้งหมดของคุณในที่เดียว</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>การอ้างอิงทั้งหมดจะถูกลงทะเบียนโดยอัตโนมัติและพร้อมใช้งานเสมอผ่านการฉีดคอนสตรัคเตอร์</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>คอมพิวเตอร์ AnduinOS 2 Pro ทั้งหมดของคุณในที่เดียว</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>การตรวจสอบความสอดคล้อง</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>วันคงเหลือ</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>เดสก์ท็อป</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>พัฒนาเฉพาะในเวลา UTC โดยระบบจะแปลงและแสดงวันที่โดยอัตโนมัติเป็นเขตเวลาท้องถิ่นของผู้ใช้</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>ช่องอุปกรณ์พร้อมใช้งาน</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>พร้อมใช้งานด้วย Docker</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>แลกใช้รหัสเปิดใช้งาน</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>ใช้รหัสเปิดใช้งานเพื่อเชื่อมต่อคอมพิวเตอร์ของคุณ</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>ใช้รหัส</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>ใช้รหัสเปิดใช้งานเพื่อเชื่อมต่อคอมพิวเตอร์ของคุณ</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>การออกแบบที่ตอบสนอง</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>อุปกรณ์ของคุณ</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>วันคงเหลือ</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>ช่องอุปกรณ์พร้อมใช้งาน</value>
   </data>
 
 </root>

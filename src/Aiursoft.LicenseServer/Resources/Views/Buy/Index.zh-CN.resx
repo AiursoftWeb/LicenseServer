@@ -132,11 +132,11 @@
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>在线结账暂未开启。</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle 结账脚本仍在加载中，请稍候重试。</value>
-  </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle 沙盒测试模式 · 不会扣真钱</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 结账脚本仍在加载中，请稍候重试。</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>付款（__TX__）已完成，签发确认比预期略慢。签发后激活码也会同步发送至 __EMAIL__，刷新或关闭页面不会丢失；您可点击右侧按钮立即重试查询，或凭此交易号联系客服。</value>
@@ -204,14 +204,14 @@
   <data name="View Certificate" xml:space="preserve">
     <value>查看证书</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>支付完成后几秒内页面会自动显示激活码，同时系统会发送备份邮件到您的结账邮箱；刷新或关闭页面不会丢失激活码。如果您已登录账户，激活码还会自动保存到「我的设备」。</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发！</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>支付完成后几秒内页面会自动显示激活码，同时系统会发送备份邮件到您的结账邮箱；刷新或关闭页面不会丢失激活码。如果您已登录账户，激活码还会自动保存到「我的设备」。</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>

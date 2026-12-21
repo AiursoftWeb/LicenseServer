@@ -18,13 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} actief</value>
-  </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} beschikbare slots</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standaard / jr</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -41,9 +35,6 @@
   </data>
   <data name="Active" xml:space="preserve">
     <value>actief</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>actieve licentie(s)</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Actieve Pro-licenties</value>
@@ -90,9 +81,6 @@
   <data name="Date" xml:space="preserve">
     <value>Datum</value>
   </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>dagen resterend</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Bureaublad</value>
   </data>
@@ -102,14 +90,8 @@
   <data name="Device Name" xml:space="preserve">
     <value>Apparaatnaam</value>
   </data>
-  <data name="device slots" xml:space="preserve">
-    <value>apparaatslots</value>
-  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Apparaatgebruik</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>bijv. Studio-werkstation, werk-laptop</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Voer een activeringscode in tijdens de installatie van AnduinOS 2 Pro of in Over AnduinOS. Elke geactiveerde computer over al uw licenties heen verschijnt hier.</value>
@@ -146,9 +128,6 @@
   </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactief</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>incl. btw</value>
   </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Inclusief 4 urgente en 25 standaard officiële ondersteuningsverzoeken per actief ondersteuningsjaar zodra een Pro-licentie is ingewisseld.</value>
@@ -195,9 +174,6 @@
   <data name="Not Active Yet" xml:space="preserve">
     <value>Nog niet actief</value>
   </data>
-  <data name="of" xml:space="preserve">
-    <value>van</value>
-  </data>
   <data name="Official Support" xml:space="preserve">
     <value>Officiële ondersteuning</value>
   </data>
@@ -216,11 +192,11 @@
   <data name="Order ID" xml:space="preserve">
     <value>Bestel-ID</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Het Paddle-checkoutscript wordt nog geladen. Probeer het over een moment opnieuw.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Testmodus</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Het Paddle-checkoutscript wordt nog geladen. Probeer het over een moment opnieuw.</value>
   </data>
   <data name="Partially Refunded" xml:space="preserve">
     <value>Gedeeltelijk terugbetaald</value>
@@ -258,11 +234,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Activatiecode inwisselen</value>
   </data>
-  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
-    <value>Los een AnduinOS 2 Pro-activatiecode in om tot 7 actieve apparaatslots te ontgrendelen.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Code inwisselen</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>Los een AnduinOS 2 Pro-activatiecode in om tot 7 actieve apparaatslots te ontgrendelen.</value>
   </data>
   <data name="Refunded" xml:space="preserve">
     <value>Gerefondeerd</value>
@@ -300,9 +276,6 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>Volledige code tonen of verbergen</value>
   </data>
-  <data name="slots available" xml:space="preserve">
-    <value>vrije slots</value>
-  </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
   </data>
@@ -333,11 +306,11 @@
   <data name="Valid through" xml:space="preserve">
     <value>Geldig tot</value>
   </data>
-  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>Bekijk of druk het officiële authenticiteitscertificaat af</value>
-  </data>
   <data name="View Support" xml:space="preserve">
     <value>Bekijk ondersteuning</value>
+  </data>
+  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
+    <value>Bekijk of druk het officiële authenticiteitscertificaat af</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtuele machine</value>
@@ -347,6 +320,33 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-activatiecode is uitgegeven! Herladen...</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>actieve licentie(s)</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>dagen resterend</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>apparaatslots</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>bijv. Studio-werkstation, werk-laptop</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>incl. btw</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>van</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>vrije slots</value>
+  </data>
+  <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} actief</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} beschikbare slots</value>
   </data>
 
 </root>

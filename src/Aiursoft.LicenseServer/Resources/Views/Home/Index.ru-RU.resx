@@ -39,6 +39,15 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Современная, многофункциональная и легко расширяемая основа для вашего следующего веб-приложения.</value>
   </data>
+  <data name="AI Driven Translation" xml:space="preserve">
+    <value>Перевод на основе ИИ</value>
+  </data>
+  <data name="AI Readable" xml:space="preserve">
+    <value>AI-читаемый</value>
+  </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Переводы на основе ИИ</value>
+  </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
     <value>Достигайте большего с Aiursoft Template</value>
   </data>
@@ -59,15 +68,6 @@
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>Сайт администратора включен</value>
-  </data>
-  <data name="AI Driven Translation" xml:space="preserve">
-    <value>Перевод на основе ИИ</value>
-  </data>
-  <data name="AI Readable" xml:space="preserve">
-    <value>AI-читаемый</value>
-  </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Переводы на основе ИИ</value>
   </data>
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
@@ -99,11 +99,11 @@
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
   </data>
-  <data name="Auto compression and privacy" xml:space="preserve">
-    <value>Автоматическое сжатие и конфиденциальность</value>
-  </data>
   <data name="Auto Deployment" xml:space="preserve">
     <value>Автоматическая развертка</value>
+  </data>
+  <data name="Auto compression and privacy" xml:space="preserve">
+    <value>Автоматическое сжатие и конфиденциальность</value>
   </data>
   <data name="Automatic AI localization in 29 languages." xml:space="preserve">
     <value>Автоматическая локализация с помощью ИИ на 29 языках.</value>
@@ -168,17 +168,11 @@
   <data name="Built-in" xml:space="preserve">
     <value>Встроенная</value>
   </data>
-  <data name="Built-in administration panel" xml:space="preserve">
-    <value>Встроенная панель администрирования</value>
-  </data>
   <data name="Built-in Auth" xml:space="preserve">
     <value>Встроенная аутентификация</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
     <value>Встроенный интерфейс очереди задач</value>
-  </data>
-  <data name="Built-in method-level security" xml:space="preserve">
-    <value>Встроенная безопасность на уровне методов</value>
   </data>
   <data name="Built-in OAuth2/OIDC client support" xml:space="preserve">
     <value>Встроенная поддержка клиента OAuth2/OIDC</value>
@@ -192,14 +186,20 @@
   <data name="Built-in Roslyn Analyzers" xml:space="preserve">
     <value>Встроенные анализаторы Roslyn</value>
   </data>
+  <data name="Built-in User Management" xml:space="preserve">
+    <value>Встроенное управление пользователями</value>
+  </data>
+  <data name="Built-in administration panel" xml:space="preserve">
+    <value>Встроенная панель администрирования</value>
+  </data>
+  <data name="Built-in method-level security" xml:space="preserve">
+    <value>Встроенная безопасность на уровне методов</value>
+  </data>
   <data name="Built-in timezone configuration" xml:space="preserve">
     <value>Встроенная настройка часовых поясов</value>
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Встроенная поддержка часовых поясов с USE_TZ</value>
-  </data>
-  <data name="Built-in User Management" xml:space="preserve">
-    <value>Встроенное управление пользователями</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Купить AnduinOS 2 Pro</value>
@@ -255,14 +255,14 @@
   <data name="Custom development required" xml:space="preserve">
     <value>Требуется индивидуальная разработка</value>
   </data>
+  <data name="Dashboard Website" xml:space="preserve">
+    <value>Веб-сайт панели управления</value>
+  </data>
   <data name="Dashboard for background and scheduled tasks" xml:space="preserve">
     <value>Панель управления для фоновых и запланированных задач</value>
   </data>
   <data name="Dashboard for background tasks" xml:space="preserve">
     <value>Панель управления фоновыми задачами</value>
-  </data>
-  <data name="Dashboard Website" xml:space="preserve">
-    <value>Веб-сайт панели управления</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
     <value>Соответствие и безопасность с первого дня</value>
@@ -294,14 +294,14 @@
   <data name="Dev Sandbox VM" xml:space="preserve">
     <value>Тестовая VM для разработки</value>
   </data>
+  <data name="DevOps Native" xml:space="preserve">
+    <value>DevOps-совместимый</value>
+  </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Разрабатывайте исключительно в UTC, в то время как система автоматически преобразует и отображает даты в локальном времени пользователя.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Опыт разработчика</value>
-  </data>
-  <data name="DevOps Native" xml:space="preserve">
-    <value>DevOps-совместимый</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Страница обсуждений</value>
@@ -369,9 +369,6 @@
   <data name="FAQ" xml:space="preserve">
     <value>ЧАВО</value>
   </data>
-  <data name="faster" xml:space="preserve">
-    <value>быстрее</value>
-  </data>
   <data name="Feature tests available" xml:space="preserve">
     <value>Доступны функциональные тесты</value>
   </data>
@@ -396,9 +393,6 @@
   <data name="Flexible API" xml:space="preserve">
     <value>Гибкая API</value>
   </data>
-  <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>по любым вопросам или для сообщения о проблемах.</value>
-  </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
     <value>Основатель и архитектор компании Aiursoft</value>
   </data>
@@ -408,11 +402,11 @@
   <data name="Free" xml:space="preserve">
     <value>Бесплатно</value>
   </data>
-  <data name="Free for Commercial Use" xml:space="preserve">
-    <value>Бесплатно для коммерческого использования</value>
-  </data>
   <data name="Free Software" xml:space="preserve">
     <value>Свободное программное обеспечение</value>
+  </data>
+  <data name="Free for Commercial Use" xml:space="preserve">
+    <value>Бесплатно для коммерческого использования</value>
   </data>
   <data name="Frequently asked questions" xml:space="preserve">
     <value>Часто задаваемые вопросы</value>
@@ -432,11 +426,11 @@
   <data name="Fully Offline" xml:space="preserve">
     <value>Полностью автономно</value>
   </data>
-  <data name="Generic configuration" xml:space="preserve">
-    <value>Общая конфигурация</value>
-  </data>
   <data name="Generic Dockerfile only" xml:space="preserve">
     <value>Только общий Dockerfile</value>
+  </data>
+  <data name="Generic configuration" xml:space="preserve">
+    <value>Общая конфигурация</value>
   </data>
   <data name="Get Started in Three Easy Steps" xml:space="preserve">
     <value>Начните работу в три простых шага</value>
@@ -453,11 +447,11 @@
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Масштабируйтесь по всему миру без дополнительных усилий.</value>
   </data>
-  <data name="Go to dashboard" xml:space="preserve">
-    <value>Перейти в панель управления</value>
-  </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>Перейти к моим устройствам</value>
+  </data>
+  <data name="Go to dashboard" xml:space="preserve">
+    <value>Перейти в панель управления</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Обрабатывайте повторяющиеся задачи, такие как очистка и синхронизация, с помощью комплексного графического интерфейса для мониторинга истории выполнения и журналов.</value>
@@ -468,14 +462,14 @@
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Ручная реализация на основе политик</value>
   </data>
-  <data name="Health check package available" xml:space="preserve">
-    <value>Пакет для проверки доступности доступен</value>
-  </data>
   <data name="Health Checks &amp; Probes" xml:space="preserve">
     <value>Проверки работоспособности и зондирование</value>
   </data>
   <data name="Health Checks middleware available" xml:space="preserve">
     <value>Доступен middleware для проверок состояния</value>
+  </data>
+  <data name="Health check package available" xml:space="preserve">
+    <value>Пакет для проверки доступности доступен</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Здравствуй, мир!</value>
@@ -495,14 +489,14 @@
   <data name="Horizon included" xml:space="preserve">
     <value>Horizon включен</value>
   </data>
+  <data name="How It Works" xml:space="preserve">
+    <value>Как это работает</value>
+  </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>Как я могу получить поддержку?</value>
   </data>
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Как развернуть моё приложение?</value>
-  </data>
-  <data name="How It Works" xml:space="preserve">
-    <value>Как это работает</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Я создал шаблон Aiursoft, потому что устал настраивать одни и те же пайплайны Auth, Log и CI/CD для каждого нового корпоративного проекта. Это не просто шаблон; это кристаллизованные лучшие практики, накопленные за годы работы в высоконагруженных продакшн-средах. Это позволяет моей команде пропустить скучную настройку и сразу перейти к бизнес-логике.</value>
@@ -516,11 +510,11 @@
   <data name="Included" xml:space="preserve">
     <value>Включено</value>
   </data>
-  <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>Включает обширную документацию и практические примеры для быстрого начала работы.</value>
-  </data>
   <data name="Includes Tutorials" xml:space="preserve">
     <value>Содержит руководства</value>
+  </data>
+  <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
+    <value>Включает обширную документацию и практические примеры для быстрого начала работы.</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>Интегрированное управление файлами</value>
@@ -534,14 +528,8 @@
   <data name="Interoperability" xml:space="preserve">
     <value>Взаимодействие</value>
   </data>
-  <data name="is Free Software" xml:space="preserve">
-    <value>является бесплатным программным обеспечением</value>
-  </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
     <value>Бесплатно ли использовать Aiursoft Template?</value>
-  </data>
-  <data name="java.time API available" xml:space="preserve">
-    <value>Доступен API java.time</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>Интерфейс управления очередью заданий и планировщиком</value>
@@ -564,6 +552,12 @@
   <data name="Lint Check" xml:space="preserve">
     <value>Проверка линт-кода</value>
   </data>
+  <data name="MIT Licence" xml:space="preserve">
+    <value>Лицензия MIT</value>
+  </data>
+  <data name="MIT License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Поддерживайте высокое качество кода</value>
   </data>
@@ -575,12 +569,6 @@
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
     <value>Markdown в HTML</value>
-  </data>
-  <data name="MIT Licence" xml:space="preserve">
-    <value>Лицензия MIT</value>
-  </data>
-  <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Модели проверяются на стороне клиента и сервера на основе аннотаций данных.</value>
@@ -606,15 +594,6 @@
   <data name="Needs Celery + Flower" xml:space="preserve">
     <value>Требуется Celery + Flower</value>
   </data>
-  <data name="Needs complex authentication logic" xml:space="preserve">
-    <value>Требуется сложная логика аутентификации</value>
-  </data>
-  <data name="Needs config/plugins" xml:space="preserve">
-    <value>Требуется настройка/плагины</value>
-  </data>
-  <data name="Needs django-health-check package" xml:space="preserve">
-    <value>Требуется пакет django-health-check</value>
-  </data>
   <data name="Needs ESLint/Prettier setup" xml:space="preserve">
     <value>Требуется настройка ESLint/Prettier</value>
   </data>
@@ -623,9 +602,6 @@
   </data>
   <data name="Needs Laravel Sail" xml:space="preserve">
     <value>Требуется Laravel Sail</value>
-  </data>
-  <data name="Needs manual configuration" xml:space="preserve">
-    <value>Требуется ручная настройка</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
     <value>Требуется Medialibrary</value>
@@ -639,11 +615,23 @@
   <data name="Needs Spring Security config" xml:space="preserve">
     <value>Требуется конфигурация Spring Security</value>
   </data>
-  <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Требуется сторонние плагины</value>
-  </data>
   <data name="Needs TypeORM or similar" xml:space="preserve">
     <value>Требуется TypeORM или аналог</value>
+  </data>
+  <data name="Needs complex authentication logic" xml:space="preserve">
+    <value>Требуется сложная логика аутентификации</value>
+  </data>
+  <data name="Needs config/plugins" xml:space="preserve">
+    <value>Требуется настройка/плагины</value>
+  </data>
+  <data name="Needs django-health-check package" xml:space="preserve">
+    <value>Требуется пакет django-health-check</value>
+  </data>
+  <data name="Needs manual configuration" xml:space="preserve">
+    <value>Требуется ручная настройка</value>
+  </data>
+  <data name="Needs third-party plugins" xml:space="preserve">
+    <value>Требуется сторонние плагины</value>
   </data>
   <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
     <value>Нет фонового сервиса, нет водяного знака на рабочем столе и нет постоянных проверок подключения к интернету. После активации ваш компьютер с AnduinOS 2 Pro остаётся готовым к работе навсегда — даже полностью в автономном режиме.</value>
@@ -654,14 +642,17 @@
   <data name="No nags, no lockouts, and full control over the computers you own." xml:space="preserve">
     <value>Без напоминаний, без блокировок и полный контроль над компьютерами, которые принадлежат вам.</value>
   </data>
+  <data name="OIDC &amp; SSO" xml:space="preserve">
+    <value>OIDC &amp; SSO</value>
+  </data>
+  <data name="ORM &amp; Migrations" xml:space="preserve">
+    <value>ORM и миграции</value>
+  </data>
   <data name="Official Support Included" xml:space="preserve">
     <value>Включена официальная поддержка</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Работа в автономном режиме</value>
-  </data>
-  <data name="OIDC &amp; SSO" xml:space="preserve">
-    <value>OIDC &amp; SSO</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
     <value>Одно нажатие для запуска</value>
@@ -684,9 +675,6 @@
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Организация и официальная поддержка</value>
   </data>
-  <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>ORM и миграции</value>
-  </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Встроенный функционал</value>
   </data>
@@ -702,11 +690,11 @@
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
     <value>Предварительно настроенные зонды /healthz и готовности</value>
   </data>
-  <data name="Pre-configured and tested" xml:space="preserve">
-    <value>Предварительно настроено и протестировано</value>
-  </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
     <value>Преднастроенные пайплайны CI/CD специально для GitLab.</value>
+  </data>
+  <data name="Pre-configured and tested" xml:space="preserve">
+    <value>Предварительно настроено и протестировано</value>
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Готовые конвейеры для dev/prod</value>
@@ -798,17 +786,17 @@
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Умный тёмный режим, который автоматически подстраивается под системные настройки пользователя.</value>
   </data>
-  <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
-    <value>Стандартная реализация. Переключение поставщиков без компиляции.</value>
-  </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>Standard OpenID</value>
   </data>
-  <data name="Start a new project" xml:space="preserve">
-    <value>Начать новый проект</value>
+  <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
+    <value>Стандартная реализация. Переключение поставщиков без компиляции.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
     <value>Начните доставку ценности.</value>
+  </data>
+  <data name="Start a new project" xml:space="preserve">
+    <value>Начать новый проект</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
     <value>Начните с одной команды &apos;docker run&apos;.</value>
@@ -822,14 +810,14 @@
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Строгие правила линтинга</value>
   </data>
+  <data name="Strict Unit Testing" xml:space="preserve">
+    <value>Строгие юнит-тесты</value>
+  </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
     <value>Строгие правила линтинга и нулевое количество предупреждений по умолчанию.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>Строгие правила линтинга с 0 предупреждений в проекте по умолчанию.</value>
-  </data>
-  <data name="Strict Unit Testing" xml:space="preserve">
-    <value>Строгие юнит-тесты</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Сильно согласованный линтинг</value>
@@ -837,11 +825,11 @@
   <data name="Studio Workstation" xml:space="preserve">
     <value>Студийная рабочая станция</value>
   </data>
-  <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Поддерживает как переменные среды, так и настройки, хранящиеся в базе данных, при этом переменные среды имеют приоритет для бесшовной замены.</value>
-  </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Поддерживает JetBrains Rider для простого исправления стиля кода.</value>
+  </data>
+  <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
+    <value>Поддерживает как переменные среды, так и настройки, хранящиеся в базе данных, при этом переменные среды имеют приоритет для бесшовной замены.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Планировщик задач</value>
@@ -864,14 +852,14 @@
   <data name="Testing module available" xml:space="preserve">
     <value>Доступен модуль тестирования</value>
   </data>
+  <data name="The Philosophy" xml:space="preserve">
+    <value>Философия</value>
+  </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>Окончательная, проверенная на практике основа для корпоративных решений на .NET. От аутентификации до искусственного интеллекта — мы уже решили сложные задачи, чтобы вы не тратили на это время.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Панель навигации автоматически настраивается в зависимости от ролей и разрешений пользователя.</value>
-  </data>
-  <data name="The Philosophy" xml:space="preserve">
-    <value>Философия</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Шаблон создан для простого развертывания. Он включает полную поддержку Docker, что позволяет контейнеризировать ваше приложение и запускать его где угодно. Вы также можете развернуть его напрямую в IIS, Azure App Service или на любом сервере, который поддерживает ASP.NET Core.</value>
@@ -882,11 +870,11 @@
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Это шаблонный проект, с которого мы начинаем путешествие...</value>
   </data>
-  <data name="Timezone-aware fields" xml:space="preserve">
-    <value>Поля с учетом часового пояса</value>
-  </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>Доступен API TimeZoneInfo</value>
+  </data>
+  <data name="Timezone-aware fields" xml:space="preserve">
+    <value>Поля с учетом часового пояса</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Надёжно проверено приложениями промышленного уровня, включая AnduinOS, StatHub и Warp. Мы не просто делимся этим кодом; мы используем его для ведения всей своей бизнес-деятельности.</value>
@@ -957,11 +945,11 @@
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>Ваши устройства AnduinOS,</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
-    <value>Вам не нужно повторно регистрировать пользователей вашей компании.</value>
-  </data>
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>Ваши файлы всегда остаются вашими</value>
+  </data>
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+    <value>Вам не нужно повторно регистрировать пользователей вашей компании.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>
@@ -974,6 +962,18 @@
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>Строгий линтинг без исключений</value>
+  </data>
+  <data name="faster" xml:space="preserve">
+    <value>быстрее</value>
+  </data>
+  <data name="for any inquiries or to report issues." xml:space="preserve">
+    <value>по любым вопросам или для сообщения о проблемах.</value>
+  </data>
+  <data name="is Free Software" xml:space="preserve">
+    <value>является бесплатным программным обеспечением</value>
+  </data>
+  <data name="java.time API available" xml:space="preserve">
+    <value>Доступен API java.time</value>
   </data>
 
 </root>

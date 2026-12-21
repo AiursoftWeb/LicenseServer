@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Une base moderne, riche en fonctionnalités et hautement extensible pour votre prochaine application web.</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Traductions par IA</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Code d&apos;activation</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Appareils actifs</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traductions par IA</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Tous vos ordinateurs AnduinOS 2 Pro au même endroit</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Toutes les dépendances sont automatiquement enregistrées et toujours disponibles via l&apos;injection de constructeur.</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Tous vos ordinateurs AnduinOS 2 Pro au même endroit</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validation de cohérence</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>jours restants</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Poste de travail</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Développez exclusivement en UTC, tandis que le système convertit et affiche automatiquement les dates dans le fuseau horaire local de l&apos;utilisateur.</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>emplacements d&apos;appareils disponibles</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Conteneurisé pour le déploiement</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Réduire le code d&apos;activation</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Utilisez un code d’activation pour associer vos PC.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Utiliser le code</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Utilisez un code d’activation pour associer vos PC.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Conception adaptative</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Vos appareils</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>jours restants</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>emplacements d&apos;appareils disponibles</value>
   </data>
 
 </root>

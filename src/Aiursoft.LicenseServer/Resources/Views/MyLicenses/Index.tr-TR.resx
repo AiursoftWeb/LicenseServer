@@ -18,13 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} aktif</value>
-  </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} slot kullanılabilir</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standart / yıl</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -41,9 +35,6 @@
   </data>
   <data name="Active" xml:space="preserve">
     <value>aktif</value>
-  </data>
-  <data name="active license(s)" xml:space="preserve">
-    <value>aktif lisans(lar)</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Aktif Pro Lisanslar</value>
@@ -90,9 +81,6 @@
   <data name="Date" xml:space="preserve">
     <value>Tarih</value>
   </data>
-  <data name="days remaining" xml:space="preserve">
-    <value>gün kaldı</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Masaüstü</value>
   </data>
@@ -102,14 +90,8 @@
   <data name="Device Name" xml:space="preserve">
     <value>Cihaz Adı</value>
   </data>
-  <data name="device slots" xml:space="preserve">
-    <value>cihaz yuvaları</value>
-  </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Cihaz Kullanımı</value>
-  </data>
-  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
-    <value>ör. Stüdyo İş İstasyonu, İş Dizüstü Bilgisayarı</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>AnduinOS 2 Pro kurulumu sırasında veya Hakkında AnduinOS bölümünde bir etkinleştirme kodu girin. Lisanslarınız kapsamındaki her etkinleştirilen bilgisayar burada görünecektir.</value>
@@ -146,9 +128,6 @@
   </data>
   <data name="Inactive" xml:space="preserve">
     <value>Pasif</value>
-  </data>
-  <data name="incl. tax" xml:space="preserve">
-    <value>KDV dahil</value>
   </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Bir Pro lisansı kullanıma sunulduğunda, her aktif destek yılı için 4 acil ve 25 standart resmi destek isteği içerir.</value>
@@ -195,9 +174,6 @@
   <data name="Not Active Yet" xml:space="preserve">
     <value>Henüz Aktif Değil</value>
   </data>
-  <data name="of" xml:space="preserve">
-    <value>of</value>
-  </data>
   <data name="Official Support" xml:space="preserve">
     <value>Resmî Destek</value>
   </data>
@@ -216,11 +192,11 @@
   <data name="Order ID" xml:space="preserve">
     <value>Sipariş Kimliği</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen birazdan tekrar deneyin.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Test Modu</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle ödeme betiği hâlâ yükleniyor. Lütfen birazdan tekrar deneyin.</value>
   </data>
   <data name="Partially Refunded" xml:space="preserve">
     <value>Kısmen İade Edildi</value>
@@ -258,11 +234,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Aktivasyon Kodu Kullan</value>
   </data>
-  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
-    <value>AnduinOS 2 Pro etkinleştirme kodu kullanarak en fazla 7 aktif cihaz yuvasını kilidini açın.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Kodu Kullan</value>
+  </data>
+  <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
+    <value>AnduinOS 2 Pro etkinleştirme kodu kullanarak en fazla 7 aktif cihaz yuvasını kilidini açın.</value>
   </data>
   <data name="Refunded" xml:space="preserve">
     <value>İade Edildi</value>
@@ -300,9 +276,6 @@
   <data name="Show or hide full code" xml:space="preserve">
     <value>Tam kodu göster veya gizle</value>
   </data>
-  <data name="slots available" xml:space="preserve">
-    <value>boş slot</value>
-  </data>
   <data name="Status" xml:space="preserve">
     <value>Durum</value>
   </data>
@@ -333,11 +306,11 @@
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik süresi</value>
   </data>
-  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>Resmî Orijinallik Sertifikası&apos;nı görüntüle veya yazdır</value>
-  </data>
   <data name="View Support" xml:space="preserve">
     <value>Destek Görüntüle</value>
+  </data>
+  <data name="View or print official Certificate of Authenticity" xml:space="preserve">
+    <value>Resmî Orijinallik Sertifikası&apos;nı görüntüle veya yazdır</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Sanal Makine</value>
@@ -347,6 +320,33 @@
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu! Yenileniyor...</value>
+  </data>
+  <data name="active license(s)" xml:space="preserve">
+    <value>aktif lisans(lar)</value>
+  </data>
+  <data name="days remaining" xml:space="preserve">
+    <value>gün kaldı</value>
+  </data>
+  <data name="device slots" xml:space="preserve">
+    <value>cihaz yuvaları</value>
+  </data>
+  <data name="e.g., Studio Workstation, Work Laptop" xml:space="preserve">
+    <value>ör. Stüdyo İş İstasyonu, İş Dizüstü Bilgisayarı</value>
+  </data>
+  <data name="incl. tax" xml:space="preserve">
+    <value>KDV dahil</value>
+  </data>
+  <data name="of" xml:space="preserve">
+    <value>of</value>
+  </data>
+  <data name="slots available" xml:space="preserve">
+    <value>boş slot</value>
+  </data>
+  <data name="{0} / {1} active" xml:space="preserve">
+    <value>{0} / {1} aktif</value>
+  </data>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} slot kullanılabilir</value>
   </data>
 
 </root>

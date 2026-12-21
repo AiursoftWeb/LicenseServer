@@ -54,9 +54,6 @@
   <data name="Last Updated" xml:space="preserve">
     <value>Última actualización</value>
   </data>
-  <data name="left" xml:space="preserve">
-    <value>restantes</value>
-  </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Mis licencias</value>
   </data>
@@ -117,11 +114,11 @@
   <data name="Ticket" xml:space="preserve">
     <value>Ticket</value>
   </data>
-  <data name="Ticket allowance renews" xml:space="preserve">
-    <value>La cuota de tickets se renueva</value>
-  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Historial de tickets</value>
+  </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>La cuota de tickets se renueva</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgente</value>
@@ -140,6 +137,9 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Esperando su respuesta</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>restantes</value>
   </data>
 
 </root>

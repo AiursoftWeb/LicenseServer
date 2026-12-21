@@ -54,9 +54,6 @@
   <data name="Last Updated" xml:space="preserve">
     <value>Son Güncelleme</value>
   </data>
-  <data name="left" xml:space="preserve">
-    <value>kaldı</value>
-  </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Lisanslarım</value>
   </data>
@@ -117,11 +114,11 @@
   <data name="Ticket" xml:space="preserve">
     <value>Bilet</value>
   </data>
-  <data name="Ticket allowance renews" xml:space="preserve">
-    <value>Bilet hakkı yenilenir</value>
-  </data>
   <data name="Ticket History" xml:space="preserve">
     <value>Bilet Geçmişi</value>
+  </data>
+  <data name="Ticket allowance renews" xml:space="preserve">
+    <value>Bilet hakkı yenilenir</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Acil</value>
@@ -140,6 +137,9 @@
   </data>
   <data name="Waiting for Your Reply" xml:space="preserve">
     <value>Yanıtınız Bekleniyor</value>
+  </data>
+  <data name="left" xml:space="preserve">
+    <value>kaldı</value>
   </data>
 
 </root>

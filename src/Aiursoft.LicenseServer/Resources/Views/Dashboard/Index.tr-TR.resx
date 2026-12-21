@@ -39,6 +39,9 @@
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
     <value>Modern, zengin özelliklere sahip ve bir sonraki web uygulamanız için oldukça genişletilebilir bir temel.</value>
   </data>
+  <data name="AI-Powered Translations" xml:space="preserve">
+    <value>Yapay Zeka Destekli Çeviriler</value>
+  </data>
   <data name="Activation Code" xml:space="preserve">
     <value>Aktivasyon Kodu</value>
   </data>
@@ -48,14 +51,11 @@
   <data name="Active Devices" xml:space="preserve">
     <value>Aktif Cihazlar</value>
   </data>
-  <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Yapay Zeka Destekli Çeviriler</value>
+  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
+    <value>Tüm AnduinOS 2 Pro Bilgisayarlarınız Tek Bir Yerde</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tüm bağımlılıklar otomatik olarak kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
-  </data>
-  <data name="All Your AnduinOS 2 Pro Computers in One Place" xml:space="preserve">
-    <value>Tüm AnduinOS 2 Pro Bilgisayarlarınız Tek Bir Yerde</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -105,17 +105,11 @@
   <data name="Consistency Validation" xml:space="preserve">
     <value>Tutarlılık Doğrulaması</value>
   </data>
-  <data name="days left" xml:space="preserve">
-    <value>gün kaldı</value>
-  </data>
   <data name="Desktop" xml:space="preserve">
     <value>Masaüstü</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>UTC&apos;de yalnızca geliştirin, sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
-  </data>
-  <data name="device slots available" xml:space="preserve">
-    <value>kullanılabilir cihaz yuvası</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dağıtım İçin Dockerize Edildi</value>
@@ -228,11 +222,11 @@
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Aktivasyon Kodunu Kullan</value>
   </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Bilgisayarlarınızı bağlamak için bir etkinleştirme kodu kullanın.</value>
-  </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Kodu Kullan</value>
+  </data>
+  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
+    <value>Bilgisayarlarınızı bağlamak için bir etkinleştirme kodu kullanın.</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Duyarlı Tasarım</value>
@@ -314,6 +308,12 @@
   </data>
   <data name="Your Devices" xml:space="preserve">
     <value>Cihazlarınız</value>
+  </data>
+  <data name="days left" xml:space="preserve">
+    <value>gün kaldı</value>
+  </data>
+  <data name="device slots available" xml:space="preserve">
+    <value>kullanılabilir cihaz yuvası</value>
   </data>
 
 </root>

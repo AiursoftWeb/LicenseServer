@@ -150,11 +150,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>내 기기</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>계정 없이 — 화면에 즉시 코드 표시</value>
-  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>계정 없이 사용 가능.</value>
+  </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>계정 없이 — 화면에 즉시 코드 표시</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>실제 금액이 청구되지 않습니다. 테스트 주문은 실제 청구 기록과 분리됩니다.</value>
@@ -177,14 +177,14 @@
   <data name="Only" xml:space="preserve">
     <value>단돈</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle 체크아웃 스크립트가 아직 로드되고 있습니다. 잠시 후 다시 시도해 주세요.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle 샌드박스 테스트 모드</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle 샌드박스 테스트 모드 — 실제 금액 청구 없음</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle 체크아웃 스크립트가 아직 로드되고 있습니다. 잠시 후 다시 시도해 주세요.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>결제(__TX__)가 완료되었으나 확인에 예상보다 시간이 걸리고 있습니다. 발급이 완료되면 코드가 __EMAIL__(으)로 이메일로도 전송되며, 새로고침해도 소실되지 않습니다. 지금 다시 확인을 시도하거나 이 거래 ID로 지원팀에 문의하실 수 있습니다.</value>
@@ -258,23 +258,23 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>게스트 체크아웃 테스트 (미바인딩)</value>
   </data>
-  <data name="Up to 7 active computers" xml:space="preserve">
-    <value>최대 7대의 활성 컴퓨터</value>
-  </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>최대 7대의 활성 PC.</value>
+  </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>최대 7대의 활성 컴퓨터</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>인증서 보기</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>결제 완료 후 몇 초 이내에 활성화 코드가 바로 이 페이지에 표시되며, 백업 사본이 결제 시 입력하신 이메일 주소로 발송됩니다. 페이지를 새로고침하거나 닫아도 코드가 사라지지 않습니다. 로그인 상태라면 &apos;내 기기&apos;에 자동으로 저장됩니다.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드가 준비되었습니다</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드가 발급되었습니다!</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>AnduinOS 2 Pro 활성화 코드가 준비되었습니다</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>결제 완료 후 몇 초 이내에 활성화 코드가 바로 이 페이지에 표시되며, 백업 사본이 결제 시 입력하신 이메일 주소로 발송됩니다. 페이지를 새로고침하거나 닫아도 코드가 사라지지 않습니다. 로그인 상태라면 &apos;내 기기&apos;에 자동으로 저장됩니다.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>주문 이메일(__EMAIL__)이 기록되었습니다. 이메일 전송에 시간이 걸릴 수 있으니, 위의 코드를 복사하여 저장해 주세요.</value>
