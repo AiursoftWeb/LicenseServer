@@ -19,13 +19,13 @@
 }
 
 @{
-    var allActiveDevices = Model.Licenses
+    var activeLicenses = Model.Licenses.Where(l => l.Status == LicenseCodeStatus.Issued).ToList();
+    var allActiveDevices = activeLicenses
         .SelectMany(license => license.Activations
             .Where(a => a.IsActive)
             .Select(device => new { License = license, Device = device }))
         .OrderByDescending(x => x.Device.LastActivatedAtUtc)
         .ToList();
-    var activeLicenses = Model.Licenses.Where(l => l.Status == LicenseCodeStatus.Issued).ToList();
     var totalDeviceSlots = activeLicenses.Sum(l => l.MaxActiveDevices);
     var remainingSlots = Math.Max(0, totalDeviceSlots - allActiveDevices.Count);
 }
@@ -372,9 +372,18 @@
                                                         <div class="min-w-0">
                                                             <h5 class="fw-semibold mb-1 text-truncate" title="@displayName">@displayName</h5>
                                                             <div class="d-flex align-items-center gap-2 small">
-                                                                <span class="text-success fw-medium">
-                                                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
-                                                                </span>
+                                                                @if (license.Status == LicenseCodeStatus.Issued)
+                                                                {
+                                                                    <span class="text-success fw-medium">
+                                                                        <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Active"]
+                                                                    </span>
+                                                                }
+                                                                else
+                                                                {
+                                                                    <span class="text-muted fw-medium">
+                                                                        <span class="lp-status-dot lp-status-dot-inactive me-1"></span>@Localizer["Inactive"]
+                                                                    </span>
+                                                                }
                                                                 <span class="text-muted">&middot;</span>
                                                                 <span class="text-muted">@(category switch { DeviceCategory.Laptop => Localizer["Laptop"], DeviceCategory.VirtualMachine => Localizer["Virtual Machine"], DeviceCategory.Server => Localizer["Server"], _ => Localizer["Desktop"] })</span>
                                                             </div>
@@ -402,28 +411,31 @@
                                                     <span>@Localizer["Activated"]</span>
                                                     <span data-utc-time="@device.LastActivatedAtUtc.ToHtmlDateTime()"></span>
                                                 </div>
-                                                <div class="d-flex align-items-center gap-1 flex-shrink-0">
-                                                    <button type="button"
-                                                            class="lp-device-text-btn"
-                                                            data-lp-rename-device
-                                                            data-license-id="@license.Id"
-                                                            data-activation-id="@device.Id"
-                                                            data-current-nickname="@(device.Nickname ?? displayName)"
-                                                            data-hardware-summary="@hardwareSummary">
-                                                        <i data-lucide="pencil"></i>
-                                                        <span>@Localizer["Rename"]</span>
-                                                    </button>
-                                                    <button type="button"
-                                                            class="lp-device-text-btn lp-device-text-btn-danger"
-                                                            data-lp-remove-device
-                                                            data-license-id="@license.Id"
-                                                            data-activation-id="@device.Id"
-                                                            data-device-name="@displayName"
-                                                            data-hardware-summary="@hardwareSummary">
-                                                        <i data-lucide="trash-2"></i>
-                                                        <span>@Localizer["Remove"]</span>
-                                                    </button>
-                                                </div>
+                                                @if (license.Status == LicenseCodeStatus.Issued)
+                                                {
+                                                    <div class="d-flex align-items-center gap-1 flex-shrink-0">
+                                                        <button type="button"
+                                                                class="lp-device-text-btn"
+                                                                data-lp-rename-device
+                                                                data-license-id="@license.Id"
+                                                                data-activation-id="@device.Id"
+                                                                data-current-nickname="@(device.Nickname ?? displayName)"
+                                                                data-hardware-summary="@hardwareSummary">
+                                                            <i data-lucide="pencil"></i>
+                                                            <span>@Localizer["Rename"]</span>
+                                                        </button>
+                                                        <button type="button"
+                                                                class="lp-device-text-btn lp-device-text-btn-danger"
+                                                                data-lp-remove-device
+                                                                data-license-id="@license.Id"
+                                                                data-activation-id="@device.Id"
+                                                                data-device-name="@displayName"
+                                                                data-hardware-summary="@hardwareSummary">
+                                                            <i data-lucide="trash-2"></i>
+                                                            <span>@Localizer["Remove"]</span>
+                                                        </button>
+                                                    </div>
+                                                }
                                             </div>
                                         </div>
                                     </div>

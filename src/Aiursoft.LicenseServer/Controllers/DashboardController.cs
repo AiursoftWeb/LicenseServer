@@ -55,7 +55,7 @@ public class DashboardController(
                     .ToListAsync(cancellationToken);
 
                 var activeLicenses = licenses.Where(l => l.Status == LicenseCodeStatus.Issued).ToList();
-                var activeDevices = licenses
+                var activeDevices = activeLicenses
                     .SelectMany(l => l.Activations.Where(a => a.IsActive))
                     .OrderByDescending(a => a.LastActivatedAtUtc)
                     .ToList();
