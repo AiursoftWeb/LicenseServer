@@ -75,6 +75,35 @@ public class SupportTicketService(
 
     private const string TicketCodeAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
+    public static string GetUserAttachmentSubfolder(string userId)
+    {
+        return $"{AttachmentSubfolder}/users/{SanitizePathSegment(userId)}";
+    }
+
+    public static string GetStaffAttachmentSubfolder(string staffUserId)
+    {
+        return $"{AttachmentSubfolder}/staff/{SanitizePathSegment(staffUserId)}";
+    }
+
+    private static string SanitizePathSegment(string raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw))
+        {
+            throw new ArgumentException("User identifier cannot be empty.", nameof(raw));
+        }
+
+        var sanitized = new string(raw.Trim()
+            .Select(c => char.IsLetterOrDigit(c) || c is '-' or '_' ? c : '_')
+            .ToArray());
+
+        if (string.IsNullOrWhiteSpace(sanitized) || sanitized is "." or "..")
+        {
+            throw new ArgumentException("User identifier produced an invalid path segment.", nameof(raw));
+        }
+
+        return sanitized;
+    }
+
     public static (bool HasActiveSupport, DateTime? SegmentStartUtc, DateTime? SegmentEndUtc, DateTime? CurrentYearStartUtc, DateTime? CurrentYearEndUtc)
         ComputeSupportWindow(IEnumerable<LicenseCode> ownedCodes, DateTime nowUtc)
     {
@@ -171,22 +200,32 @@ public class SupportTicketService(
             StandardLimit: AnnualStandardQuota);
     }
 
-    public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage, SupportOperationCode ErrorCode) ValidateAttachmentPath(string? rawAttachmentPath)
+    public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage, SupportOperationCode ErrorCode) ValidateAttachmentPath(
+        string? rawAttachmentPath,
+        string? requiredSubfolder = null)
     {
         if (string.IsNullOrWhiteSpace(rawAttachmentPath))
         {
             return (true, null, null, null, SupportOperationCode.None);
         }
 
+        var effectiveSubfolder = string.IsNullOrWhiteSpace(requiredSubfolder)
+            ? AttachmentSubfolder
+            : requiredSubfolder.Trim().Replace('\\', '/').Trim('/');
+        if (string.IsNullOrWhiteSpace(effectiveSubfolder))
+        {
+            return (false, null, null, "Invalid attachment path.", SupportOperationCode.InvalidAttachmentPath);
+        }
+
         var trimmed = rawAttachmentPath.Trim().Replace('\\', '/');
-        if (!trimmed.StartsWith(AttachmentSubfolder + "/", StringComparison.Ordinal))
+        if (!trimmed.StartsWith(effectiveSubfolder + "/", StringComparison.Ordinal))
         {
             return (false, null, null, "Invalid attachment path.", SupportOperationCode.InvalidAttachmentPath);
         }
 
         try
         {
-            var physicalPath = storageService.GetVaultSubfolderFilePhysicalPath(trimmed, AttachmentSubfolder);
+            var physicalPath = storageService.GetVaultSubfolderFilePhysicalPath(trimmed, effectiveSubfolder);
             if (!File.Exists(physicalPath))
             {
                 return (false, null, null, "The uploaded attachment could not be found. Please upload it again.", SupportOperationCode.AttachmentNotFound);
@@ -239,7 +278,7 @@ public class SupportTicketService(
             return new SupportOperationResult(false, "Description cannot exceed 8000 characters.", Code: SupportOperationCode.DescriptionTooLong);
         }
 
-        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath, GetUserAttachmentSubfolder(customer.Id));
         if (!attachmentCheck.Valid)
         {
             return new SupportOperationResult(false, attachmentCheck.ErrorMessage!, Code: attachmentCheck.ErrorCode);
@@ -352,7 +391,7 @@ public class SupportTicketService(
             return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.", Code: SupportOperationCode.ReplyTooLong);
         }
 
-        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath, GetUserAttachmentSubfolder(customer.Id));
         if (!attachmentCheck.Valid)
         {
             return new SupportOperationResult(false, attachmentCheck.ErrorMessage!, Code: attachmentCheck.ErrorCode);
@@ -459,7 +498,7 @@ public class SupportTicketService(
             return new SupportOperationResult(false, "Reply message cannot exceed 8000 characters.");
         }
 
-        var attachmentCheck = ValidateAttachmentPath(attachmentPath);
+        var attachmentCheck = ValidateAttachmentPath(attachmentPath, GetStaffAttachmentSubfolder(staffUser.Id));
         if (!attachmentCheck.Valid)
         {
             return new SupportOperationResult(false, attachmentCheck.ErrorMessage!);

@@ -619,4 +619,112 @@ public class SupportTicketTests : TestBase
         var customerBResp = await Http.GetAsync($"/MySupport/Details/{ticketId}");
         Assert.AreEqual(HttpStatusCode.NotFound, customerBResp.StatusCode);
     }
+
+    [TestMethod]
+    public async Task CrossUserVaultAttachmentTheftIsBlockedByPerUserSubfolderIsolation()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var sp = scope.ServiceProvider;
+        var fakeAlert = new FakeSupportAlertCenterClient();
+        var service = CreateServiceWithFakeAlertCenter(sp, fakeAlert);
+        var storage = sp.GetRequiredService<StorageService>();
+        var db = sp.GetRequiredService<TemplateDbContext>();
+
+        var now = new DateTime(2026, 8, 1, 10, 0, 0, DateTimeKind.Utc);
+        var userA = await CreateUserWithActiveProLicenseAsync(sp, "vault-owner-a", now.AddDays(-2));
+        var userB = await CreateUserWithActiveProLicenseAsync(sp, "vault-attacker-b", now.AddDays(-2));
+        var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+        // Save private vault files into User A's folder, User B's folder, legacy shared root, and Staff folder.
+        var userAPath = await SaveVaultTextAsync(storage, $"{SupportTicketService.GetUserAttachmentSubfolder(userA.Id)}/secret-journal.log", "USER_A_PRIVATE_DIAGNOSTICS");
+        var userBPath = await SaveVaultTextAsync(storage, $"{SupportTicketService.GetUserAttachmentSubfolder(userB.Id)}/own-log.log", "USER_B_OWN_DIAGNOSTICS");
+        var sharedRootPath = await SaveVaultTextAsync(storage, $"{SupportTicketService.AttachmentSubfolder}/legacy-shared.log", "LEGACY_SHARED_FILE");
+        var staffPath = await SaveVaultTextAsync(storage, $"{SupportTicketService.GetStaffAttachmentSubfolder(admin.Id)}/patch-notes.txt", "STAFF_PATCH");
+
+        // User A can attach their own private file.
+        var userATicket = await service.CreateTicketAsync(
+            userA,
+            "My private diagnostics",
+            SupportTicketPriority.Standard,
+            "Attached my journalctl output.",
+            attachmentPath: userAPath,
+            nowUtc: now);
+        Assert.IsTrue(userATicket.Success, userATicket.Message);
+
+        // User B CANNOT steal User A's attachment on ticket creation.
+        var theftOnCreate = await service.CreateTicketAsync(
+            userB,
+            "Attempt cross-user attachment theft",
+            SupportTicketPriority.Standard,
+            "Trying to reference User A's file.",
+            attachmentPath: userAPath,
+            nowUtc: now);
+        Assert.IsFalse(theftOnCreate.Success);
+        Assert.AreEqual(SupportOperationCode.InvalidAttachmentPath, theftOnCreate.Code);
+
+        // User B CANNOT attach files from the legacy shared root or via path traversal.
+        var legacyRootAttempt = await service.CreateTicketAsync(
+            userB,
+            "Attempt legacy root attachment",
+            SupportTicketPriority.Standard,
+            "Trying legacy root.",
+            attachmentPath: sharedRootPath,
+            nowUtc: now);
+        Assert.IsFalse(legacyRootAttempt.Success);
+        Assert.AreEqual(SupportOperationCode.InvalidAttachmentPath, legacyRootAttempt.Code);
+
+        var traversalAttempt = await service.CreateTicketAsync(
+            userB,
+            "Attempt path traversal",
+            SupportTicketPriority.Standard,
+            "Trying .. traversal.",
+            attachmentPath: $"{SupportTicketService.GetUserAttachmentSubfolder(userB.Id)}/../{userA.Id}/secret-journal.log",
+            nowUtc: now);
+        Assert.IsFalse(traversalAttempt.Success);
+        Assert.AreEqual(SupportOperationCode.InvalidAttachmentPath, traversalAttempt.Code);
+
+        // User B CAN create a ticket with their own file, but CANNOT steal User A's file on Reply.
+        var userBTicket = await service.CreateTicketAsync(
+            userB,
+            "Legitimate User B ticket",
+            SupportTicketPriority.Standard,
+            "My own log attached.",
+            attachmentPath: userBPath,
+            nowUtc: now);
+        Assert.IsTrue(userBTicket.Success, userBTicket.Message);
+
+        var theftOnReply = await service.AddCustomerReplyAsync(
+            userBTicket.Ticket!.Id,
+            userB,
+            "Follow-up trying to steal User A's vault file.",
+            attachmentPath: userAPath,
+            nowUtc: now.AddMinutes(5));
+        Assert.IsFalse(theftOnReply.Success);
+        Assert.AreEqual(SupportOperationCode.InvalidAttachmentPath, theftOnReply.Code);
+
+        // Staff CAN attach a file from their own staff subfolder, and CANNOT reference a customer's subfolder directly.
+        var staffBadPath = await service.AddStaffReplyAsync(
+            userBTicket.Ticket.Id,
+            admin,
+            "Wrong subfolder.",
+            isInternalNote: false,
+            attachmentPath: userAPath,
+            nowUtc: now.AddMinutes(10));
+        Assert.IsFalse(staffBadPath.Success);
+
+        var staffReply = await service.AddStaffReplyAsync(
+            userBTicket.Ticket.Id,
+            admin,
+            "Here is the patch.",
+            isInternalNote: false,
+            attachmentPath: staffPath,
+            nowUtc: now.AddMinutes(11));
+        Assert.IsTrue(staffReply.Success, staffReply.Message);
+    }
+
+    private static async Task<string> SaveVaultTextAsync(StorageService storage, string logicalPath, string content)
+    {
+        await using var stream = new MemoryStream(System.Text.Encoding.UTF8.GetBytes(content));
+        return await storage.SaveFromStream(logicalPath, stream, isVault: true);
+    }
 }

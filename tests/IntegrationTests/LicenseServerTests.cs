@@ -604,11 +604,12 @@ public class LicenseServerTests : TestBase
             var viewRm = new System.Resources.ResourceManager(
                 "Aiursoft.LicenseServer.Resources.Views.MyLicenses.Index",
                 typeof(Startup).Assembly);
-            Assert.AreEqual("移除设备", viewRm.GetString("Remove device", zhCn));
-            Assert.AreEqual("已完成", viewRm.GetString("Completed", zhCn));
+            string GetZhCn(string key) => viewRm.GetString(key, zhCn) ?? string.Empty;
+            Assert.AreEqual("移除设备", GetZhCn("Remove device"));
+            Assert.AreEqual("已完成", GetZhCn("Completed"));
             Assert.Contains(
                 "关于 AnduinOS",
-                viewRm.GetString("Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically.", zhCn) ?? string.Empty);
+                GetZhCn("Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically."));
 
             var createSupportHtml = WebUtility.HtmlDecode(
                 await (await Http.GetAsync("/MySupport/Create")).Content.ReadAsStringAsync());
@@ -964,6 +965,66 @@ public class LicenseServerTests : TestBase
             var lic = await db.LicenseCodes.SingleAsync(c => c.Id == revokedLicenseId);
             Assert.AreEqual(LicenseCodeStatus.Revoked, lic.Status);
             Assert.IsNull(lic.OwnerUserId);
+        }
+    }
+
+    [TestMethod]
+    public async Task ConcurrentActivationRequests_EnforceMaxActiveDevicesLimitStrictly()
+    {
+        string issuedCode;
+        int licenseId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+            var lic = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Website,
+                admin.Id,
+                recipientNote: "Concurrency race test",
+                maxActiveDevices: 7,
+                maxLifetimeDevices: 45,
+                ipAddress: "127.0.0.1");
+            issuedCode = lic.Code;
+            licenseId = lic.Id;
+        }
+
+        // Fire 16 parallel activation requests with 16 unique hardware fingerprints against a 7-device license.
+        const int totalRequests = 16;
+        var startGate = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        var tasks = Enumerable.Range(0, totalRequests)
+            .Select(i => Task.Run(async () =>
+            {
+                await startGate.Task;
+                using var scope = Server!.Services.CreateScope();
+                var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+                return await licenseService.ActivateAsync(
+                    rawCode: issuedCode,
+                    hardwareFingerprintHash: $"fp-race-concurrent-{i:D2}-{Guid.NewGuid():N}",
+                    boardModelHash: $"bm-race-{i:D2}",
+                    motherboardModel: $"TestBoard-{i:D2}",
+                    hostname: $"race-host-{i:D2}",
+                    ipAddress: "127.0.0.1");
+            }))
+            .ToArray();
+
+        startGate.SetResult();
+        var results = await Task.WhenAll(tasks);
+
+        var succeeded = results.Where(r => r.Success).ToList();
+        var limitRejected = results.Where(r => !r.Success && r.ErrorCode == LicenseErrorCodes.ActiveLimitReached).ToList();
+
+        Assert.HasCount(7, succeeded, $"Expected exactly 7 concurrent activations to succeed, got {succeeded.Count}.");
+        Assert.HasCount(totalRequests - 7, limitRejected, "All remaining concurrent activations must fail with ACTIVE_LIMIT_REACHED.");
+        Assert.IsTrue(succeeded.All(r => r.Envelope != null), "Every successful activation must return a signed license envelope.");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var activeRows = await db.LicenseActivations.CountAsync(a => a.LicenseCodeId == licenseId && a.IsActive);
+            var totalRows = await db.LicenseActivations.CountAsync(a => a.LicenseCodeId == licenseId);
+            Assert.AreEqual(7, activeRows, "Database must record strictly 7 active device slots.");
+            Assert.AreEqual(7, totalRows, "Database must not insert extra activation rows beyond the active limit.");
         }
     }
 }
