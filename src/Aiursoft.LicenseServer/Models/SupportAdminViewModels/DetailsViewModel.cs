@@ -51,6 +51,8 @@ public class DetailsViewModel : UiStackLayoutViewModel
     [Display(Name = "Attachment (Optional)")]
     public string? AttachmentPath { get; set; }
 
+    public string UploadSubfolder { get; set; } = SupportTicketService.AttachmentSubfolder;
+
     public string? StatusMessage { get; set; }
 
     public string? ErrorMessage { get; set; }

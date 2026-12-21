@@ -138,6 +138,7 @@ public class SupportAdminController(
             ? await alertCenterClient.BuildIncidentUrlAsync(ticket.AlertCenterIncidentId.Value)
             : null;
 
+        var currentStaffId = userManager.GetUserId(User);
         var model = new DetailsViewModel
         {
             PageTitle = $"{ticket.TicketNumber} - {ticket.Subject}",
@@ -149,6 +150,9 @@ public class SupportAdminController(
             AlertCenterConfigured = await alertCenterClient.IsConfiguredAsync(),
             CanManage = canManage,
             EscalationHours = settings.EscalationThreshold.TotalHours,
+            UploadSubfolder = string.IsNullOrWhiteSpace(currentStaffId)
+                ? SupportTicketService.AttachmentSubfolder
+                : SupportTicketService.GetStaffAttachmentSubfolder(currentStaffId),
             StatusMessage = TempData["StatusMessage"] as string,
             ErrorMessage = TempData["ErrorMessage"] as string
         };

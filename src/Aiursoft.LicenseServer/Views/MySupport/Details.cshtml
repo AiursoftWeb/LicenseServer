@@ -125,7 +125,7 @@
                         <div class="mb-3">
                             <label asp-for="AttachmentPath" class="form-label fw-medium"></label>
                             <vc:file-upload asp-for="@Model.AttachmentPath"
-                                            subfolder="@SupportTicketService.AttachmentSubfolder"
+                                            subfolder="@Model.UploadSubfolder"
                                             is-vault="true"
                                             allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
                                             max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>

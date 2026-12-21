@@ -138,6 +138,7 @@ public class MySupportController(
             Ticket = ticket,
             PublicMessages = ticket.Messages.Where(m => !m.IsInternalNote).OrderBy(m => m.CreatedAtUtc).ToList(),
             EscalationHours = settings.EscalationThreshold.TotalHours,
+            UploadSubfolder = SupportTicketService.GetUserAttachmentSubfolder(user.Id),
             StatusMessage = TempData["StatusMessage"] as string,
             ErrorMessage = TempData["ErrorMessage"] as string
         };
@@ -233,6 +234,7 @@ public class MySupportController(
             .OrderByDescending(a => a.LastActivatedAtUtc)
             .ToListAsync(cancellationToken);
         model.EscalationHours = (await alertCenterSettings.GetAsync()).EscalationThreshold.TotalHours;
+        model.UploadSubfolder = SupportTicketService.GetUserAttachmentSubfolder(userId);
         return model;
     }
 }

@@ -3,6 +3,7 @@ using Aiursoft.LicenseServer.Configuration;
 using System.Net;
 using System.Text;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services;
 using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Microsoft.EntityFrameworkCore;
@@ -1165,6 +1166,171 @@ public class PaddleLiveCheckoutTests : TestBase
 
         Assert.IsNotNull(completedTask, "Fulfillment email must be queued and executed by Canon ServiceTaskQueue.");
         Assert.AreEqual(TaskExecutionStatus.Success, completedTask.Status);
+    }
+
+    [TestMethod]
+    public async Task ResendOrderEmail_ExcludesRevokedKeyAfterReplacement_AndRefundRevokesReplacementKeyToo()
+    {
+        var txId = $"txn_01repl{Guid.NewGuid():N}"[..26];
+        var buyerEmail = $"replace-test-{Guid.NewGuid():N}@example.com";
+
+        // 1. Fulfill a paid Paddle order with 1 Pro license.
+        var paidResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_repl_paid_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_repl_1",
+            data = new
+            {
+                id = txId,
+                status = "paid",
+                customer_id = "ctm_01repl1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = buyerEmail
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, paidResp.StatusCode);
+
+        int orderId;
+        int originalLicenseId;
+        string originalFormattedCode;
+        string replacementFormattedCode;
+        int replacementLicenseId;
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+            var order = await db.CommerceOrders
+                .Include(o => o.LicenseCodes)
+                .SingleAsync(o => o.ProviderTransactionId == txId);
+            orderId = order.Id;
+            var original = order.LicenseCodes.Single();
+            originalLicenseId = original.Id;
+            originalFormattedCode = LicenseCodeFormatter.FormatDisplay(original.Code);
+
+            // 2. Customer support revokes and replaces the leaked license key.
+            var replaceRes = await licenseService.RevokeAndReplaceAsync(
+                originalLicenseId,
+                "Customer accidentally exposed key in public screenshot",
+                admin.Id,
+                "127.0.0.1");
+            Assert.IsTrue(replaceRes.Success);
+            Assert.IsNotNull(replaceRes.ReplacementLicense);
+            replacementLicenseId = replaceRes.ReplacementLicense.Id;
+            replacementFormattedCode = LicenseCodeFormatter.FormatDisplay(replaceRes.ReplacementLicense.Code);
+
+            // 3. ResendOrderEmailAsync must send ONLY the active replacement key and NEVER the revoked key.
+            var capturingTransport = new CapturingSmtpEmailTransport();
+            var emailService = new OrderEmailService(
+                new FakeConfiguredSmtpSettingsProvider(),
+                capturingTransport,
+                scope.ServiceProvider.GetRequiredService<GlobalSettingsService>(),
+                scope.ServiceProvider.GetRequiredService<ILogger<OrderEmailService>>());
+            var webhookService = new PaddleWebhookService(
+                db,
+                licenseService,
+                scope.ServiceProvider.GetRequiredService<IPaddleApiClient>(),
+                emailService,
+                scope.ServiceProvider.GetRequiredService<ServiceTaskQueue>(),
+                scope.ServiceProvider.GetRequiredService<ILogger<PaddleWebhookService>>());
+
+            var resendRes = await webhookService.ResendOrderEmailAsync(orderId);
+            Assert.IsTrue(resendRes.Success, resendRes.Message);
+            Assert.HasCount(1, capturingTransport.SentMessages);
+            var sent = capturingTransport.SentMessages[0];
+            Assert.AreEqual(buyerEmail, sent.ToAddress);
+            Assert.Contains(replacementFormattedCode, sent.TextBody);
+            Assert.Contains(replacementFormattedCode, sent.HtmlBody);
+            Assert.DoesNotContain(originalFormattedCode, sent.TextBody);
+            Assert.DoesNotContain(originalFormattedCode, sent.HtmlBody);
+        }
+
+        // 4. If Paddle later approves a full refund/chargeback on this order, the replacement key MUST also be revoked!
+        var refundResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_repl_refund_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_repl_2",
+            data = new
+            {
+                id = $"adj_01repl{Guid.NewGuid():N}"[..24],
+                transaction_id = txId,
+                action = "refund",
+                type = "full",
+                status = "approved",
+                totals = new
+                {
+                    currency_code = "USD",
+                    total = "-2900"
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, refundResp.StatusCode);
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var order = await db.CommerceOrders.SingleAsync(o => o.Id == orderId);
+            var original = await db.LicenseCodes.SingleAsync(c => c.Id == originalLicenseId);
+            var replacement = await db.LicenseCodes.SingleAsync(c => c.Id == replacementLicenseId);
+
+            Assert.AreEqual(CommerceOrderStatus.Refunded, order.Status);
+            Assert.AreEqual(LicenseCodeStatus.Revoked, original.Status);
+            Assert.AreEqual(LicenseCodeStatus.Refunded, replacement.Status,
+                "Full refund must revoke replacement license keys linked to the same order.");
+        }
+    }
+
+    private sealed class FakeConfiguredSmtpSettingsProvider : ISmtpSettingsProvider
+    {
+        public Task<SmtpSettings> GetAsync() => Task.FromResult(new SmtpSettings(
+            Enabled: true,
+            Host: "smtp.example.test",
+            Port: 587,
+            EnableSsl: true,
+            Username: "noreply@example.test",
+            Password: "secret",
+            FromAddress: "noreply@example.test",
+            FromDisplayName: "AnduinOS Licensing Center"));
+    }
+
+    private sealed class CapturingSmtpEmailTransport : ISmtpEmailTransport
+    {
+        public List<EmailMessagePayload> SentMessages { get; } = [];
+
+        public Task SendAsync(SmtpSettings settings, EmailMessagePayload payload, CancellationToken cancellationToken = default)
+        {
+            SentMessages.Add(payload);
+            return Task.CompletedTask;
+        }
     }
 
     private sealed class StubPaddleApiClient(JObject? transactionData) : IPaddleApiClient

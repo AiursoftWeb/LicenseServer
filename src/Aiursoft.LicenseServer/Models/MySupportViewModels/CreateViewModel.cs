@@ -50,5 +50,7 @@ public class CreateViewModel : UiStackLayoutViewModel
 
     public double EscalationHours { get; set; } = 8;
 
+    public string UploadSubfolder { get; set; } = SupportTicketService.AttachmentSubfolder;
+
     public string? ErrorMessage { get; set; }
 }

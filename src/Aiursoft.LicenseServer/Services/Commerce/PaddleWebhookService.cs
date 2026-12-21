@@ -450,9 +450,14 @@ public class PaddleWebhookService(
 
         var orderLicenseCodes = await db.LicenseCodes
             .AsNoTracking()
-            .Where(c => c.CommerceOrderId == order.Id)
+            .Where(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued)
             .OrderBy(c => c.Id)
             .ToListAsync(cancellationToken);
+
+        if (orderLicenseCodes.Count == 0)
+        {
+            return new OrderRetryFulfillmentResult(false, "No active issued license codes are attached to this order.");
+        }
 
         var result = await orderEmailService.TrySendOrderFulfillmentEmailAsync(
             order,
@@ -940,27 +945,35 @@ public class PaddleWebhookService(
             return (WebhookEventStatus.Ignored, "Canceled transaction missing data.id.", null);
         }
 
-        var order = await db.CommerceOrders.FirstOrDefaultAsync(
-            o => o.Environment == settings.Environment &&
-                 o.Channel == LicenseIssueChannel.Paddle &&
-                 o.ProviderTransactionId == transactionId,
-            cancellationToken);
-
-        if (order == null)
+        await OrderFulfillmentLock.WaitAsync(cancellationToken);
+        try
         {
-            return (WebhookEventStatus.Ignored, $"Transaction {transactionId} canceled before any paid order was created.", null);
-        }
+            var order = await db.CommerceOrders.FirstOrDefaultAsync(
+                o => o.Environment == settings.Environment &&
+                     o.Channel == LicenseIssueChannel.Paddle &&
+                     o.ProviderTransactionId == transactionId,
+                cancellationToken);
 
-        if (order.Status == CommerceOrderStatus.Pending)
+            if (order == null)
+            {
+                return (WebhookEventStatus.Ignored, $"Transaction {transactionId} canceled before any paid order was created.", null);
+            }
+
+            if (order.Status == CommerceOrderStatus.Pending)
+            {
+                order.Status = CommerceOrderStatus.Canceled;
+                order.LastEventId = eventId;
+                order.UpdatedAtUtc = DateTime.UtcNow;
+                await db.SaveChangesAsync(cancellationToken);
+                return (WebhookEventStatus.Processed, $"Pending order #{order.Id} marked as Canceled.", order.Id);
+            }
+
+            return (WebhookEventStatus.Ignored, $"Ignored cancel event for order #{order.Id} already in status '{order.Status}'.", order.Id);
+        }
+        finally
         {
-            order.Status = CommerceOrderStatus.Canceled;
-            order.LastEventId = eventId;
-            order.UpdatedAtUtc = DateTime.UtcNow;
-            await db.SaveChangesAsync(cancellationToken);
-            return (WebhookEventStatus.Processed, $"Pending order #{order.Id} marked as Canceled.", order.Id);
+            OrderFulfillmentLock.Release();
         }
-
-        return (WebhookEventStatus.Ignored, $"Ignored cancel event for order #{order.Id} already in status '{order.Status}'.", order.Id);
     }
 
     private async Task<(WebhookEventStatus Status, string Note, int? OrderId)> HandleAdjustmentAsync(
@@ -993,102 +1006,112 @@ public class PaddleWebhookService(
                 null);
         }
 
-        var order = await db.CommerceOrders
-            .FirstOrDefaultAsync(
-                o => o.Environment == settings.Environment &&
-                     o.Channel == LicenseIssueChannel.Paddle &&
-                     o.ProviderTransactionId == transactionId,
-                cancellationToken);
-
-        if (order == null)
+        // Serialize refund/chargeback mutations against concurrent transaction fulfillment/retry
+        // so newly issued license codes can never slip past an approved refund sweep.
+        await OrderFulfillmentLock.WaitAsync(cancellationToken);
+        try
         {
-            return (WebhookEventStatus.Ignored,
-                $"No matching order found for refunded transaction {transactionId} in {settings.EnvironmentName}.",
-                null);
-        }
+            var order = await db.CommerceOrders
+                .FirstOrDefaultAsync(
+                    o => o.Environment == settings.Environment &&
+                         o.Channel == LicenseIssueChannel.Paddle &&
+                         o.ProviderTransactionId == transactionId,
+                    cancellationToken);
 
-        var orderLicenseCodes = await db.LicenseCodes
-            .Where(c => c.CommerceOrderId == order.Id)
-            .OrderBy(c => c.Id)
-            .ToListAsync(cancellationToken);
-
-        var adjustmentTotals = GetObject(data, "totals") ?? GetObject(GetObject(data, "details"), "totals");
-        var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(adjustmentTotals?["total"]));
-
-        var isSameAdjustmentReplay = string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal);
-        if (!isSameAdjustmentReplay && adjustmentTotalMinor > 0)
-        {
-            order.RefundedMinor += adjustmentTotalMinor;
-        }
-
-        var isFullRefundOrChargeback =
-            string.Equals(action, "chargeback", StringComparison.OrdinalIgnoreCase) ||
-            string.Equals(adjustmentType, "full", StringComparison.OrdinalIgnoreCase) ||
-            (order.TotalMinor > 0 && order.RefundedMinor >= order.TotalMinor);
-
-        var now = DateTime.UtcNow;
-        order.LastAdjustmentId = adjustmentId;
-        order.LastEventId = eventId;
-        order.UpdatedAtUtc = now;
-
-        if (isFullRefundOrChargeback)
-        {
-            var revokedCodes = 0;
-            var reason = $"Paddle {action} ({adjustmentId}) for transaction {transactionId}";
-            foreach (var code in orderLicenseCodes)
+            if (order == null)
             {
-                if (code.Status == LicenseCodeStatus.Issued)
-                {
-                    code.Status = LicenseCodeStatus.Refunded;
-                    code.RevokedAtUtc ??= now;
-                    code.RevokedReason = Truncate(reason, 500);
-                    revokedCodes++;
+                return (WebhookEventStatus.Ignored,
+                    $"No matching order found for refunded transaction {transactionId} in {settings.EnvironmentName}.",
+                    null);
+            }
 
+            var orderLicenseCodes = await db.LicenseCodes
+                .Where(c => c.CommerceOrderId == order.Id)
+                .OrderBy(c => c.Id)
+                .ToListAsync(cancellationToken);
+
+            var adjustmentTotals = GetObject(data, "totals") ?? GetObject(GetObject(data, "details"), "totals");
+            var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(adjustmentTotals?["total"]));
+
+            var isSameAdjustmentReplay = string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal);
+            if (!isSameAdjustmentReplay && adjustmentTotalMinor > 0)
+            {
+                order.RefundedMinor += adjustmentTotalMinor;
+            }
+
+            var isFullRefundOrChargeback =
+                string.Equals(action, "chargeback", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(adjustmentType, "full", StringComparison.OrdinalIgnoreCase) ||
+                (order.TotalMinor > 0 && order.RefundedMinor >= order.TotalMinor);
+
+            var now = DateTime.UtcNow;
+            order.LastAdjustmentId = adjustmentId;
+            order.LastEventId = eventId;
+            order.UpdatedAtUtc = now;
+
+            if (isFullRefundOrChargeback)
+            {
+                var revokedCodes = 0;
+                var reason = $"Paddle {action} ({adjustmentId}) for transaction {transactionId}";
+                foreach (var code in orderLicenseCodes)
+                {
+                    if (code.Status == LicenseCodeStatus.Issued)
+                    {
+                        code.Status = LicenseCodeStatus.Refunded;
+                        code.RevokedAtUtc ??= now;
+                        code.RevokedReason = Truncate(reason, 500);
+                        revokedCodes++;
+
+                        db.LicenseAuditLogs.Add(new LicenseAuditLog
+                        {
+                            LicenseCodeId = code.Id,
+                            Action = "Refunded",
+                            Detail = $"Commercial entitlements and support year revoked due to approved Paddle {action} ({adjustmentId}). Existing local files and encrypted disks are never affected.",
+                            IpAddress = remoteIp,
+                            CreatedAtUtc = now
+                        });
+                    }
+                }
+
+                order.Status = CommerceOrderStatus.Refunded;
+                order.RefundedAtUtc ??= now;
+                await db.SaveChangesAsync(cancellationToken);
+
+                return (WebhookEventStatus.Processed,
+                    $"Approved full {action} ({adjustmentId}) processed for order #{order.Id}: revoked {revokedCodes} license code(s).",
+                    order.Id);
+            }
+
+            // Partial refund: preserve active license entitlements per commerce guidelines; record audit trail for review.
+            if (order.Status != CommerceOrderStatus.Refunded)
+            {
+                order.Status = CommerceOrderStatus.PartiallyRefunded;
+            }
+
+            if (!isSameAdjustmentReplay)
+            {
+                foreach (var code in orderLicenseCodes)
+                {
                     db.LicenseAuditLogs.Add(new LicenseAuditLog
                     {
                         LicenseCodeId = code.Id,
-                        Action = "Refunded",
-                        Detail = $"Commercial entitlements and support year revoked due to approved Paddle {action} ({adjustmentId}). Existing local files and encrypted disks are never affected.",
+                        Action = "PartialRefundRecorded",
+                        Detail = $"Approved partial Paddle {action} ({adjustmentId}) for {CurrencyFormatter.FormatMinorAmount(adjustmentTotalMinor, order.CurrencyCode)} recorded. Commercial license entitlements preserved pending manual review.",
                         IpAddress = remoteIp,
                         CreatedAtUtc = now
                     });
                 }
             }
 
-            order.Status = CommerceOrderStatus.Refunded;
-            order.RefundedAtUtc ??= now;
             await db.SaveChangesAsync(cancellationToken);
-
             return (WebhookEventStatus.Processed,
-                $"Approved full {action} ({adjustmentId}) processed for order #{order.Id}: revoked {revokedCodes} license code(s).",
+                $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
                 order.Id);
         }
-
-        // Partial refund: preserve active license entitlements per commerce guidelines; record audit trail for review.
-        if (order.Status != CommerceOrderStatus.Refunded)
+        finally
         {
-            order.Status = CommerceOrderStatus.PartiallyRefunded;
+            OrderFulfillmentLock.Release();
         }
-
-        if (!isSameAdjustmentReplay)
-        {
-            foreach (var code in orderLicenseCodes)
-            {
-                db.LicenseAuditLogs.Add(new LicenseAuditLog
-                {
-                    LicenseCodeId = code.Id,
-                    Action = "PartialRefundRecorded",
-                    Detail = $"Approved partial Paddle {action} ({adjustmentId}) for {CurrencyFormatter.FormatMinorAmount(adjustmentTotalMinor, order.CurrencyCode)} recorded. Commercial license entitlements preserved pending manual review.",
-                    IpAddress = remoteIp,
-                    CreatedAtUtc = now
-                });
-            }
-        }
-
-        await db.SaveChangesAsync(cancellationToken);
-        return (WebhookEventStatus.Processed,
-            $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
-            order.Id);
     }
 
     private static (int Quantity, string? PriceId) ExtractEligibleQuantityAndPrice(JObject data, string configuredProPriceId)

@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Support;
 using Aiursoft.UiStack.Layout;
 
 namespace Aiursoft.LicenseServer.Models.MySupportViewModels;
@@ -25,6 +26,8 @@ public class DetailsViewModel : UiStackLayoutViewModel
     [MaxLength(300)]
     [Display(Name = "Attachment (Optional)")]
     public string? AttachmentPath { get; set; }
+
+    public string UploadSubfolder { get; set; } = SupportTicketService.AttachmentSubfolder;
 
     public string? StatusMessage { get; set; }
 

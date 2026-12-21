@@ -40,10 +40,18 @@ public class SystemControllerTests : TestBase
     }
 
     [TestMethod]
-    public async Task TestShutdown()
+    public async Task TestShutdownRequiresAntiForgeryToken()
     {
         await LoginAsAdmin();
-        var response = await Http.PostAsync("/System/Shutdown", null);
+
+        // CSRF protection: a tokenless POST must be rejected before stopping the application.
+        var missingTokenResponse = await Http.PostAsync("/System/Shutdown", null);
+        Assert.AreEqual(HttpStatusCode.BadRequest, missingTokenResponse.StatusCode);
+
+        var csrfToken = await GetAntiCsrfToken("/System/Index");
+        using var request = new HttpRequestMessage(HttpMethod.Post, "/System/Shutdown");
+        request.Headers.Add("RequestVerificationToken", csrfToken);
+        var response = await Http.SendAsync(request);
         Assert.AreEqual(HttpStatusCode.Accepted, response.StatusCode);
     }
 }
