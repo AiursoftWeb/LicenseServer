@@ -448,6 +448,9 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, $"Cannot send activation email while order is in status '{order.Status}'.");
         }
 
+        // FINANCIAL INVARIANT (MR !76): Always filter to Status == Issued before resending order emails.
+        // Never leak revoked or refunded codes (for example, an exposed key replaced via RevokeAndReplaceAsync)
+        // back to customers when an admin resends an order confirmation email.
         var orderLicenseCodes = await db.LicenseCodes
             .AsNoTracking()
             .Where(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued)
@@ -655,7 +658,13 @@ public class PaddleWebhookService(
                     invoiceNumber, customerEmail, billingCountry, feeMinor, earningsMinor, buyerUser, now);
             }
 
-            if (order.Status is CommerceOrderStatus.Fulfilled or CommerceOrderStatus.Refunded or CommerceOrderStatus.PartiallyRefunded)
+            // FINANCIAL INVARIANT (MR !77): Canceled is a terminal Paddle transaction state alongside
+            // Fulfilled, Refunded, and PartiallyRefunded. Never allow a stale or out-of-order
+            // transaction.paid webhook to resurrect and fulfill an already-canceled or refunded order.
+            if (order.Status is CommerceOrderStatus.Fulfilled
+                or CommerceOrderStatus.Refunded
+                or CommerceOrderStatus.PartiallyRefunded
+                or CommerceOrderStatus.Canceled)
             {
                 await db.SaveChangesAsync(cancellationToken);
                 shouldSendEmail = order.Status == CommerceOrderStatus.Fulfilled &&
@@ -1033,7 +1042,22 @@ public class PaddleWebhookService(
             var adjustmentTotals = GetObject(data, "totals") ?? GetObject(GetObject(data, "details"), "totals");
             var adjustmentTotalMinor = Math.Abs(ParseMinorUnits(adjustmentTotals?["total"]));
 
-            var isSameAdjustmentReplay = string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal);
+            // FINANCIAL INVARIANT (MR !77): Do NOT rely solely on order.LastAdjustmentId for refund deduplication!
+            // If an order has two partial refunds (adj_1 then adj_2) and Paddle later sends another
+            // adjustment.updated for adj_1 under a new event_id, checking only LastAdjustmentId misses adj_1,
+            // double-adds RefundedMinor, corrupts accounting totals, and can wrongfully cross TotalMinor and
+            // revoke a paying customer's license. Always cross-check CommerceWebhookEvents for any earlier
+            // Processed event with the same ProviderAdjustmentId.
+            var isSameAdjustmentReplay =
+                string.Equals(order.LastAdjustmentId, adjustmentId, StringComparison.Ordinal) ||
+                await db.CommerceWebhookEvents.AnyAsync(
+                    e => e.Environment == settings.Environment &&
+                         e.Channel == LicenseIssueChannel.Paddle &&
+                         e.ProviderTransactionId == transactionId &&
+                         e.ProviderAdjustmentId == adjustmentId &&
+                         e.Status == WebhookEventStatus.Processed &&
+                         e.EventId != eventId,
+                    cancellationToken);
             if (!isSameAdjustmentReplay && adjustmentTotalMinor > 0)
             {
                 order.RefundedMinor += adjustmentTotalMinor;
@@ -1126,7 +1150,10 @@ public class PaddleWebhookService(
             return (0, null);
         }
 
-        var totalQty = 0;
+        // FINANCIAL INVARIANT (MR !77): Accumulate line-item quantities in 64-bit arithmetic and saturate
+        // at int.MaxValue so malformed/hostile payloads with huge quantities can never wrap around 32-bit
+        // signed int and silently bypass MaxAutoFulfillQuantity.
+        long totalQty = 0;
         string? firstMatchedPrice = null;
 
         foreach (var token in items)
@@ -1138,7 +1165,7 @@ public class PaddleWebhookService(
 
             var priceId = GetString(GetObject(item, "price"), "id")
                           ?? GetString(item, "price_id");
-            var quantity = item["quantity"]?.Value<int?>() ?? 0;
+            var quantity = item["quantity"]?.Value<long?>() ?? 0L;
             if (quantity <= 0)
             {
                 continue;
@@ -1149,11 +1176,11 @@ public class PaddleWebhookService(
                 continue;
             }
 
-            totalQty += quantity;
+            totalQty = Math.Min(int.MaxValue, totalQty + Math.Min(int.MaxValue, quantity));
             firstMatchedPrice ??= priceId;
         }
 
-        return (totalQty, firstMatchedPrice);
+        return ((int)totalQty, firstMatchedPrice);
     }
 
     private static string? ExtractTransactionId(string eventType, JObject data)

@@ -142,8 +142,10 @@ public class MyLicensesController(
             });
         }
 
+        // FINANCIAL INVARIANT (MR !77): Count only active Issued codes so revoked/replaced or refunded
+        // keys attached to the same CommerceOrder are never reported as extra active licenses.
         var licenseCount = await db.LicenseCodes
-            .CountAsync(c => c.CommerceOrderId == order.Id, cancellationToken);
+            .CountAsync(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued, cancellationToken);
 
         return Json(new
         {

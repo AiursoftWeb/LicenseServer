@@ -1309,6 +1309,228 @@ public class PaddleLiveCheckoutTests : TestBase
         }
     }
 
+    [TestMethod]
+    public async Task MultiplePartialRefunds_OlderAdjustmentReplay_DoesNotDoubleCountOrRevokeLicense()
+    {
+        var txId = $"txn_01part{Guid.NewGuid():N}"[..26];
+        var buyerEmail = $"partial-replay-{Guid.NewGuid():N}@example.com";
+
+        // 1. Fulfill a $29.00 (2900 minor units) Paddle order.
+        var paidResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_part_paid_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_part_paid",
+            data = new
+            {
+                id = txId,
+                status = "paid",
+                customer_id = "ctm_01part1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = buyerEmail
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, paidResp.StatusCode);
+
+        var adj1 = $"adj_01p1{Guid.NewGuid():N}"[..24];
+        var adj2 = $"adj_01p2{Guid.NewGuid():N}"[..24];
+
+        // 2. First partial refund adj_1 ($10.00).
+        var refund1Resp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_part_r1_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_part_r1",
+            data = new
+            {
+                id = adj1,
+                transaction_id = txId,
+                action = "refund",
+                type = "partial",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-1000" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, refund1Resp.StatusCode);
+
+        // 3. Second partial refund adj_2 ($10.00). Total refunded = $20.00 < $29.00.
+        var refund2Resp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_part_r2_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_part_r2",
+            data = new
+            {
+                id = adj2,
+                transaction_id = txId,
+                action = "refund",
+                type = "partial",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-1000" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, refund2Resp.StatusCode);
+
+        // 4. Paddle later sends another adjustment.updated for the OLDER adj_1 under a new event_id.
+        // Previously LastAdjustmentId == adj_2 missed adj_1, double-counted $10 -> $30 >= $29, and wrongfully revoked the license!
+        var replayAdj1Resp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_part_r1_replay_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_part_r1_replay",
+            data = new
+            {
+                id = adj1,
+                transaction_id = txId,
+                action = "refund",
+                type = "partial",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-1000" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, replayAdj1Resp.StatusCode);
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var order = await db.CommerceOrders
+            .Include(o => o.LicenseCodes)
+            .SingleAsync(o => o.ProviderTransactionId == txId);
+        Assert.AreEqual(2000L, order.RefundedMinor, "Replaying an older partial adjustment must never double-count RefundedMinor.");
+        Assert.AreEqual(CommerceOrderStatus.PartiallyRefunded, order.Status, "Order must remain PartiallyRefunded and not escalate to Refunded.");
+        var license = order.LicenseCodes.Single();
+        Assert.AreEqual(LicenseCodeStatus.Issued, license.Status, "Customer license must remain Issued after non-full partial refunds.");
+
+        var partialAuditCount = await db.LicenseAuditLogs.CountAsync(
+            l => l.LicenseCodeId == license.Id && l.Action == "PartialRefundRecorded");
+        Assert.AreEqual(2, partialAuditCount, "Replayed older adjustment must not emit duplicate PartialRefundRecorded audit entries.");
+    }
+
+    [TestMethod]
+    public async Task CanceledOrder_StalePaidEventIgnored_QuantityOverflowBlocked_AndNegativeCurrencyFormatted()
+    {
+        // 1. Verify negative currency formatting places the minus sign before the symbol.
+        Assert.AreEqual("-$29.00 USD", CurrencyFormatter.FormatMinorAmount(-2900, "USD"));
+        Assert.AreEqual("-¥500 JPY", CurrencyFormatter.FormatMinorAmount(-500, "JPY"));
+
+        // 2. Create a Pending order and cancel it via signed transaction.canceled webhook.
+        var canceledTxId = $"txn_01canc{Guid.NewGuid():N}"[..26];
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            db.CommerceOrders.Add(new CommerceOrder
+            {
+                Environment = CommerceEnvironment.Live,
+                Channel = LicenseIssueChannel.Paddle,
+                ChannelAccount = "paddle-live",
+                ProviderTransactionId = canceledTxId,
+                CurrencyCode = "USD",
+                SubtotalMinor = 2900,
+                TotalMinor = 2900,
+                Quantity = 1,
+                Status = CommerceOrderStatus.Pending
+            });
+            await db.SaveChangesAsync();
+        }
+
+        var cancelResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_canc_{Guid.NewGuid():N}",
+            event_type = "transaction.canceled",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_canc_1",
+            data = new { id = canceledTxId, status = "canceled" }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, cancelResp.StatusCode);
+
+        // Stale transaction.paid arriving after transaction.canceled must NOT fulfill the canceled order.
+        var stalePaidResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_canc_stale_paid_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_canc_2",
+            data = new
+            {
+                id = canceledTxId,
+                status = "paid",
+                customer_id = "ctm_01canc1",
+                currency_code = "USD",
+                custom_data = new { environment = "Live", customer_email = "canceled@example.com" },
+                details = new { totals = new { currency_code = "USD", subtotal = "2900", discount = "0", tax = "0", total = "2900" } },
+                items = new object[] { new { quantity = 1, price = new { id = LiveProPriceId, product_id = "pro_01live" } } }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, stalePaidResp.StatusCode);
+
+        // 3. Hostile line items whose summed quantity would wrap around 32-bit int must be caught by MaxAutoFulfillQuantity.
+        var overflowTxId = $"txn_01ovfl{Guid.NewGuid():N}"[..26];
+        var overflowResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_ovfl_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_ovfl_1",
+            data = new
+            {
+                id = overflowTxId,
+                status = "paid",
+                customer_id = "ctm_01ovfl1",
+                currency_code = "USD",
+                custom_data = new { environment = "Live", customer_email = "overflow@example.com" },
+                details = new { totals = new { currency_code = "USD", subtotal = "2900", discount = "0", tax = "0", total = "2900" } },
+                items = new object[]
+                {
+                    new { quantity = 2_000_000_000, price = new { id = LiveProPriceId, product_id = "pro_01live" } },
+                    new { quantity = 2_000_000_000, price = new { id = LiveProPriceId, product_id = "pro_01live" } }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, overflowResp.StatusCode);
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var canceledOrder = await db.CommerceOrders
+                .Include(o => o.LicenseCodes)
+                .SingleAsync(o => o.ProviderTransactionId == canceledTxId);
+            Assert.AreEqual(CommerceOrderStatus.Canceled, canceledOrder.Status);
+            Assert.IsEmpty(canceledOrder.LicenseCodes, "Canceled order must never be fulfilled by a stale transaction.paid event.");
+
+            var overflowOrder = await db.CommerceOrders
+                .Include(o => o.LicenseCodes)
+                .SingleAsync(o => o.ProviderTransactionId == overflowTxId);
+            Assert.AreEqual(CommerceOrderStatus.FulfillmentFailed, overflowOrder.Status);
+            Assert.IsEmpty(overflowOrder.LicenseCodes, "Overflow quantity payload must be blocked by the auto-fulfill safety cap.");
+        }
+    }
+
     private sealed class FakeConfiguredSmtpSettingsProvider : ISmtpSettingsProvider
     {
         public Task<SmtpSettings> GetAsync() => Task.FromResult(new SmtpSettings(
