@@ -60,11 +60,6 @@ public class BuyController(
             ? PaddleWebhookService.ComputeUserBindToken(currentUser.Id, paddle.WebhookSecret)
             : null;
 
-        var pool = poolOptions.Value;
-        var previewCode = LicenseCodeFormatter.TryNormalize(pool.PreviewActivationCode, out var normalizedPreview)
-            ? LicenseCodeFormatter.FormatDisplay(normalizedPreview)
-            : pool.PreviewActivationCode;
-
         var model = new IndexViewModel
         {
             IsSignedIn = currentUser != null,
@@ -78,10 +73,7 @@ public class BuyController(
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = currentUser?.Email,
             InitialClaimToken = RandomNumberGenerator.GetHexString(64, lowercase: true),
-            AutoOpenCheckout = autoOpen && checkoutEnabled,
-            PreviewEnabled = pool.AllowPreviewActivationCode && !string.IsNullOrWhiteSpace(previewCode),
-            PreviewActivationCode = previewCode,
-            PreviewDurationDays = Math.Max(1, pool.PreviewDurationDays)
+            AutoOpenCheckout = autoOpen && checkoutEnabled
         };
 
         return this.SimpleView(model);
