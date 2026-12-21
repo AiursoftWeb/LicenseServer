@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>पहले से जारी की गई लाइसेंस को स्टॉक में वापस नहीं किया जा सकता। इसके बजाय Revoked या Refunded का उपयोग करें।</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>अनइश्युड स्टॉक लाइसेंस को बाइंड नहीं किया जा सकता। पहले लाइसेंस जारी करें।</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>उस ईमेल या उपयोगकर्ता नाम से कोई उपयोगकर्ता खाता मेल नहीं खाया।</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>केवल सक्रिय जारी लाइसेंस ही किसी खाते से जुड़ाया या स्थानांतरित किया जा सकता है।</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>केवल सक्रिय जारी लाइसेंस ही रद्द और प्रतिस्थापित किया जा सकता है।</value>

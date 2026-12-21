@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Μια άδεια που έχει ήδη εκδοθεί δεν μπορεί να επιστραφεί στο απόθεμα. Χρησιμοποιήστε αντί γι&apos; αυτό την κατάσταση «Ακυρωμένη» ή «Επιστρεφόμενη».</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Δεν είναι δυνατή η σύνδεση μιας άγνωστης άδειας απόθεματος. Εκδώστε πρώτα την άδεια.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Δεν βρέθηκε λογαριασμός χρήστη που να αντιστοιχεί σε αυτό το email ή όνομα χρήστη.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Μόνο μια ενεργή εκδοθείσα άδεια μπορεί να συνδεθεί ή να μεταφερθεί σε έναν λογαριασμό.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Μόνο μια ενεργή εκδοθείσα άδεια μπορεί να ακυρωθεί και να αντικατασταθεί.</value>

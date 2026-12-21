@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Giấy phép đã phát hành không thể được trả lại kho. Hãy sử dụng Đã thu hồi hoặc Đã hoàn tiền thay thế.</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Không thể liên kết giấy phép kho chưa phát hành. Hãy phát hành giấy phép trước.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Không có tài khoản người dùng nào khớp với email hoặc tên người dùng đó.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Chỉ có giấy phép đã phát hành và đang hoạt động mới có thể được liên kết hoặc chuyển sang tài khoản.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Chỉ có giấy phép đã phát hành và đang hoạt động mới có thể bị thu hồi và thay thế.</value>

@@ -322,30 +322,48 @@
                             </div>
                         </div>
 
-                        <div class="col-12 col-lg-5">
-                            <div class="d-flex justify-content-between align-items-center small mb-1">
-                                <span class="text-muted">@Localizer["Device Usage"]</span>
-                                <span class="fw-semibold">@string.Format(CultureInfo.CurrentUICulture, Localizer["{0} / {1} active"].Value, activeDevices.Count, license.MaxActiveDevices)</span>
+                        @if (license.Status == LicenseCodeStatus.Issued)
+                        {
+                            <div class="col-12 col-lg-5">
+                                <div class="d-flex justify-content-between align-items-center small mb-1">
+                                    <span class="text-muted">@Localizer["Device Usage"]</span>
+                                    <span class="fw-semibold">@string.Format(CultureInfo.CurrentUICulture, Localizer["{0} / {1} active"].Value, activeDevices.Count, license.MaxActiveDevices)</span>
+                                </div>
+                                <div class="progress lp-progress">
+                                    <div class="progress-bar @licenseUsageBarClass" role="progressbar" style="width: @licenseUsagePct%;" aria-valuenow="@licenseUsagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
                             </div>
-                            <div class="progress lp-progress">
-                                <div class="progress-bar @licenseUsageBarClass" role="progressbar" style="width: @licenseUsagePct%;" aria-valuenow="@licenseUsagePct" aria-valuemin="0" aria-valuemax="100"></div>
-                            </div>
-                        </div>
+                        }
                     </div>
                 </div>
 
                 <div class="card-body p-4">
                     @if (!activeDevices.Any())
                     {
-                        <div class="text-center py-3">
-                            <div class="lp-device-icon lp-icon-desktop mx-auto mb-2">
-                                <i data-lucide="monitor"></i>
+                        if (license.Status == LicenseCodeStatus.Issued)
+                        {
+                            <div class="text-center py-3">
+                                <div class="lp-device-icon lp-icon-desktop mx-auto mb-2">
+                                    <i data-lucide="monitor"></i>
+                                </div>
+                                <h6 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h6>
+                                <p class="text-muted small mb-0 mx-auto" style="max-width: 460px;">
+                                    @Localizer["Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically."]
+                                </p>
                             </div>
-                            <h6 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h6>
-                            <p class="text-muted small mb-0 mx-auto" style="max-width: 460px;">
-                                @Localizer["Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically."]
-                            </p>
-                        </div>
+                        }
+                        else if (license.Status == LicenseCodeStatus.Refunded)
+                        {
+                            <div class="text-center py-2 text-muted small">
+                                @Localizer["This license has been refunded and can no longer be used for new activations. Your existing local files are never affected."]
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="text-center py-2 text-muted small">
+                                @Localizer["This activation code is no longer active for new activations. If it was replaced by support, please use your active code above."]
+                            </div>
+                        }
                     }
                     else
                     {

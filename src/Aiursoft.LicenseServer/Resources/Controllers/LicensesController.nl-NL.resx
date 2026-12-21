@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+    <value>Een reeds uitgegeven licentie kan niet naar de voorraad worden teruggevoerd. Gebruik in plaats daarvan Geannuleerd of Gerestitueerd.</value>
+  </data>
+  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
     <value>Een niet-uitgegeven voorraadlicentie kan niet worden gekoppeld. Geef de licentie eerst uit.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="No user account matched that email or username." xml:space="preserve">
     <value>Geen gebruikersaccount komt overeen met die e-mail of gebruikersnaam.</value>
+  </data>
+  <data name="Only an active issued license can be bound or transferred to an account." xml:space="preserve">
+    <value>Alleen een actieve, uitgegeven licentie kan aan een account worden gekoppeld of overgedragen.</value>
   </data>
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Alleen een actieve, uitgegeven licentie kan worden ingetrokken en vervangen.</value>
