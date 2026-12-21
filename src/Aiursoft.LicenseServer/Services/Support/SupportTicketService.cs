@@ -75,6 +75,11 @@ public class SupportTicketService(
 
     private const string TicketCodeAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
+    // SECURITY INVARIANT (MR !76): Never upload all customers' private support attachments into a single
+    // shared vault folder. StorageService preserves original filenames (e.g. journalctl.log), so a shared
+    // folder lets an attacker reference another user's attachment path and obtain a signed download token
+    // on their own ticket details page (cross-user IDOR). Keep uploads isolated per user/staff ID and
+    // always pass the caller's subfolder into ValidateAttachmentPath.
     public static string GetUserAttachmentSubfolder(string userId)
     {
         return $"{AttachmentSubfolder}/users/{SanitizePathSegment(userId)}";

@@ -104,6 +104,8 @@ public class SystemController(ILogger<SystemController> logger, TemplateDbContex
         }
     }
 
+    // SECURITY INVARIANT (MR !76): Always require a valid anti-forgery token on Shutdown so an attacker
+    // cannot force an authenticated admin's browser to reboot the licensing server via cross-site CSRF.
     [HttpPost]
     [ValidateAntiForgeryToken]
     [Authorize(Policy = AppPermissionNames.CanRebootThisApp)] // Use the specific permission

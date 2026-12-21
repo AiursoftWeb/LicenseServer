@@ -123,16 +123,24 @@ public class LicenseManagementService(
 {
     private static readonly SemaphoreSlim IssueLock = new(1, 1);
     private static readonly SemaphoreSlim PreviewLock = new(1, 1);
-    private const int ActivationLockStripes = 64;
-    private static readonly SemaphoreSlim[] ActivationLocks = Enumerable
-        .Range(0, ActivationLockStripes)
+
+    // SECURITY & FINANCIAL INVARIANT (MR !76 / !77):
+    // Per-code striped lock pool serializing both paid device activations (ActivateAsync) and account
+    // redemptions (RedeemCodeAsync) on the same activation code. Without this lock:
+    //   1. Parallel /api/pro/activate calls with distinct hardware fingerprints race past MaxActiveDevices (7)
+    //      and mint extra permanent Ed25519-signed offline licenses on a single $29 key.
+    //   2. Parallel /MyLicenses/Redeem calls from two users on an unbound key both pass OwnerUserId == null,
+    //      both return Success, and corrupt LicenseAuditLogs with conflicting ownership claims.
+    private const int CodeLockStripes = 64;
+    private static readonly SemaphoreSlim[] CodeLocks = Enumerable
+        .Range(0, CodeLockStripes)
         .Select(_ => new SemaphoreSlim(1, 1))
         .ToArray();
 
-    private static SemaphoreSlim GetActivationLock(string normalizedCode)
+    private static SemaphoreSlim GetCodeLock(string normalizedCode)
     {
         var hash = unchecked((uint)normalizedCode.GetHashCode(StringComparison.Ordinal));
-        return ActivationLocks[hash % ActivationLockStripes];
+        return CodeLocks[hash % CodeLockStripes];
     }
 
     private static DateTime EnsureUtc(DateTime value) =>
@@ -189,14 +197,21 @@ public class LicenseManagementService(
             nextCode.CommerceOrderId = commerceOrderId;
             nextCode.IssueReason = string.IsNullOrWhiteSpace(issueReason) ? null : issueReason.Trim();
 
+            // FINANCIAL INVARIANT (MR !77): Enforce the same [1..1000] / [MaxActive..10000] bounds as
+            // UpdateLicenseControlAsync so a manually issued code can never have MaxLifetimeDevices < MaxActiveDevices
+            // or unbounded device limits.
             if (maxActiveDevices is > 0)
             {
-                nextCode.MaxActiveDevices = maxActiveDevices.Value;
+                nextCode.MaxActiveDevices = Math.Clamp(maxActiveDevices.Value, 1, 1000);
             }
 
             if (maxLifetimeDevices is > 0)
             {
-                nextCode.MaxLifetimeDevices = maxLifetimeDevices.Value;
+                nextCode.MaxLifetimeDevices = Math.Clamp(maxLifetimeDevices.Value, nextCode.MaxActiveDevices, 10000);
+            }
+            else if (nextCode.MaxLifetimeDevices < nextCode.MaxActiveDevices)
+            {
+                nextCode.MaxLifetimeDevices = nextCode.MaxActiveDevices;
             }
 
             if (!string.IsNullOrWhiteSpace(ownerUserId))
@@ -393,7 +408,7 @@ public class LicenseManagementService(
 
         // Serialize concurrent activations on the same license code so parallel requests
         // cannot race past MaxActiveDevices or MaxLifetimeDevices and mint extra signed keys.
-        var activationLock = GetActivationLock(normalized);
+        var activationLock = GetCodeLock(normalized);
         await activationLock.WaitAsync(cancellationToken);
         try
         {
@@ -829,56 +844,67 @@ public class LicenseManagementService(
             return new LicenseRedeemResult(false, LicenseRedeemStatus.NotFound);
         }
 
-        var license = await db.LicenseCodes
-            .FirstOrDefaultAsync(c => c.Code == normalized, cancellationToken);
-
-        if (license == null)
+        // SECURITY INVARIANT (MR !77): Serialize concurrent redemptions on the same code so two
+        // users racing to redeem an unbound key can never both succeed or double-write audit logs.
+        var redeemLock = GetCodeLock(normalized);
+        await redeemLock.WaitAsync(cancellationToken);
+        try
         {
-            return new LicenseRedeemResult(false, LicenseRedeemStatus.NotFound);
-        }
+            var license = await db.LicenseCodes
+                .FirstOrDefaultAsync(c => c.Code == normalized, cancellationToken);
 
-        if (license.Status != LicenseCodeStatus.Issued)
-        {
-            var redeemStatus = license.Status switch
+            if (license == null)
             {
-                LicenseCodeStatus.InStock => LicenseRedeemStatus.NotIssued,
-                LicenseCodeStatus.Refunded => LicenseRedeemStatus.Refunded,
-                _ => LicenseRedeemStatus.Revoked
-            };
-            return new LicenseRedeemResult(false, redeemStatus);
-        }
-
-        if (license.OwnerUserId != null)
-        {
-            if (license.OwnerUserId == userId)
-            {
-                return new LicenseRedeemResult(true, LicenseRedeemStatus.AlreadyBoundToCurrentUser);
+                return new LicenseRedeemResult(false, LicenseRedeemStatus.NotFound);
             }
 
-            return new LicenseRedeemResult(false, LicenseRedeemStatus.AlreadyBoundToAnotherAccount);
+            if (license.Status != LicenseCodeStatus.Issued)
+            {
+                var redeemStatus = license.Status switch
+                {
+                    LicenseCodeStatus.InStock => LicenseRedeemStatus.NotIssued,
+                    LicenseCodeStatus.Refunded => LicenseRedeemStatus.Refunded,
+                    _ => LicenseRedeemStatus.Revoked
+                };
+                return new LicenseRedeemResult(false, redeemStatus);
+            }
+
+            if (license.OwnerUserId != null)
+            {
+                if (license.OwnerUserId == userId)
+                {
+                    return new LicenseRedeemResult(true, LicenseRedeemStatus.AlreadyBoundToCurrentUser);
+                }
+
+                return new LicenseRedeemResult(false, LicenseRedeemStatus.AlreadyBoundToAnotherAccount);
+            }
+
+            var now = DateTime.UtcNow;
+            license.OwnerUserId = userId;
+            license.BoundAtUtc = now;
+            if (!license.SupportStartAtUtc.HasValue)
+            {
+                license.SupportStartAtUtc = now;
+                license.SupportExpiresAtUtc = now.AddYears(1);
+            }
+
+            db.LicenseAuditLogs.Add(new LicenseAuditLog
+            {
+                LicenseCodeId = license.Id,
+                Action = "Redeemed",
+                ActorUserId = userId,
+                Detail = "Activation code bound to user account.",
+                IpAddress = ipAddress,
+                CreatedAtUtc = now
+            });
+
+            await db.SaveChangesAsync(cancellationToken);
+            return new LicenseRedeemResult(true, LicenseRedeemStatus.Redeemed);
         }
-
-        var now = DateTime.UtcNow;
-        license.OwnerUserId = userId;
-        license.BoundAtUtc = now;
-        if (!license.SupportStartAtUtc.HasValue)
+        finally
         {
-            license.SupportStartAtUtc = now;
-            license.SupportExpiresAtUtc = now.AddYears(1);
+            redeemLock.Release();
         }
-
-        db.LicenseAuditLogs.Add(new LicenseAuditLog
-        {
-            LicenseCodeId = license.Id,
-            Action = "Redeemed",
-            ActorUserId = userId,
-            Detail = "Activation code bound to user account.",
-            IpAddress = ipAddress,
-            CreatedAtUtc = now
-        });
-
-        await db.SaveChangesAsync(cancellationToken);
-        return new LicenseRedeemResult(true, LicenseRedeemStatus.Redeemed);
     }
 
     public async Task<bool> RemoveDeviceAsync(
@@ -973,6 +999,9 @@ public class LicenseManagementService(
             return LicenseControlUpdateStatus.LicenseNotFound;
         }
 
+        // FINANCIAL & LIFECYCLE INVARIANT (MR !75): Once a license code has ever left InStock, it must NEVER
+        // be returned to InStock. Recycled keys leak prior activation/owner history to the next buyer and break
+        // stock allocation invariants (Status == InStock && OwnerUserId == null && IssuedAtUtc == null).
         if (license.Status != LicenseCodeStatus.InStock && status == LicenseCodeStatus.InStock)
         {
             return LicenseControlUpdateStatus.CannotReturnToStock;

@@ -26,9 +26,11 @@ public static class CurrencyFormatter
             ? "USD"
             : currencyCode.Trim().ToUpperInvariant();
         var digits = GetMinorUnitDigits(code);
+        var isNegative = minorAmount < 0;
+        var absMinor = Math.Abs((decimal)minorAmount);
         var formattedNumber = digits == 0
-            ? minorAmount.ToString("N0", CultureInfo.InvariantCulture)
-            : (minorAmount / 100m).ToString("N2", CultureInfo.InvariantCulture);
+            ? absMinor.ToString("N0", CultureInfo.InvariantCulture)
+            : (absMinor / 100m).ToString("N2", CultureInfo.InvariantCulture);
 
         var symbol = code switch
         {
@@ -40,8 +42,9 @@ public static class CurrencyFormatter
             _ => string.Empty
         };
 
+        var sign = isNegative ? "-" : string.Empty;
         return string.IsNullOrEmpty(symbol)
-            ? $"{formattedNumber} {code}"
-            : $"{symbol}{formattedNumber} {code}";
+            ? $"{sign}{formattedNumber} {code}"
+            : $"{sign}{symbol}{formattedNumber} {code}";
     }
 }

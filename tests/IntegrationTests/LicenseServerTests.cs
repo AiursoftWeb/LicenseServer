@@ -4,6 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Licensing;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
@@ -1025,6 +1026,77 @@ public class LicenseServerTests : TestBase
             var totalRows = await db.LicenseActivations.CountAsync(a => a.LicenseCodeId == licenseId);
             Assert.AreEqual(7, activeRows, "Database must record strictly 7 active device slots.");
             Assert.AreEqual(7, totalRows, "Database must not insert extra activation rows beyond the active limit.");
+        }
+    }
+
+    [TestMethod]
+    public async Task ConcurrentRedeemRequests_OnlyOneUserWinsOwnership_AndIssueClampsDeviceLimits()
+    {
+        string unboundCode;
+        int licenseId;
+        var contestantUserIds = new List<string>();
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var userManager = scope.ServiceProvider.GetRequiredService<UserManager<User>>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+            // Verify IssueNextCodeAsync clamps unreasonable device limits and guarantees MaxLifetimeDevices >= MaxActiveDevices.
+            var clampedLic = await licenseService.IssueNextCodeAsync(
+                LicenseIssueChannel.Gift,
+                admin.Id,
+                recipientNote: "Limit clamp check",
+                maxActiveDevices: 5000,
+                maxLifetimeDevices: 3,
+                ipAddress: "127.0.0.1");
+            Assert.AreEqual(1000, clampedLic.MaxActiveDevices);
+            Assert.AreEqual(1000, clampedLic.MaxLifetimeDevices);
+            unboundCode = clampedLic.Code;
+            licenseId = clampedLic.Id;
+
+            for (var i = 0; i < 8; i++)
+            {
+                var email = $"redeem-race-{i}-{Guid.NewGuid():N}@aiursoft.test";
+                var user = new User { UserName = email, Email = email, DisplayName = $"Racer {i}" };
+                var create = await userManager.CreateAsync(user, "Test-Password-123!");
+                Assert.IsTrue(create.Succeeded);
+                contestantUserIds.Add(user.Id);
+            }
+        }
+
+        // Fire 8 concurrent redemption attempts from 8 distinct users against the same unbound code.
+        var startGate = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        var tasks = contestantUserIds
+            .Select(uid => Task.Run(async () =>
+            {
+                await startGate.Task;
+                using var scope = Server!.Services.CreateScope();
+                var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+                var res = await licenseService.RedeemCodeAsync(unboundCode, uid, "127.0.0.1");
+                return (UserId: uid, Result: res);
+            }))
+            .ToArray();
+
+        startGate.SetResult();
+        var outcomes = await Task.WhenAll(tasks);
+
+        var winners = outcomes.Where(o => o.Result.Success && o.Result.Status == LicenseRedeemStatus.Redeemed).ToList();
+        var losers = outcomes.Where(o => !o.Result.Success && o.Result.Status == LicenseRedeemStatus.AlreadyBoundToAnotherAccount).ToList();
+
+        Assert.HasCount(1, winners, "Exactly one user must win concurrent redemption of an unbound code.");
+        Assert.HasCount(contestantUserIds.Count - 1, losers, "All other concurrent redeemers must get AlreadyBoundToAnotherAccount.");
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var lic = await db.LicenseCodes.SingleAsync(c => c.Id == licenseId);
+            Assert.AreEqual(winners[0].UserId, lic.OwnerUserId, "Persisted owner must match the sole winning redeemer.");
+
+            var redeemLogs = await db.LicenseAuditLogs.CountAsync(
+                l => l.LicenseCodeId == licenseId && l.Action == "Redeemed");
+            Assert.AreEqual(1, redeemLogs, "Exactly one Redeemed audit entry must be written.");
         }
     }
 }
