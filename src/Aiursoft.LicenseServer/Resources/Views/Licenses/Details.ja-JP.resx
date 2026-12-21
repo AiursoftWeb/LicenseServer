@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>アカウント所有権</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>操作</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>操作者</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>アンバインド後、このアクティベーションコードは別のユーザーによって引き換え、または別のアカウントにバインドできます。既存の1年間のサポート期間は保持され、リセットされません。</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>このライセンスで現在アクティブなすべてのデバイスを削除済みとしてマークしてもよろしいですか？この操作は監査ログに記録されます。</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>プールに戻る</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>ライセンスをアカウントにバインド</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>アカウントにバインド</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>バインド済みデバイス</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>デバイス</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>例：顧客が誤ってコードを公開した（チケット番号 #...）</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>例：お客様が誤ったアカウントで利用した（チケット番号#...）</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>例：顧客によるアカウント解放の依頼（チケット番号 #...）</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>例: customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>エディション</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>対象顧客のメールアドレスまたはユーザー名を入力してください。サポート期間がすでに開始されている場合は、既存のサポート期間が保持されます。</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>外部注文ID</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>ハードウェアフィンガープリントハッシュ</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>在庫あり</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>発行理由</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>すべてのアクティブデバイスをリセット</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>無効化して代替を発行</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>失効済み</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>サポート期間</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>対象ユーザーのメールアドレスまたはユーザー名</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>テスト検証 / 有効化</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>これにより、現在のアクティベーションコードは恒久的に無効化され、在庫から新しい代替コードが即座に発行されます。オーナー紐付け、デバイス数制限、注文参照、および既存のサポート期間は自動的に引き継がれます。</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>時間</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>合計</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>ライセンス所有権の移転</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>所有者を転送</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>ライセンス所有者の解除</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>オーナーの紐付け解除</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>このライセンスを</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>未割当</value>
   </data>
 
 </root>

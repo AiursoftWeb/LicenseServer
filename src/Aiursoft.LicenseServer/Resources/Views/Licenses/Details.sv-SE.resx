@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>Kontoeget</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>Åtgärd</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>Aktör</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>Efter att kopplingen har lösts kan denna aktiveringskod löses in av en annan användare eller kopplas till ett annat konto. Det befintliga 1-åriga supportfönstret bevaras och återställs inte.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>Är du säker på att du vill markera alla för närvarande aktiva enheter för denna licens som borttagna? Denna åtgärd registreras i revisionsloggen.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>Tillbaka till poolen</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>Koppla licens till konto</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>Koppla till konto</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>Bundna enheter</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>Enhet</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>t.ex. Kunden läckte av misstag koden offentligt (ärende #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>t.ex. Kunden löste in på fel konto (Ärendenr. #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>t.ex., Kunden begärde kontosläpp (Ärendenr. ...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>t.ex. kund@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>Utgåva</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>Ange mål kundens e-postadress eller användarnamn. Det befintliga supportfönstret bevaras om det redan har startat.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>Externt order-ID</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>Hårdvarufingeravtryckshash</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>På lager</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>Utgivningsanledning</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>Återställ alla aktiva enheter</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>Återkalla &amp; utfärda ersättning</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>Upphevd</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>Supportperiod</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>Målsanvändarens e-postadress eller användarnamn</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>Testa verifiering / aktivering</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>Detta kommer att permanent återkalla den aktuella aktiveringskoden och omedelbart utfärda en ny ersättningskod från lager. Ägarbindning, enhetsgränser, ordersreferens och det befintliga supportfönstret kommer att överföras automatiskt.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>Tid</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Totalt</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>Överför licensägar</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>Överför ägare</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>Koppla bort licensägare</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>Lösen ägare</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>Koppla bort denna licens från</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Obunden</value>
   </data>
 
 </root>

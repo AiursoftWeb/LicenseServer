@@ -15,6 +15,8 @@ public class DetailsViewModel : UiStackLayoutViewModel
 
     public bool CanManageLimitsAndStatus { get; set; }
 
+    public bool CanIssueLicenses { get; set; }
+
     [Display(Name = "Status")]
     public LicenseCodeStatus EditStatus { get; set; }
 
@@ -31,4 +33,6 @@ public class DetailsViewModel : UiStackLayoutViewModel
     public string? EditReason { get; set; }
 
     public string? StatusMessage { get; set; }
+
+    public string? ErrorMessage { get; set; }
 }

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>ملكية الحساب</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>إجراء</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>الفاعل</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>بعد إلغاء الربط، يمكن استبدال رمز التفعيل هذا بواسطة مستخدم آخر أو ربطه بحساب مختلف. يتم الحفاظ على نافذة الدعم الحالية لمدة عام واحد ولن يتم إعادة ضبطها.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>هل أنت متأكد من أنك تريد تحديد جميع الأجهزة النشطة حاليًا على هذا الترخيص كمزالة؟ يتم تسجيل هذا الإجراء في سجل التدقيق.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>العودة إلى المخزون</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>ربط الترخيص بالحساب</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>ربط بالحساب</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>الأجهزة المرتبطة</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>جهاز</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>مثال: تسرب العميل للكود علنًا عن طريق الخطأ (رقم التذكرة #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>مثال: قام العميل باسترداد الرمز على حساب خاطئ (رقم التذكرة #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>مثال: طلب العميل تحرير الحساب (رقم التذكرة #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>مثال: customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>الإصدار</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>أدخل عنوان البريد الإلكتروني أو اسم المستخدم الخاص بالعميل المستهدف. سيتم الحفاظ على نافذة الدعم الحالية إذا كانت قد بدأت بالفعل.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>معرّف الطلب الخارجي</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>بصمة العتاد</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>متوفر في المخزون</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>سبب الإصدار</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>إعادة تعيين جميع الأجهزة النشطة</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>إلغاء وإصدار بديل</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>ملغاة</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>فترة الدعم</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>بريد إلكتروني أو اسم مستخدم للمستخدم المستهدف</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>اختبار التحقق / التفعيل</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>سيؤدي هذا إلى إلغاء التفعيل الحالي بشكل دائم وإصدار رمز استبدال جديد فورًا من المخزون. سيتم نقل ربط المالك، وحدود الأجهزة، ومرجع الطلب، ونافذة الدعم الحالية تلقائيًا.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>الوقت</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>الإجمالي</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>تحويل ملكية الترخيص</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>تحويل المالك</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>إلغاء ربط مالك الترخيص</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>إلغاء ربط المالك</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>فك ارتباط هذه الرخصة من</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>غير مرتبط</value>
   </data>
 
 </root>

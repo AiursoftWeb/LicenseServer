@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>खाता स्वामित्व</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>क्रिया</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>कार्यकर्ता</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>अनबाइंडिंग के बाद, यह एक्टिवेशन कोड किसी अन्य उपयोगकर्ता द्वारा redeemed किया जा सकता है या किसी अलग खाते से bound किया जा सकता है। मौजूदा 1-वर्ष की सपोर्ट विंडो सुरक्षित रहेगी और रीसेट नहीं होगी।</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>क्या आप वाकई चाहते हैं कि इस लाइसेंस पर सभी वर्तमान में सक्रिय डिवाइसों को हटाए गए के रूप में चिह्नित किया जाए? यह क्रिया ऑडिट लॉग में दर्ज की जाती है।</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>पूल पर वापस जाएँ</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>लाइसेंस को खाते से जोड़ें</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>खाते से जोड़ें</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>बंधित डिवाइस</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>डिवाइस</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>उदा., ग्राहक ने गलती से कोड सार्वजनिक रूप से रिसवा दिया (टिकट #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>उदा., ग्राहक ने गलत खाते पर भुगतान किया (टिकट #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>उदाहरण के लिए, ग्राहक ने खाता जारी करने का अनुरोध किया (टिकट #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>उदा., customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>संस्करण</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>लक्षित ग्राहक का ईमेल पता या उपयोगकर्ता नाम दर्ज करें। यदि मौजूदा सहायता विंडो पहले से ही शुरू हो चुकी है, तो उसे बनाए रखा जाएगा।</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>बाह्य ऑर्डर आईडी</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>हार्डवेयर फिंगरप्रिंट हैश</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>स्टॉक में</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>जारी करने का कारण</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>सभी सक्रिय डिवाइस रीसेट करें</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>रद्द करें और प्रतिस्थापन जारी करें</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>रद्द</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>सपोर्ट विंडो</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>लक्षित उपयोगकर्ता ईमेल या उपयोगकर्ता नाम</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>परीक्षण सत्यापित करें / सक्रिय करें</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>यह वर्तमान सक्रियण कोड को स्थायी रूप से निरस कर देगा और तुरंत स्टॉक से एक नया प्रतिस्थापन कोड जारी करेगा। मालिक बंधन, डिवाइस सीमाएँ, ऑर्डर संदर्भ और मौजूदा सहायता विंडो स्वतः स्थानांतरित हो जाएँगी।</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>समय</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>कुल</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>लाइसेंस स्वामित्व स्थानांतरण</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>मालिक हस्तांतरित करें</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>लाइसेंस मालिक को अनबाइंड करें</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>मालिक को अलग करें</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>इस लाइसेंस को अलग करें</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>अनबाउंड्ड</value>
   </data>
 
 </root>

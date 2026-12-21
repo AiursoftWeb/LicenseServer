@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+    <value>ไม่สามารถผูกใบอนุญาตในสต็อกที่ยังไม่ได้ออกใช้งาน กรุณาออกใบอนุญาตก่อน</value>
+  </data>
+  <data name="Could not revoke and replace this license." xml:space="preserve">
+    <value>ไม่สามารถเพิกถอนและแทนที่ใบอนุญาตนี้อย่างถูกต้อง</value>
+  </data>
+  <data name="Could not unbind license ownership." xml:space="preserve">
+    <value>ไม่สามารถยกเลิกการผูกสิทธิ์การใช้งานได้</value>
+  </data>
+  <data name="Could not update license ownership." xml:space="preserve">
+    <value>ไม่สามารถอัปเดตความเป็นเจ้าของใบอนุญาตได้</value>
+  </data>
+  <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
+    <value>ใบอนุญาต #{0} ได้ถูกเพิกถอนและแทนที่ด้วยรหัสการเปิดใช้งานใหม่ ({1}) นี้แล้ว</value>
+  </data>
+  <data name="License ownership updated to {0}." xml:space="preserve">
+    <value>อัปเดตเจ้าของใบอนุญาตเป็น {0} แล้ว</value>
+  </data>
+  <data name="License pool is not initiated yet." xml:space="preserve">
+    <value>ยังไม่ได้เริ่มต้นพูลของใบอนุญาต</value>
+  </data>
+  <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
+    <value>ปลดผูกไลเซนส์จาก {0} แล้ว สามารถแลกหรือผูกกับบัญชีอื่นได้ทันที</value>
+  </data>
+  <data name="No available activation codes left in stock." xml:space="preserve">
+    <value>ไม่มีรหัสเปิดใช้งานคงเหลือในสต็อก</value>
+  </data>
+  <data name="No user account matched that email or username." xml:space="preserve">
+    <value>ไม่มีบัญชีผู้ใช้ที่ตรงกับอีเมลหรือชื่อผู้ใช้ดังกล่าว</value>
+  </data>
+  <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
+    <value>เฉพาะใบอนุญาตที่ออกแล้วและมีสถานะใช้งานอยู่เท่านั้นที่สามารถยกเลิกและแทนที่ได้</value>
+  </data>
+  <data name="This license is already bound to {0}." xml:space="preserve">
+    <value>ไลเซนส์นี้ถูกผูกกับ {0} อยู่แล้ว</value>
+  </data>
+  <data name="This license is not bound to any account." xml:space="preserve">
+    <value>ใบอนุญาตนี้ไม่ได้ผูกกับบัญชีใด</value>
+  </data>
+
+</root>

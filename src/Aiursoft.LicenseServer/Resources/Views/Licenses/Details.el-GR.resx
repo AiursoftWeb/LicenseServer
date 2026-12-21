@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>Ιδιοκτησία Λογαριασμού</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>Ενέργειες</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>Εκτελέσας</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>Μετά την αποσύνδεση, αυτός ο κωδικός ενεργοποίησης μπορεί να εξαργυρωθεί από另 έναν χρήστη ή να συνδεθεί σε διαφορετικό λογαριασμό. Το υπάρχον παράθυρο υποστήριξης 1 έτους διατηρείται και δεν θα επαναρυθμιστεί.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>Είστε σίγουροι ότι θέλετε να σημειώσετε όλες τις τρέχουσες ενεργές συσκευές σε αυτήν την άδεια ως αφαιρούμενες; Αυτή η ενέργεια καταγράφεται στο αρχείο ελέγχου.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>Επιστροφή στο Αποθεματικό</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>Σύνδεση Αδειοδότησης με Λογαριασμό</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>Σύνδεση με Λογαριασμό</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>Συζευγμένες Συσκευές</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>Συσκευή</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>π.χ., Ο πελάτης διαρρέει τυχαία τον κώδικα δημόσια (Εισαγωγή #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>π.χ., Ο πελάτης εκτόπισε σε λάθος λογαριασμό (Εντολή #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>π.χ., Ο πελάτης ζήτησε απελευθέρωση λογαριασμού (Εντολή #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>π.χ., customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>Έκδοση</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>Εισαγάγετε τη διεύθυνση email ή το όνομα χρήστη του στόχου πελάτη. Το υπάρχον παράθυρο υποστήριξης θα διατηρηθεί αν έχει ήδη ξεκινήσει.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>Εξωτερικός Αριθμός Παραγγελίας</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>Χασιμικό Δακτυλικού Αποτυπώματος Υλικού</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>Σε Αποθήκη</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>Αιτιολόγηση Εκδίδουσης</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>Επαναφορά όλων των ενεργών συσκευών</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>Ακύρωση &amp; Εκδότηση Αντικατάστασης</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>Ανακληθείσα</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>Περίοδος υποστήριξης</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>Email ή Όνομα χρήστη του στόχου</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>Δοκιμή Επαλήθευσης / Ενεργοποίησης</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>Αυτό θα ανακαλέσει οριστικά τον τρέχοντα κωδικό ενεργοποίησης και θα εκδώσει αμέσως έναν καινούργιο κωδικό αντικατάστασης από τα αποθέματα. Η δέσμευση ιδιοκτήτη, τα όρια συσκευών, η αναφορά παραγγελίας και το υπάρχον παράθυρο υποστήριξης θα μεταφερθούν αυτόματα.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>Χρόνος</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Σύνολο</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>Μεταφορά Ιδιοκτησίας Άδειας</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>Μεταφορά Ιδιοκτήτη</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>Αποσύνδεση Ιδιοκτήτη Άδειας</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>Αποσύνδεση Ιδιοκτήτη</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>Αποσύνδεση αυτής της άδειας από</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Μη συνδεδεμένο</value>
   </data>
 
 </root>

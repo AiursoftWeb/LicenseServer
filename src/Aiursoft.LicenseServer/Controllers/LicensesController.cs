@@ -1,3 +1,4 @@
+using System.Globalization;
 using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
@@ -11,6 +12,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
@@ -24,7 +26,8 @@ public class LicensesController(
     LicensePoolService poolService,
     LicenseHashIndexService hashIndex,
     LicenseManagementService licenseService,
-    IOptions<LicensePoolOptions> poolOptions) : Controller
+    IOptions<LicensePoolOptions> poolOptions,
+    IStringLocalizer<LicensesController> localizer) : Controller
 {
     [Authorize(Policy = AppPermissionNames.CanReadAllLicenses)]
     [RenderInNavBar(
@@ -233,14 +236,17 @@ public class LicensesController(
         }
 
         var canManage = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanManageLicenseLimitsAndStatus)).Succeeded;
+        var canIssue = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
         var model = new DetailsViewModel
         {
             License = license,
             CanManageLimitsAndStatus = canManage,
+            CanIssueLicenses = canIssue,
             EditStatus = license.Status,
             EditMaxActiveDevices = license.MaxActiveDevices,
             EditMaxLifetimeDevices = license.MaxLifetimeDevices,
-            StatusMessage = TempData["StatusMessage"] as string
+            StatusMessage = TempData["StatusMessage"] as string,
+            ErrorMessage = TempData["ErrorMessage"] as string
         };
         return this.StackView(model);
     }
@@ -305,6 +311,128 @@ public class LicensesController(
         var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
         await licenseService.RemoveDeviceAsync(id, activationId, user.Id, allowAnyOwner: true, ip, cancellationToken);
         TempData["StatusMessage"] = "Device removed.";
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    public async Task<IActionResult> BindOwner(
+        int id,
+        string? targetUserIdentifier,
+        string? ownerReason,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var result = await licenseService.AssignOwnerAsync(id, targetUserIdentifier, ownerReason, user.Id, ip, cancellationToken);
+        if (result.Status == LicenseOwnerUpdateStatus.LicenseNotFound)
+        {
+            return NotFound();
+        }
+
+        if (result.Success)
+        {
+            TempData["StatusMessage"] = result.Status == LicenseOwnerUpdateStatus.AlreadyBoundToTargetUser
+                ? string.Format(CultureInfo.CurrentUICulture, localizer["This license is already bound to {0}."].Value, result.TargetUserLabel)
+                : string.Format(CultureInfo.CurrentUICulture, localizer["License ownership updated to {0}."].Value, result.TargetUserLabel);
+        }
+        else
+        {
+            TempData["ErrorMessage"] = result.Status switch
+            {
+                LicenseOwnerUpdateStatus.LicenseInStock => localizer["Cannot bind an unissued stock license. Issue the license first."].Value,
+                LicenseOwnerUpdateStatus.UserNotFound => localizer["No user account matched that email or username."].Value,
+                _ => localizer["Could not update license ownership."].Value
+            };
+        }
+
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    public async Task<IActionResult> UnbindOwner(
+        int id,
+        string? ownerReason,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var result = await licenseService.UnbindOwnerAsync(id, ownerReason, user.Id, ip, cancellationToken);
+        if (result.Status == LicenseOwnerUpdateStatus.LicenseNotFound)
+        {
+            return NotFound();
+        }
+
+        if (result.Success)
+        {
+            TempData["StatusMessage"] = string.Format(
+                CultureInfo.CurrentUICulture,
+                localizer["License unbound from {0}. It can now be redeemed by or bound to another account."].Value,
+                result.TargetUserLabel);
+        }
+        else
+        {
+            TempData["ErrorMessage"] = result.Status == LicenseOwnerUpdateStatus.AlreadyUnbound
+                ? localizer["This license is not bound to any account."].Value
+                : localizer["Could not unbind license ownership."].Value;
+        }
+
+        return RedirectToAction(nameof(Details), new { id });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    [Authorize(Policy = AppPermissionNames.CanManageLicenseLimitsAndStatus)]
+    [Authorize(Policy = AppPermissionNames.CanIssueLicenses)]
+    public async Task<IActionResult> RevokeAndReplace(
+        int id,
+        string? replaceReason,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var result = await licenseService.RevokeAndReplaceAsync(id, replaceReason, user.Id, ip, cancellationToken);
+        if (result.Status == LicenseReplaceStatus.LicenseNotFound)
+        {
+            return NotFound();
+        }
+
+        if (result.Success && result.ReplacementLicense != null)
+        {
+            var newCodeDisplay = LicenseCodeFormatter.FormatDisplay(result.ReplacementLicense.Code);
+            TempData["StatusMessage"] = string.Format(
+                CultureInfo.CurrentUICulture,
+                localizer["License #{0} has been revoked and replaced with this new activation code ({1})."].Value,
+                id,
+                newCodeDisplay);
+            return RedirectToAction(nameof(Details), new { id = result.ReplacementLicense.Id });
+        }
+
+        TempData["ErrorMessage"] = result.Status switch
+        {
+            LicenseReplaceStatus.NotEligibleForReplacement => localizer["Only an active issued license can be revoked and replaced."].Value,
+            LicenseReplaceStatus.PoolNotInitiated => localizer["License pool is not initiated yet."].Value,
+            LicenseReplaceStatus.OutOfStock => localizer["No available activation codes left in stock."].Value,
+            _ => localizer["Could not revoke and replace this license."].Value
+        };
         return RedirectToAction(nameof(Details), new { id });
     }
 

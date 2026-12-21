@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Action" xml:space="preserve">
+      <data name="Account Ownership" xml:space="preserve">
+    <value>Власник акаунта</value>
+  </data>
+  <data name="Action" xml:space="preserve">
     <value>Дія</value>
   </data>
   <data name="Actions" xml:space="preserve">
@@ -33,6 +36,9 @@
   <data name="Actor" xml:space="preserve">
     <value>Виконавець</value>
   </data>
+  <data name="After unbinding, this activation code can be redeemed by another user or bound to a different account. The existing 1-year support window is preserved and will not reset." xml:space="preserve">
+    <value>Після зв&apos;язування цього коду активації може бути використаний іншим користувачем або прив&apos;язаний до іншого акаунту. Існуюче 1-річне вікно підтримки зберігається і не скидається.</value>
+  </data>
   <data name="Are you sure you want to mark all currently active devices on this license as removed? This action is recorded in the audit log." xml:space="preserve">
     <value>Ви впевнені, що хочете позначити всі поточні активні пристрої за цією ліцензією як видалені? Ця дія буде записана в журнал аудиту.</value>
   </data>
@@ -44,6 +50,12 @@
   </data>
   <data name="Back to Pool" xml:space="preserve">
     <value>Повернутися до пулу</value>
+  </data>
+  <data name="Bind License to Account" xml:space="preserve">
+    <value>Прив&apos;язати ліцензію до акаунта</value>
+  </data>
+  <data name="Bind to Account" xml:space="preserve">
+    <value>Прив&apos;язати до облікового запису</value>
   </data>
   <data name="Bound Devices" xml:space="preserve">
     <value>Прив&apos;язані пристрої</value>
@@ -69,8 +81,23 @@
   <data name="Device" xml:space="preserve">
     <value>Пристрій</value>
   </data>
+  <data name="e.g., Customer accidentally leaked code publicly (Ticket #...)" xml:space="preserve">
+    <value>напр., клієнт випадково опублікував код у відкритому доступі (Тикет #...)</value>
+  </data>
+  <data name="e.g., Customer redeemed on wrong account (Ticket #...)" xml:space="preserve">
+    <value>напр., Клієнт активував на неправильному обліковому записі (Тикет #...)</value>
+  </data>
+  <data name="e.g., Customer requested account release (Ticket #...)" xml:space="preserve">
+    <value>напр., клієнт запросив звільнення акаунту (Тикет #...)</value>
+  </data>
+  <data name="e.g., customer@example.com" xml:space="preserve">
+    <value>напр., customer@example.com</value>
+  </data>
   <data name="Edition" xml:space="preserve">
     <value>Видання</value>
+  </data>
+  <data name="Enter the target customer&apos;s email address or username. The existing support window will be preserved if it has already started." xml:space="preserve">
+    <value>Введіть адресу електронної пошти або ім&apos;я користувача цільового клієнта. Існуюче вікно підтримки буде збережено, якщо воно вже розпочато.</value>
   </data>
   <data name="External Order ID" xml:space="preserve">
     <value>Зовнішній ID замовлення</value>
@@ -78,11 +105,11 @@
   <data name="Hardware Fingerprint Hash" xml:space="preserve">
     <value>Хеш апаратного відбитка</value>
   </data>
-  <data name="IP" xml:space="preserve">
-    <value>IP</value>
-  </data>
   <data name="In Stock" xml:space="preserve">
     <value>На складі</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
   </data>
   <data name="Issue Reason" xml:space="preserve">
     <value>Причина видачі</value>
@@ -135,6 +162,9 @@
   <data name="Reset All Active Devices" xml:space="preserve">
     <value>Скинути всі активні пристрої</value>
   </data>
+  <data name="Revoke &amp; Issue Replacement" xml:space="preserve">
+    <value>Анулювати та видати замінник</value>
+  </data>
   <data name="Revoked" xml:space="preserve">
     <value>Анульовано</value>
   </data>
@@ -150,14 +180,38 @@
   <data name="Support Window" xml:space="preserve">
     <value>Період підтримки</value>
   </data>
+  <data name="Target User Email or Username" xml:space="preserve">
+    <value>Email або ім&apos;я користувача</value>
+  </data>
   <data name="Test Verify / Activate" xml:space="preserve">
     <value>Перевірити / Активувати</value>
+  </data>
+  <data name="This will permanently revoke the current activation code and immediately issue a fresh replacement code from stock. Owner binding, device limits, order reference, and the existing support window will carry over automatically." xml:space="preserve">
+    <value>Це безповоротно анулює поточний код активації та негайно видає новий замінний код зі запасів. Прив&apos;язка до власника, обмеження на пристрої, посилання на замовлення та наявне вікно підтримки автоматично зберігаються.</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>Час</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Загалом</value>
+  </data>
+  <data name="Transfer License Ownership" xml:space="preserve">
+    <value>Передача власності на ліцензію</value>
+  </data>
+  <data name="Transfer Owner" xml:space="preserve">
+    <value>Передати власника</value>
+  </data>
+  <data name="Unbind License Owner" xml:space="preserve">
+    <value>Вив&apos;язати власника ліцензії</value>
+  </data>
+  <data name="Unbind Owner" xml:space="preserve">
+    <value>Відв&apos;язати власника</value>
+  </data>
+  <data name="Unbind this license from" xml:space="preserve">
+    <value>Вив&apos;язати цю ліцензію від</value>
+  </data>
+  <data name="Unbound" xml:space="preserve">
+    <value>Неприв&apos;язаний</value>
   </data>
 
 </root>

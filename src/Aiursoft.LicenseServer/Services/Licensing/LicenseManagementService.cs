@@ -63,6 +63,36 @@ public record LicenseRedeemResult(
     bool Success,
     LicenseRedeemStatus Status);
 
+public enum LicenseOwnerUpdateStatus
+{
+    Updated = 0,
+    Unbound = 1,
+    LicenseNotFound = 2,
+    LicenseInStock = 3,
+    UserNotFound = 4,
+    AlreadyUnbound = 5,
+    AlreadyBoundToTargetUser = 6
+}
+
+public record LicenseOwnerUpdateResult(
+    bool Success,
+    LicenseOwnerUpdateStatus Status,
+    string? TargetUserLabel = null);
+
+public enum LicenseReplaceStatus
+{
+    Replaced = 0,
+    LicenseNotFound = 1,
+    NotEligibleForReplacement = 2,
+    PoolNotInitiated = 3,
+    OutOfStock = 4
+}
+
+public record LicenseReplaceResult(
+    bool Success,
+    LicenseReplaceStatus Status,
+    LicenseCode? ReplacementLicense = null);
+
 public record LicenseVerifyResult(
     bool Valid,
     string Message,
@@ -961,6 +991,236 @@ public class LicenseManagementService(
         await db.SaveChangesAsync(cancellationToken);
         return activeDevices.Count;
     }
+
+    public async Task<LicenseOwnerUpdateResult> AssignOwnerAsync(
+        int licenseId,
+        string? targetUserIdentifier,
+        string? reason,
+        string actorUserId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var license = await db.LicenseCodes
+            .Include(c => c.OwnerUser)
+            .FirstOrDefaultAsync(c => c.Id == licenseId, cancellationToken);
+        if (license == null)
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseNotFound);
+        }
+
+        if (license.Status == LicenseCodeStatus.InStock)
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseInStock);
+        }
+
+        var trimmedTarget = targetUserIdentifier?.Trim();
+        if (string.IsNullOrWhiteSpace(trimmedTarget))
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.UserNotFound);
+        }
+
+        var normalizedUpper = trimmedTarget.ToUpperInvariant();
+        var targetUser = await db.Users
+            .AsNoTracking()
+            .FirstOrDefaultAsync(
+                u => u.NormalizedEmail == normalizedUpper ||
+                     u.NormalizedUserName == normalizedUpper ||
+                     u.Id == trimmedTarget,
+                cancellationToken);
+
+        if (targetUser == null)
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.UserNotFound);
+        }
+
+        var targetLabel = FormatUserLabel(targetUser);
+        if (license.OwnerUserId == targetUser.Id)
+        {
+            return new LicenseOwnerUpdateResult(true, LicenseOwnerUpdateStatus.AlreadyBoundToTargetUser, targetLabel);
+        }
+
+        var previousOwnerId = license.OwnerUserId;
+        var previousLabel = license.OwnerUser != null
+            ? FormatUserLabel(license.OwnerUser)
+            : previousOwnerId ?? "Unbound";
+        var now = DateTime.UtcNow;
+
+        license.OwnerUserId = targetUser.Id;
+        license.BoundAtUtc = now;
+        if (!license.SupportStartAtUtc.HasValue)
+        {
+            license.SupportStartAtUtc = now;
+            license.SupportExpiresAtUtc = now.AddYears(1);
+        }
+
+        var trimmedReason = string.IsNullOrWhiteSpace(reason) ? "-" : reason.Trim();
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = license.Id,
+            Action = previousOwnerId == null ? "OwnerBound" : "OwnerTransferred",
+            ActorUserId = actorUserId,
+            Detail = $"Owner: {previousLabel} -> {targetLabel}. Reason: {trimmedReason}",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return new LicenseOwnerUpdateResult(true, LicenseOwnerUpdateStatus.Updated, targetLabel);
+    }
+
+    public async Task<LicenseOwnerUpdateResult> UnbindOwnerAsync(
+        int licenseId,
+        string? reason,
+        string actorUserId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var license = await db.LicenseCodes
+            .Include(c => c.OwnerUser)
+            .FirstOrDefaultAsync(c => c.Id == licenseId, cancellationToken);
+        if (license == null)
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.LicenseNotFound);
+        }
+
+        if (license.OwnerUserId == null)
+        {
+            return new LicenseOwnerUpdateResult(false, LicenseOwnerUpdateStatus.AlreadyUnbound);
+        }
+
+        var previousLabel = license.OwnerUser != null
+            ? FormatUserLabel(license.OwnerUser)
+            : license.OwnerUserId;
+        var now = DateTime.UtcNow;
+
+        license.OwnerUserId = null;
+        license.BoundAtUtc = null;
+
+        var trimmedReason = string.IsNullOrWhiteSpace(reason) ? "-" : reason.Trim();
+        db.LicenseAuditLogs.Add(new LicenseAuditLog
+        {
+            LicenseCodeId = license.Id,
+            Action = "OwnerUnbound",
+            ActorUserId = actorUserId,
+            Detail = $"Unbound owner {previousLabel}. Reason: {trimmedReason}",
+            IpAddress = ipAddress,
+            CreatedAtUtc = now
+        });
+
+        await db.SaveChangesAsync(cancellationToken);
+        return new LicenseOwnerUpdateResult(true, LicenseOwnerUpdateStatus.Unbound, previousLabel);
+    }
+
+    public async Task<LicenseReplaceResult> RevokeAndReplaceAsync(
+        int licenseId,
+        string? reason,
+        string actorUserId,
+        string ipAddress,
+        CancellationToken cancellationToken = default)
+    {
+        var state = await poolService.EnsurePoolInitializedAsync(cancellationToken);
+        if (!state.Initiated)
+        {
+            return new LicenseReplaceResult(false, LicenseReplaceStatus.PoolNotInitiated);
+        }
+
+        await IssueLock.WaitAsync(cancellationToken);
+        try
+        {
+            var oldLicense = await db.LicenseCodes
+                .FirstOrDefaultAsync(c => c.Id == licenseId, cancellationToken);
+            if (oldLicense == null)
+            {
+                return new LicenseReplaceResult(false, LicenseReplaceStatus.LicenseNotFound);
+            }
+
+            if (oldLicense.Status != LicenseCodeStatus.Issued)
+            {
+                return new LicenseReplaceResult(false, LicenseReplaceStatus.NotEligibleForReplacement);
+            }
+
+            var nextCode = await db.LicenseCodes
+                .OrderBy(c => c.Id)
+                .FirstOrDefaultAsync(c => c.Status == LicenseCodeStatus.InStock, cancellationToken);
+            if (nextCode == null)
+            {
+                return new LicenseReplaceResult(false, LicenseReplaceStatus.OutOfStock);
+            }
+
+            var now = DateTime.UtcNow;
+            var trimmedReason = string.IsNullOrWhiteSpace(reason) ? null : reason.Trim();
+
+            oldLicense.Status = LicenseCodeStatus.Revoked;
+            oldLicense.RevokedAtUtc = now;
+            oldLicense.RevokedReason = trimmedReason == null
+                ? $"Replaced by license #{nextCode.Id}"
+                : $"Replaced by license #{nextCode.Id}: {trimmedReason}";
+
+            nextCode.Status = LicenseCodeStatus.Issued;
+            nextCode.Channel = oldLicense.Channel == LicenseIssueChannel.None
+                ? LicenseIssueChannel.Internal
+                : oldLicense.Channel;
+            nextCode.IssuedAtUtc = now;
+            nextCode.IssuedByUserId = actorUserId;
+            nextCode.OwnerUserId = oldLicense.OwnerUserId;
+            nextCode.BoundAtUtc = oldLicense.OwnerUserId != null ? now : null;
+            nextCode.RecipientNote = oldLicense.RecipientNote;
+            nextCode.ExternalOrderId = oldLicense.ExternalOrderId;
+            nextCode.CommerceOrderId = oldLicense.CommerceOrderId;
+            nextCode.MaxActiveDevices = oldLicense.MaxActiveDevices;
+            nextCode.MaxLifetimeDevices = oldLicense.MaxLifetimeDevices;
+            nextCode.IssueReason = trimmedReason == null
+                ? $"Replacement for revoked license #{oldLicense.Id}"
+                : $"Replacement for revoked license #{oldLicense.Id}: {trimmedReason}";
+
+            if (oldLicense.SupportStartAtUtc.HasValue)
+            {
+                nextCode.SupportStartAtUtc = oldLicense.SupportStartAtUtc;
+                nextCode.SupportExpiresAtUtc = oldLicense.SupportExpiresAtUtc;
+            }
+            else if (nextCode.Channel is LicenseIssueChannel.Website or LicenseIssueChannel.Paddle ||
+                     nextCode.BoundAtUtc.HasValue)
+            {
+                nextCode.SupportStartAtUtc = now;
+                nextCode.SupportExpiresAtUtc = now.AddYears(1);
+            }
+
+            var oldSuffix = LicenseCodeFormatter.GetSuffix(oldLicense.Code);
+            var newSuffix = LicenseCodeFormatter.GetSuffix(nextCode.Code);
+
+            db.LicenseAuditLogs.Add(new LicenseAuditLog
+            {
+                LicenseCodeId = oldLicense.Id,
+                Action = "RevokedAndReplaced",
+                ActorUserId = actorUserId,
+                Detail = $"Revoked and replaced by license #{nextCode.Id} (...-{newSuffix}). Reason: {trimmedReason ?? "-"}",
+                IpAddress = ipAddress,
+                CreatedAtUtc = now
+            });
+
+            db.LicenseAuditLogs.Add(new LicenseAuditLog
+            {
+                LicenseCodeId = nextCode.Id,
+                Action = "IssuedAsReplacement",
+                ActorUserId = actorUserId,
+                Detail = $"Issued as replacement for revoked license #{oldLicense.Id} (...-{oldSuffix}). Owner={(nextCode.OwnerUserId ?? "Unbound")}. Reason: {trimmedReason ?? "-"}",
+                IpAddress = ipAddress,
+                CreatedAtUtc = now
+            });
+
+            await db.SaveChangesAsync(cancellationToken);
+            return new LicenseReplaceResult(true, LicenseReplaceStatus.Replaced, nextCode);
+        }
+        finally
+        {
+            IssueLock.Release();
+        }
+    }
+
+    private static string FormatUserLabel(User user) =>
+        !string.IsNullOrWhiteSpace(user.Email)
+            ? $"{user.DisplayName} ({user.Email})"
+            : user.DisplayName;
 
     public static AccountSupportSummary CalculateUnifiedSupportSummary(IEnumerable<LicenseCode> ownedCodes)
     {

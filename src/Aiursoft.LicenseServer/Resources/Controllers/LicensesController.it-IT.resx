@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
+    <value>Impossibile associare una licenza di magazzino non emessa. Emettere prima la licenza.</value>
+  </data>
+  <data name="Could not revoke and replace this license." xml:space="preserve">
+    <value>Non è stato possibile revocare e sostituire questa licenza.</value>
+  </data>
+  <data name="Could not unbind license ownership." xml:space="preserve">
+    <value>Impossibile disassociare la proprietà della licenza.</value>
+  </data>
+  <data name="Could not update license ownership." xml:space="preserve">
+    <value>Impossibile aggiornare la proprietà della licenza.</value>
+  </data>
+  <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
+    <value>La licenza #{0} è stata revocata e sostituita con questo nuovo codice di attivazione ({1}).</value>
+  </data>
+  <data name="License ownership updated to {0}." xml:space="preserve">
+    <value>Proprietà della licenza aggiornata a {0}.</value>
+  </data>
+  <data name="License pool is not initiated yet." xml:space="preserve">
+    <value>Il pool di licenze non è ancora stato inizializzato.</value>
+  </data>
+  <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
+    <value>Licenza scollegata da {0}. Ora può essere riscattata o associata a un altro account.</value>
+  </data>
+  <data name="No available activation codes left in stock." xml:space="preserve">
+    <value>Nessun codice di attivazione disponibile in magazzino.</value>
+  </data>
+  <data name="No user account matched that email or username." xml:space="preserve">
+    <value>Nessun account utente corrisponde a quell&apos;indirizzo email o nome utente.</value>
+  </data>
+  <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
+    <value>Solo una licenza attiva e emessa può essere revocata e sostituita.</value>
+  </data>
+  <data name="This license is already bound to {0}." xml:space="preserve">
+    <value>Questa licenza è già associata a {0}.</value>
+  </data>
+  <data name="This license is not bound to any account." xml:space="preserve">
+    <value>Questa licenza non è associata ad alcun account.</value>
+  </data>
+
+</root>
