@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Security.Cryptography;
 using Aiursoft.LicenseServer.Authorization;
 using Aiursoft.LicenseServer.Configuration;
@@ -69,6 +70,7 @@ public class BuyController(
             PaddleEnvironmentName = paddle.EnvironmentName,
             PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
             PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
+            PaddleLocale = checkoutEnabled ? PaddleLocaleMapper.Resolve(CultureInfo.CurrentUICulture) : null,
             CurrentUserId = checkoutEnabled ? currentUser?.Id : null,
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = currentUser?.Email,

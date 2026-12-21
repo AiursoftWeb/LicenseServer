@@ -23,6 +23,8 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public string? PaddleProPriceId { get; set; }
 
+    public string? PaddleLocale { get; set; }
+
     public string? CurrentUserId { get; set; }
 
     public string? CurrentUserBindToken { get; set; }

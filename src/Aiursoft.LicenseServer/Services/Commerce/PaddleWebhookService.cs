@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
+using Aiursoft.Canon.TaskQueue;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Licensing;
@@ -30,8 +31,10 @@ public class PaddleWebhookService(
     LicenseManagementService licenseService,
     IPaddleApiClient paddleApiClient,
     OrderEmailService orderEmailService,
+    ServiceTaskQueue taskQueue,
     ILogger<PaddleWebhookService> logger) : IScopedDependency
 {
+    public const string FulfillmentEmailQueueName = "Paddle Order Emails";
     private const int MaxAutoFulfillQuantity = 50;
     private const int MinClaimTokenLength = 24;
 
@@ -688,7 +691,7 @@ public class PaddleWebhookService(
 
         if (shouldSendEmail)
         {
-            var emailNote = await TrySendFulfillmentEmailAndSaveAsync(order, cancellationToken);
+            var emailNote = EnqueueFulfillmentEmail(order);
             if (!string.IsNullOrWhiteSpace(emailNote))
             {
                 resultNote = $"{resultNote} {emailNote}";
@@ -749,6 +752,75 @@ public class PaddleWebhookService(
         order.PaidAtUtc ??= now;
         order.LastEventId = eventId;
         order.UpdatedAtUtc = now;
+    }
+
+    private string EnqueueFulfillmentEmail(CommerceOrder order)
+    {
+        if (order.DeliveryEmailSentAtUtc.HasValue || string.IsNullOrWhiteSpace(order.CustomerEmail))
+        {
+            return string.Empty;
+        }
+
+        if (!InFlightEmailOrders.TryAdd(order.Id, 0))
+        {
+            return "Delivery email already queued or in flight.";
+        }
+
+        var orderId = order.Id;
+        var transactionId = order.ProviderTransactionId;
+        var recipient = order.CustomerEmail;
+        try
+        {
+            taskQueue.QueueWithDependency<PaddleWebhookService>(
+                queueName: FulfillmentEmailQueueName,
+                taskName: $"Send fulfillment email for order #{orderId} ({transactionId})",
+                task: service => service.SendQueuedFulfillmentEmailAsync(orderId));
+            return $"Delivery email queued for {recipient}.";
+        }
+        catch (Exception ex)
+        {
+            InFlightEmailOrders.TryRemove(orderId, out _);
+            logger.LogWarning(
+                ex,
+                "Failed to enqueue fulfillment email task for CommerceOrder #{OrderId} ({TransactionId}).",
+                orderId,
+                transactionId);
+            return "Failed to queue delivery email.";
+        }
+    }
+
+    public async Task SendQueuedFulfillmentEmailAsync(int orderId)
+    {
+        try
+        {
+            var order = await db.CommerceOrders
+                .FirstOrDefaultAsync(o => o.Id == orderId);
+            if (order == null ||
+                order.DeliveryEmailSentAtUtc.HasValue ||
+                string.IsNullOrWhiteSpace(order.CustomerEmail) ||
+                order.Status is not (CommerceOrderStatus.Fulfilled or CommerceOrderStatus.PartiallyRefunded))
+            {
+                return;
+            }
+
+            var codes = await db.LicenseCodes
+                .AsNoTracking()
+                .Where(c => c.CommerceOrderId == order.Id && c.Status == LicenseCodeStatus.Issued)
+                .OrderBy(c => c.Id)
+                .ToListAsync();
+            if (codes.Count == 0)
+            {
+                return;
+            }
+
+            await orderEmailService.TrySendOrderFulfillmentEmailAsync(order, codes, CancellationToken.None);
+            order.UpdatedAtUtc = DateTime.UtcNow;
+            await db.SaveChangesAsync();
+        }
+        finally
+        {
+            InFlightEmailOrders.TryRemove(orderId, out _);
+        }
     }
 
     private async Task<string> TrySendFulfillmentEmailAndSaveAsync(

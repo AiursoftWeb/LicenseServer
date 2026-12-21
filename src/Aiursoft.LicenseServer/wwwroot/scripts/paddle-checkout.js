@@ -108,6 +108,7 @@
             token: d.paddleToken || '',
             priceId: d.paddlePriceId || '',
             environment: d.paddleEnvironment || 'Sandbox',
+            locale: (d.paddleLocale || '').trim(),
             userId: d.paddleUserId || '',
             userBindToken: d.paddleUserBindToken || '',
             email: d.paddleEmail || '',
@@ -468,7 +469,7 @@
             window.Paddle.Environment.set('sandbox');
         }
 
-        window.Paddle.Initialize({
+        const initOptions = {
             token: config.token,
             eventCallback: event => {
                 if (!event || !event.name) {
@@ -490,7 +491,15 @@
                     pollOrderFulfillment(config, txId, activeClaimToken, buyerEmail);
                 }
             }
-        });
+        };
+        if (config.locale) {
+            initOptions.checkout = {
+                settings: {
+                    locale: config.locale
+                }
+            };
+        }
+        window.Paddle.Initialize(initOptions);
 
         paddleInitialized = true;
         return true;
@@ -530,6 +539,9 @@
 
         if (!forceGuest && config.email) {
             options.customer = { email: config.email };
+        }
+        if (config.locale) {
+            options.settings = { locale: config.locale };
         }
 
         try {

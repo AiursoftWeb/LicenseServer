@@ -1,3 +1,4 @@
+using Aiursoft.Canon.TaskQueue;
 using Aiursoft.LicenseServer.Configuration;
 using System.Net;
 using System.Text;
@@ -918,12 +919,13 @@ public class PaddleLiveCheckoutTests : TestBase
             var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
             var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
             var orderEmailService = scope.ServiceProvider.GetRequiredService<OrderEmailService>();
+            var taskQueue = scope.ServiceProvider.GetRequiredService<ServiceTaskQueue>();
             var logger = scope.ServiceProvider.GetRequiredService<ILogger<PaddleWebhookService>>();
             var settingsProvider = scope.ServiceProvider.GetRequiredService<IPaddleSettingsProvider>();
             var settings = await settingsProvider.GetAsync();
 
             var stubApiClient = new StubPaddleApiClient(txPayload);
-            var syncService = new PaddleWebhookService(db, licenseService, stubApiClient, orderEmailService, logger);
+            var syncService = new PaddleWebhookService(db, licenseService, stubApiClient, orderEmailService, taskQueue, logger);
 
             var synced = await syncService.TrySyncTransactionFromApiAsync(txId, settings, "127.0.0.1");
             Assert.IsTrue(synced);
@@ -997,6 +999,22 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.IsTrue(
             checkoutJs.Contains("checkout.loaded", StringComparison.Ordinal),
             "Checkout script must clear the button loading state when Paddle emits checkout.loaded.");
+        Assert.IsTrue(
+            checkoutJs.Contains("options.settings = { locale: config.locale };", StringComparison.Ordinal),
+            "Checkout script must forward config.locale into Paddle.Checkout.open settings.");
+        Assert.IsTrue(
+            checkoutJs.Contains("initOptions.checkout = {", StringComparison.Ordinal),
+            "Checkout script must forward config.locale into Paddle.Initialize checkout settings.");
+
+        // Verify /Buy emits Paddle v2 locale code matching the active UI culture (zh-CN -> zh-Hans).
+        using (var zhRequest = new HttpRequestMessage(HttpMethod.Get, "/Buy"))
+        {
+            zhRequest.Headers.Add("Cookie", ".AspNetCore.Culture=c%3Dzh-CN%7Cuic%3Dzh-CN");
+            var zhResp = await Http.SendAsync(zhRequest);
+            Assert.AreEqual(HttpStatusCode.OK, zhResp.StatusCode);
+            var zhHtml = await zhResp.Content.ReadAsStringAsync();
+            Assert.Contains("data-paddle-locale=\"zh-Hans\"", zhHtml);
+        }
 
         Assert.IsTrue(
             buyHtml.Contains("/scripts/paddle-checkout.js?v=", StringComparison.Ordinal),
@@ -1065,6 +1083,88 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.IsNull(order.BillingCountry);
         Assert.AreEqual(buyerEmail, order.CustomerEmail);
         Assert.HasCount(1, order.LicenseCodes);
+    }
+
+    [TestMethod]
+    public async Task Webhook_QueuesFulfillmentEmailViaCanonTaskQueue_WithoutBlockingWebhookResponse()
+    {
+        var txId = $"txn_01async{Guid.NewGuid():N}"[..26];
+        var eventId = $"evt_async_{Guid.NewGuid():N}";
+        var buyerEmail = $"async-email-{Guid.NewGuid():N}@example.com";
+
+        var webhookResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = eventId,
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_async_1",
+            data = new
+            {
+                id = txId,
+                status = "paid",
+                customer_id = "ctm_01async1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = buyerEmail
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, webhookResp.StatusCode);
+
+        var body = JObject.Parse(await webhookResp.Content.ReadAsStringAsync());
+        Assert.IsTrue(body["received"]?.Value<bool>() ?? false);
+        Assert.AreEqual("Processed", body["status"]?.Value<string>());
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var webhookEvent = await db.CommerceWebhookEvents
+            .AsNoTracking()
+            .SingleOrDefaultAsync(e => e.EventId == eventId);
+        Assert.IsNotNull(webhookEvent);
+        Assert.IsNotNull(webhookEvent.ProcessingNote);
+        Assert.Contains($"Delivery email queued for {buyerEmail}", webhookEvent.ProcessingNote);
+
+        // Wait briefly for Canon's background worker to process the queued email task and confirm no failure.
+        var taskQueue = Server!.Services.GetRequiredService<ServiceTaskQueue>();
+        var deadline = DateTime.UtcNow.AddSeconds(5);
+        TaskExecutionInfo? completedTask = null;
+        while (DateTime.UtcNow < deadline)
+        {
+            completedTask = taskQueue.GetRecentCompletedTasks(TimeSpan.FromMinutes(1))
+                .FirstOrDefault(t =>
+                    t.QueueName == PaddleWebhookService.FulfillmentEmailQueueName &&
+                    t.TaskName.Contains(txId, StringComparison.Ordinal));
+            if (completedTask != null)
+            {
+                break;
+            }
+
+            await Task.Delay(50);
+        }
+
+        Assert.IsNotNull(completedTask, "Fulfillment email must be queued and executed by Canon ServiceTaskQueue.");
+        Assert.AreEqual(TaskExecutionStatus.Success, completedTask.Status);
     }
 
     private sealed class StubPaddleApiClient(JObject? transactionData) : IPaddleApiClient
