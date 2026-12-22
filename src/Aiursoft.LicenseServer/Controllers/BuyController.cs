@@ -71,6 +71,10 @@ public class BuyController(
             PaddleClientToken = checkoutEnabled ? paddle.ClientToken : null,
             PaddleProPriceId = checkoutEnabled ? paddle.ProPriceId : null,
             PaddleLocale = checkoutEnabled ? PaddleLocaleMapper.Resolve(CultureInfo.CurrentUICulture) : null,
+            ShowMobileWeChatPayHint = checkoutEnabled &&
+                                      ShouldShowMobileWeChatPayHint(
+                                          CultureInfo.CurrentUICulture,
+                                          Request.Headers.UserAgent.ToString()),
             CurrentUserId = checkoutEnabled ? currentUser?.Id : null,
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = currentUser?.Email,
@@ -292,5 +296,23 @@ public class BuyController(
             backLabel: "Back to Checkout");
 
         return View("~/Views/Shared/LicenseCertificate.cshtml", model);
+    }
+
+    public static bool ShouldShowMobileWeChatPayHint(CultureInfo? culture, string? userAgent)
+    {
+        if (culture == null ||
+            !string.Equals(culture.TwoLetterISOLanguageName, "zh", StringComparison.OrdinalIgnoreCase) ||
+            string.IsNullOrWhiteSpace(userAgent))
+        {
+            return false;
+        }
+
+        return userAgent.Contains("Android", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("iPhone", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("iPod", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("Mobile", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("MicroMessenger", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("HarmonyOS", StringComparison.OrdinalIgnoreCase) ||
+               userAgent.Contains("Windows Phone", StringComparison.OrdinalIgnoreCase);
     }
 }
