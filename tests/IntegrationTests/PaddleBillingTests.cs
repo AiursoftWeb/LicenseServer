@@ -862,6 +862,19 @@ public class PaddleLiveCheckoutTests : TestBase
             Assert.AreEqual("结账前常见疑问", faqHeader.Value);
             Assert.IsFalse(faqActivation.ResourceNotFound);
             Assert.Contains("激活需要联网吗", faqActivation.Value);
+            var mobileWeChatHint = buyLocalizer["Want to use WeChat Pay? Please open this page on a PC browser."];
+            Assert.IsFalse(mobileWeChatHint.ResourceNotFound);
+            Assert.AreEqual("如需使用微信支付，请在电脑浏览器中打开本页面。", mobileWeChatHint.Value);
+
+            System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo("zh-TW");
+            var twHint = buyLocalizer["Want to use WeChat Pay? Please open this page on a PC browser."];
+            Assert.IsFalse(twHint.ResourceNotFound);
+            Assert.AreEqual("如需使用微信支付，請在電腦瀏覽器中開啟本頁面。", twHint.Value);
+
+            System.Globalization.CultureInfo.CurrentUICulture = System.Globalization.CultureInfo.GetCultureInfo("zh-HK");
+            var hkHint = buyLocalizer["Want to use WeChat Pay? Please open this page on a PC browser."];
+            Assert.IsFalse(hkHint.ResourceNotFound);
+            Assert.AreEqual("如需使用微信支付，請在電腦瀏覽器中開啟本頁面。", hkHint.Value);
         }
         finally
         {
@@ -1011,10 +1024,34 @@ public class PaddleLiveCheckoutTests : TestBase
         using (var zhRequest = new HttpRequestMessage(HttpMethod.Get, "/Buy"))
         {
             zhRequest.Headers.Add("Cookie", ".AspNetCore.Culture=c%3Dzh-CN%7Cuic%3Dzh-CN");
+            zhRequest.Headers.TryAddWithoutValidation("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36");
             var zhResp = await Http.SendAsync(zhRequest);
             Assert.AreEqual(HttpStatusCode.OK, zhResp.StatusCode);
             var zhHtml = await zhResp.Content.ReadAsStringAsync();
             Assert.Contains("data-paddle-locale=\"zh-Hans\"", zhHtml);
+            Assert.DoesNotContain("data-mobile-wechat-hint", zhHtml);
+        }
+
+        // Verify /Buy shows desktop WeChat Pay hint ONLY for Chinese mobile/WeChat browsers.
+        using (var zhMobileReq = new HttpRequestMessage(HttpMethod.Get, "/Buy"))
+        {
+            zhMobileReq.Headers.Add("Cookie", ".AspNetCore.Culture=c%3Dzh-CN%7Cuic%3Dzh-CN");
+            zhMobileReq.Headers.TryAddWithoutValidation("User-Agent", "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 Mobile Safari/537.36 MicroMessenger/8.0.50");
+            var zhMobileResp = await Http.SendAsync(zhMobileReq);
+            Assert.AreEqual(HttpStatusCode.OK, zhMobileResp.StatusCode);
+            var zhMobileHtml = await zhMobileResp.Content.ReadAsStringAsync();
+            Assert.Contains("data-mobile-wechat-hint", zhMobileHtml);
+            Assert.Contains("Want to use WeChat Pay? Please open this page on a PC browser.", zhMobileHtml);
+        }
+
+        using (var enMobileReq = new HttpRequestMessage(HttpMethod.Get, "/Buy"))
+        {
+            enMobileReq.Headers.Add("Cookie", ".AspNetCore.Culture=c%3Den-US%7Cuic%3Den-US");
+            enMobileReq.Headers.TryAddWithoutValidation("User-Agent", "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Safari/604.1");
+            var enMobileResp = await Http.SendAsync(enMobileReq);
+            Assert.AreEqual(HttpStatusCode.OK, enMobileResp.StatusCode);
+            var enMobileHtml = await enMobileResp.Content.ReadAsStringAsync();
+            Assert.DoesNotContain("data-mobile-wechat-hint", enMobileHtml);
         }
 
         Assert.IsTrue(

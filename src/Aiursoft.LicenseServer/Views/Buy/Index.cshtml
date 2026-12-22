@@ -184,6 +184,13 @@
                                     </button>
                                 }
                             </div>
+                            @if (Model.ShowMobileWeChatPayHint)
+                            {
+                                <p class="small text-muted mb-0 mt-2 d-flex align-items-start gap-1" data-mobile-wechat-hint>
+                                    <i data-lucide="monitor" class="flex-shrink-0" style="width: 14px; height: 14px; margin-top: 3px;"></i>
+                                    <span>@Localizer["Want to use WeChat Pay? Please open this page on a PC browser."]</span>
+                                </p>
+                            }
                         }
                         else if (Model.SandboxRestrictedForPublic)
                         {
