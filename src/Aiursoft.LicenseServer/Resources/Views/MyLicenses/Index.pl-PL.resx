@@ -34,7 +34,7 @@
     <value>Aktywowane komputery</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>aktywna</value>
+    <value>Aktywny</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Aktywne licencje Pro</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Czy na pewno chcesz usunąć</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Czy na pewno chcesz usunąć urządzenie {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Partner rozliczeniowy</value>
@@ -169,7 +169,7 @@
     <value>Brak zamówień</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>Nieaktywny</value>
+    <value>Nieaktywne</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Jeszcze nieaktywne</value>
@@ -232,7 +232,7 @@
     <value>Gotowe na Twój pierwszy komputer</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Wymień kod aktywacyjny</value>
+    <value>Zrealizuj kod aktywacyjny</value>
   </data>
   <data name="Redeem Code" xml:space="preserve">
     <value>Zrealizuj kod</value>
@@ -343,7 +343,7 @@
     <value>dostępne sloty</value>
   </data>
   <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} aktywne</value>
+    <value>{0} / {1} aktywnych</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} dostępnych slotów</value>

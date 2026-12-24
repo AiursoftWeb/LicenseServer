@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro bureaubladvoorschouwing</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Back-upcode per e-mail verzonden naar uw afrekeningadres</value>
+    <value>Back-upcode verzonden naar het e-mailadres dat u bij het afrekenen opgeeft</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Voor je koopt</value>
@@ -108,14 +108,14 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Wereldwijde facturatie, toepasselijke lokale belastingen en PDF-facturen worden verwerkt door Paddle (Merchant of Record) en verzonden met uw bevestigingsmail. Raadpleeg ons Retourbeleid voor informatie over terugbetalingsvoorwaarden en aanvragen.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Wereldwijde facturering, toepasselijke lokale belastingen en PDF-facturen worden verwerkt door Paddle (Merchant of Record) en verzonden met uw bevestigingsmail. Voor de voorwaarden voor restitutie, wettelijke herroepingsrechten en verzoeken (via paddle.net), raadpleeg onze</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Wereldwijde facturering, toepasselijke lokale belastingen en pdf-facturen worden afgehandeld door Paddle (Merchant of Record) en meegestuurd met uw betalingsbewijs per e-mail. Raadpleeg voor terugbetalingsvoorwaarden, wettelijk herroepingsrecht en verzoeken (via paddle.net) ons {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Hoe worden facturen, belastingen en terugbetalingen afgehandeld?</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
-    <value>Hoe ontvang ik mijn activeringscode? Ga ik deze kwijt als ik de pagina vernieuw of sluit?</value>
+    <value>Hoe ontvang ik mijn activeringscode? Raak ik deze kwijt als ik de pagina vernieuw of sluit?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Onafhankelijke herstelomgeving.</value>
@@ -127,7 +127,7 @@
     <value>Directe code &amp; e-mail</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>Is dit een abonnement? Voor hoeveel computers dekt één code?</value>
+    <value>Is dit een abonnement? Hoeveel computers dekt één code?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
     <value>Het is een eenmalige aankoop die de AnduinOS 2.x-releaseserie dekt, met permanente offline lokale activering en geen terugkerende kosten (toekomstige grote releases, zoals AnduinOS 3 Pro, kunnen apart worden aangeboden). Elke code is voor één individuele gebruiker op maximaal 7 tegelijkertijd actieve computers en bevat 1 jaar officiële teamticketondersteuning, ingaand vanaf betaling en uitgifte van de code.</value>
@@ -160,7 +160,7 @@
     <value>Er wordt geen echt geld in rekening gebracht. Testorders zijn gescheiden van de actieve facturatiegegevens.</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
-    <value>Offline updates &amp; exclusieve wallpapers</value>
+    <value>Offline updates &amp; exclusieve achtergronden</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>Offline updates &amp; extra wallpapers.</value>

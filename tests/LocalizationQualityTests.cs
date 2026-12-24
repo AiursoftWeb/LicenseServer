@@ -258,7 +258,16 @@ public partial class LocalizationQualityTests
             "Γenuinity",
             "görüntώσετε",
             "görüntιέτε",
-            "Ersatzz码"
+            "Ersatzz码",
+            "ใบสั่ง",
+            "Ιστορικό Εισερχομένων",
+            "licenziati",
+            "Redeamează",
+            "verokuitut",
+            "povraćaji",
+            "porezna ispostava",
+            "Aktivoitut",
+            "ladaa ylös"
         ];
 
         foreach (var (rel, locale, key, val) in EnumerateAllEntries())

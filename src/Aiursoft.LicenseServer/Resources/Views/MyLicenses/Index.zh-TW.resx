@@ -40,7 +40,7 @@
     <value>有效 Pro 授權</value>
   </data>
   <data name="Added" xml:space="preserve">
-    <value>新增</value>
+    <value>已加入</value>
   </data>
   <data name="All Devices" xml:space="preserve">
     <value>所有裝置</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>您確定要移除</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>確定要移除「{0}」嗎？</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>計費合作夥伴</value>
@@ -235,7 +235,7 @@
     <value>兌換啟用碼</value>
   </data>
   <data name="Redeem Code" xml:space="preserve">
-    <value>兌換代碼</value>
+    <value>兌換啟用碼</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兌換 AnduinOS 2 Pro 啟用碼，即可解鎖最多 7 個啟用裝置空間。</value>

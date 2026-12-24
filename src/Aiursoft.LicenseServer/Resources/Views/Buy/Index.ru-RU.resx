@@ -73,7 +73,7 @@
     <value>Прямая помощь от команды AnduinOS, когда она вам нужна.</value>
   </data>
   <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
-    <value>Прямо финансирует разработку AnduinOS с открытым исходным кодом</value>
+    <value>Напрямую финансирует разработку AnduinOS с открытым исходным кодом</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>Непосредственно финансирует разработку AnduinOS с открытым исходным кодом.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Глобальное выставление счетов, применимые местные налоги и PDF-счета обрабатываются Paddle (продавец-посредник) и отправляются вместе с вашим email-квитанцией. Для информации о праве на возврат средств и подачи заявок, пожалуйста, ознакомьтесь с нашей Политикой возвратов.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Международный биллинг, применимые местные налоги и счета в формате PDF обрабатываются Paddle (Merchant of Record) и отправляются вместе с электронным чеком. Условия возврата средств, законное право на отказ от покупки и подача заявок (через paddle.net) описаны в документе:</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Глобальный биллинг, применимые местные налоги и счета в PDF обрабатывает Paddle (официальный продавец) и отправляет вместе с письмом-квитанцией. Условия возврата, законное право на отказ от покупки и порядок подачи заявок (через paddle.net) см. в документе «{0}».</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Как оформляются счета, налоги и возвраты?</value>
@@ -130,7 +130,7 @@
     <value>Это подписка? Сколько компьютеров покрывает один код?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Это разовая покупка, покрывающая серию релизов AnduinOS 2.x с постоянным локальным офлайн-активированием и без регулярных платежей (будущие крупные релизы, такие как AnduinOS 3 Pro, могут предлагаться отдельно). Каждый код предназначен для одного частного пользователя на не более чем 7 активных компьютерах одновременно и включает 1 год официальной поддержки команды через тикеты, начинающейся с момента оплаты и выдачи кода.</value>
+    <value>Это разовая покупка, покрывающая линейку выпусков AnduinOS 2.x с постоянной локальной офлайн-активацией и без регулярных платежей (будущие крупные выпуски, такие как AnduinOS 3 Pro, могут предлагаться отдельно). Каждый код предназначен для одного пользователя одновременно на 7 активных компьютерах и включает 1 год официальной поддержки команды через обращения с момента оплаты и выдачи кода.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Это разовая покупка с бессрочной активностью и без регулярных платежей. Каждый код поддерживает до 7 активных компьютеров одновременно и включает 1 год официальной поддержки через тикеты команды.</value>
@@ -253,7 +253,7 @@
     <value>Условия</value>
   </data>
   <data name="Terms of Service" xml:space="preserve">
-    <value>Условия обслуживания</value>
+    <value>Условия использования</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Тестовая гостевая оплата (без привязки)</value>

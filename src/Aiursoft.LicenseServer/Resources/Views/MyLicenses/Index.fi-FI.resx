@@ -31,7 +31,7 @@
     <value>Aktivoitu</value>
   </data>
   <data name="Activated Computers" xml:space="preserve">
-    <value>Aktivoitut tietokoneet</value>
+    <value>Aktivoidut tietokoneet</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>aktiivinen</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Haluatko varmasti poistaa</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Haluatko varmasti poistaa laitteen {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Laskutuskumppani</value>
@@ -64,7 +64,7 @@
     <value>Korttinäkymä</value>
   </data>
   <data name="Certificate" xml:space="preserve">
-    <value>Sertifiointi</value>
+    <value>Todistus</value>
   </data>
   <data name="Check Again" xml:space="preserve">
     <value>Tarkista uudelleen</value>
@@ -82,7 +82,7 @@
     <value>Päivämäärä</value>
   </data>
   <data name="Desktop" xml:space="preserve">
-    <value>Työpöytä</value>
+    <value>Pöytäkone</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Laite</value>
@@ -136,7 +136,7 @@
     <value>Laskut ja kuittit Paddle-tilauksista myönnetään suoraan Paddlen toimesta rekisteröityjen kauppiaiden (Merchant of Record) nimissä.</value>
   </data>
   <data name="Invoices and tax receipts for online purchases are emailed directly by Paddle." xml:space="preserve">
-    <value>Laskut ja verokuitut verkkokaupoista lähetetään suoraan sähköpostitse Paddlen toimesta.</value>
+    <value>Verkko-ostosten laskut ja verokuitit lähetetään suoraan sähköpostitse Paddlen kautta.</value>
   </data>
   <data name="Laptop" xml:space="preserve">
     <value>Kannettava</value>
@@ -148,10 +148,10 @@
     <value>Lisenssi</value>
   </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Liitä AnduinOS 2 Pro -aktivoimiskoodi tilisiin hallitaksesi laitteitasi ja nähdäksesi virallisen tukitilanteesi.</value>
+    <value>Liitä AnduinOS 2 Pro -aktivointikoodi tiliisi hallitaksesi laitteitasi ja nähdäksesi virallisen tuen tilasi.</value>
   </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
-    <value>Hallitse AnduinOS 2 Pro -aktivoimiskoodisi, tulosta todistukset ja järjestä lisenseihin liitetyt tietokoneet.</value>
+    <value>Hallitse AnduinOS 2 Pro -aktivointikoodejasi, tulosta todistukset ja järjestä lisensseihin liitetyt tietokoneet.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Laitteeni ja lisenssini</value>
@@ -250,7 +250,7 @@
     <value>Poista laite</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Laitteen poistaminen vapauttaa heti 1 laitepaikan toiselle tietokoneelle. Poistetun tietokoneen tiedostot ja käyttöjärjestelmä eivät koskaan lukita tai poistu.</value>
+    <value>Laitteen poistaminen vapauttaa heti 1 laitepaikan toiselle tietokoneelle. Poistetun tietokoneen tiedostoja tai käyttöjärjestelmää ei koskaan lukita eikä poisteta.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Nimeä uudelleen</value>
@@ -343,7 +343,7 @@
     <value>vapaita paikkoja</value>
   </data>
   <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} aktiivinen</value>
+    <value>{0} / {1} käytössä</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} paikkaa käytettävissä</value>

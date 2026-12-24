@@ -46,7 +46,7 @@
     <value>ตัวอย่างหน้าจอเดสก์ท็อป AnduinOS 2 Pro</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>ส่งรหัสสำรองทางอีเมลไปยังที่อยู่การชำระเงินของคุณ</value>
+    <value>ส่งรหัสสำรองไปยังอีเมลที่ใช้ชำระเงินของคุณ</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>ก่อนซื้อ</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>การเรียกเก็บเงินทั่วโลก ภาษีท้องถิ่นที่เกี่ยวข้อง และใบแจ้งหนี้แบบ PDF จัดการโดย Paddle (ผู้ค้าที่จดทะเบียน) และส่งพร้อมอีเมลใบเสร็จของคุณ สำหรับคุณสมบัติการขอคืนเงินและคำขอ กรุณาอ้างอิงนโยบายการคืนเงินของเรา</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>การเรียกเก็บเงินทั่วโลก ภาษีท้องถิ่นที่เกี่ยวข้อง และใบกำกับภาษีรูปแบบ PDF จัดการโดย Paddle (ผู้ขายผู้บันทึกบัญชี) และส่งพร้อมกับอีเมลใบเสร็จของคุณ สำหรับคุณสมบัติในการขอเงินคืน สิทธิในการยกเลิกตามกฎหมาย และคำขอ (ผ่าน paddle.net) กรุณาตรวจสอบ</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>การเรียกเก็บเงินทั่วโลก ภาษีท้องถิ่นที่เกี่ยวข้อง และใบแจ้งหนี้ PDF ดำเนินการโดย Paddle (ผู้ขายอย่างเป็นทางการ) และส่งพร้อมอีเมลใบเสร็จรับเงิน สำหรับเงื่อนไขการคืนเงิน สิทธิ์การยกเลิกตามกฎหมาย และคำขอคืนเงิน (ผ่าน paddle.net) กรุณาตรวจสอบ{0}ของเรา</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>ใบแจ้งหนี้ ภาษี และการคืนเงินได้รับการจัดการอย่างไร?</value>
@@ -130,7 +130,7 @@
     <value>นี่คือการสมัครสมาชิกหรือไม่? รหัสหนึ่งรหัสครอบคลุมคอมพิวเตอร์กี่เครื่อง?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>เป็นการซื้อครั้งเดียวครอบคลุมชุดการเปิดตัว AnduinOS 2.x พร้อมการเปิดใช้งานแบบออฟไลน์ถาวรและไม่มีค่าใช้จ่ายรายงวด (การเปิดตัวหลักในอนาคต เช่น AnduinOS 3 Pro อาจจำหน่ายแยกต่างหาก) แต่ละรหัสใช้สำหรับผู้ใช้รายบุคคลหนึ่งคนบนคอมพิวเตอร์ที่ใช้งานพร้อมกันสูงสุด 7 เครื่อง และรวมถึงการสนับสนุนทีมอย่างเป็นทางการผ่านระบบตั๋วเป็นเวลา 1 ปี เริ่มตั้งแต่การชำระเงินและการออกโค้ด</value>
+    <value>เป็นการซื้อครั้งเดียวที่ครอบคลุมรุ่น AnduinOS 2.x พร้อมการเปิดใช้งานแบบออฟไลน์ถาวรโดยไม่มีค่าธรรมเนียมรายเดือน (รุ่นหลักในอนาคต เช่น AnduinOS 3 Pro อาจจำหน่ายแยกต่างหาก) แต่ละรหัสใช้ได้สำหรับผู้ใช้ 1 คน บนคอมพิวเตอร์ที่ใช้งานพร้อมกันสูงสุด 7 เครื่อง และรวมบริการสนับสนุนอย่างเป็นทางการจากทีมงานผ่านใบคำขอเป็นเวลา 1 ปี นับตั้งแต่ชำระเงินและออกรหัส</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>เป็นการซื้อครั้งเดียวที่มีอายุการใช้งานถาวรและไม่มีค่าธรรมเนียมรายปี รหัสแต่ละรหัสรองรับคอมพิวเตอร์ที่ใช้งานพร้อมกันได้สูงสุด 7 เครื่อง และมาพร้อมการสนับสนุนผ่านระบบตั๋วยกทีมอย่างเป็นทางการนาน 1 ปี</value>
@@ -142,7 +142,7 @@
     <value>เชื่อมโยงกับบัญชี Aiursoft ของคุณ</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>จัดการอุปกรณ์ / แลกเปลี่ยน (ไม่บังคับ)</value>
+    <value>จัดการอุปกรณ์ / แลกใช้รหัส (ไม่บังคับ)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>ความเป็นไปได้มากขึ้น เสรีภาพเท่าเดิม ความปลอดภัยเพิ่มเติมและการสนับสนุนอย่างเป็นทางการสำหรับเดสก์ท็อปที่คุณใช้งานทุกวัน</value>
@@ -277,7 +277,7 @@
     <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณถูกออกแล้ว!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>รหัสเปิดใช้งานของคุณจะแสดงบนหน้านี้ทันทีหลังจากชำระเงินไม่กี่วินาที และสำเนาสำรองจะถูกส่งทางอีเมลไปยังที่อยู่อีเมลที่คุณระบุไว้ — การรีเฟรชหรือปิดหน้าจะไม่ทำให้รหัสสูญหาย หากคุณเข้าสู่ระบบ รหัสจะถูกบันทึกอัตโนมัติไว้ในส่วน My Devices ด้วย</value>
+    <value>รหัสเปิดใช้งานของคุณจะปรากฏบนหน้านี้ภายในไม่กี่วินาทีหลังชำระเงิน และสำเนาสำรองจะถูกส่งไปยังอีเมลที่ใช้ชำระเงินของคุณ — การรีเฟรชหรือปิดหน้าเว็บจะไม่ทำให้รหัสสูญหาย หากคุณเข้าสู่ระบบอยู่ ระบบจะบันทึกไว้ให้โดยอัตโนมัติภายใต้ อุปกรณ์ของฉัน</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>อีเมลคำสั่งซื้อของคุณ (__EMAIL__) ถูกบันทึกแล้ว การจัดส่งอีเมลอาจใช้เวลาสักครู่ — กรุณาคัดลอกและบันทึกโค้ดด้านบนของคุณ</value>

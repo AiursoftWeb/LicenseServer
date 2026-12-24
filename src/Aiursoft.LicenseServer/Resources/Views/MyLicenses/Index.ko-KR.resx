@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>제거하시겠습니까</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>{0} 기기를 정말 제거하시겠습니까?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>결제 파트너</value>
@@ -250,7 +250,7 @@
     <value>기기 제거</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>장치를 제거하면 즉시 다른 컴퓨터를 위한 1개의 장치 슬롯이 해제됩니다. 제거된 PC의 파일과 운영 체제는 절대 잠금이나 삭제되지 않습니다.</value>
+    <value>기기를 제거하면 다른 컴퓨터에서 사용할 수 있도록 기기 슬롯 1개가 즉시 해제됩니다. 제거된 PC의 파일과 운영 체제는 절대 잠기거나 삭제되지 않습니다.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>이름 변경</value>

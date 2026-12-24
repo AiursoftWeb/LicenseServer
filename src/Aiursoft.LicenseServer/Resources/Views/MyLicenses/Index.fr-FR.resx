@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Voulez-vous vraiment supprimer</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer {0} ?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Partenaire de facturation</value>
@@ -82,7 +82,7 @@
     <value>Date</value>
   </data>
   <data name="Desktop" xml:space="preserve">
-    <value>Bureau</value>
+    <value>Ordinateur de bureau</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Appareil</value>
@@ -118,7 +118,7 @@
     <value>Obtenir de l&apos;aide</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>Donnez à cet ordinateur un nom convivial pour pouvoir l&apos;identifier facilement.</value>
+    <value>Donnez à cet ordinateur un nom facile à retenir pour l'identifier rapidement.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Matériel</value>
@@ -346,7 +346,7 @@
     <value>{0} / {1} actifs</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
-    <value>{0} slots disponibles</value>
+    <value>{0} emplacements disponibles</value>
   </data>
 
 </root>

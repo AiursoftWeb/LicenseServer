@@ -40,7 +40,7 @@
     <value>Attivazione una tantum. Funziona offline per sempre. Zero telemetria, zero filigrane.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
-    <value>Hai già un codice? Accedi &amp; riscatta</value>
+    <value>Hai già un codice? Accedi e riscatta</value>
   </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Anteprima del desktop di AnduinOS 2 Pro</value>
@@ -100,7 +100,7 @@
     <value>Inserisci il codice durante la configurazione di AnduinOS 2 Pro o all&apos;interno di aosver per un&apos;attivazione online una tantum; dopo di ciò, il tuo sistema resta attivato offline con zero telemetria in background. La reinstallazione sulla stessa macchina riutilizza il suo slot esistente, e se cambi computer puoi rimuovere i dispositivi non più in uso in I miei dispositivi.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
-    <value>Crittografia e ripristino del disco completo</value>
+    <value>Crittografia completa del disco e ripristino</value>
   </data>
   <data name="Full-disk encryption." xml:space="preserve">
     <value>Crittografia completa del disco.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>La fatturazione globale, le tasse locali applicabili e le fatture in PDF sono gestite da Paddle (Merchant of Record) e inviate insieme alla tua e-mail di ricevuta. Per l&apos;ammissibilità e le richieste di rimborso, consulta la nostra Politica di rimborso.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>La fatturazione globale, le tasse locali applicabili e le fatture in PDF sono gestite da Paddle (Merchant of Record) e inviate insieme alla tua email di ricevuta. Per i requisiti di rimborso, i diritti di recesso legali e le relative richieste (tramite paddle.net), consulta la nostra</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>La fatturazione globale, le imposte locali applicabili e le fatture PDF sono gestite da Paddle (Merchant of Record) e inviate con l'email della ricevuta. Per l'idoneità al rimborso, il diritto legale di recesso e le richieste (tramite paddle.net), consulta la nostra {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Come vengono gestite fatture, tasse e rimborsi?</value>

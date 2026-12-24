@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro 桌面預覽</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>啟用碼備份將電郵至您的結帳電郵地址</value>
+    <value>備份啟用碼將電郵至您的結帳電郵地址</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>購買前</value>
@@ -58,7 +58,7 @@
     <value>重新檢查</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
-    <value>結帳及開具發票由</value>
+    <value>結帳及發票服務：</value>
   </data>
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>結帳功能現處於內部 Sandbox 驗證階段。</value>
@@ -108,14 +108,14 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>全球計費、適用當地稅項及 PDF 發票均由 Paddle（記錄商家）處理，並隨收據電郵一併發送。有關退款資格及申請，請參閱我們的《退款政策》。</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>全球結算、適用當地稅項及 PDF 發票均由 Paddle（名義商戶，Merchant of Record）處理，並隨收據電郵一併發送。有關退款資格、法定撤銷權及退款申請（經 paddle.net），請參閱我們的</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>全球帳單、適用地方稅項及 PDF 發票均由 Paddle（註冊商戶）處理，並隨收據電郵一併寄出。有關退款資格、法定撤回權及退款申請（透過 paddle.net），請參閱我們的{0}。</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>發票、稅項及退款如何處理？</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
-    <value>我將如何收到啟用碼？重新整理或關閉頁面會否遺失？</value>
+    <value>如何取得啟用碼？重新整理或關閉頁面會遺失嗎？</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>獨立還原環境。</value>
@@ -142,7 +142,7 @@
     <value>已連結至您的 Aiursoft 帳戶。</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>管理裝置 / 兌換（選填）</value>
+    <value>管理裝置 / 兌換啟用碼（可選）</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>更多可能性。同樣的自由。為您的日常桌面提供額外保護及官方支援。</value>
@@ -214,7 +214,7 @@
     <value>私隱政策</value>
   </data>
   <data name="Product by" xml:space="preserve">
-    <value>產品由</value>
+    <value>產品提供方：</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>付款後即時於畫面及電郵收到您的啟用碼。</value>

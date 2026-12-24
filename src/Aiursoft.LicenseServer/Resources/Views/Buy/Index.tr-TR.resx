@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro masaüstü önizlemesi</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Yedekleme kodu, ödeme adresinize e-posta ile gönderilir</value>
+    <value>Yedek kod, ödeme sırasında girdiğiniz e-posta adresine gönderilir</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Satın Almadan Önce</value>
@@ -91,7 +91,7 @@
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya aosver içinde girin — Aiursoft hesabı gerekmez.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>AnduinOS 2 Pro kurulumu sırasında veya Hakkında AnduinOS bölümünde kodunuzu girerek tek seferlik çevrimiçi aktivasyon gerçekleştirin; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalmaya devam eder. Aynı makinede yeniden kurulum mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz kullanılmayan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
+    <value>Tek seferlik çevrimiçi etkinleştirme için kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin; ardından sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makineye yeniden kurulum yapmak mevcut yuvayı yeniden kullanır; bilgisayar değiştirirseniz eski cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS&apos;un yerleşik etkinleştirme aracının içinde girerek tek seferlik çevrimiçi etkinleştirme yapın; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makinede yeniden kurulum, mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz, kullanımdan kaldırılan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Küresel faturalandırma, uygulanabilir yerel vergiler ve PDF faturalar Paddle (Merchant of Record) tarafından işlenir ve fiş e-postanızla birlikte gönderilir. İade uygunluğu ve talepleri için lütfen İade Politikamıza bakın.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Küresel faturalama, geçerli yerel vergiler ve PDF faturalar Paddle (Merchant of Record) tarafından yönetilir ve makbuz e-postanızla birlikte gönderilir. İade uygunluğu, yasal cayma hakları ve talepler (paddle.net üzerinden) için lütfen şu belgeyi inceleyin:</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Küresel faturalandırma, geçerli yerel vergiler ve PDF faturalar Paddle (Yetkili Satıcı) tarafından işlenir ve makbuz e-postanızla birlikte gönderilir. İade uygunluğu, yasal cayma hakları ve talepler (paddle.net üzerinden) için lütfen {0} sayfamızı inceleyin.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Faturalar, vergiler ve iadeler nasıl işlenir?</value>
@@ -214,7 +214,7 @@
     <value>Gizlilik Politikası</value>
   </data>
   <data name="Product by" xml:space="preserve">
-    <value>Ürün</value>
+    <value>Ürün:</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Aktivasyon kodunuzu anında ekranda ve e-posta ile alın.</value>
@@ -277,7 +277,7 @@
     <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Aktivasyon kodunuz, ödeme yapıldıktan birkaç saniye sonra bu sayfada doğrudan görüntülenir ve bir yedek kopyası ödeme adresinize e-posta ile gönderilir — sayfanın yenilenmesi veya kapatılması kodunuzu kaybettirmez. Giriş yaptıysanız, kod ayrıca Otomatik olarak Cihazlarım bölümünde saklanır.</value>
+    <value>Etkinleştirme kodunuz ödemeden birkaç saniye sonra doğrudan bu sayfada görünür ve bir yedeği ödeme e-posta adresinize gönderilir — sayfayı yenilemek veya kapatmak kodunuzu kaybettirmez. Oturum açtıysanız Cihazlarım altında otomatik olarak da kaydedilir.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>

@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro डेस्कटॉप प्रीव्यू</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>बैकअप कोड आपके चेकआउट पते पर ईमेल किया गया</value>
+    <value>बैकअप कोड आपके चेकआउट ईमेल पते पर भेजा जाता है</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>खरीदने से पहले</value>
@@ -58,7 +58,7 @@
     <value>फिर से जाँचें</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
-    <value>चेकआउट और इनवॉइसिंग द्वारा</value>
+    <value>चेकआउट और इनवॉइसिंग:</value>
   </data>
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>चेकआउट आंतरिक सैंडबॉक्स सत्यापन में है।</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>वैश्विक बिलिंग, लागू स्थानीय करों और PDF बिलों को Paddle (Merchant of Record) द्वारा संभाला जाता है और आपके रसीद ईमेल के साथ भेजा जाता है। रिफंड पात्रता और अनुरोधों के लिए, कृपया हमारी रिफंड नीति का संदर्भ लें।</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>वैश्विक बिलिंग, लागू स्थानीय करों और PDF इनवॉइस का प्रबंधन Paddle (Merchant of Record) द्वारा किया जाता है और ये आपके रसीद ईमेल के साथ भेजे जाते हैं। रिफंड पात्रता, कानूनी वापसी अधिकारों और अनुरोधों (paddle.net के माध्यम से) के लिए, कृपया देखें हमारी</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>वैश्विक बिलिंग, लागू स्थानीय कर और PDF चालान Paddle (Merchant of Record) द्वारा संभाले जाते हैं और आपकी रसीद ईमेल के साथ भेजे जाते हैं। रिफंड पात्रता, वैधानिक रद्दीकरण अधिकारों और अनुरोधों (paddle.net के माध्यम से) के लिए, कृपया हमारी {0} देखें।</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>इनवॉइस, कर और रिफंड कैसे संभाले जाते हैं?</value>
@@ -214,7 +214,7 @@
     <value>गोपनीयता नीति</value>
   </data>
   <data name="Product by" xml:space="preserve">
-    <value>उत्पाद द्वारा</value>
+    <value>उत्पाद:</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>अपना एक्टिवेशन कोड तुरंत स्क्रीन पर और ईमेल द्वारा प्राप्त करें।</value>
@@ -277,7 +277,7 @@
     <value>आपका AnduinOS 2 Pro सक्रियण कोड जारी कर दिया गया है!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>आपका एक्टिवेशन कोड भुगतान के कुछ सेकंड बाद इसी पेज पर दिखाई देगा, और एक बैकअप कॉपी आपके चेकआउट पते पर ईमेल कर दी जाएगी — पेज को रीफ्रेश या बंद करने से यह नहीं खोएगा। यदि आप साइन इन हैं, तो यह My Devices के तहत अपने आप सेव भी हो जाता है।</value>
+    <value>भुगतान के कुछ ही सेकंड बाद आपका एक्टिवेशन कोड इसी पेज पर दिखाई देता है और एक बैकअप कॉपी आपके चेकआउट ईमेल पते पर भेजी जाती है — पेज को रिफ़्रेश या बंद करने से यह खोएगा नहीं। यदि आप साइन इन हैं, तो यह स्वचालित रूप से 'मेरे डिवाइस' के तहत भी सहेजा जाता है।</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>आपका ऑर्डर ईमेल (__EMAIL__) दर्ज कर लिया गया है। ईमेल डिलीवरी में कुछ समय लग सकता है — कृपया ऊपर दिया गया कोड कॉपी करें और सुरक्षित रखें।</value>

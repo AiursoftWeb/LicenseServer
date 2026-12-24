@@ -40,10 +40,10 @@
     <value>Urządzenie</value>
   </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>Dla problemów blokujących. Automatycznie priorytetyzowane, jeśli nie zostaną odpowiedziane po {0} godzinach.</value>
+    <value>Dla problemów blokujących pracę. Automatycznie otrzymują wyższy priorytet, jeśli pozostaną bez odpowiedzi przez {0} godzin.</value>
   </data>
   <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>Do ogólnych pytań i rozwiązywania problemów. Automatycznie podwyższona priorytetowo, jeśli nie zostanie odpowiedziana po {0} godzinach.</value>
+    <value>Dla pytań ogólnych i rozwiązywania problemów. Automatycznie otrzymują wyższy priorytet, jeśli pozostaną bez odpowiedzi przez {0} godzin.</value>
   </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Przejdź do Moich licencji</value>
@@ -70,7 +70,7 @@
     <value>Brak zgłoszeń wsparcia</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>Nieaktywna</value>
+    <value>Nieaktywny</value>
   </data>
   <data name="Official Support Requires an Active Pro License" xml:space="preserve">
     <value>Oficjalne wsparcie wymaga aktywnej licencji Pro</value>
@@ -100,7 +100,7 @@
     <value>Standardowy limit (bieżący rok)</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
-    <value>Pozostałe bilety standardowe</value>
+    <value>Pozostałe standardowe zgłoszenia</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

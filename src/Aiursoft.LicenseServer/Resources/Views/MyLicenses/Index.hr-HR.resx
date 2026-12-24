@@ -34,7 +34,7 @@
     <value>Aktivirana računala</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>aktivna</value>
+    <value>Aktivan</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Aktivne Pro licence</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Jeste li sigurni da želite ukloniti</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Jeste li sigurni da želite ukloniti {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Partner za naplatu</value>
@@ -136,7 +136,7 @@
     <value>Računi i zaprimljene naplate za narudžbe putem Paddlea izdaje izravno Paddle kao trgovac na snimci.</value>
   </data>
   <data name="Invoices and tax receipts for online purchases are emailed directly by Paddle." xml:space="preserve">
-    <value>Računi i porezne ispostave za online kupnje šalju se izravno putem e-pošte od strane Paddlea.</value>
+    <value>Računi i porezne potvrde za online kupnje šalju se izravno e-poštom putem servisa Paddle.</value>
   </data>
   <data name="Laptop" xml:space="preserve">
     <value>Prijenosno računalo</value>
@@ -151,7 +151,7 @@
     <value>Povežite aktivacijski kod AnduinOS 2 Pro sa svojim računom kako biste upravljali svojim uređajima i pregledali status svoje službene podrške.</value>
   </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
-    <value>Upravljajte svojim aktivacijskim kodovima za AnduinOS 2 Pro, ispisujte certifikate i organizirajte računalo povezane s svakom licencom.</value>
+    <value>Upravljajte svojim AnduinOS 2 Pro kodovima za aktivaciju, ispisujte certifikate i organizirajte računala povezana sa svakom licencom.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Moji uređaji i licence</value>
@@ -169,13 +169,13 @@
     <value>Još nema narudžbi</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>Nije aktivno</value>
+    <value>Nije aktivna</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Još nije aktivno</value>
   </data>
   <data name="Official Support" xml:space="preserve">
-    <value>Zvanična podrška</value>
+    <value>Službena podrška</value>
   </data>
   <data name="Official Support Plan" xml:space="preserve">
     <value>Službeni plan podrške</value>
@@ -250,7 +250,7 @@
     <value>Ukloni uređaj</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Uklanjanjem uređaja odmah se oslobađa 1 slot za uređaj za drugi računalnik. Vaši datoteke i operativni sustav na uklonjenom PC-u nikada neće biti zaključani ili obrisani.</value>
+    <value>Uklanjanje uređaja odmah oslobađa 1 mjesto za drugo računalo. Vaše datoteke i operacijski sustav na uklonjenom računalu nikada neće biti zaključani niti izbrisani.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Preimenuj</value>

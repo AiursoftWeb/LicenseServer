@@ -749,8 +749,11 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
+                    @{
+                        var removeConfirmParts = Localizer["Are you sure you want to remove {0}?"].Value.Split("{0}", 2);
+                    }
                     <p class="mb-2">
-                        @Localizer["Are you sure you want to remove"] <strong id="removeDeviceName"></strong>?
+                        @removeConfirmParts[0]<strong id="removeDeviceName"></strong>@(removeConfirmParts.Length > 1 ? removeConfirmParts[1] : string.Empty)
                     </p>
                     <div class="small text-muted mb-3" id="removeDeviceHardware"></div>
                     <div class="alert alert-light border small mb-0">

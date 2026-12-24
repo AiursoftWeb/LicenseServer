@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>您确定要移除</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>确定要移除“{0}”吗？</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>计费合作伙伴</value>
@@ -118,7 +118,7 @@
     <value>获取帮助</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>为此计算机设置一个友好的名称，以便您轻松识别它。</value>
+    <value>为这台电脑起一个便于识别的名称。</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>硬件</value>
@@ -235,7 +235,7 @@
     <value>兑换激活码</value>
   </data>
   <data name="Redeem Code" xml:space="preserve">
-    <value>兑换代码</value>
+    <value>兑换激活码</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兑换 AnduinOS 2 Pro 激活码，以解锁最多 7 个活动设备槽位。</value>
@@ -250,7 +250,7 @@
     <value>移除设备</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>移除设备后，可立即为另一台电脑释放 1 个设备槽位。被移除电脑上的文件和操作系统永远不会被锁定或擦除。</value>
+    <value>移除设备将立即释放 1 个设备名额供其他电脑使用。被移除电脑上的文件和操作系统绝不会被锁定或删除。</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>重命名</value>
@@ -346,7 +346,7 @@
     <value>{0} / {1} 个设备已激活</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
-    <value>{0} 个可用席位</value>
+    <value>剩余 {0} 个设备名额</value>
   </data>
 
 </root>

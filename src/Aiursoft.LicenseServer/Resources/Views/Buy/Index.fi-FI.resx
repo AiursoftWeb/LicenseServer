@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro -työpöydän esikatselu</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Varmuuskoodi lähetetty sähköpostilla ostosovelluksen osoitteeseen</value>
+    <value>Varakoodi lähetetään tilauksen yhteydessä antamaasi sähköpostiosoitteeseen</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Ennen ostoasi</value>
@@ -108,14 +108,14 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Maailmanlaajuinen laskutus, sovellettavat paikalliset verot ja PDF-laskut hoidetaan Paddlen (Merchant of Record) toimesta ja ne lähetetään maksukuitin sähköpostin mukana. Palautusoikeuden ja palautuspyyntöjen osalta, tutustu Palautuspolitiikkaamme.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Maailmanlaajuiset laskutukset, sovellettavat paikalliset verot ja PDF-laskut hoidetaan Paddlen (Merchant of Record) toimesta ja ne lähetetään kuittisi sähköpostin liitteenä. Palautusoikeuksien, laillisista peruutusoikeuksista ja pyynnöistä (via paddle.net) tarkista meidän</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Paddle (Merchant of Record) hoitaa maailmanlaajuisen laskutuksen, sovellettavat paikalliset verot ja PDF-laskut, jotka lähetetään kuittisähköpostisi mukana. Lisätietoja palautusoikeudesta, lakisääteisestä peruuttamisoikeudesta ja pyynnöistä (osoitteessa paddle.net) löydät sivulta {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Miten laskut, verot ja palautukset käsitellään?</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
-    <value>Miten vastaanotan aktivointikoodin? Katoaako se, jos päivität tai suljet sivun?</value>
+    <value>Miten vastaanotan aktivointikoodin? Katoaako se, jos päivitän tai suljen sivun?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Itsenäinen palautusympäristö.</value>
@@ -127,7 +127,7 @@
     <value>Välitön koodi &amp; sähköposti</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>Onko tämä tilaus? Moneen tietokoneeseen yksi koodi kattaa?</value>
+    <value>Onko tämä tilaus? Montako tietokonetta yksi koodi kattaa?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
     <value>Kyseessä on kertaluonteinen ostos, joka kattaa AnduinOS 2.x -julkaisusarjan pysyvällä paikallisella offline-aktivoinnilla ja ilman toistuvia maksuja (tulevat suuret julkaisut, kuten AnduinOS 3 Pro, voidaan tarjota erikseen). Jokainen koodi on tarkoitettu yhdelle käyttäjälle enintään 7 samanaikaisesti aktiiviselle tietokoneelle, ja se sisältää 1 vuoden virallisen tiimin tukipyyntötuen maksun ja koodin myöntämisen hetkestä alkaen.</value>
@@ -277,7 +277,7 @@
     <value>AnduinOS 2 Pro -aktivoimiskoodisi on luotu!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Aktivauskoodisi näkyy heti tällä sivulla muutama sekunti maksun jälkeen, ja varakopio lähetetään sähköpostitse ostoskoriosoitteeseesi — sivun päivittäminen tai sulkeminen ei hävitä koodia. Jos olet kirjautuneena sisään, koodi tallentuu myös automaattisesti osioon Laitteeni.</value>
+    <value>Aktivointikoodisi näkyy tällä sivulla heti maksun jälkeen, ja varakopio lähetetään tilauksen yhteydessä antamaasi sähköpostiosoitteeseen — sivun päivittäminen tai sulkeminen ei hukkaa sitä. Jos olet kirjautuneena sisään, se tallentuu automaattisesti myös Omat laitteet -osioon.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Tilauksesi sähköpostiosoite (__EMAIL__) on tallennettu. Sähköpostin toimitus voi kestää hetken — kopioi ja tallenna koodisi ylhäältä.</value>

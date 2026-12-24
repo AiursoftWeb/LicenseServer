@@ -40,7 +40,7 @@
     <value>Perangkat</value>
   </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>Untuk masalah yang menghalangi. Otomatis diprioritaskan jika tidak dijawab setelah {0} jam.</value>
+    <value>Untuk masalah kritis yang menghambat pekerjaan. Diprioritaskan secara otomatis jika belum terjawab setelah {0} jam.</value>
   </data>
   <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
     <value>Untuk pertanyaan umum dan pemecahan masalah. Otomatis diprioritaskan jika tidak dijawab setelah {0} jam.</value>
@@ -139,7 +139,7 @@
     <value>Menunggu Balasan Anda</value>
   </data>
   <data name="left" xml:space="preserve">
-    <value>sisa</value>
+    <value>tersisa</value>
   </data>
 
 </root>
