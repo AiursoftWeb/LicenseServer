@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Activez une seule fois. Fonctionne hors ligne à vie. Aucune télémétrie, aucun filigrane.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -28,7 +27,10 @@
     <value>1 an de support officiel.</value>
   </data>
   <data name="1 year of official team support" xml:space="preserve">
-    <value>1 an de support officiel de l&apos;équipe</value>
+    <value>1 an de support officiel de l'équipe</value>
+  </data>
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 an de support par ticket (urgent 25 min · standard 24 h)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>1 an de support</value>
@@ -49,7 +51,7 @@
     <value>Code de secours envoyé par e-mail à votre adresse de paiement</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
-    <value>Avant d&apos;acheter</value>
+    <value>Avant d'acheter</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Acheter AnduinOS 2 Pro</value>
@@ -70,34 +72,40 @@
     <value>Copier le code</value>
   </data>
   <data name="Direct help from the team behind AnduinOS when you need it." xml:space="preserve">
-    <value>Une aide directe de l&apos;équipe derrière AnduinOS lorsque vous en avez besoin.</value>
+    <value>Une aide directe de l'équipe derrière AnduinOS lorsque vous en avez besoin.</value>
   </data>
   <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
-    <value>Finance directement le développement open source d&apos;AnduinOS</value>
+    <value>Finance directement le développement open source d'AnduinOS</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
-    <value>Finance directement le développement open source d&apos;AnduinOS.</value>
+    <value>Finance directement le développement open source d'AnduinOS.</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
-    <value>L&apos;activation nécessite-t-elle Internet ? Que se passe-t-il si je réinstalle ou change d&apos;ordinateur ?</value>
+    <value>L'activation nécessite-t-elle Internet ? Que se passe-t-il si je réinstalle ou change d'ordinateur ?</value>
+  </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Chaque année de support active inclut jusqu'à 4 tickets urgents (couverture 24/7, objectif de réponse initiale de 25 minutes) et jusqu'à 25 tickets standards (objectif de réponse initiale de 24 heures) pour l'installation, l'activation, la mise à jour et l'utilisation d'AnduinOS officiel sur jusqu'à 7 ordinateurs actifs. Consultez les {0} pour les détails complets de la portée.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Saisissez ce code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans À propos d&apos;AnduinOS — aucun compte Aiursoft requis.</value>
+    <value>Saisissez ce code lors de l'installation d'AnduinOS 2 Pro ou dans À propos d'AnduinOS — aucun compte Aiursoft requis.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>Saisissez ce code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans l&apos;outil d&apos;activation intégré d&apos;AnduinOS — aucun compte Aiursoft n&apos;est requis.</value>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Saisissez ce code lors de l'installation d'AnduinOS 2 Pro ou dans l'outil d'activation intégré d'AnduinOS — aucun compte Aiursoft n'est requis.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Saisissez ce code lors de l’installation d’AnduinOS 2 Pro ou dans aosver — aucun compte Aiursoft requis.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Saisissez votre code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans À propos d&apos;AnduinOS pour une activation en ligne unique ; ensuite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Réinstaller sur le même ordinateur réutilise son emplacement existant, et si vous changez d&apos;ordinateur, vous pouvez supprimer les anciens appareils dans Mes appareils.</value>
+    <value>Saisissez votre code lors de l'installation d'AnduinOS 2 Pro ou dans À propos d'AnduinOS pour une activation en ligne unique ; ensuite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Réinstaller sur le même ordinateur réutilise son emplacement existant, et si vous changez d'ordinateur, vous pouvez supprimer les anciens appareils dans Mes appareils.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Saisissez votre code lors de la configuration d&apos;AnduinOS 2 Pro ou dans l&apos;outil d&apos;activation intégré d&apos;AnduinOS pour une activation en ligne unique ; par la suite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Une réinstallation sur la même machine réutilise son emplacement existant, et si vous changez d&apos;ordinateur, vous pouvez supprimer les appareils désactivés dans Mes Appareils.</value>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Saisissez votre code lors de la configuration d'AnduinOS 2 Pro ou dans l'outil d'activation intégré d'AnduinOS pour une activation en ligne unique ; par la suite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Une réinstallation sur la même machine réutilise son emplacement existant, et si vous changez d'ordinateur, vous pouvez supprimer les appareils désactivés dans Mes Appareils.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Saisissez votre code lors de l’installation d’AnduinOS 2 Pro ou dans aosver pour une activation en ligne unique ; par la suite, votre système reste activé hors ligne sans aucune télémétrie en arrière-plan. Une réinstallation sur la même machine réutilise son emplacement existant, et si vous changez d’ordinateur, vous pouvez supprimer les appareils retirés dans Mes appareils.</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Chaque licence Pro payante inclut un support formel par tickets de la part d'AIURSOFT LIMITED via le {0} (distinct des discussions publiques sur Reddit ou GitHub), avec téléversement privé des journaux de diagnostic et des captures d'écran.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Chiffrement complet du disque et récupération</value>
@@ -109,31 +117,31 @@
     <value>La facturation mondiale, les taxes locales applicables et les factures PDF sont gérées par Paddle (Merchant of Record) et envoyées avec votre e-mail de reçu. Pour les conditions et les demandes de remboursement, veuillez consulter notre Politique de remboursement.</value>
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
-    <value>La facturation internationale, les taxes locales applicables et les factures PDF sont gérées par Paddle (revendeur officiel) et envoyées avec votre e-mail de reçu. Pour l&apos;éligibilité au remboursement, le droit légal de rétractation et les demandes (via paddle.net), veuillez consulter notre {0}.</value>
+    <value>La facturation internationale, les taxes locales applicables et les factures PDF sont gérées par Paddle (revendeur officiel) et envoyées avec votre e-mail de reçu. Pour l'éligibilité au remboursement, le droit légal de rétractation et les demandes (via paddle.net), veuillez consulter notre {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Comment les factures, les taxes et les remboursements sont-ils gérés ?</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
-    <value>Comment recevoir mon code d&apos;activation ? Vais-je le perdre si j&apos;actualise ou ferme la page ?</value>
+    <value>Comment recevoir mon code d'activation ? Vais-je le perdre si j'actualise ou ferme la page ?</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>Environnement de récupération indépendant.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
-    <value>Guide d&apos;installation</value>
+    <value>Guide d'installation</value>
   </data>
   <data name="Instant code &amp; email" xml:space="preserve">
     <value>Code et e-mail instantanés</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>S&apos;agit-il d&apos;un abonnement ? Combien d&apos;ordinateurs un code couvre-t-il ?</value>
+    <value>S'agit-il d'un abonnement ? Combien d'ordinateurs un code couvre-t-il ?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Il s&apos;agit d&apos;un achat unique couvrant la série de versions AnduinOS 2.x, avec une activation locale hors ligne permanente et sans frais récurrents (les futures versions majeures, telles qu&apos;AnduinOS 3 Pro, peuvent être proposées séparément). Chaque code est destiné à un utilisateur individuel sur un maximum de 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l&apos;équipe officielle, à compter du paiement et de la délivrance du code.</value>
+    <value>Il s'agit d'un achat unique couvrant la série de versions AnduinOS 2.x, avec une activation locale hors ligne permanente et sans frais récurrents (les futures versions majeures, telles qu'AnduinOS 3 Pro, peuvent être proposées séparément). Chaque code est destiné à un utilisateur individuel sur un maximum de 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l'équipe officielle, à compter du paiement et de la délivrance du code.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
-    <value>Il s&apos;agit d&apos;un achat unique avec une validité permanente et sans frais récurrents. Chaque code prend en charge jusqu&apos;à 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l&apos;équipe officielle.</value>
+    <value>Il s'agit d'un achat unique avec une validité permanente et sans frais récurrents. Chaque code prend en charge jusqu'à 7 ordinateurs actifs simultanément et inclut 1 an de support par ticket de l'équipe officielle.</value>
   </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Gardez vos fichiers personnels privés, même si votre ordinateur portable est perdu.</value>
@@ -150,20 +158,23 @@
   <data name="My Devices" xml:space="preserve">
     <value>Mes appareils</value>
   </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Aucun compte requis — code instantané à l'écran</value>
+  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Aucun compte requis.</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>Aucun compte requis — code instantané à l&apos;écran</value>
-  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
-    <value>Aucun montant réel n&apos;est débité. Les commandes de test sont isolées des enregistrements de facturation en production.</value>
+    <value>Aucun montant réel n'est débité. Les commandes de test sont isolées des enregistrements de facturation en production.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Portail de support officiel</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
-    <value>Mises à jour hors ligne &amp; fonds d&apos;écran exclusifs</value>
+    <value>Mises à jour hors ligne &amp; fonds d'écran exclusifs</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
-    <value>Mises à jour hors ligne &amp; fonds d&apos;écran supplémentaires.</value>
+    <value>Mises à jour hors ligne &amp; fonds d'écran supplémentaires.</value>
   </data>
   <data name="One personal code covers your desktop, laptop, and spare machines." xml:space="preserve">
     <value>Un code personnel couvre votre ordinateur de bureau, votre ordinateur portable et vos machines de secours.</value>
@@ -177,14 +188,14 @@
   <data name="Only" xml:space="preserve">
     <value>Seulement</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Le script de paiement Paddle est toujours en cours de chargement. Veuillez réessayer dans un instant.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mode de test du bac à sable Paddle</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Mode de test du bac à sable Paddle — Aucun montant réel débité</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Le script de paiement Paddle est toujours en cours de chargement. Veuillez réessayer dans un instant.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Paiement (__TX__) terminé, mais la confirmation prend plus de temps que prévu. Une fois émis, votre code sera également envoyé par e-mail à __EMAIL__, et le rafraîchissement de la page ne le perdra pas. Vous pouvez réessayer la vérification maintenant ou contacter le support en indiquant cet identifiant de transaction.</value>
@@ -193,19 +204,19 @@
     <value>Paiement (__TX__) terminé, mais la confirmation prend plus de temps que prévu. Veuillez vérifier votre boîte de réception dans un instant, réessayer la vérification maintenant ou contacter le support en indiquant cet identifiant de transaction.</value>
   </data>
   <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
-    <value>Le paiement (__TX__) a été enregistré, mais l&apos;émission automatique de la licence nécessite une vérification. Veuillez réessayer dans quelques instants ou contacter le support en indiquant cet identifiant de transaction.</value>
+    <value>Le paiement (__TX__) a été enregistré, mais l'émission automatique de la licence nécessite une vérification. Veuillez réessayer dans quelques instants ou contacter le support en indiquant cet identifiant de transaction.</value>
   </data>
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
     <value>Paiement terminé. En attente de confirmation...</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Paiement reçu (__TX__). Émission de votre code d&apos;activation et envoi d&apos;une copie par e-mail à __EMAIL__. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
+    <value>Paiement reçu (__TX__). Émission de votre code d'activation et envoi d'une copie par e-mail à __EMAIL__. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Paiement reçu (__TX__). Émission de votre code d&apos;activation et envoi d&apos;une copie à votre adresse e-mail de commande. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
+    <value>Paiement reçu (__TX__). Émission de votre code d'activation et envoi d'une copie à votre adresse e-mail de commande. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Veuillez copier et enregistrer votre code d&apos;activation ci-dessus.</value>
+    <value>Veuillez copier et enregistrer votre code d'activation ci-dessus.</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>Confidentialité</value>
@@ -217,7 +228,7 @@
     <value>Produit de</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
-    <value>Recevez votre code d&apos;activation instantanément à l&apos;écran et par e-mail.</value>
+    <value>Recevez votre code d'activation instantanément à l'écran et par e-mail.</value>
   </data>
   <data name="Redeem a code" xml:space="preserve">
     <value>Utiliser un code</value>
@@ -231,7 +242,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Découvrez ce qui est inclus dans Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -244,7 +255,10 @@
     <value>Connecté en tant que</value>
   </data>
   <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
-    <value>Restez à jour où que vous soyez, avec des fonds d&apos;écran exclusifs.</value>
+    <value>Restez à jour où que vous soyez, avec des fonds d'écran exclusifs.</value>
+  </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Conditions de support</value>
   </data>
   <data name="Supports AnduinOS." xml:space="preserve">
     <value>Prend en charge AnduinOS.</value>
@@ -253,16 +267,16 @@
     <value>Conditions</value>
   </data>
   <data name="Terms of Service" xml:space="preserve">
-    <value>Conditions d&apos;utilisation</value>
+    <value>Conditions d'utilisation</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
-    <value>Test de l&apos;achat invité (non lié)</value>
-  </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Jusqu&apos;à 7 PC actifs.</value>
+    <value>Test de l'achat invité (non lié)</value>
   </data>
   <data name="Up to 7 active computers" xml:space="preserve">
-    <value>Jusqu&apos;à 7 ordinateurs actifs</value>
+    <value>Jusqu'à 7 ordinateurs actifs</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Jusqu'à 7 PC actifs.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Voir le certificat</value>
@@ -270,17 +284,19 @@
   <data name="Want to use WeChat Pay? Please open this page on a PC browser." xml:space="preserve">
     <value>Voulez-vous utiliser WeChat Pay ? Veuillez ouvrir cette page dans un navigateur sur PC.</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Votre code d&apos;activation AnduinOS 2 Pro est prêt</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
-    <value>Votre code d&apos;activation AnduinOS 2 Pro a été émis !</value>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>Que comprend l'année de support officiel, et comment ouvrir un ticket ?</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Votre code d’activation s’affiche directement sur cette page quelques secondes après le paiement, et une copie de sauvegarde est envoyée par e-mail à votre adresse de commande — rafraîchir ou fermer la page ne le fera pas disparaître. Si vous êtes connecté, il est également enregistré automatiquement sous Mes appareils.</value>
   </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Votre e-mail de commande (__EMAIL__) a été enregistré. La livraison de l&apos;e-mail peut prendre un instant — veuillez copier et enregistrer votre code ci-dessus.</value>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>Votre code d'activation AnduinOS 2 Pro a été émis !</value>
   </data>
-
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Votre code d'activation AnduinOS 2 Pro est prêt</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Votre e-mail de commande (__EMAIL__) a été enregistré. La livraison de l'e-mail peut prendre un instant — veuillez copier et enregistrer votre code ci-dessus.</value>
+  </data>
 </root>

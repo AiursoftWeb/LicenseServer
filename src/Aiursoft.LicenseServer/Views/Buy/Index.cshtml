@@ -144,7 +144,7 @@
                         </div>
                         <div class="pro-buy-check-item">
                             <i data-lucide="check" class="pro-buy-check-icon"></i>
-                            <span>@Localizer["1 year of official team support"]</span>
+                            <span>@Localizer["1 year of ticketed support (25-min urgent · 24h standard)"]</span>
                         </div>
                     </div>
                 </div>
@@ -276,6 +276,24 @@
                     </summary>
                     <div class="pro-buy-faq-a">
                         @Localizer["It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance."]
+                    </div>
+                </details>
+                <details class="pro-buy-faq-item">
+                    <summary class="pro-buy-faq-q">
+                        <span>@Localizer["What is included in 1 year of official support, and how do I open a ticket?"]</span>
+                        <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="pro-buy-faq-a">
+                        @{
+                            var supportPortalParts = @Localizer["Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads."].Value.Split("{0}", 2);
+                            var supportTermsParts = @Localizer["Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details."].Value.Split("{0}", 2);
+                        }
+                        <p class="mb-2">
+                            @supportPortalParts[0]<a asp-controller="MySupport" asp-action="Index">@Localizer["Official Support Portal"]</a>@(supportPortalParts.Length > 1 ? supportPortalParts[1] : string.Empty)
+                        </p>
+                        <p class="mb-0">
+                            @supportTermsParts[0]<a href="https://www.anduinos.com/terms.html#11-anduinos-pro-purchases-and-official-support" target="_blank" rel="noopener noreferrer">@Localizer["Support Terms"]</a>@(supportTermsParts.Length > 1 ? supportTermsParts[1] : string.Empty)
+                        </p>
                     </div>
                 </details>
                 <details class="pro-buy-faq-item">

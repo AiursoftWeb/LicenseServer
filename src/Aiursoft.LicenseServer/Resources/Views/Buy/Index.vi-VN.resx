@@ -30,6 +30,9 @@
   <data name="1 year of official team support" xml:space="preserve">
     <value>1 năm hỗ trợ từ đội ngũ chính thức</value>
   </data>
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 năm hỗ trợ qua ticket (cấp bách 25 phút · tiêu chuẩn 24 giờ)</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>Hỗ trợ 1 năm</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Việc kích hoạt có yêu cầu internet không? Nếu tôi cài đặt lại hoặc đổi máy tính thì sao?</value>
   </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Mỗi năm hỗ trợ hoạt động bao gồm tối đa 4 ticket Cấp bách (phục vụ 24/7, mục tiêu phản hồi ban đầu trong 25 phút) và tối đa 25 ticket Tiêu chuẩn (mục tiêu phản hồi ban đầu trong 24 giờ) cho việc cài đặt, kích hoạt, cập nhật và sử dụng AnduinOS chính thức trên tối đa 7 máy tính đang hoạt động. Xem {0} để biết chi tiết phạm vi đầy đủ.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong mục Giới thiệu AnduinOS — không cần tài khoản Aiursoft.</value>
   </data>
@@ -98,6 +104,9 @@
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Nhập mã của bạn trong quá trình cài đặt AnduinOS 2 Pro hoặc bên trong aosver để kích hoạt trực tuyến một lần; sau đó, hệ thống của bạn sẽ duy trì trạng thái đã kích hoạt ngoại tuyến với mức đo lường nền bằng không. Cài đặt lại trên cùng một máy sẽ tái sử dụng khe hiện có của nó, và nếu bạn chuyển sang máy tính khác, bạn có thể xóa các thiết bị đã ngừng sử dụng trong My Devices.</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Mọi giấy phép Pro đã trả phí đều bao gồm hỗ trợ chính thức theo hình thức ticket từ AIURSOFT LIMITED thông qua {0} (riêng biệt với các thảo luận công khai trên Reddit hoặc GitHub), kèm theo tải lên nhật ký chẩn đoán và ảnh chụp màn hình riêng tư.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Mã hóa &amp; khôi phục toàn bộ ổ đĩa</value>
@@ -150,14 +159,17 @@
   <data name="My Devices" xml:space="preserve">
     <value>Thiết bị của tôi</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Không yêu cầu tài khoản.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Không cần tài khoản — mã hiển thị ngay trên màn hình</value>
   </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Không yêu cầu tài khoản.</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Không thu phí tiền thật. Các đơn hàng thử nghiệm được tách biệt khỏi hồ sơ thanh toán thực tế.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Cổng Hỗ Trợ Chính Thức</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
     <value>Cập nhật ngoại tuyến &amp; hình nền độc quyền</value>
@@ -177,14 +189,14 @@
   <data name="Only" xml:space="preserve">
     <value>Chỉ</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Script thanh toán Paddle vẫn đang tải. Vui lòng thử lại sau một lát.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Chế độ kiểm thử Sandbox của Paddle</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Chế độ kiểm thử Paddle Sandbox — Không trừ tiền thật</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Script thanh toán Paddle vẫn đang tải. Vui lòng thử lại sau một lát.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Thanh toán (__TX__) đã hoàn tất, nhưng xác nhận đang mất nhiều thời gian hơn dự kiến. Khi được phát hành, mã của bạn cũng sẽ được gửi qua email đến __EMAIL__, và việc làm mới trang sẽ không làm mất mã. Bạn có thể thử kiểm tra lại ngay bây giờ hoặc liên hệ hỗ trợ với ID giao dịch này.</value>
@@ -246,6 +258,9 @@
   <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
     <value>Luôn cập nhật ở mọi nơi, với hình ảnh nền máy tính độc quyền.</value>
   </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Điều khoản hỗ trợ</value>
+  </data>
   <data name="Supports AnduinOS." xml:space="preserve">
     <value>Hỗ trợ AnduinOS.</value>
   </data>
@@ -258,11 +273,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Kiểm tra Thanh toán Khách (Không liên kết)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Tối đa 7 PC hoạt động.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Tối đa 7 máy tính đang hoạt động</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Tối đa 7 PC hoạt động.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Xem Giấy chứng nhận</value>
@@ -270,14 +285,17 @@
   <data name="Want to use WeChat Pay? Please open this page on a PC browser." xml:space="preserve">
     <value>Bạn muốn sử dụng WeChat Pay? Vui lòng mở trang này trên trình duyệt PC.</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã sẵn sàng</value>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>1 năm hỗ trợ chính thức bao gồm những gì, và làm thế nào để mở một phiếu yêu cầu?</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Mã kích hoạt của bạn sẽ hiển thị ngay trên trang này chỉ vài giây sau khi thanh toán, và một bản sao lưu sẽ được gửi qua email đến địa chỉ thanh toán của bạn — việc làm mới hoặc đóng trang sẽ không làm mất mã. Nếu bạn đã đăng nhập, mã cũng sẽ được tự động lưu trong mục Thiết bị của tôi.</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Mã kích hoạt của bạn sẽ hiển thị ngay trên trang này chỉ vài giây sau khi thanh toán, và một bản sao lưu sẽ được gửi qua email đến địa chỉ thanh toán của bạn — việc làm mới hoặc đóng trang sẽ không làm mất mã. Nếu bạn đã đăng nhập, mã cũng sẽ được tự động lưu trong mục Thiết bị của tôi.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã sẵn sàng</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
