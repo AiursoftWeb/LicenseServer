@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktywuj raz. Działa offline na zawsze. Zero telemetrii, zero znaków wodnych.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -89,7 +90,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Wprowadź ten kod podczas instalacji AnduinOS 2 Pro lub w sekcji „O programie AnduinOS” — nie jest wymagane konto Aiursoft.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Wpisz ten kod podczas instalacji AnduinOS 2 Pro lub w wbudowanym narzędziu aktywacji AnduinOS — nie jest wymagane konto Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -98,7 +99,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Wprowadź swój kod podczas instalacji AnduinOS 2 Pro lub w sekcji „O programie AnduinOS”, aby wykonać jednorazową aktywację online; po tym system pozostaje aktywowany offline, bez żadnej telemetrii w tle. Ponowna instalacja na tym samym komputerze ponownie wykorzystuje istniejący slot, a jeśli zmienisz komputer, możesz usunąć nieużywane urządzenia w sekcji „Moje urządzenia”.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Wprowadź swój kod podczas instalacji AnduinOS 2 Pro lub w wbudowanym narzędziu aktywacji AnduinOS, aby dokonać jednorazowej aktywacji online; po tym czasie Twój system pozostaje aktywowany offline, bez żadnego tła telemetrii. Ponowna instalacja na tym samym komputerze ponownie wykorzystuje istniejący slot, a jeśli zmienisz komputer, możesz usunąć wycofane urządzenia w sekcji Moje urządzenia.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -158,11 +159,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Moje urządzenia</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>Brak konieczności zakładania konta — natychmiastowy kod na ekranie</value>
-  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Nie wymagane konto.</value>
+  </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Brak konieczności zakładania konta — natychmiastowy kod na ekranie</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Nie pobierane są prawdziwe pieniądze. Zamówienia testowe są izolowane od rzeczywistych rekordów rozliczeniowych.</value>
@@ -188,14 +189,14 @@
   <data name="Only" xml:space="preserve">
     <value>Tylko</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Skrypt Paddle checkout jest nadal ładowany. Spróbuj ponownie za chwilę.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Tryb testowy piaskownicy Paddle</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox Test Mode — Brak pobierania realnych pieniędzy</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Skrypt Paddle checkout jest nadal ładowany. Spróbuj ponownie za chwilę.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Płatność (__TX__) została zakończona, ale potwierdzenie trwa dłużej niż oczekiwano. Po wystawieniu kodu zostanie on również wysłany na adres __EMAIL__, a odświeżenie strony nie spowoduje jego utraty. Możesz ponownie sprawdzić status teraz lub skontaktować się z pomocą techniczną, podając ten identyfikator transakcji.</value>
@@ -242,7 +243,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Zobacz, co zawiera Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -272,11 +273,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Testuj gościa (bez konta)</value>
   </data>
-  <data name="Up to 7 active computers" xml:space="preserve">
-    <value>Do 7 aktywnych komputerów</value>
-  </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>Do 7 aktywnych komputerów PC.</value>
+  </data>
+  <data name="Up to 7 active computers" xml:space="preserve">
+    <value>Do 7 aktywnych komputerów</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Zobacz certyfikat</value>
@@ -287,16 +288,17 @@
   <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
     <value>Co zawiera 1 rok oficjalnego wsparcia i jak otworzyć zgłoszenie?</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Kod aktywacji pojawia się na tej stronie kilka sekund po dokonaniu płatności, a kopia zapasowa jest wysyłana na adres e-mail podany przy zakupie — odświeżenie lub zamknięcie strony nie spowoduje jego utraty. Jeśli jesteś zalogowany, kod zostanie również automatycznie zapisany w sekcji Moje urządzenia.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Kod aktywacji AnduinOS 2 Pro jest gotowy</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Kod aktywacji Twojego AnduinOS 2 Pro został wydany!</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Kod aktywacji AnduinOS 2 Pro jest gotowy</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Kod aktywacji pojawia się na tej stronie kilka sekund po dokonaniu płatności, a kopia zapasowa jest wysyłana na adres e-mail podany przy zakupie — odświeżenie lub zamknięcie strony nie spowoduje jego utraty. Jeśli jesteś zalogowany, kod zostanie również automatycznie zapisany w sekcji Moje urządzenia.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Twój adres e-mail zamówienia (__EMAIL__) został zarejestrowany. Dostarczenie e-maila może chwilę potrwać — skopiuj i zapisz swój kod powyżej.</value>
   </data>
+
 </root>
