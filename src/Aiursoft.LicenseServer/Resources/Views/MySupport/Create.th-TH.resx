@@ -46,7 +46,7 @@
     <value>สำหรับปัญหาของระบบที่ขัดขวางการทำงานประจำวันของคุณ จะได้รับการจัดการด้วยความสำคัญสูงสุด และจะถูกยกระดับโดยอัตโนมัติหากไม่ได้รับการตอบกลับภายใน {0} ชั่วโมง</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
-    <value>ใบงานสนับสนุนใหม่</value>
+    <value>ใบคำขอสนับสนุนใหม่</value>
   </data>
   <data name="Official Support Not Active" xml:space="preserve">
     <value>การสนับสนุนอย่างเป็นทางการไม่ได้เปิดใช้งาน</value>
@@ -70,7 +70,7 @@
     <value>มาตรฐานคงเหลือ</value>
   </data>
   <data name="Standard Ticket" xml:space="preserve">
-    <value>ตั๋วมาตรฐาน</value>
+    <value>ใบคำขอมาตรฐาน</value>
   </data>
   <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
     <value>เริ่มที่ Sev2 และจะยกระดับเป็น Sev1 อัตโนมัติหากไม่ได้รับการจัดการภายใน</value>
@@ -79,13 +79,13 @@
     <value>เริ่มต้นที่ Sev3 และจะยกระดับเป็น Sev2 โดยอัตโนมัติหากไม่ได้รับการจัดการภายใน</value>
   </data>
   <data name="Submit Ticket" xml:space="preserve">
-    <value>ส่งใบแจ้งปัญหา</value>
+    <value>ส่งใบคำขอสนับสนุน</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>การตอบกลับและการใช้สิทธิ์</value>
   </data>
   <data name="Ticket Details" xml:space="preserve">
-    <value>รายละเอียดใบงาน</value>
+    <value>รายละเอียดใบคำขอ</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>เร่งด่วน</value>
@@ -94,7 +94,7 @@
     <value>ด่วนคงเหลือ</value>
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
-    <value>ใบงานด่วน</value>
+    <value>ใบคำขอด่วน</value>
   </data>
   <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
     <value>ตั๋วเร่งด่วนจะถูกจัดลำดับความสำคัญทันทีและจะยกระดับอัตโนมัติหากไม่ได้รับการตอบกลับภายใน</value>

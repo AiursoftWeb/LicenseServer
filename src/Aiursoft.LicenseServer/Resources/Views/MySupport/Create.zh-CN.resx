@@ -25,7 +25,7 @@
     <value>返回工单</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>适用于安装问题、硬件建议及一般故障排查。若 {0} 小时内未获回复，将自动升级处理。</value>
+    <value>适用于安装问题、硬件建议及一般故障排查。若超过 {0} 小时未获回复，将自动升级处理。</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>问题简要概述</value>
@@ -37,7 +37,7 @@
     <value>如果此问题阻碍了您的日常工作，请选择“紧急”。未回复的工单将在 {0} 小时后自动升级。</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>请描述您遇到的问题，并可选择性地附上日志或截图。</value>
+    <value>请描述您遇到的问题，如有需要也可附上日志或截图。</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>加密私有上传（最大 25 MB）。支持截图、日志文件、PDF 以及 ZIP/TAR 归档文件。</value>

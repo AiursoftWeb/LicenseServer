@@ -25,7 +25,7 @@
     <value>チケット一覧に戻る</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>セットアップに関する質問、ハードウェアのアドバイス、一般的なトラブルシューティングに最適です。{0}時間以内に回答がない場合は自動的にエスカレーションされます。</value>
+    <value>セットアップに関する質問、ハードウェアのアドバイス、一般的なトラブルシューティングに最適です。{0}時間以上回答がない場合は自動的にエスカレーションされます。</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>問題の簡単な概要</value>
@@ -43,7 +43,7 @@
     <value>暗号化された非公開アップロード（最大25 MB）。スクリーンショット、ログファイル、PDF、ZIP/TARアーカイブに対応しています。</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>日常業務を妨げるシステムの問題向け。最優先で対応し、{0}時間以内に回答がない場合は自動的にエスカレーションされます。</value>
+    <value>日常業務を妨げるシステムの問題向け。最優先で対応し、{0}時間以上回答がない場合は自動的にエスカレーションされます。</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>新しいサポートチケット</value>

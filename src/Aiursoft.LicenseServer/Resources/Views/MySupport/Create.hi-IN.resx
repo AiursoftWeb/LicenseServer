@@ -22,10 +22,10 @@
     <value>-- किसी विशिष्ट डिवाइस से जुड़ा नहीं है --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
-    <value>टिकेट्स पर वापस जाएँ</value>
+    <value>टिकटों पर वापस जाएँ</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>सेटअप प्रश्नों, हार्डवेयर सलाह और सामान्य समस्या निवारण के लिए सबसे उपयुक्त। यदि {0} घंटों के भीतर उत्तर नहीं मिलता, तो स्वतः स्वरूप एस्केलेट किया जाता है।</value>
+    <value>सेटअप प्रश्नों, हार्डवेयर सलाह और सामान्य समस्या निवारण के लिए सबसे उपयुक्त। यदि {0} घंटों के भीतर उत्तर नहीं मिलता, तो स्वतः एस्केलेट किया जाता है।</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>आपके समस्या का संक्षिप्त सारांश</value>
@@ -34,7 +34,7 @@
     <value>रद्द करें</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो &apos;Urgent&apos; का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
+    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो 'आपातकालीन' का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>आप जिस समस्या का सामना कर रहे हैं, उसका विवरण दें और चाहें तो लॉग या स्क्रीनशॉट संलग्न करें।</value>
@@ -88,10 +88,10 @@
     <value>टिकट विवरण</value>
   </data>
   <data name="Urgent" xml:space="preserve">
-    <value>तत्काल</value>
+    <value>आपातकालीन</value>
   </data>
   <data name="Urgent Remaining" xml:space="preserve">
-    <value>अत्यावश्यक शेष</value>
+    <value>शेष आपातकालीन</value>
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>आपातकालीन टिकट</value>

@@ -25,7 +25,7 @@
     <value>Quay lại danh sách yêu cầu</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Phù hợp nhất cho các câu hỏi về cài đặt, tư vấn phần cứng và khắc phục sự cố chung. Tự động được nâng cấp nếu không được trả lời sau {0} giờ.</value>
+    <value>Phù hợp nhất cho các câu hỏi về cài đặt, tư vấn phần cứng và khắc phục sự cố chung. Tự động được nâng mức ưu tiên nếu không được trả lời sau {0} giờ.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Tóm tắt ngắn gọn về vấn đề của bạn</value>
@@ -34,7 +34,7 @@
     <value>Hủy</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Chọn Khẩn cấp nếu vấn đề này đang cản trở công việc hàng ngày của bạn. Các vé không được trả lời sẽ được tự động nâng cấp sau {0} giờ.</value>
+    <value>Chọn Khẩn cấp nếu vấn đề này đang cản trở công việc hàng ngày của bạn. Các yêu cầu không được phản hồi sẽ được tự động nâng mức ưu tiên sau {0} giờ.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Mô tả vấn đề bạn đang gặp phải và có thể đính kèm nhật ký hoặc ảnh chụp màn hình.</value>
@@ -43,10 +43,10 @@
     <value>Tải lên riêng tư được mã hóa (tối đa 25 MB). Hỗ trợ ảnh chụp màn hình, tệp nhật ký, tệp PDF và tệp nén ZIP/TAR.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Dành cho các vấn đề hệ thống gây cản trở công việc hàng ngày của bạn. Được xử lý với ưu tiên cao nhất và tự động nâng cấp nếu không được phản hồi sau {0} giờ.</value>
+    <value>Dành cho các vấn đề hệ thống gây cản trở công việc hàng ngày của bạn. Được xử lý với ưu tiên cao nhất và tự động nâng mức ưu tiên nếu không được phản hồi sau {0} giờ.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
-    <value>Vé hỗ trợ mới</value>
+    <value>Yêu cầu hỗ trợ mới</value>
   </data>
   <data name="Official Support Not Active" xml:space="preserve">
     <value>Hỗ trợ chính thức không hoạt động</value>
@@ -73,19 +73,19 @@
     <value>Yêu cầu tiêu chuẩn</value>
   </data>
   <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Bắt đầu ở Sev2 và tự động nâng cấp lên Sev1 nếu không được xử lý trong</value>
+    <value>Bắt đầu ở Sev2 và tự động nâng mức ưu tiên lên Sev1 nếu không được xử lý trong</value>
   </data>
   <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Bắt đầu ở Sev3 và tự động nâng cấp lên Sev2 nếu không được xử lý trong</value>
+    <value>Bắt đầu ở Sev3 và tự động nâng mức ưu tiên lên Sev2 nếu không được xử lý trong</value>
   </data>
   <data name="Submit Ticket" xml:space="preserve">
-    <value>Gửi yêu cầu hỗ trợ</value>
+    <value>Gửi yêu cầu</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Phản hồi hỗ trợ &amp; Hạn mức</value>
   </data>
   <data name="Ticket Details" xml:space="preserve">
-    <value>Chi tiết yêu cầu hỗ trợ</value>
+    <value>Chi tiết yêu cầu</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Khẩn cấp</value>
@@ -94,10 +94,10 @@
     <value>Còn lại (Khẩn cấp)</value>
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
-    <value>Vé khẩn cấp</value>
+    <value>Yêu cầu khẩn cấp</value>
   </data>
   <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Vé khẩn cấp được ưu tiên ngay lập tức và tự động nâng cấp nếu không được trả lời trong</value>
+    <value>Vé khẩn cấp được ưu tiên ngay lập tức và tự động nâng mức ưu tiên nếu không được trả lời trong</value>
   </data>
   <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
     <value>Bạn cần một gói hỗ trợ AnduinOS 2 Pro đang hoạt động để gửi các yêu cầu hỗ trợ mới.</value>
