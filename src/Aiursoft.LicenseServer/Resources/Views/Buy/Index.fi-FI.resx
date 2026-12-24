@@ -79,7 +79,7 @@
     <value>Rahoittaa suoraan AnduinOS:n avoimen lähdekoodin kehitystä.</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
-    <value>Vaaditko aktivoimiseen internetiä? Mitä tapahtuu, jos asennan uudelleen tai vaihdan tietokonetta?</value>
+    <value>Vaatiiko aktivointi internetyhteyden? Mitä tapahtuu, jos asennan uudelleen tai vaihdan tietokonetta?</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Syötä tämä koodi AnduinOS 2 Pro -asennuksen aikana tai kohdassa Tietoja AnduinOSista — Aiursoft-tili ei ole välttämätön.</value>
@@ -130,7 +130,7 @@
     <value>Onko tämä tilaus? Moneen tietokoneeseen yksi koodi kattaa?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Kyseessä on kertaluontoinen ostos, joka kattaa AnduinOS 2.x -julkaisusarjan pysyvällä offline-paikkaisella aktivoinnilla ja ilman toistuvia kuluja (tulevat suuret julkaisut, kuten AnduinOS 3 Pro, voivat tarjota erikseen). Jokainen koodi on yhden yksittäisen käyttäjän käyttöön enintään 7 aktiivisella tietokoneella samanaikaisesti ja sisältää 1 vuoden virallisen tiimin lipastotuen, joka alkaa maksun ja koodin myynnin jälkeen.</value>
+    <value>Kyseessä on kertaluonteinen ostos, joka kattaa AnduinOS 2.x -julkaisusarjan pysyvällä paikallisella offline-aktivoinnilla ja ilman toistuvia maksuja (tulevat suuret julkaisut, kuten AnduinOS 3 Pro, voidaan tarjota erikseen). Jokainen koodi on tarkoitettu yhdelle käyttäjälle enintään 7 samanaikaisesti aktiiviselle tietokoneelle, ja se sisältää 1 vuoden virallisen tiimin tukipyyntötuen maksun ja koodin myöntämisen hetkestä alkaen.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Kyseessä on kertaluontoinen ostaminen, jolla on pysyvä voimassaolo eikä siinä ole toistuvia kuluja. Jokainen koodi tukee enintään 7 samanaikaisesti aktiivista tietokonetta ja sisältää 1 vuoden virallisen tiimin lipastuetuen.</value>
@@ -199,10 +199,10 @@
     <value>Maksu suoritettu. Odotetaan vahvistusta...</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Maksu vastaanotettu (__TX__). Aktivointikoodia luodaan ja kopii lähetetään sähköpostiin osoitteeseen __EMAIL__. Tämän sivun päivittäminen tai sulkeminen ei menetä koodiasi.</value>
+    <value>Maksu vastaanotettu (__TX__). Aktivointikoodia luodaan ja kopio lähetetään sähköpostitse osoitteeseen __EMAIL__. Tämän sivun päivittäminen tai sulkeminen ei hävitä koodiasi.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Maksu vastaanotettu (__TX__). Aktivointikoodiäsi lähetetään ja kopio lähetetään sähköpostitse checkout-sähköpostiosoitteeseesi. Tämän sivun päivittäminen tai sulkeminen ei menetä koodiasi.</value>
+    <value>Maksu vastaanotettu (__TX__). Aktivointikoodiasi luodaan ja kopio lähetetään kassalla antamaasi sähköpostiosoitteeseen. Tämän sivun päivittäminen tai sulkeminen ei hävitä koodiasi.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Kopioi ja tallenna yllä oleva aktivointikoodisi.</value>

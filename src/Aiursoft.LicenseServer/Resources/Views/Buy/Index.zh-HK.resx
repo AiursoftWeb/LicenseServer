@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro 桌面預覽</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>備份代碼已電郵至您的結帳地址</value>
+    <value>啟用碼備份將電郵至您的結帳電郵地址</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>購買前</value>
@@ -79,25 +79,25 @@
     <value>直接資助 AnduinOS 的開源發展。</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
-    <value>啟用需要網絡嗎？如果重新安裝或更換電腦點算？</value>
+    <value>啟用時需要連接網絡嗎？重新安裝或更換電腦時如何處理？</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或「關於 AnduinOS」中輸入此代碼 — 無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>喺 AnduinOS 2 Pro 安裝過程或者 AnduinOS 內置嘅激活工具入面輸入呢個代碼——唔使 Aiursoft 帳戶。</value>
+    <value>請於 AnduinOS 2 Pro 安裝期間或內置啟用工具中輸入此啟用碼——無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
-    <value>喺 AnduinOS 2 Pro 安裝期間或者喺 aosver 入面輸入呢個代碼 — 唔需要 Aiursoft 帳戶。</value>
+    <value>請於 AnduinOS 2 Pro 安裝期間或 aosver 中輸入此啟用碼——無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 安裝過程中或於「關於 AnduinOS」輸入您的代碼以進行一次性線上啟用；此後，您的系統將保持離線啟用狀態，且完全沒有背景遙測。在同一部電腦上重新安裝會重用其現有配額，而如果您更換電腦，則可以在「我的裝置」中移除已退役的裝置。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>喺 AnduinOS 2 Pro 安裝過程或者 AnduinOS 內建激活工具入面輸入你嘅代碼，進行一次性線上激活；之後你嘅系統就會保持離線激活狀態，完全冇背景遙測。喺同一部電腦重新安裝會重用現有嘅授權位，如果換電腦，你可以喺「我嘅裝置」入面移除已停用嘅裝置。</value>
+    <value>請於 AnduinOS 2 Pro 安裝期間或內置啟用工具中輸入啟用碼完成一次性線上啟用；完成後系統將永久保持離線啟用狀態，絕無背景遙測。在同一部電腦重新安裝會自動沿用原有裝置名額；更換電腦時，您可於「我的裝置」移除舊裝置以釋放名額。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>喺 AnduinOS 2 Pro 安裝期間或喺 aosver 入面輸入你嘅代碼，進行一次性在線激活；之後你嘅系統會保持離線激活狀態，完全冇背景數據收集。喺同一部電腦重新安裝會重用其現有槽位，如果你更換電腦，可以喺「我的裝置」移除已停用嘅裝置。</value>
+    <value>請於 AnduinOS 2 Pro 安裝期間或 aosver 中輸入啟用碼完成一次性線上啟用；完成後系統將永久保持離線啟用狀態，絕無背景遙測。在同一部電腦重新安裝會自動沿用原有裝置名額；更換電腦時，您可於「我的裝置」移除舊裝置以釋放名額。</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>全碟加密及還原</value>
@@ -109,13 +109,13 @@
     <value>全球計費、適用當地稅項及 PDF 發票均由 Paddle（記錄商家）處理，並隨收據電郵一併發送。有關退款資格及申請，請參閱我們的《退款政策》。</value>
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>全球計費、適用當地稅項及 PDF 發票均由 Paddle（記錄商戶）處理，並隨閣下的收據電郵一併發送。有關退款資格、法定撤回權及申請（經 paddle.net），請參閱我哋嘅</value>
+    <value>全球結算、適用當地稅項及 PDF 發票均由 Paddle（名義商戶，Merchant of Record）處理，並隨收據電郵一併發送。有關退款資格、法定撤銷權及退款申請（經 paddle.net），請參閱我們的</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
-    <value>發票、稅項及退款點樣處理？</value>
+    <value>發票、稅項及退款如何處理？</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
-    <value>我點樣收到啟用碼？重新整理或關閉頁面會唔會失去佢？</value>
+    <value>我將如何收到啟用碼？重新整理或關閉頁面會否遺失？</value>
   </data>
   <data name="Independent recovery environment." xml:space="preserve">
     <value>獨立還原環境。</value>
@@ -127,7 +127,7 @@
     <value>即時獲取授權碼及電郵</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>呢個係訂閱制嗎？一個授權碼可以喺幾多部電腦上使用？</value>
+    <value>這是訂閱制嗎？一個啟用碼支援多少部電腦？</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
     <value>此為一次性購買，涵蓋 AnduinOS 2.x 版本系列，提供永久離線本地激活，無任何持續費用（未來主要版本如 AnduinOS 3 Pro 可能會另行提供）。每個代碼限一位個人用戶同時在最多 7 部電腦上使用，並包含自付款及代碼發出起計 1 年的官方團隊工單支援。</value>
@@ -139,7 +139,7 @@
     <value>即使手提電腦遺失，你的個人檔案依然保密。</value>
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>已連結至你嘅 Aiursoft 帳戶。</value>
+    <value>已連結至您的 Aiursoft 帳戶。</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>管理裝置 / 兌換（選填）</value>
@@ -217,7 +217,7 @@
     <value>產品由</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
-    <value>即刻喺螢幕同電郵收到你嘅啟用碼。</value>
+    <value>付款後即時於畫面及電郵收到您的啟用碼。</value>
   </data>
   <data name="Redeem a code" xml:space="preserve">
     <value>兌換代碼</value>
@@ -271,16 +271,16 @@
     <value>如需使用微信支付，請在電腦瀏覽器中開啟本頁面。</value>
   </data>
   <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>你嘅 AnduinOS 2 Pro 啟用碼已經準備好</value>
+    <value>您的 AnduinOS 2 Pro 啟用碼已準備就緒</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
-    <value>你嘅 AnduinOS 2 Pro 啟用碼已經發出！</value>
+    <value>您的 AnduinOS 2 Pro 啟用碼已發出！</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>你的激活碼會在付款完成後數秒內直接顯示喺呢個頁面，同時會有一備份副本以電郵形式寄去你嘅結帳地址——刷新或者關閉頁面都不會令佢消失。如果你已經登入，佢都會自動儲存喺「我嘅裝置」入面。</value>
+    <value>付款完成後數秒內，您的啟用碼將直接顯示於此頁面，同時會將備份電郵至您的結帳電郵地址——重新整理或關閉頁面均不會遺失。如您已登入，啟用碼亦會自動儲存於「我的裝置」。</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>你嘅訂單電郵（__EMAIL__）已經記錄咗。電郵發送可能需要少少時間——請複製並保存上面嘅代碼。</value>
+    <value>您的訂單電郵（__EMAIL__）已記錄。電郵送達可能需要少許時間——請先複製並妥善保存上方的啟用碼。</value>
   </data>
 
 </root>

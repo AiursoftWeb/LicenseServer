@@ -28,7 +28,7 @@
     <value>작업</value>
   </data>
   <data name="Activated" xml:space="preserve">
-    <value>활성화된</value>
+    <value>활성화됨</value>
   </data>
   <data name="Activated Computers" xml:space="preserve">
     <value>활성화된 컴퓨터</value>
@@ -118,7 +118,7 @@
     <value>도움 받기</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>이 컴퓨터에 쉽게 식별할 수 있는 이름으로 지정하세요.</value>
+    <value>이 컴퓨터에 쉽게 식별할 수 있는 이름을 지정하세요.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>하드웨어</value>
@@ -181,10 +181,10 @@
     <value>공식 지원 플랜</value>
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
-    <value>온라인 체크아웃은 현재 Paddle Sandbox에 연결되어 있으며, 끝에서 끝까지(end-to-end) 테스트를 위해 사용됩니다. 실제 금액은 청구되지 않으며, 테스트 주문은 프로덕션 청구 기록과 분리됩니다.</value>
+    <value>온라인 체크아웃은 현재 종단 간(end-to-end) 테스트를 위해 Paddle Sandbox에 연결되어 있습니다. 실제 금액은 청구되지 않으며, 테스트 주문은 프로덕션 청구 기록과 분리됩니다.</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>로그인状态下에서 완료된 온라인 구매 내역이 여기에 표시됩니다. 수동으로 등록하거나 선물로 받은 라이선스는 &apos;내 라이선스&apos; 섹션에 표시됩니다.</value>
+    <value>로그인 상태에서 완료된 온라인 구매 내역이 여기에 표시됩니다. 수동으로 등록하거나 선물로 받은 라이선스는 '내 라이선스' 섹션에 표시됩니다.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>주문 내역</value>
@@ -271,7 +271,7 @@
     <value>판매자</value>
   </data>
   <data name="Server" xml:space="preserve">
-    <value>Server</value>
+    <value>서버</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>전체 코드 표시 또는 숨기기</value>
@@ -310,7 +310,7 @@
     <value>지원 보기</value>
   </data>
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>공식 진품 인증서 보기 또는 인쇄</value>
+    <value>공식 정품 인증서 보기 또는 인쇄</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>가상 머신</value>
