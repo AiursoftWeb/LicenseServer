@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>一度だけアクティベーション。オフラインでも永久に動作。テレメトリなし、ウォーターマークなし。</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>公式チームによる1年間のサポート</value>
   </data>
   <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
-    <value>1年間のチケット制サポート（緊急：25分以内 · 標準：24時間以内）</value>
+    <value>1年間のチケット制サポート（緊急目標 25分 · 標準目標 24時間）</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>1年間のサポート</value>
@@ -85,12 +84,12 @@
     <value>アクティベーションにはインターネット接続が必要ですか？OSを再インストールしたり、パソコンを乗り換えたりした場合はどうなりますか？</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
-    <value>各アクティブサポート年度には、最大7台のアクティブなコンピュータでの公式AnduinOSのインストール、アクティベーション、更新、および使用に関する、最大4件のUrgentチケット（24時間365日対応、初回応答目標25分）と最大25件のStandardチケット（初回応答目標24時間）が含まれます。詳細な範囲については、{0}を参照してください。</value>
+    <value>各アクティブサポート年度には、最大7台のアクティブなコンピュータでの公式AnduinOSのインストール、アクティベーション、更新、および使用に関する、最大4件の緊急チケット（24時間365日対応、初回応答目標25分）と最大25件の標準チケット（初回応答目標24時間）が含まれます。詳細な範囲については、{0}を参照してください。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または「AnduinOS について」でこのコードを入力してください。Aiursoft アカウントは不要です。</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または AnduinOS 組み込みのアクティベーションツール内でこのコードを入力してください — Aiursoft アカウントは不要です。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -99,7 +98,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ中、または「AnduinOS について」画面でコードを入力し、一度だけオンラインでアクティベーションを行ってください。その後、システムはオフラインでもアクティベーションが維持され、バックグラウンドでのテレメトリ送信は一切ありません。同じマシンに再インストールする場合、既存のスロットが再利用され、コンピューターを切り替える場合は「マイデバイス」から不要になったデバイスを削除できます。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>AnduinOS 2 Proのセットアップ時、またはAnduinOSの組み込みアクティベーションツールでコードを入力し、一度だけオンラインでアクティベーションしてください。その後、システムはオフラインでもアクティベーションされた状態を維持し、バックグラウンドでのテレメトリ送信は一切ありません。同じマシンに再インストールしても既存のスロットが再利用され、コンピューターを変更した場合は「My Devices」で不要なデバイスを削除できます。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -243,7 +242,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>サンドボックス</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Proに何が含まれているか見る</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -300,5 +299,4 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
-
 </root>

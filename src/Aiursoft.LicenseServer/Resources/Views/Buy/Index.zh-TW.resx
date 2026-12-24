@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>啟用一次，離線永久使用。零遙測、零浮水印。</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -85,12 +84,12 @@
     <value>啟用需要網路嗎？如果我重新安裝或更換電腦怎麼辦？</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
-    <value>每個有效支援年度包含最多 4 張緊急工單（全天候 24/7 服務，25 分鐘內首次回應目標）以及最多 25 張標準工單（24 小時內首次回應目標），適用於在最多 7 台有效電腦上安裝、啟用、更新及使用官方 AnduinOS。請參閱 {0} 以了解完整範圍詳情。</value>
+    <value>每個有效支援年度包含最多 4 張緊急工單（全天候 24/7 服務，25 分鐘內首次回應目標）以及最多 25 張標準工單（24 小時內首次回應目標），適用於在最多 7 台活躍電腦上安裝、啟用、更新及使用官方 AnduinOS。請參閱 {0} 以了解完整範圍詳情。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或「關於 AnduinOS」中輸入此代碼 — 無需 Aiursoft 帳戶。</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或 AnduinOS 內建的啟用工具中輸入此代碼 — 無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -99,7 +98,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>在 AnduinOS 2 Pro 安裝期間或「關於 AnduinOS」中輸入您的代碼，進行一次性線上啟用；之後，您的系統將保持離線啟用狀態，且無任何背景遙測。在同一台機器上重新安裝將重用其現有授權槽位，若您更換電腦，可於「我的裝置」中移除已退役的裝置。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或 AnduinOS 內建的啟用工具中輸入您的代碼，以進行一次性線上啟用；之後，您的系統將保持離線啟用狀態，且完全沒有背景遙測。在同一台機器上重新安裝會重用其現有授權槽，若更換電腦，您可以在「我的裝置」中移除已淘汰的裝置。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -243,7 +242,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>沙箱</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>查看 Pro 包含哪些內容</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -300,5 +299,4 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>您的訂單電子郵件（__EMAIL__）已記錄。電子郵件發送可能需要一點時間——請複製並儲存上方的代碼。</value>
   </data>
-
 </root>
