@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktiver engang. Fungerer offline for evigt. Ingen telemetri, ingen vandmærker.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -89,8 +90,8 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i aosver — der kræves ikke en Aiursoft-konto.</value>
@@ -98,8 +99,8 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i Om AnduinOS for en engangs online-aktivering; derefter forbliver dit system aktiveret offline uden baggrundstelemetri. Geninstallation på samme maskine genbruger dens eksisterende plads, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i aosver for en engangso online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udmeldte enheder i Mine enheder.</value>
@@ -158,11 +159,11 @@
   <data name="My Devices" xml:space="preserve">
     <value>Mine enheder</value>
   </data>
-  <data name="No account required — instant code on screen" xml:space="preserve">
-    <value>Ingen konto nødvendig — øjeblikkelig kode på skærmen</value>
-  </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Ingen konto kræves.</value>
+  </data>
+  <data name="No account required — instant code on screen" xml:space="preserve">
+    <value>Ingen konto nødvendig — øjeblikkelig kode på skærmen</value>
   </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Der opkræves ikke rigtige penge. Testordrer er adskilt fra faktiske faktureringsoptegnelser.</value>
@@ -188,14 +189,14 @@
   <data name="Only" xml:space="preserve">
     <value>Kun</value>
   </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle checkout-scriptet er stadig ved at indlæse. Prøv igen om et øjeblik.</value>
-  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox-testtilstand</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox-testtilstand — Ingen rigtige penge debiteres</value>
+  </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle checkout-scriptet er stadig ved at indlæse. Prøv igen om et øjeblik.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Betaling (__TX__) gennemført, men bekræftelsen tager længere tid end forventet. Når den er udstedt, sendes din kode også pr. e-mail til __EMAIL__, og opdatering af siden vil ikke få den til at forsvinde. Du kan prøve at tjekke igen nu eller kontakte support med denne transaktions-ID.</value>
@@ -242,7 +243,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Se hvad der er inkluderet i Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -272,11 +273,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Test gæstecheckout (ubundet)</value>
   </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Op til 7 aktive PC&apos;er.</value>
+  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Op til 7 aktive computere</value>
-  </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Op til 7 aktive PC'er.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Se certifikat</value>
@@ -287,16 +288,17 @@
   <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
     <value>Hvad er inkluderet i 1 års officiel support, og hvordan åbner jeg en ticket?</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Din aktiveringskode vises på denne side få sekunder efter betaling, og en sikkerhedskopi sendes pr. e-mail til din betalingsadresse — det at opdatere eller lukke siden betyder ikke, at du mister den. Hvis du er logget ind, gemmes den også automatisk under Mine enheder.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Din AnduinOS 2 Pro-aktiveringskode er klar</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Din AnduinOS 2 Pro-aktiveringskode er blevet udstedt!</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Din AnduinOS 2 Pro-aktiveringskode er klar</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Din aktiveringskode vises på denne side få sekunder efter betaling, og en sikkerhedskopi sendes pr. e-mail til din betalingsadresse — det at opdatere eller lukke siden betyder ikke, at du mister den. Hvis du er logget ind, gemmes den også automatisk under Mine enheder.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
   </data>
+
 </root>
