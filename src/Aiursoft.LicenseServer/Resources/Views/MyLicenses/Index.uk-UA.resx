@@ -34,7 +34,7 @@
     <value>Активовані комп&apos;ютери</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>активна</value>
+    <value>Активний</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Активні Pro-ліцензії</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Ви впевнені, що хочете видалити</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Ви впевнені, що хочете видалити {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Партнер з розрахунків</value>
@@ -169,7 +169,7 @@
     <value>Поки немає замовлень</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>Неактивний</value>
+    <value>Неактивна</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Ще не активний</value>

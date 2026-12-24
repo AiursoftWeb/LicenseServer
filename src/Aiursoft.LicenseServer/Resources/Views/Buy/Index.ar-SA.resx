@@ -46,7 +46,7 @@
     <value>معاينة سطح مكتب AnduinOS 2 Pro</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>تم إرسال رمز الاحتياط عبر البريد الإلكتروني إلى عنوان الدفع الخاص بك</value>
+    <value>تُرسل نسخة احتياطية من الرمز عبر البريد الإلكتروني إلى عنوان الدفع الخاص بك</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>قبل الشراء</value>
@@ -82,7 +82,7 @@
     <value>هل يتطلب التفعيل اتصالاً بالإنترنت؟ ماذا لو أعدت التثبيت أو انتقلت إلى حاسوب آخر؟</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو في About AnduinOS — لا يلزم حساب Aiursoft.</value>
+    <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» — لا يلزم وجود حساب Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS — لا يلزم وجود حساب Aiursoft.</value>
@@ -91,7 +91,7 @@
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل aosver — لا يُطلب حساب Aiursoft.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو في &quot;حول AnduinOS&quot; لتفعيل عبر الإنترنت مرة واحدة؛ بعد ذلك، يبقى نظامك مفعلاً دون اتصال بالإنترنت وبدون أي بيانات خلفية تُرسل. عند إعادة التثبيت على نفس الجهاز، يتم إعادة استخدام الفتحة الحالية، وإذا انتقلت إلى حاسوب آخر، يمكنك إزالة الأجهزة المتقاعدة من &quot;أجهزتي&quot;.</value>
+    <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» للتفعيل عبر الإنترنت لمرة واحدة؛ وبعد ذلك يظل نظامك مفعّلًا دون اتصال بالإنترنت ودون أي قياس عن بُعد في الخلفية. إعادة التثبيت على نفس الجهاز تعيد استخدام خانته الحالية، وإذا غيّرت الحاسوب يمكنك إزالة الأجهزة القديمة من «أجهزتي».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS لتفعيل عبر الإنترنت مرة واحدة؛ بعد ذلك، يبقى نظامك مفعلاً دون اتصال بالإنترنت دون أي قياسات خلفية. عند إعادة التثبيت على نفس الجهاز، يُعاد استخدام الخانة الحالية له، وإذا قمت بتبديل الحواسيب يمكنك إزالة الأجهزة المتقادمة في أجهزتي.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>يتم التعامل مع الفوترة العالمية والرسوم المحلية المطبقة والفواتير بصيغة PDF من قِبل Paddle (تاجر السجل) وإرسالها مع بريد إلكتروني للإيصال. فيما يتعلق بمعايير الاسترداد وطلباته، يرجى الرجوع إلى سياسة الاسترداد الخاصة بنا.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>تُدار الفوترة العالمية والضرائب المحلية المطبقة والفواتير بصيغة PDF بواسطة Paddle (تاجر السجل) وتُرسل مع بريد إيصالك. للاطلاع على أهلية الاسترداد وحقوق الانسحاب القانونية والطلبات (عبر paddle.net)، يرجى مراجعة</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>تتولى Paddle (التاجر المسجل) الفوترة العالمية والضرائب المحلية المطبقة وفواتير PDF، وتُرسل مع بريد إيصال الدفع. للاطلاع على أهلية الاسترداد وحقوق الانسحاب القانونية وطلبات الاسترداد (عبر paddle.net)، يرجى مراجعة {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>كيف يتم التعامل مع الفواتير والضرائب والاسترداد؟</value>
@@ -130,7 +130,7 @@
     <value>هل هذا اشتراك؟ كم عدد الحواسيب التي يغطيها رمز واحد؟</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>إنه شراء لمرة واحدة يغطي سلسلة إصدارات AnduinOS 2.x مع تفعيل محلي دائم دون اتصال بالإنترنت وبدون رسوم متكررة (قد يتم تقديم الإصدارات الرئيسية المستقبلية مثل AnduinOS 3 Pro بشكل منفصل). كل رمز مخصص لمستخدم فردي واحد على ما يصل إلى 7 أجهزة حاسوب نشطة في نفس الوقت، ويشمل سنة واحدة من دعم التذاكر الرسمي للفريق بدءًا من تاريخ الدفع وإصدار الرمز.</value>
+    <value>عملية شراء لمرة واحدة تغطي سلسلة إصدارات AnduinOS 2.x مع تفعيل محلي دائم دون اتصال بالإنترنت وبدون رسوم متكررة (قد تُطرح الإصدارات الرئيسية المستقبلية مثل AnduinOS 3 Pro بشكل منفصل). كل رمز مخصّص لمستخدم فردي واحد على ما يصل إلى 7 أجهزة حاسوب نشطة في وقت واحد، ويشمل سنة واحدة من الدعم الرسمي من الفريق عبر التذاكر بدءًا من الدفع وإصدار الرمز.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>إنه شراء لمرة واحدة مع صلاحية دائمة وبدون رسوم متكررة. يدعم كل رمز ما يصل إلى 7 حواسيب نشطة في نفس الوقت، ويتضمن سنة واحدة من دعم التذاكر الرسمي من الفريق.</value>

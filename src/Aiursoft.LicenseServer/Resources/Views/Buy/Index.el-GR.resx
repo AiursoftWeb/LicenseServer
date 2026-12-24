@@ -46,7 +46,7 @@
     <value>AnduinOS 2 Pro προεπισκόπηση επιφάνειας εργασίας</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Κωδικός επιβεβαίωσης εστάλη μέσω email στη διεύθυνση αποστολής σας</value>
+    <value>Εφεδρικός κωδικός αποστέλλεται μέσω email στη διεύθυνση email της αγοράς σας</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Πριν κάνετε αγορά</value>
@@ -58,7 +58,7 @@
     <value>Ελέγξτε ξανά</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
-    <value>Checkout &amp; τιμολόγηση από</value>
+    <value>Πληρωμή &amp; τιμολόγηση από την</value>
   </data>
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>Η εξόφληση βρίσκεται σε εσωτερική επαλήθευση Sandbox.</value>
@@ -82,7 +82,7 @@
     <value>Απαιτείται internet για την ενεργοποίηση; Τι γίνεται αν κάνω επαναφορά ή αλλάξω υπολογιστή;</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Εισαγάγετε αυτόν τον κώδικα κατά τη ρύθμιση του AnduinOS 2 Pro ή στο Σχετικά με το AnduinOS — δεν απαιτείται λογαριασμός Aiursoft.</value>
+    <value>Εισαγάγετε αυτόν τον κωδικό κατά την εγκατάσταση του AnduinOS 2 Pro ή στο «Σχετικά με το AnduinOS» — δεν απαιτείται λογαριασμός Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Εισαγάγετε αυτόν τον κώδικα κατά την εγκατάσταση του AnduinOS 2 Pro ή μέσα από το ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS — δεν απαιτείται λογαριασμός Aiursoft.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Οι παγκόσμιοι χρεωστικοί όροι, οι εφαρμοστέοι τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Πωλητής Καταχώρισης) και αποστέλλονται μαζί με το email επιβεβαίωσης παραγγελίας σας. Για τη νομιμότητα και τις αιτήσεις επιστροφής χρημάτων, παρακαλούμε ανατρέξτε στη Πολιτική Επιστροφών μας.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Η παγκόσμια χρέωση, οι ισχύοντες τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Merchant of Record) και αποστέλλονται με το email της απόδειξής σας. Για τους όρους επιστροφής χρημάτων, το νόμιμο δικαίωμα υπαναχώρησης και την υποβολή αιτημάτων (μέσω paddle.net), παρακαλούμε δείτε την</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Η παγκόσμια τιμολόγηση, οι ισχύοντες τοπικοί φόροι και τα τιμολόγια PDF διεκπεραιώνονται από την Paddle (Επίσημος Έμπορος) και αποστέλλονται με το email απόδειξής σας. Για την επιλεξιμότητα επιστροφής χρημάτων, τα νόμιμα δικαιώματα υπαναχώρησης και τα αιτήματα (μέσω paddle.net), συμβουλευτείτε την {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Πώς γίνεται η διαχείριση των τιμολογίων, των φόρων και των επιστροφών χρημάτων;</value>

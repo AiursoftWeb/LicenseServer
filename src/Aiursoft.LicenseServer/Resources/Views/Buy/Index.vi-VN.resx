@@ -37,7 +37,7 @@
     <value>Một bản sao cũng đã được gửi qua email đến __EMAIL__.</value>
   </data>
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
-    <value>Kích hoạt một lần. Hoạt động ngoại tuyến mãi mãi. Không có đo lường từ xa, không có dấu mờ.</value>
+    <value>Kích hoạt một lần. Hoạt động ngoại tuyến mãi mãi. Không thu thập dữ liệu, không dấu mờ.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Đã có mã? Đăng nhập &amp; Đổi mã</value>
@@ -46,7 +46,7 @@
     <value>Xem trước màn hình AnduinOS 2 Pro</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Mã dự phòng được gửi qua email đến địa chỉ thanh toán của bạn</value>
+    <value>Mã dự phòng được gửi đến email thanh toán của bạn</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Trước khi mua</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Hóa đơn toàn cầu, thuế địa phương áp dụng và hóa đơn PDF được xử lý bởi Paddle (Bên bán hàng ghi nhận) và gửi kèm email xác nhận thanh toán của bạn. Về điều kiện và yêu cầu hoàn tiền, vui lòng tham khảo Chính sách hoàn tiền của chúng tôi.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Việc thanh toán toàn cầu, các loại thuế địa phương áp dụng và hóa đơn PDF được xử lý bởi Paddle (Đơn vị ghi nhận giao dịch) và gửi kèm email biên lai của bạn. Về điều kiện hoàn tiền, quyền hủy giao dịch theo luật định và các yêu cầu (qua paddle.net), vui lòng xem</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Thanh toán toàn cầu, thuế địa phương áp dụng và hóa đơn PDF do Paddle (đơn vị bán hàng chính thức) xử lý và gửi kèm email biên lai. Để biết điều kiện hoàn tiền, quyền hủy theo quy định pháp luật và cách gửi yêu cầu (qua paddle.net), vui lòng xem {0} của chúng tôi.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Hóa đơn, thuế và hoàn tiền được xử lý như thế nào?</value>
@@ -130,7 +130,7 @@
     <value>Đây có phải là gói đăng ký không? Một mã kích hoạt bao gồm bao nhiêu máy tính?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Đây là hình thức mua một lần, bao phủ cho dòng bản phát hành AnduinOS 2.x với kích hoạt cục bộ ngoại tuyến vĩnh viễn và không có phí định kỳ (các bản phát hành lớn trong tương lai như AnduinOS 3 Pro có thể được cung cấp riêng biệt). Mỗi mã dành cho một người dùng cá nhân trên tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ vé chính thức từ đội ngũ, bắt đầu từ thời điểm thanh toán và phát hành mã.</value>
+    <value>Đây là giao dịch mua một lần áp dụng cho dòng phiên bản AnduinOS 2.x với tính năng kích hoạt ngoại tuyến vĩnh viễn và không có phí định kỳ (các phiên bản chính trong tương lai như AnduinOS 3 Pro có thể được cung cấp riêng). Mỗi mã dành cho một người dùng cá nhân trên tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ chính thức qua yêu cầu từ đội ngũ tính từ khi thanh toán và cấp mã.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Đây là mua một lần, có hiệu lực vĩnh viễn và không có phí định kỳ. Mỗi mã hỗ trợ tối đa 7 máy tính hoạt động đồng thời và bao gồm 1 năm hỗ trợ vé từ đội ngũ chính thức.</value>
@@ -214,7 +214,7 @@
     <value>Chính sách bảo mật</value>
   </data>
   <data name="Product by" xml:space="preserve">
-    <value>Sản phẩm do</value>
+    <value>Sản phẩm của</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Nhận mã kích hoạt ngay lập tức trên màn hình và qua email.</value>

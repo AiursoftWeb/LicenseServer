@@ -34,7 +34,7 @@
     <value>Активированные компьютеры</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>Активна</value>
+    <value>Активно</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Активные лицензии Pro</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Вы уверены, что хотите удалить</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Вы уверены, что хотите удалить {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Платёжный партнёр</value>
@@ -118,7 +118,7 @@
     <value>Получить помощь</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>Придайте этому компьютеру удобное имя, чтобы вы могли легко его опознать.</value>
+    <value>Задайте этому компьютеру понятное имя, чтобы легко узнавать его в списке.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Аппаратное обеспечение</value>

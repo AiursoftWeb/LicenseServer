@@ -28,7 +28,7 @@
     <value>1 års officiellt stöd.</value>
   </data>
   <data name="1 year of official team support" xml:space="preserve">
-    <value>1 års officiellt teamstöd</value>
+    <value>1 års officiell support från teamet</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>1 års support</value>
@@ -46,7 +46,7 @@
     <value>Förhandsvisning av AnduinOS 2 Pro-skrivbordet</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Säkerhetskod skickad per e-post till din kassadress</value>
+    <value>Reservkod skickad via e-post till e-postadressen du angav i kassan</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Innan du köper</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Global fakturering, tillämpliga lokala skatter och PDF-faktura hanteras av Paddle (Merchant of Record) och skickas tillsammans med din kvittomail. För rätt till återbetalning och ansökningar, se vår Återbetalningspolicy.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Global fakturering, tillämpliga lokala skatter och PDF-fakturor hanteras av Paddle (Merchant of Record) och skickas med din kvitto-e-post. För villkor om återbetalning, lagstadgad ångerrätt och förfrågningar (via paddle.net), vänligen läs vår</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Global fakturering, tillämpliga lokala skatter och PDF-fakturor hanteras av Paddle (Merchant of Record) och skickas tillsammans med ditt kvitto via e-post. För återbetalningsvillkor, lagstadgad ångerrätt och förfrågningar (via paddle.net), vänligen läs vår {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Hur hanteras fakturor, skatter och återbetalningar?</value>
@@ -130,7 +130,7 @@
     <value>Är detta ett abonnemang? Hur många datorer täcks av en kod?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Det är ett engångsköp som täcker AnduinOS 2.x-release-serien med permanent offline-aktivering lokalt och inga återkommande avgifter (framtida stora versioner, såsom AnduinOS 3 Pro, kan erbjudas separat). Varje kod är för en enskild användare på upp till 7 aktiva datorer samtidigt och inkluderar 1 års officiellt teamticketstöd som börjar vid betalning och kodutdelning.</value>
+    <value>Det är ett engångsköp som täcker AnduinOS 2.x-serien med permanent lokal offlineaktivering och utan återkommande avgifter (framtida huvudversioner som AnduinOS 3 Pro kan erbjudas separat). Varje kod gäller för en enskild användare på upp till 7 aktiva datorer samtidigt och inkluderar 1 års officiell ärendesupport från teamet som börjar vid betalning och när koden utfärdas.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Det är ett engångsköp med permanent giltighet och inga återkommande avgifter. Varje kod stöder upp till 7 aktiva datorer samtidigt och inkluderar 1 års officiellt teamticketstöd.</value>
@@ -277,7 +277,7 @@
     <value>Din aktiveringskod för AnduinOS 2 Pro har utfärdats!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Din aktiveringskod visas direkt på den här sidan några sekunder efter betalning, och en säkerhetskopia skickas per e-post till din kassadress — att uppdatera eller stänga sidan kommer inte att förlora den. Om du är inloggad sparas den också automatiskt under Mina enheter.</value>
+    <value>Din aktiveringskod visas direkt på den här sidan några sekunder efter betalningen, och en reservkopia skickas till e-postadressen du angav i kassan — du förlorar den inte om du uppdaterar eller stänger sidan. Om du är inloggad sparas den också automatiskt under Mina enheter.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din order e-post (__EMAIL__) har registrerats. Leverans av e-posten kan ta en stund – kopiera och spara din kod ovan.</value>

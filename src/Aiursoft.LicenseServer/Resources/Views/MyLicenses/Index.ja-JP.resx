@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>削除してもよろしいですか</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>{0} を削除してもよろしいですか？</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>請求パートナー</value>
@@ -127,7 +127,7 @@
     <value>AnduinOS 2 Pro のアクティベーションコードをお持ちですか？ここに入力すると、アクティベーション済みのコンピューターと公式サポートの恩恵をすべて管理できます。</value>
   </data>
   <data name="Inactive" xml:space="preserve">
-    <value>無効</value>
+    <value>未有効</value>
   </data>
   <data name="Includes 4 urgent and 25 standard official support requests per active support year once a Pro license is redeemed." xml:space="preserve">
     <value>Proライセンスの適用後、サポートが有効な年間につき、緊急対応4件と標準対応25件の公式サポートリクエストが含まれます。</value>
@@ -169,7 +169,7 @@
     <value>まだ注文はありません</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>無効</value>
+    <value>未有効</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>未開始</value>

@@ -40,10 +40,10 @@
     <value>裝置</value>
   </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>適用於阻斷性問題。若超過 {0} 小時未獲回覆，將自動提升優先順序。</value>
+    <value>適用於影響正常使用的緊急故障。若超過 {0} 小時未獲回覆，系統將自動優先處理。</value>
   </data>
   <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>適用於一般問題與疑難排解。若 {0} 小時內未獲回覆，將自動提升優先順序。</value>
+    <value>適用於一般諮詢與問題排除。若超過 {0} 小時未獲回覆，系統將自動優先處理。</value>
   </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>前往我的授權</value>

@@ -58,7 +58,7 @@
     <value>Provjeri ponovno</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
-    <value>Naplata i fakturiranje putem</value>
+    <value>Naplata i fakturiranje:</value>
   </data>
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>Naplata je u internoj Sandbox provjeri.</value>
@@ -73,7 +73,7 @@
     <value>Direktna pomoć od tima iza AnduinOS-a kada vam zatreba.</value>
   </data>
   <data name="Directly funds AnduinOS open-source development" xml:space="preserve">
-    <value>Bezposredno financira razvoj otvorenog koda AnduinOS</value>
+    <value>Izravno financira razvoj AnduinOS-a otvorenog koda</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
     <value>Izravno financira razvoj AnduinOS-a u otvorenom kodu.</value>
@@ -108,11 +108,11 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>Globalno naplaćivanje, primjenjivi lokalni porezi i PDF fakture obrađuje Paddle (trgovač u evidenciji), a šalju se uz vašu e-poštu s potvrdom o plaćanju. Za uvjete i zahtjeve za povrat novca, molimo vas da se uputite na našu Politiku povrata.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Globalnu naplatu, primjenjive lokalne poreze i PDF račune obrađuje Paddle (Merchant of Record) te se šalju uz vašu e-poštu s potvrdom o narudžbi. Za uvjete povrata, zakonska prava na odustajanje i zahtjeve (putem paddle.net), molimo pregledajte našu</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>Globalnu naplatu, primjenjive lokalne poreze i PDF račune obrađuje Paddle (službeni prodavatelj) te ih šalje uz e-poštu s potvrdom kupnje. Za uvjete povrata, zakonsko pravo na odustajanje i zahtjeve (putem paddle.net) pogledajte stranicu {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
-    <value>Kako se obrađuju računi, porezi i povraćaji?</value>
+    <value>Kako se obrađuju računi, porezi i povrati?</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>Kako primam svoj aktivacijski kod? Hoće li osvježavanje ili zatvaranje stranice dovesti do njegovog gubitka?</value>
@@ -127,10 +127,10 @@
     <value>Trenutna koda i e-mail</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>Je li u pitanju pretplata? Na koliko računala pokriva jedna koda?</value>
+    <value>Je li ovo pretplata? Koliko računala pokriva jedan kod?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Radi se o jednokratnu kupnju koja pokriva seriju izdanja AnduinOS 2.x s trajnom lokalnom aktivacijom bez interneta i bez ponavljajućih troškova (buduća velika izdanja, kao što je AnduinOS 3 Pro, mogu se nuditi zasebno). Svaki kod namijenjen je jednom pojedinačnom korisniku na najviše 7 istovremeno aktivnih računala i uključuje 1 godinu službene podrške putem zahtjeva tima, koja počinje odmah nakon plaćanja i izdavanja koda.</value>
+    <value>Radi se o jednokratnoj kupnji koja pokriva seriju izdanja AnduinOS 2.x uz trajnu izvanmrežnu lokalnu aktivaciju i bez ponavljajućih naknada (buduća velika izdanja kao što je AnduinOS 3 Pro mogu se nuditi zasebno). Svaki kod namijenjen je jednom pojedinačnom korisniku na do 7 aktivnih računala istovremeno i uključuje 1 godinu službene timske podrške putem zahtjeva od trenutka uplate i izdavanja koda.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Radi se o jednokratnu kupnju s trajanom važnošću i bez ponavljajućih troškova. Svaki kod podržava do 7 istovremeno aktivnih računala i uključuje 1 godinu službene podrške putem tiketa tima.</value>
@@ -214,7 +214,7 @@
     <value>Politika privatnosti</value>
   </data>
   <data name="Product by" xml:space="preserve">
-    <value>Proizvod od</value>
+    <value>Proizvod:</value>
   </data>
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Primite svoj aktivacijski kod odmah na ekranu i e-poštom.</value>

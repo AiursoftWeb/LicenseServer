@@ -25,7 +25,7 @@
     <value>4 अत्यावश्यक / वर्ष</value>
   </data>
   <data name="Actions" xml:space="preserve">
-    <value>कार्रवाएँ</value>
+    <value>कार्रवाइयाँ</value>
   </data>
   <data name="Activated" xml:space="preserve">
     <value>सक्रिय</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>क्या आप वाक़ई हटाना चाहते हैं</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>क्या आप वाकई {0} को हटाना चाहते हैं?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>बिलिंग पार्टनर</value>
@@ -148,7 +148,7 @@
     <value>लाइसेंस</value>
   </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>अपने डिवाइस प्रबंधित करने और अपने आधिकारिक सपोर्ट स्थिति को देखने के लिए AnduinOS 2 Pro सक्रियण कोड को अपने खाते से लिंक करें।</value>
+    <value>अपने डिवाइस प्रबंधित करने और अपनी आधिकारिक सपोर्ट स्थिति देखने के लिए अपने खाते में AnduinOS 2 Pro एक्टिवेशन कोड लिंक करें।</value>
   </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>अपने AnduinOS 2 Pro सक्रियण कोड प्रबंधित करें, प्रमाणपत्र प्रिंट करें और प्रत्येक लाइसेंस से जुड़े कंप्यूटरों का संगठन करें।</value>
@@ -169,7 +169,7 @@
     <value>अभी तक कोई ऑर्डर नहीं</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>गैर-सक्रिय</value>
+    <value>सक्रिय नहीं</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>अभी सक्रिय नहीं</value>
@@ -253,7 +253,7 @@
     <value>डिवाइस हटाने से तुरंत एक डिवाइस स्लॉट किसी अन्य कंप्यूटर के लिए खाली हो जाता है। हटाए गए PC पर आपके फ़ाइलें और ऑपरेटिंग सिस्टम कभी लॉक या मिटाए नहीं जाएंगे।</value>
   </data>
   <data name="Rename" xml:space="preserve">
-    <value>पुनर्नामकरण</value>
+    <value>नाम बदलें</value>
   </data>
   <data name="Rename device" xml:space="preserve">
     <value>डिवाइस का नाम बदलें</value>

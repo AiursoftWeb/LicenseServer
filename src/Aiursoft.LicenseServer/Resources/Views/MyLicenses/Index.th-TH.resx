@@ -48,11 +48,11 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>คุณแน่ใจหรือไม่ว่าต้องการลบ</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>คุณแน่ใจหรือไม่ว่าต้องการลบ {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
-    <value>พันธมิตรการจัดบิล</value>
+    <value>ผู้ให้บริการชำระเงิน</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>ซื้อ AnduinOS 2 Pro ($29)</value>
@@ -91,7 +91,7 @@
     <value>ชื่ออุปกรณ์</value>
   </data>
   <data name="Device Usage" xml:space="preserve">
-    <value>การใช้ดีไวซ์</value>
+    <value>การใช้งานอุปกรณ์</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>ป้อนรหัสกระตุ้นใช้งานระหว่างตั้งค่า AnduinOS 2 Pro หรือในหน้าเกี่ยวกับ AnduinOS คอมพิวเตอร์ที่กระตุ้นใช้งานแล้วทั้งหมดภายใต้ใบอนุญาตของคุณจะแสดงที่นี่</value>
@@ -169,7 +169,7 @@
     <value>ยังไม่มีคำสั่งซื้อ</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>ไม่ใช้งาน</value>
+    <value>ไม่ได้เปิดใช้งาน</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>ยังไม่ได้เปิดใช้งาน</value>

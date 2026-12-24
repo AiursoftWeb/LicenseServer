@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Er du sikker på, at du vil fjerne</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Er du sikker på, at du vil fjerne {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Faktureringspartner</value>
@@ -82,7 +82,7 @@
     <value>Dato</value>
   </data>
   <data name="Desktop" xml:space="preserve">
-    <value>Desktop</value>
+    <value>Stationær</value>
   </data>
   <data name="Device" xml:space="preserve">
     <value>Enhed</value>
@@ -118,7 +118,7 @@
     <value>Få hjælp</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>Giv denne computer et venligt navn, så du nemt kan genkende den.</value>
+    <value>Giv denne computer et genkendeligt navn, så du nemt kan kende den.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>

@@ -58,7 +58,7 @@
     <value>Verificar novamente</value>
   </data>
   <data name="Checkout &amp; invoicing by" xml:space="preserve">
-    <value>Checkout e faturação por</value>
+    <value>Pagamento e faturação pela</value>
   </data>
   <data name="Checkout is in internal Sandbox verification." xml:space="preserve">
     <value>O checkout está em verificação interna de Sandbox.</value>
@@ -108,8 +108,8 @@
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility and requests, please refer to our Refund Policy." xml:space="preserve">
     <value>A faturação global, os impostos locais aplicáveis e as faturas em PDF são geridos pela Paddle (Merchant of Record) e enviados juntamente com o seu email de recibo. Para informações sobre elegibilidade e pedidos de reembolso, consulte a nossa Política de Reembolsos.</value>
   </data>
-  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>A faturação global, os impostos locais aplicáveis e as faturas em PDF são geridos pela Paddle (Merchant of Record) e enviados juntamente com o seu e-mail de recibo. Para elegibilidade para reembolso, direitos legais de desistência e pedidos (via paddle.net), consulte a nossa</value>
+  <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
+    <value>A faturação global, os impostos locais aplicáveis e as faturas em PDF são geridos pela Paddle (Merchant of Record) e enviados com o e-mail do recibo. Para elegibilidade de reembolso, direito legal de livre resolução e pedidos (via paddle.net), consulte a nossa {0}.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Como são processadas as faturas, os impostos e os reembolsos?</value>

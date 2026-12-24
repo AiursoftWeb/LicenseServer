@@ -28,7 +28,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Activated" xml:space="preserve">
-    <value>Ενεργοποιημένα</value>
+    <value>Ενεργοποιημένη</value>
   </data>
   <data name="Activated Computers" xml:space="preserve">
     <value>Ενεργοποιημένοι Υπολογιστές</value>
@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Είστε βέβαιοι ότι θέλετε να αφαιρέσετε</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Είστε βέβαιοι ότι θέλετε να αφαιρέσετε τη συσκευή {0};</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Συνεργάτης χρέωσης</value>
@@ -91,7 +91,7 @@
     <value>Όνομα Συσκευής</value>
   </data>
   <data name="Device Usage" xml:space="preserve">
-    <value>Χρήση Συσκευής</value>
+    <value>Χρήση συσκευών</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Εισάγετε έναν κωδικό ενεργοποίησης κατά τη ρύθμιση του AnduinOS 2 Pro ή στο Σχετικά με το AnduinOS. Κάθε υπολογιστής που έχει ενεργοποιηθεί σε όλες τις άδειες χρήσης σας θα εμφανιστεί εδώ.</value>
@@ -118,7 +118,7 @@
     <value>Λάβετε βοήθεια</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>Δώστε σε αυτόν τον υπολογιστή ένα ευχάριστο όνομα ώστε να μπορείτε να τον αναγνωρίζετε εύκολα.</value>
+    <value>Δώστε σε αυτόν τον υπολογιστή ένα αναγνωρίσιμο όνομα για να τον ξεχωρίζετε εύκολα.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Υλικό</value>
@@ -151,7 +151,7 @@
     <value>Συζευξτε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro με τον λογαριασμό σας για να διαχειρίζεστε τις συσκευές σας και να βλέπετε την επίσημη κατάσταση υποστήριξής σας.</value>
   </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
-    <value>Διαχειριστείτε τους κωδικούς ενεργοποίησης AnduinOS 2 Pro, εκτυπώστε πιστοποιητικά και οργάνωσε τους υπολογιστές που συνδέονται με κάθε άδεια.</value>
+    <value>Διαχειριστείτε τους κωδικούς ενεργοποίησης AnduinOS 2 Pro, εκτυπώστε πιστοποιητικά και οργανώστε τους υπολογιστές που συνδέονται με κάθε άδεια.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Οι Συσκευές &amp; Άδειες Χρήσης</value>
@@ -235,7 +235,7 @@
     <value>Εξαργύρωση κωδικού ενεργοποίησης</value>
   </data>
   <data name="Redeem Code" xml:space="preserve">
-    <value>Κωδικός Εξαργύρωσης</value>
+    <value>Εξαργύρωση Κωδικού</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Εκτελέστε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro για να ξεκλειδώσετε έως και 7 ενεργές θέσεις συσκευών.</value>
@@ -343,7 +343,7 @@
     <value>διαθέσιμες θέσεις</value>
   </data>
   <data name="{0} / {1} active" xml:space="preserve">
-    <value>{0} / {1} ενεργά</value>
+    <value>{0} / {1} ενεργές</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>Διαθέσιμες θέσεις: {0}</value>

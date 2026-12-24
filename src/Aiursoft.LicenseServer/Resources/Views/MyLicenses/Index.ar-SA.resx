@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>هل أنت متأكد أنك تريد إزالة</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>هل أنت متأكد من رغبتك في إزالة {0}؟</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>شريك الفوترة</value>
@@ -118,7 +118,7 @@
     <value>احصل على مساعدة</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
-    <value>امنح هذا الحاسوب اسمًا ودودًا حتى تتمكن من التعرف عليه بسهولة.</value>
+    <value>امنح هذا الحاسوب اسمًا مألوفًا ليسهل عليك التعرّف عليه.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>الأجهزة</value>
@@ -154,7 +154,7 @@
     <value>إدارة رموز تفعيل AnduinOS 2 Pro الخاصة بك، وطباعة الشهادات، وتنظيم الحواسيب المرتبطة بكل ترخيص.</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
-    <value>أجهزتي وترخيصاتي</value>
+    <value>أجهزتي وتراخيصي</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>رخصي</value>
@@ -346,7 +346,7 @@
     <value>{0} / {1} نشط</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
-    <value>{0} فتحات متاحة</value>
+    <value>{0} خانات متاحة</value>
   </data>
 
 </root>

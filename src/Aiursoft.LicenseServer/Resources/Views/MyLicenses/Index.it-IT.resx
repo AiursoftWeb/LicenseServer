@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Sei sicuro di voler rimuovere</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Sei sicuro di voler rimuovere {0}?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Partner di fatturazione</value>
@@ -91,7 +91,7 @@
     <value>Nome dispositivo</value>
   </data>
   <data name="Device Usage" xml:space="preserve">
-    <value>Utilizzo del dispositivo</value>
+    <value>Utilizzo dei dispositivi</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Inserisci un codice di attivazione durante l&apos;installazione di AnduinOS 2 Pro o nella sezione Informazioni su AnduinOS. Ogni computer attivato tra le tue licenze verrà visualizzato qui.</value>

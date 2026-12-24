@@ -40,16 +40,16 @@
     <value>设备</value>
   </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>用于阻塞性问题。若在 {0} 小时后仍未得到回复，将自动提升优先级。</value>
+    <value>适用于影响正常使用的紧急故障。若超过 {0} 小时未获回复，将自动提级处理。</value>
   </data>
   <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>适用于一般问题和故障排除。若 {0} 小时后仍未回复，将自动提升优先级。</value>
+    <value>适用于常规咨询与故障排查。若超过 {0} 小时未获回复，将自动提级处理。</value>
   </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>前往我的许可证</value>
   </data>
   <data name="In Progress" xml:space="preserve">
-    <value>进行中</value>
+    <value>处理中</value>
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>最后更新时间</value>
@@ -100,7 +100,7 @@
     <value>标准配额（本年度）</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
-    <value>标准工单剩余</value>
+    <value>剩余标准工单</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>

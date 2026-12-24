@@ -40,10 +40,10 @@
     <value>Cihaz</value>
   </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>Engelleyici sorunlar için. {0} saat sonra yanıt verilmezse otomatik olarak önceliklendirilir.</value>
+    <value>Çalışmayı engelleyen kritik sorunlar için. {0} saat içinde yanıt verilmezse otomatik olarak önceliklendirilir.</value>
   </data>
   <data name="For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
-    <value>Genel sorular ve sorun giderme için. {0} saat içinde yanıtlanmazsa otomatik olarak önceliklendirilir.</value>
+    <value>Genel sorular ve sorun giderme için. {0} saat içinde yanıt verilmezse otomatik olarak önceliklendirilir.</value>
   </data>
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Lisanslarıma Git</value>
@@ -58,7 +58,7 @@
     <value>Lisanslarım</value>
   </data>
   <data name="My Support Tickets" xml:space="preserve">
-    <value>Destek Biletlerim</value>
+    <value>Destek Taleplerim</value>
   </data>
   <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
     <value>AnduinOS 2 Pro kurulumu, etkinleştirme, donanım uyumluluğu veya sorun giderme konusunda yardıma mı ihtiyacınız var? Her zaman bir talep açın.</value>
@@ -100,7 +100,7 @@
     <value>Standart Kota (Geçerli Yıl)</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
-    <value>Kalan Standart Biletler</value>
+    <value>Kalan Standart Talepler</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Durum</value>
@@ -112,10 +112,10 @@
     <value>Resmi AnduinOS 2 Pro destek taleplerinizi gönderin, tanılayıcı günlüklerinizi yükleyin ve mühendislik ekibimizden gelen yanıtları takip edin.</value>
   </data>
   <data name="Ticket" xml:space="preserve">
-    <value>Bilet</value>
+    <value>Talep</value>
   </data>
   <data name="Ticket History" xml:space="preserve">
-    <value>Bilet Geçmişi</value>
+    <value>Talep Geçmişi</value>
   </data>
   <data name="Ticket allowance renews" xml:space="preserve">
     <value>Bilet hakkı yenilenir</value>
@@ -127,7 +127,7 @@
     <value>Acil Kota (Geçerli Yıl)</value>
   </data>
   <data name="Urgent Tickets Left" xml:space="preserve">
-    <value>Kalan Acil Biletler</value>
+    <value>Kalan Acil Talepler</value>
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik tarihi</value>

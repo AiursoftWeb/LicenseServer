@@ -48,8 +48,8 @@
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
-  <data name="Are you sure you want to remove" xml:space="preserve">
-    <value>Bạn có chắc chắn muốn gỡ bỏ</value>
+  <data name="Are you sure you want to remove {0}?" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn gỡ bỏ {0} không?</value>
   </data>
   <data name="Billing Partner" xml:space="preserve">
     <value>Đối tác thanh toán</value>
@@ -169,7 +169,7 @@
     <value>Chưa có đơn hàng nào</value>
   </data>
   <data name="Not Active" xml:space="preserve">
-    <value>Không hoạt động</value>
+    <value>Chưa kích hoạt</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Chưa hoạt động</value>
