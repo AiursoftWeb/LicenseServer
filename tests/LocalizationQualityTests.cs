@@ -282,7 +282,10 @@ public partial class LocalizationQualityTests
             "Αδειές",
             "Lipputiedot",
             "bileturile",
-            "Redeemați"
+            "Redeemați",
+            "Svarslösa ärenden",
+            "Tukee kaappauksia",
+            "Voimassa asti"
         ];
 
         foreach (var (rel, locale, key, val) in EnumerateAllEntries())
