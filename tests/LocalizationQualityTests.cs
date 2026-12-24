@@ -267,7 +267,19 @@ public partial class LocalizationQualityTests
             "povraćaji",
             "porezna ispostava",
             "Aktivoitut",
-            "ladaa ylös"
+            "ladaa ylös",
+            "Betroffen enhet",
+            "Vakiotapahtuma",
+            "Kirjautuu automaattisesti",
+            "Зацікавлений пристрій",
+            "Стандартні залишки",
+            "Valjdo do",
+            "Hitro zahtjev",
+            "escalatate",
+            "escalamate",
+            "Problembeschrijving",
+            "Betroffen apparaat",
+            "Αδειές"
         ];
 
         foreach (var (rel, locale, key, val) in EnumerateAllEntries())

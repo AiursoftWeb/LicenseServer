@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="-- Not tied to a specific device --" xml:space="preserve">
-    <value>-- Ne asociat cu un dispozitiv specific --</value>
+    <value>-- Neasociat cu un dispozitiv specific --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
-    <value>Înapoi la bilete</value>
+    <value>Înapoi la tichete</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Potrivit pentru întrebări de configurare, sfaturi privind hardware-ul și depanare generală. Este escaladat automat dacă nu primește răspuns după {0} ore.</value>
@@ -34,7 +34,7 @@
     <value>Anulare</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Alegeți Urgent dacă această problemă vă blochează munca zilnică. Tichetele nerăspunse sunt escalatate automat după {0} ore.</value>
+    <value>Alegeți Urgent dacă această problemă vă blochează munca zilnică. Tichetele nerăspunse sunt escaladate automat după {0} ore.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Descrieți problema cu care vă confruntați și atașați, opțional, jurnale sau capturi de ecran.</value>
@@ -43,10 +43,10 @@
     <value>Încărcare privată criptată (până la 25 MB). Suportă capturi de ecran, fișiere de jurnal, PDF-uri și arhive ZIP/TAR.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Pentru probleme de sistem care blochează munca dvs. zilnic. Tratate cu prioritate maximă și escalamate automat dacă nu primesc răspuns după {0} ore.</value>
+    <value>Pentru probleme de sistem care blochează munca dvs. zilnică. Tratate cu prioritate maximă și escaladate automat dacă nu primesc răspuns după {0} ore.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
-    <value>Bilet de suport nou</value>
+    <value>Tichet nou de suport</value>
   </data>
   <data name="Official Support Not Active" xml:space="preserve">
     <value>Suportul oficial nu este activ</value>
@@ -67,10 +67,10 @@
     <value>Standard</value>
   </data>
   <data name="Standard Remaining" xml:space="preserve">
-    <value>Standard Rămas</value>
+    <value>Standard rămase</value>
   </data>
   <data name="Standard Ticket" xml:space="preserve">
-    <value>Bilet standard</value>
+    <value>Tichet standard</value>
   </data>
   <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
     <value>Începe la Sev2 și se escalează automat la Sev1 dacă nu este tratat în</value>
@@ -79,19 +79,19 @@
     <value>Începe la Sev3 și se escalează automat la Sev2 dacă nu este gestionat timp de</value>
   </data>
   <data name="Submit Ticket" xml:space="preserve">
-    <value>Trimite tichet</value>
+    <value>Trimite tichetul</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Răspuns la suport și cota</value>
   </data>
   <data name="Ticket Details" xml:space="preserve">
-    <value>Detalii bilet</value>
+    <value>Detalii tichet</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgent</value>
   </data>
   <data name="Urgent Remaining" xml:space="preserve">
-    <value>Urgente rămas</value>
+    <value>Urgente rămase</value>
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Tichet urgent</value>

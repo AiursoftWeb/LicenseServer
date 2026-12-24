@@ -25,7 +25,7 @@
     <value>Takaisin tukipyyntöihin</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Sopii parhaiten asennuskysymyksiin, laitteistoneuvoihin ja yleistään vianmääritykseen. Kirjautuu automaattisesti, jos ei vastata {0} tunnin kuluessa.</value>
+    <value>Sopii parhaiten asennuskysymyksiin, laitteistoneuvoihin ja yleiseen vianmääritykseen. Eskaloidaan automaattisesti, jos ei vastata {0} tunnin kuluessa.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Lyhyt yhteenveto ongelmastasi</value>
@@ -34,16 +34,16 @@
     <value>Peruuta</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Valitse Kiireellinen, jos tämä ongelma estää päivittäistä työtään. Vastautumattomat liput eskaloituvat automaattisesti {0} tunnin kuluttua.</value>
+    <value>Valitse Kiireellinen, jos tämä ongelma estää päivittäistä työtäsi. Vastaamattomat tukipyynnöt eskaloituvat automaattisesti {0} tunnin kuluttua.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Kuvaile kohtaamasi ongelma ja liitä tarvittaessa lokitiedostoja tai kuvakaappauksia.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Saliattu yksityinen lataus (enintään 25 Mt). Tukee kaappauksia, lokitiedostoja, PDF-tiedostoja sekä ZIP/TAR-paketteja.</value>
+    <value>Salattu yksityinen lataus (enintään 25 Mt). Tukee kaappauksia, lokitiedostoja, PDF-tiedostoja sekä ZIP/TAR-paketteja.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Systeemiongelmille, jotka estävät päivittäistä työtäsi. Käsitellään ylin prioriteetti ja automaattisesti eskaloitu, jos vastaamatta {0} tunnin jälkeen.</value>
+    <value>Systeemiongelmille, jotka estävät päivittäistä työtäsi. Käsitellään korkeimmalla prioriteetilla ja eskaloidaan automaattisesti, jos siihen ei vastata {0} tunnin jälkeen.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Uusi tukipyyntö</value>
@@ -70,7 +70,7 @@
     <value>Jäljellä olevat tavalliset</value>
   </data>
   <data name="Standard Ticket" xml:space="preserve">
-    <value>Vakiotapahtuma</value>
+    <value>Tavallinen tukipyyntö</value>
   </data>
   <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
     <value>Alkaa tasolta Sev2 ja eskalautuu automaattisesti tasolle Sev1, jos sitä ei käsitellä</value>
@@ -79,13 +79,13 @@
     <value>Alkaa tasolta Sev3 ja eskaloituu automaattisesti tasolle Sev2, jos sitä ei käsitellä</value>
   </data>
   <data name="Submit Ticket" xml:space="preserve">
-    <value>Lähetä lippu</value>
+    <value>Lähetä tukipyyntö</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Tuen vaste ja kiintiö</value>
   </data>
   <data name="Ticket Details" xml:space="preserve">
-    <value>Lipputiedot</value>
+    <value>Tukipyynnön tiedot</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Kiireellinen</value>
