@@ -46,7 +46,7 @@
     <value>Cheia API a aplicației emisă de AlertCenter pentru acest serviciu.</value>
   </data>
   <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
-    <value>Creați, escalați și actualizați automat incidente în AlertCenter pentru biletele de asistență pentru clienți.</value>
+    <value>Creați, escalați și actualizați automat incidente în AlertCenter pentru tichetele de asistență pentru clienți.</value>
   </data>
   <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
     <value>URL de bază al serverului AlertCenter (de ex., https://alert.aiursoft.com).</value>
@@ -73,7 +73,7 @@
     <value>Numele gazdei serverului SMTP de ieșire (de ex., mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
-    <value>Ore pe care un bilet de suport le poate aștepta fără răspuns înainte de a-și escalada automat severitatea (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Valoarea implicită este 8.</value>
+    <value>Ore pe care un tichet de suport le poate aștepta fără răspuns înainte de a-și escalada automat severitatea (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Valoarea implicită este 8.</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Număr ICP</value>
@@ -115,7 +115,7 @@
     <value>Token public client-side pentru Paddle.js (începe cu test_ în Sandbox sau live_ în Live).</value>
   </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>URL de bază publică al acestui server de licențe (de ex., https://license.anduinos.com), utilizată pentru a genera linkuri directe către bilete în incidentele AlertCenter.</value>
+    <value>URL de bază publică al acestui server de licențe (de ex., https://license.anduinos.com), utilizată pentru a genera linkuri directe către tichete în incidentele AlertCenter.</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>Livrare prin e-mail SMTP activată</value>

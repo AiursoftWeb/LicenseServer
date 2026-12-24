@@ -279,7 +279,10 @@ public partial class LocalizationQualityTests
             "escalamate",
             "Problembeschrijving",
             "Betroffen apparaat",
-            "Αδειές"
+            "Αδειές",
+            "Lipputiedot",
+            "bileturile",
+            "Redeemați"
         ];
 
         foreach (var (rel, locale, key, val) in EnumerateAllEntries())
@@ -304,9 +307,47 @@ public partial class LocalizationQualityTests
             {
                 violations.Add($"[Simplified '兑' in ja-JP] {rel}: {val}");
             }
+
+            if (locale == "pt-PT" && val.Contains("bilhete", StringComparison.OrdinalIgnoreCase))
+            {
+                violations.Add($"[Cinema/transport 'bilhete' in pt-PT] {rel}: {val}");
+            }
+
+            if (locale == "ro-RO" && val.Contains("bilet", StringComparison.OrdinalIgnoreCase))
+            {
+                violations.Add($"[Transport 'bilet' in ro-RO] {rel}: {val}");
+            }
         }
 
         Assert.AreEqual(0, violations.Count, "Brand / regression blocklist violations:\n" + string.Join("\n", violations.Take(25)));
+    }
+
+    [TestMethod]
+    public void BritishEnglishResourcesHaveNoForeignLanguageLeaks()
+    {
+        var violations = new List<string>();
+        foreach (var (rel, locale, key, val) in EnumerateAllEntries())
+        {
+            if (locale != "en-GB" || string.Equals(key, val, StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            var keyWords = AsciiWordRegex().Matches(key.ToLowerInvariant()).Select(m => m.Value).ToHashSet(StringComparer.Ordinal);
+            var valWords = AsciiWordRegex().Matches(val.ToLowerInvariant()).Select(m => m.Value).ToHashSet(StringComparer.Ordinal);
+            if (keyWords.Count >= 6 && valWords.Count >= 6)
+            {
+                var intersection = keyWords.Count(w => valWords.Contains(w));
+                var union = keyWords.Count + valWords.Count - intersection;
+                var jaccard = union > 0 ? (double)intersection / union : 1.0;
+                if (jaccard < 0.25)
+                {
+                    violations.Add($"[en-GB foreign leak Jaccard {jaccard:F2}] {rel}: '{key}' => '{val}'");
+                }
+            }
+        }
+
+        Assert.AreEqual(0, violations.Count, "en-GB foreign-language leaks found:\n" + string.Join("\n", violations.Take(20)));
     }
 
     [TestMethod]
@@ -394,6 +435,9 @@ public partial class LocalizationQualityTests
 
     [GeneratedRegex(@"\{[0-9]+(?::[^}]+)?\}")]
     private static partial Regex FormatPlaceholderRegex();
+
+    [GeneratedRegex(@"[a-z]{3,}")]
+    private static partial Regex AsciiWordRegex();
 
     [GeneratedRegex(@"\b(\w{3,})(?:\s+\1){2,}\b", RegexOptions.IgnoreCase)]
     private static partial Regex WordRepeatRegex();
