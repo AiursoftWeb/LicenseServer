@@ -53,5 +53,9 @@ public class HomeControllerTests : TestBase
         Assert.Contains("AnduinOS 2.x release series", decoded, StringComparison.Ordinal);
         Assert.Contains("AnduinOS 3 Pro", decoded, StringComparison.Ordinal);
         Assert.Contains("paddle.net", decoded, StringComparison.Ordinal);
+        Assert.Contains("25-min urgent", decoded, StringComparison.Ordinal);
+        Assert.Contains("href=\"/MySupport\"", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"https://www.anduinos.com/terms.html#11-anduinos-pro-purchases-and-official-support\"", html, StringComparison.Ordinal);
+        Assert.Contains("25-minute initial response target", decoded, StringComparison.Ordinal);
     }
 }

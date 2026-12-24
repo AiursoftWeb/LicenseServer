@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Einmal aktivieren. Funktioniert für immer offline. Keine Telemetrie, keine Wasserzeichen.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -29,6 +28,9 @@
   </data>
   <data name="1 year of official team support" xml:space="preserve">
     <value>1 Jahr offizieller Team-Support</value>
+  </data>
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 Jahr Ticket-Support (25 Min. dringend · 24 h Standard)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>1-Jahres-Support</value>
@@ -81,10 +83,13 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Benötigt die Aktivierung Internet? Was passiert, wenn ich das System neu installiere oder den Computer wechsle?</value>
   </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Jedes aktive Supportjahr umfasst bis zu 4 Dringende Tickets (24/7-Abdeckung, Zielwert für die erste Antwort: 25 Minuten) und bis zu 25 Standard-Tickets (Zielwert für die erste Antwort: 24 Stunden) für die Installation, Aktivierung, Aktualisierung und Nutzung des offiziellen AnduinOS auf bis zu 7 aktiven Computern. Weitere Details zum vollständigen Leistungsumfang finden Sie unter {0}.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Geben Sie diesen Code während der AnduinOS 2 Pro-Installation oder in „Über AnduinOS“ ein — kein Aiursoft-Konto erforderlich.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Geben Sie diesen Code während der Einrichtung von AnduinOS 2 Pro oder im integrierten Aktivierungstool von AnduinOS ein — kein Aiursoft-Konto erforderlich.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -93,11 +98,14 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Geben Sie Ihren Code während der Einrichtung von AnduinOS 2 Pro oder unter „Über AnduinOS“ für eine einmalige Online-Aktivierung ein; danach bleibt Ihr System offline aktiviert, ohne jegliche Hintergrund-Telemetrie. Bei einer Neuinstallation auf demselben Computer wird der vorhandene Slot wiederverwendet, und wenn Sie den Computer wechseln, können Sie ausgediente Geräte unter „Meine Geräte“ entfernen.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Geben Sie Ihren Code während der Einrichtung von AnduinOS 2 Pro oder in dem in AnduinOS integrierten Aktivierungstool für eine einmalige Online-Aktivierung ein; danach bleibt Ihr System offline aktiviert, ohne jegliche Hintergrund-Telemetrie. Bei einer Neuinstallation auf demselben Gerät wird der vorhandene Slot wiederverwendet, und wenn Sie den Computer wechseln, können Sie inaktive Geräte unter „Meine Geräte“ entfernen.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Geben Sie Ihren Code während der Einrichtung von AnduinOS 2 Pro oder in aosver ein, um eine einmalige Online-Aktivierung durchzuführen. Danach bleibt Ihr System offline aktiviert, ohne jegliche Hintergrund-Telemetrie. Bei einer Neuinstallation auf demselben Computer wird der vorhandene Slot wiederverwendet, und wenn Sie den Computer wechseln, können Sie ausgediente Geräte unter Meine Geräte entfernen.</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Jede bezahlte Pro-Lizenz umfasst formellen, ticketbasierten Support von AIURSOFT LIMITED über das {0} (getrennt von öffentlichen Reddit- oder GitHub-Diskussionen), inklusive privatem Upload von Diagnoseprotokollen und Screenshots.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Festplattenverschlüsselung &amp; Wiederherstellung</value>
@@ -150,14 +158,17 @@
   <data name="My Devices" xml:space="preserve">
     <value>Meine Geräte</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Kein Konto erforderlich.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Kein Konto erforderlich — sofortiger Code auf dem Bildschirm</value>
   </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Kein Konto erforderlich.</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Es wird kein echtes Geld berechnet. Testbestellungen sind von den Live-Abrechnungsdaten getrennt.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Offizielle Support-Portal</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
     <value>Offline-Updates &amp; exklusive Hintergründe</value>
@@ -177,14 +188,14 @@
   <data name="Only" xml:space="preserve">
     <value>Nur</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Das Paddle-Checkout-Skript wird noch geladen. Bitte versuchen Sie es in einem Moment erneut.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle-Sandbox-Testmodus</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle-Sandbox-Testmodus — Keine echten Gebühren</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Das Paddle-Checkout-Skript wird noch geladen. Bitte versuchen Sie es in einem Moment erneut.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Zahlung (__TX__) abgeschlossen, aber die Bestätigung dauert länger als erwartet. Sobald er ausgestellt wurde, wird Ihr Code auch per E-Mail an __EMAIL__ gesendet, und ein Aktualisieren der Seite führt nicht zum Verlust. Sie können jetzt erneut prüfen oder den Support mit dieser Transaktions-ID kontaktieren.</value>
@@ -231,7 +242,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Erfahren Sie, was in Pro enthalten ist</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -246,6 +257,9 @@
   <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
     <value>Bleiben Sie überall auf dem neuesten Stand – mit exklusiven Desktop-Hintergründen.</value>
   </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Supportbedingungen</value>
+  </data>
   <data name="Supports AnduinOS." xml:space="preserve">
     <value>Unterstützt AnduinOS.</value>
   </data>
@@ -258,11 +272,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Gast-Checkout testen (nicht gebunden)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Bis zu 7 aktive PCs.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Bis zu 7 aktive Computer</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Bis zu 7 aktive PCs.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Zertifikat anzeigen</value>
@@ -270,17 +284,19 @@
   <data name="Want to use WeChat Pay? Please open this page on a PC browser." xml:space="preserve">
     <value>Möchten Sie WeChat Pay verwenden? Bitte öffnen Sie diese Seite in einem PC-Browser.</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Ihr AnduinOS 2 Pro Aktivierungscode ist bereit</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
-    <value>Ihr AnduinOS 2 Pro Aktivierungscode wurde ausgestellt!</value>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>Was ist in 1 Jahr offiziellem Support enthalten und wie eröffne ich ein Ticket?</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Ihr Aktivierungscode erscheint wenige Sekunden nach der Zahlung direkt auf dieser Seite, und eine Sicherungskopie wird per E-Mail an Ihre Checkout-E-Mail-Adresse gesendet – das Aktualisieren oder Schließen der Seite führt nicht zum Verlust des Codes. Wenn Sie angemeldet sind, wird er zusätzlich automatisch unter „Meine Geräte“ gespeichert.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>Ihr AnduinOS 2 Pro Aktivierungscode wurde ausgestellt!</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Ihr AnduinOS 2 Pro Aktivierungscode ist bereit</value>
+  </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Ihre Bestell-E-Mail (__EMAIL__) wurde erfasst. Die Zustellung der E-Mail kann einen Moment dauern – bitte kopieren und speichern Sie Ihren Code oben.</value>
   </data>
-
 </root>

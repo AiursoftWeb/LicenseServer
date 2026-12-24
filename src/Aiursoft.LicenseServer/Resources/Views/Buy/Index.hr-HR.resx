@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktivirajte jednom. Radi offline zauvijek. Nula telemetrije, nula vodotisa.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -84,7 +83,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u — nije potreban Aiursoft račun.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u ugrađeno alat za aktivaciju u AnduinOS-u — Aiursoft račun nije potreban.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -93,7 +92,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u radi jednokratne online aktivacije; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi postojeće mjesto, a ako promijenite računalo, možete ukloniti povučene uređaje u odjeljku Moji uređaji.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili unutar ugrađenog alata za aktivaciju u AnduinOS-u za jednokratnu online aktivaciju; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi njegov postojeći slot, a ako promijenite računalo, možete ukloniti povučene uređaje u Mojim uređajima.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -231,7 +230,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Pogledajte što je uključeno u Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -282,5 +281,22 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>
   </data>
-
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 godina podrške putem zahtjeva (25 min hitno · 24 h standardno)</value>
+  </data>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>Što uključuje 1 godina službene podrške i kako otvoriti zahtjev?</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Svaka plaćena Pro licenca uključuje službenu podršku temeljenu na zahtjevima od AIURSOFT LIMITED putem portala {0} (odvojeno od javnih rasprava na Redditu ili GitHubu), uz privatno slanje dijagnostičkih zapisa i snimki zaslona.</value>
+  </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Svaka aktivna godina podrške uključuje do 4 hitna zahtjeva (pokrivenost 24/7, ciljani prvi odgovor u roku od 25 minuta) i do 25 standardnih zahtjeva (ciljani prvi odgovor u roku od 24 sata) za instalaciju, aktivaciju, ažuriranje i korištenje službenog AnduinOS-a na do 7 aktivnih računala. Pogledajte {0} za potpune pojedinosti o opsegu.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Službeni portal za podršku</value>
+  </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Uvjeti podrške</value>
+  </data>
 </root>

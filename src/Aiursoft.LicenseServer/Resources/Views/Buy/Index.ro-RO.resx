@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Activează o singură dată. Funcționează offline pentru totdeauna. Telemetrie zero, filigrane zero.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -29,6 +28,9 @@
   </data>
   <data name="1 year of official team support" xml:space="preserve">
     <value>1 an de suport oficial din partea echipei</value>
+  </data>
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 an de suport prin tichete (urgent 25 min · standard 24 h)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>Suport de 1 an</value>
@@ -81,10 +83,13 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Activarea necesită internet? Ce se întâmplă dacă reinstalez sau schimb calculatorul?</value>
   </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Fiecare an activ de suport include până la 4 tichete Urgente (acoperire 24/7, țintă de răspuns inițial de 25 de minute) și până la 25 de tichete Standard (țintă de răspuns inițial de 24 de ore) pentru instalarea, activarea, actualizarea și utilizarea AnduinOS oficial pe până la 7 calculatoare active. Consultați {0} pentru detalii complete privind domeniul de aplicare.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Introduceți acest cod în timpul configurării AnduinOS 2 Pro sau în Despre AnduinOS — nu este necesar un cont Aiursoft.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Introduceți acest cod în timpul configurării AnduinOS 2 Pro sau în instrumentul de activare integrat al AnduinOS — nu este necesar un cont Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -93,11 +98,14 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduceți codul în timpul configurării AnduinOS 2 Pro sau în Despre AnduinOS pentru o activare online unică; după aceea, sistemul dumneavoastră rămâne activat offline, fără nicio telemetrie în fundal. Reinstalarea pe aceeași mașină reutilizează slotul său existent, iar dacă schimbați calculatoarele, puteți elimina dispozitivele vechi în Dispozitivele mele.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduceți codul în timpul configurării AnduinOS 2 Pro sau în instrumentul de activare încorporat al AnduinOS pentru o activare online unică; după aceea, sistemul rămâne activat offline, fără nicio telemetrie în fundal. Reinstalarea pe aceeași mașină reutilizează slotul existent, iar dacă schimbați calculatoarele, puteți elimina dispozitivele retrase din My Devices.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduceți codul în timpul configurării AnduinOS 2 Pro sau în aplicația aosver pentru o activare online unică; după aceea, sistemul dvs. rămâne activat offline, fără nicio telemetrie în fundal. Reinstalarea pe același computer reutilizează slotul existent, iar dacă schimbați calculatoarele, puteți elimina dispozitivele nefolosite din secțiunea My Devices.</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Fiecare licență Pro plătită include suport formal, bazat pe tichete, de la AIURSOFT LIMITED prin {0} (separat de discuțiile publice de pe Reddit sau GitHub), cu încărcare privată a jurnalelor de diagnostic și a capturilor de ecran.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Criptare completă a discului și recuperare</value>
@@ -150,14 +158,17 @@
   <data name="My Devices" xml:space="preserve">
     <value>Dispozitivele mele</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>Fără cont necesar.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>Fără cont necesar — cod instant pe ecran</value>
   </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>Fără cont necesar.</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>Nu se încasează bani reali. Comenzile de testare sunt izolate de înregistrările de facturare live.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Portal oficial de asistență</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
     <value>Actualizări offline &amp; fundaluri exclusive</value>
@@ -177,14 +188,14 @@
   <data name="Only" xml:space="preserve">
     <value>Doar</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Scriptul de plată Paddle încă se încarcă. Vă rugăm să încercați din nou într-o clipă.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Mod de test Sandbox Paddle</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Mod de test Sandbox Paddle — Nu se taxează bani reali</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Scriptul de plată Paddle încă se încarcă. Vă rugăm să încercați din nou într-o clipă.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Plata (__TX__) a fost finalizată, dar confirmarea durează mai mult decât se aștepta. Odată emis, codul dumneavoastră va fi trimis și prin e-mail la __EMAIL__, iar reîncărcarea paginii nu îl va pierde. Puteți încerca din nou verificarea acum sau contactați serviciul de asistență cu acest ID de tranzacție.</value>
@@ -231,7 +242,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Aflați ce este inclus în Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -246,6 +257,9 @@
   <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
     <value>Rămâi la zi oriunde, cu imagini de fundal pentru desktop exclusive.</value>
   </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Termeni de suport</value>
+  </data>
   <data name="Supports AnduinOS." xml:space="preserve">
     <value>Susține AnduinOS.</value>
   </data>
@@ -258,11 +272,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Testare Checkout pentru Oaspeți (Nedeterminat)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Până la 7 PC-uri active.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Până la 7 calculatoare active</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Până la 7 PC-uri active.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Vizualizați certificatul</value>
@@ -270,17 +284,19 @@
   <data name="Want to use WeChat Pay? Please open this page on a PC browser." xml:space="preserve">
     <value>Doriți să folosiți WeChat Pay? Vă rugăm să deschideți această pagină într-un browser de PC.</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Codul dvs. de activare pentru AnduinOS 2 Pro este gata</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
-    <value>Codul dvs. de activare AnduinOS 2 Pro a fost emis!</value>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>Ce este inclus în 1 an de suport oficial și cum deschid un tichet?</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Codul dvs. de activare apare chiar pe această pagină, câteva secunde după plată, iar o copie de rezervă este trimisă prin e-mail la adresa de la finalizarea comenzii — actualizarea sau închiderea paginii nu va duce la pierderea acestuia. Dacă sunteți autentificat, acesta este salvat și automat în secțiunea Dispozitivele mele.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
+    <value>Codul dvs. de activare AnduinOS 2 Pro a fost emis!</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Codul dvs. de activare pentru AnduinOS 2 Pro este gata</value>
+  </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
   </data>
-
 </root>

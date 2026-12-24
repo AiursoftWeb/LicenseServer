@@ -30,6 +30,9 @@
   <data name="1 year of official team support" xml:space="preserve">
     <value>1 year of official team support</value>
   </data>
+  <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
+    <value>1 year of ticketed support (25-min urgent · 24h standard)</value>
+  </data>
   <data name="1-year support" xml:space="preserve">
     <value>1-year support</value>
   </data>
@@ -81,6 +84,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Does activation require an internet connection? What if I reinstall or switch computers?</value>
   </data>
+  <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
+    <value>Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details.</value>
+  </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required.</value>
   </data>
@@ -98,6 +104,9 @@
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system remains activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers, you can remove retired devices in My Devices.</value>
+  </data>
+  <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
+    <value>Every paid Pro licence includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Full-disk encryption &amp; recovery</value>
@@ -150,14 +159,17 @@
   <data name="My Devices" xml:space="preserve">
     <value>My Devices</value>
   </data>
-  <data name="No Account Required." xml:space="preserve">
-    <value>No Account Required.</value>
-  </data>
   <data name="No account required — instant code on screen" xml:space="preserve">
     <value>No account required — instant code on screen</value>
   </data>
+  <data name="No Account Required." xml:space="preserve">
+    <value>No Account Required.</value>
+  </data>
   <data name="No real money is charged. Test orders are isolated from live billing records." xml:space="preserve">
     <value>No real money is charged. Test orders are isolated from live billing records.</value>
+  </data>
+  <data name="Official Support Portal" xml:space="preserve">
+    <value>Official Support Portal</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
     <value>Offline updates &amp; exclusive wallpapers</value>
@@ -177,14 +189,14 @@
   <data name="Only" xml:space="preserve">
     <value>Only</value>
   </data>
+  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
+    <value>Paddle checkout script is still loading. Please try again in a moment.</value>
+  </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox Test Mode</value>
   </data>
   <data name="Paddle Sandbox Test Mode — No real money charged" xml:space="preserve">
     <value>Paddle Sandbox Test Mode — No real money charged</value>
-  </data>
-  <data name="Paddle checkout script is still loading. Please try again in a moment." xml:space="preserve">
-    <value>Paddle checkout script is still loading. Please try again in a moment.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
     <value>Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID.</value>
@@ -246,6 +258,9 @@
   <data name="Stay up to date anywhere, with exclusive desktop artwork." xml:space="preserve">
     <value>Stay up to date anywhere, with exclusive desktop artwork.</value>
   </data>
+  <data name="Support Terms" xml:space="preserve">
+    <value>Support Terms</value>
+  </data>
   <data name="Supports AnduinOS." xml:space="preserve">
     <value>Supports AnduinOS.</value>
   </data>
@@ -258,11 +273,11 @@
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
     <value>Test Guest Checkout (Unbound)</value>
   </data>
-  <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Up to 7 Active PCs.</value>
-  </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Up to 7 active computers</value>
+  </data>
+  <data name="Up to 7 Active PCs." xml:space="preserve">
+    <value>Up to 7 Active PCs.</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>View Certificate</value>
@@ -270,14 +285,17 @@
   <data name="Want to use WeChat Pay? Please open this page on a PC browser." xml:space="preserve">
     <value>Want to use WeChat Pay? Please open this page in a PC browser.</value>
   </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Your AnduinOS 2 Pro Activation Code is Ready</value>
+  <data name="What is included in 1 year of official support, and how do I open a ticket?" xml:space="preserve">
+    <value>What is included in 1 year of official support, and how do I open a ticket?</value>
+  </data>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices.</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Your AnduinOS 2 Pro activation code has been issued!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices.</value>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Your AnduinOS 2 Pro Activation Code is Ready</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above.</value>
