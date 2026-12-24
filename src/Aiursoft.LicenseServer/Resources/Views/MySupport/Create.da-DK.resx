@@ -34,10 +34,10 @@
     <value>Annuller</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Vælg Urgent, hvis dette problem forhindrer dit daglige arbejde. Besvarede tickets eskaleres automatisk efter {0} timer.</value>
+    <value>Vælg Haster, hvis dette problem blokerer dit daglige arbejde. Ubesvarede tickets eskaleres automatisk efter {0} timer.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Beskriv problemet, du står over for, og vedhæng evt. logfiler eller skærmbilleder.</value>
+    <value>Beskriv problemet, du står over for, og vedhæft evt. logfiler eller skærmbilleder.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Krypteret privat upload (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF&apos;er og ZIP/TAR-arkiver.</value>
@@ -88,7 +88,7 @@
     <value>Ticketdetaljer</value>
   </data>
   <data name="Urgent" xml:space="preserve">
-    <value>Hurtig</value>
+    <value>Haster</value>
   </data>
   <data name="Urgent Remaining" xml:space="preserve">
     <value>Kritisk resterende</value>

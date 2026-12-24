@@ -34,7 +34,7 @@
     <value>Скасувати</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Оберіть «Терміново», якщо ця проблема заважає вашій щоденній роботі. Невідповіті тикети автоматично ескалюються через {0} год.</value>
+    <value>Оберіть «Терміновий», якщо ця проблема блокує вашу щоденну роботу. Тикети без відповіді автоматично ескалюються через {0} год.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Опишіть проблему, з якою ви стикаєтеся, і за бажанням додайте журнали або знімки екрана.</value>
@@ -43,7 +43,7 @@
     <value>Шифроване приватне завантаження (до 25 МБ). Підтримуються знімки екрана, файли журналів, PDF та архіви ZIP/TAR.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Для системних проблем, що заважають вашій щоденній роботі. Обробляється з найвищим пріоритетом та автоматично ескалюється, якщо на нього не відповідать протягом {0} годин.</value>
+    <value>Для системних проблем, що блокують вашу щоденну роботу. Обробляється з найвищим пріоритетом та автоматично ескалюється, якщо відповідь не надійде протягом {0} годин.</value>
   </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Новий тикет підтримки</value>

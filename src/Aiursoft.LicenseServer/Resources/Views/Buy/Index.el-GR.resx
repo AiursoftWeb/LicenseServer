@@ -37,7 +37,7 @@
     <value>Ένα αντίγραφο έχει επίσης σταλεί μέσω email στο __EMAIL__.</value>
   </data>
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
-    <value>Ενεργοποιήστε μία φορά. Λειτουργεί εκτός σύνδεσης για πάντα. Μηδενική τηλεμετρία, μηδενικά σήματα υδραυλικού.</value>
+    <value>Ενεργοποιήστε μία φορά. Λειτουργεί εκτός σύνδεσης για πάντα. Μηδενική τηλεμετρία, κανένα υδατογράφημα.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Έχετε ήδη κωδικό; Σύνδεση &amp; Εξαργύρωση</value>
@@ -91,7 +91,7 @@
     <value>Εισάγετε αυτόν τον κωδικό κατά τη ρύθμιση του AnduinOS 2 Pro ή εντός του aosver — δεν απαιτείται λογαριασμός Aiursoft.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή στο About AnduinOS για μια μονομερή ενεργοποίηση σε σύνδεση με το διαδίκτυο; μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο εκτός σύνδεσης με μηδενική τηλεμετρία στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον slot, και αν αλλάξετε υπολογιστές, μπορείτε να αφαιρέσετε τα παλιά συσκευές στις Συσκευές μου.</value>
+    <value>Εισαγάγετε τον κωδικό σας κατά την εγκατάσταση του AnduinOS 2 Pro ή στο «Σχετικά με το AnduinOS» για εφάπαξ ηλεκτρονική ενεργοποίηση· έπειτα, το σύστημά σας παραμένει ενεργοποιημένο εκτός σύνδεσης με μηδενική τηλεμετρία στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί την υπάρχουσα θέση και, αν αλλάξετε υπολογιστή, μπορείτε να αφαιρέσετε παλιές συσκευές στις «Συσκευές μου».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή μέσα στο ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS για μια μονοεπίπεδη ενεργοποίηση μέσω δικτύου. Μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο εκτός δικτύου, χωρίς καθόλου telemetria στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον του χώρο, και αν αλλάξετε υπολογιστή, μπορείτε να αφαιρέσετε τα παλαιότερα συσκευές στην ενότητα «Οι Συσκευές μου».</value>
@@ -109,10 +109,10 @@
     <value>Οι παγκόσμιοι χρεωστικοί όροι, οι εφαρμοστέοι τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Πωλητής Καταχώρισης) και αποστέλλονται μαζί με το email επιβεβαίωσης παραγγελίας σας. Για τη νομιμότητα και τις αιτήσεις επιστροφής χρημάτων, παρακαλούμε ανατρέξτε στη Πολιτική Επιστροφών μας.</value>
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our" xml:space="preserve">
-    <value>Η παγκόσμια χρέωση, οι ισχύουσες τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Εμπορικό Μέρος Καταχώρισης) και αποστέλλονται μαζί με το email επιβεβαίωσης αγοράς. Για την επιλεξιμότητα επιστροφής, τα νόμιμα δικαιώματα άσκησης δικαιώματος υπαγωγής και αιτήματα (μέσω paddle.net), παρακαλούμε να εξετάσετε το</value>
+    <value>Η παγκόσμια χρέωση, οι ισχύοντες τοπικοί φόροι και τα τιμολόγια PDF διαχειρίζονται από την Paddle (Merchant of Record) και αποστέλλονται με το email της απόδειξής σας. Για τους όρους επιστροφής χρημάτων, το νόμιμο δικαίωμα υπαναχώρησης και την υποβολή αιτημάτων (μέσω paddle.net), παρακαλούμε δείτε την</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
-    <value>Πώς διαχειρίζονται οι τιμολόγια, οι φόροι και οι επιστροφές;</value>
+    <value>Πώς γίνεται η διαχείριση των τιμολογίων, των φόρων και των επιστροφών χρημάτων;</value>
   </data>
   <data name="How do I receive my activation code? Will refreshing or closing the page lose it?" xml:space="preserve">
     <value>Πώς θα λάβω τον κωδικό ενεργοποίησης; Θα τον χάσω αν ανανεώσω ή κλείσω τη σελίδα;</value>
@@ -127,10 +127,10 @@
     <value>Άμεσος κωδικός &amp; email</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>Πρόκειται για συνδρομή; Πόσα υπολογιστικά μηχανικά καλύπτει ένας κωδικός;</value>
+    <value>Πρόκειται για συνδρομή; Πόσους υπολογιστές καλύπτει ένας κωδικός;</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>Πρόκειται για μονοσήμαντη αγορά που καλύπτει τη σειρά εκδόσεων AnduinOS 2.x με μόνιμη τοπική ενεργοποίηση εκτός σύνδεσης και χωρίς επαναλαμβανόμενα τέλη (μελλοντικές μεγάλες εκδόσεις, όπως το AnduinOS 3 Pro, μπορεί να προσφερθούν ξεχωριστά). Κάθε κωδικός προορίζεται για έναν ατομικό χρήστη σε έως και 7 ενεργούς υπολογιστές ταυτόχρονα και περιλαμβάνει 1 έτος επίσημης υποστήριξης μέσω εισιτηρίων της ομάδας, με έναρξη από την στιγμή της πληρωμής και της έκδοσης του κωδικού.</value>
+    <value>Πρόκειται για εφάπαξ αγορά που καλύπτει τη σειρά εκδόσεων AnduinOS 2.x με μόνιμη τοπική ενεργοποίηση εκτός σύνδεσης και χωρίς επαναλαμβανόμενες χρεώσεις (μελλοντικές μεγάλες εκδόσεις, όπως το AnduinOS 3 Pro, ενδέχεται να προσφέρονται ξεχωριστά). Κάθε κωδικός προορίζεται για έναν μεμονωμένο χρήστη σε έως και 7 ενεργούς υπολογιστές ταυτόχρονα και περιλαμβάνει 1 έτος επίσημης υποστήριξης μέσω αιτημάτων από την ομάδα μας, με έναρξη από την πληρωμή και την έκδοση του κωδικού.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>Πρόκειται για μονοεπίπεδη αγορά με μόνιμη ισχύ και χωρίς επαναλαμβανόμενα τέλη. Κάθε κώδικας υποστηρίζει έως 7 ενεργούς υπολογιστές ταυτόχρονα και περιλαμβάνει 1 έτος επίσημης υποστήριξης μέσω εγγράφων της ομάδας.</value>
@@ -139,7 +139,7 @@
     <value>Κρατήστε τα προσωπικά σας αρχεία ιδιωτικά, ακόμη και αν χαθεί ο φορητός σας υπολογιστής.</value>
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Συμμερίζεται στον λογαριασμό Aiursoft σας.</value>
+    <value>Συνδέθηκε με τον λογαριασμό σας Aiursoft.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
     <value>Διαχείριση Συσκευών / Εξαργύρωση (Προαιρετικό)</value>
@@ -160,7 +160,7 @@
     <value>Δεν χρεώνονται πραγματικά χρήματα. Οι δοκιμαστικές παραγγελίες είναι απομονωμένες από τα αρχεία ενεργής χρέωσης.</value>
   </data>
   <data name="Offline updates &amp; exclusive wallpapers" xml:space="preserve">
-    <value>Επιμερίσεις εκτός σύνδεσης &amp; αποκλειστικά ταπετσαρίες</value>
+    <value>Ενημερώσεις εκτός σύνδεσης &amp; αποκλειστικές ταπετσαρίες</value>
   </data>
   <data name="Offline updates &amp; extra wallpapers." xml:space="preserve">
     <value>Επεκτάσεις εκτός δικτύου &amp; επιπλέον ταπετσαρίες.</value>
@@ -169,7 +169,7 @@
     <value>Ένας προσωπικός κωδικός καλύπτει τον υπολογιστή, το φορητό και τα επιπλέον μηχανήματά σας.</value>
   </data>
   <data name="One-time payment" xml:space="preserve">
-    <value>Μία πληρωμή</value>
+    <value>Εφάπαξ πληρωμή</value>
   </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>Η ηλεκτρονική ολοκλήρωση της αγοράς δεν είναι προσωρινά διαθέσιμη.</value>
@@ -262,7 +262,7 @@
     <value>Έως 7 ενεργά PC.</value>
   </data>
   <data name="Up to 7 active computers" xml:space="preserve">
-    <value>Έως 7 ενεργά υπολογιστικά μηχανικά</value>
+    <value>Έως 7 ενεργοί υπολογιστές</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Προβολή Πιστοποιητικού</value>

@@ -184,7 +184,7 @@
     <value>Онлайн-оплату наразі підключено до Paddle Sandbox для кінцевого тестування. Реальні гроші не списуються, а тестові замовлення ізолюються від продуктивних записів про білінг.</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Онлайн-покупки, завершені під час увійдення, з&apos;являються тут. Ліцензії, активовані вручну або отримані як подарунки, з&apos;являються у розділі «Мої ліцензії».</value>
+    <value>Онлайн-покупки, здійснені після входу в обліковий запис, відображаються тут. Ліцензії, активовані вручну або отримані як подарунок, відображаються у розділі «Мої ліцензії».</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Історія замовлень</value>
@@ -211,7 +211,7 @@
     <value>Платіж (__TX__) було зареєстровано, але автоматичне видавання ліцензії потребує перевірки. Будь ласка, повторіть спробу незабаром або зверніться до служби підтримки, вказавши цей ідентифікатор транзакції.</value>
   </data>
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
-    <value>Платеж завершено. Очікування підтвердження...</value>
+    <value>Платіж завершено. Очікування підтвердження...</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Платіж отримано (__TX__). Видаємо ваш код активації та надсилаємо копію на __EMAIL__. Оновлення або закриття цієї сторінки не призведе до втрати вашого коду.</value>
@@ -250,7 +250,7 @@
     <value>Видалити пристрій</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Видалення пристрою негаково звільняє 1 слот пристрою для іншого комп&apos;ютера. Ваші файли та операційна система на видаленому ПК ніколи не будуть заблоковані чи стерті.</value>
+    <value>Видалення пристрою негайно звільняє 1 слот пристрою для іншого комп'ютера. Ваші файли та операційна система на видаленому ПК ніколи не будуть заблоковані чи стерті.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Перейменувати</value>
@@ -259,7 +259,7 @@
     <value>Перейменувати пристрій</value>
   </data>
   <data name="Sandbox" xml:space="preserve">
-    <value>Песочниця</value>
+    <value>Пісочниця</value>
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>Зберегти назву</value>

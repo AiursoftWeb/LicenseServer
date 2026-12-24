@@ -25,7 +25,7 @@
     <value>Επιστροφή στα Tickets</value>
   </data>
   <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Ιδανικό για ερωτήματα ρύθμισης, συμβουλές υλικού και γενική αντιμετώπιση προβλημάτων. Αυτοματοποιημένη αναβάθμιση σε περίπτωση απάντησης μετά από {0} ώρες.</value>
+    <value>Ιδανικό για ερωτήματα ρύθμισης, συμβουλές υλικού και γενική αντιμετώπιση προβλημάτων. Κλιμακώνεται αυτόματα αν παραμείνει αναπάντητο μετά από {0} ώρες.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Σύντομη περίληψη του προβλήματός σας</value>
@@ -34,7 +34,7 @@
     <value>Ακύρωση</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Επιλέξτε «Επείγον» αν αυτό το πρόβλημα εμποδίζει την καθημερινή σας εργασία. Τα απαντήσιμα αιτήματα αναβαθμίζονται αυτόματα μετά από {0} ώρες.</value>
+    <value>Επιλέξτε «Επείγον» αν αυτό το πρόβλημα εμποδίζει την καθημερινή σας εργασία. Τα αναπάντητα αιτήματα κλιμακώνονται αυτόματα μετά από {0} ώρες.</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>Περιγράψτε το πρόβλημα με το οποίο αντιμετωπίζετε και, προαιρετικά, συνδέστε αρχεία καταγραφής ή στιγμιότυπα οθόνης.</value>
@@ -49,7 +49,7 @@
     <value>Νέο Δελτίο Υποστήριξης</value>
   </data>
   <data name="Official Support Not Active" xml:space="preserve">
-    <value>Το Επίσημο Υποστήριξη δεν είναι Ενεργό</value>
+    <value>Η Επίσημη Υποστήριξη δεν είναι Ενεργή</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Περιγράψτε τι συνέβη, τα βήματα αναπαραγωγής και τυχόν μηνύματα σφάλματος.</value>
@@ -58,7 +58,7 @@
     <value>Ανεβάζοντας σε ιδιωτικό κρυπτογραφημένο θηκίδιο (έως 25 MB). Υποστηριζόμενα: στιγμιότυπα οθόνης, αρχεία καταγραφής, pdf, αρχεία zip/tar.</value>
   </data>
   <data name="Redeem a License" xml:space="preserve">
-    <value>Εκκαθάριση Άδειας</value>
+    <value>Εξαργύρωση Άδειας</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; Ετήσιο Όριο</value>
@@ -76,16 +76,16 @@
     <value>Ξεκινά στο Sev2 και αναβαθμίζεται αυτόματα στο Sev1 αν δεν αντιμετωπιστεί για</value>
   </data>
   <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Ξεκινά στο Sev3 και κλιμακώνεται αυτόματα στο Sev2 αν δεν xửλει για</value>
+    <value>Ξεκινά από επίπεδο Sev3 και κλιμακώνεται αυτόματα σε Sev2 εάν δεν διεκπεραιωθεί εντός</value>
   </data>
   <data name="Submit Ticket" xml:space="preserve">
-    <value>Υποβολή Έκθεσης</value>
+    <value>Υποβολή Αιτήματος</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Απόκριση υποστήριξης &amp; Όριο</value>
   </data>
   <data name="Ticket Details" xml:space="preserve">
-    <value>Λεπτομέρειες Ειδοποίησης</value>
+    <value>Λεπτομέρειες Αιτήματος</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Επείγον</value>
@@ -109,7 +109,7 @@
     <value>π.χ., AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
-    <value>μετατρεπόμενα</value>
+    <value>απομένουν</value>
   </data>
 
 </root>

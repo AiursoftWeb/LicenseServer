@@ -43,13 +43,13 @@
     <value>允許用戶在個人資料管理頁面調整其暱稱。</value>
   </data>
   <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
-    <value>由 AlertCenter 為該服務簽發嘅應用程式 API 金鑰。</value>
+    <value>由 AlertCenter 為此服務簽發的應用程式 API 金鑰。</value>
   </data>
   <data name="Automatically create, escalate, and update AlertCenter incidents for customer support tickets." xml:space="preserve">
     <value>自動為客戶支援工單建立、升級及更新 AlertCenter 事件。</value>
   </data>
   <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
-    <value>AlertCenter 伺服器嘅基本 URL（例如：https://alert.aiursoft.com）。</value>
+    <value>AlertCenter 伺服器的基礎 URL（例如：https://alert.aiursoft.com）。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>品牌首頁網址</value>
@@ -58,7 +58,7 @@
     <value>品牌名稱</value>
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
-    <value>顯示喺寄件人電郵地址旁邊嘅顯示名稱。</value>
+    <value>顯示於寄件人電郵地址旁邊的顯示名稱。</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
     <value>測試選項</value>
@@ -94,7 +94,7 @@
     <value>Paddle 環境</value>
   </data>
   <data name="Paddle Price ID for AnduinOS 2 Pro one-time purchase (e.g., pri_...)." xml:space="preserve">
-    <value>AnduinOS 2 Pro 一次性購買嘅 Paddle Price ID（例如：pri_...）。</value>
+    <value>AnduinOS 2 Pro 一次性購買的 Paddle Price ID（例如：pri_...）。</value>
   </data>
   <data name="Paddle Server API Key" xml:space="preserve">
     <value>Paddle 伺服器 API 金鑰</value>
@@ -103,7 +103,7 @@
     <value>Paddle Webhook 密鑰</value>
   </data>
   <data name="Port of the outbound SMTP server (typically 587 for STARTTLS)." xml:space="preserve">
-    <value>外發 SMTP 伺服器嘅端口（通常係 587 用於 STARTTLS）。</value>
+    <value>外發 SMTP 伺服器的連接埠（STARTTLS 通常為 587）。</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>項目標誌</value>
@@ -112,10 +112,10 @@
     <value>項目名稱</value>
   </data>
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
-    <value>公開嘅 Paddle.js 客戶端 token（喺 Sandbox 環境會以 test_ 開頭，喺 Live 環境會以 live_ 開頭）。</value>
+    <value>公開的 Paddle.js 客戶端權杖（Sandbox 環境以 test_ 開頭，Live 環境以 live_ 開頭）。</value>
   </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>此授權伺服器嘅公開基礎 URL（例如：https://license.anduinos.com），用於喺 AlertCenter 事故入面生成直接工單連結。</value>
+    <value>此授權伺服器的公開基礎 URL（例如：https://license.anduinos.com），用於在 AlertCenter 事故中產生直接工單連結。</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP 電郵傳送已啟用</value>
@@ -178,7 +178,7 @@
     <value>連接 SMTP 伺服器時使用 STARTTLS / SSL 加密。</value>
   </data>
   <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
-    <value>用於 SMTP 驗證嘅用戶名（例如：service@aiursoft.com）。</value>
+    <value>用於 SMTP 驗證的使用者名稱（例如：service@aiursoft.com）。</value>
   </data>
 
 </root>

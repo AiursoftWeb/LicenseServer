@@ -145,7 +145,7 @@
     <value>เปิดใช้งานล่าสุด</value>
   </data>
   <data name="License" xml:space="preserve">
-    <value>License</value>
+    <value>ใบอนุญาต</value>
   </data>
   <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
     <value>ผูกโค้ดเปิดใช้งาน AnduinOS 2 Pro เข้ากับบัญชีของคุณเพื่อจัดการอุปกรณ์และดูสถานะการสนับสนุนอย่างเป็นทางการ</value>
@@ -184,7 +184,7 @@
     <value>ระบบชำระเงินออนไลน์ปัจจุบันเชื่อมต่อกับ Paddle Sandbox เพื่อการทดสอบแบบครบวงจร ไม่มีการเรียกเก็บเงินจริง และคำสั่งซื้อสำหรับการทดสอบจะถูกแยกออกจากบันทึกการเรียกเก็บเงินในระบบผลิต</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>การซื้อออนไลน์ที่ดำเนินการเสร็จสิ้นขณะเข้าสู่ระบบจะแสดงที่นี่ ใบอนุญาตที่แลกด้วยตนเองหรือที่ได้รับเป็นของขวัญจะแสดงภายใต้ อนุญาตของฉัน</value>
+    <value>การซื้อออนไลน์ที่ดำเนินการเสร็จสิ้นขณะเข้าสู่ระบบจะแสดงที่นี่ ใบอนุญาตที่แลกด้วยตนเองหรือได้รับเป็นของขวัญจะแสดงในส่วน "ใบอนุญาตของฉัน"</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>ประวัติการสั่งซื้อ</value>
@@ -271,7 +271,7 @@
     <value>ผู้ขาย</value>
   </data>
   <data name="Server" xml:space="preserve">
-    <value>Server</value>
+    <value>เซิร์ฟเวอร์</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>แสดงหรือซ่อนโค้ดเต็ม</value>
@@ -289,7 +289,7 @@
     <value>มุมมองตาราง</value>
   </data>
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
-    <value>รหัสการเปิดใช้งานนี้ไม่ได้อีกต่อไปสำหรับการเปิดใช้งานใหม่ หากถูกแทนที่โดยฝ่ายสนับสนุน กรุณารหัสที่ใช้งานอยู่ด้านบน</value>
+    <value>รหัสเปิดใช้งานนี้ไม่สามารถใช้เปิดใช้งานใหม่ได้อีกต่อไป หากฝ่ายสนับสนุนได้เปลี่ยนรหัสให้แล้ว กรุณาใช้รหัสที่ใช้งานอยู่ด้านบน</value>
   </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>ไลเซนส์นี้ได้รับเงินคืนแล้วและไม่สามารถใช้สำหรับการเปิดใช้งานใหม่ได้อีกต่อไป ไฟล์ในเครื่องของคุณที่มีอยู่เดิมจะไม่ได้รับผลกระทบอย่างแน่นอน</value>
@@ -346,7 +346,7 @@
     <value>{0} / {1} ใช้งานอยู่</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
-    <value>มี {0} ช่องว่างว่างอยู่</value>
+    <value>มี {0} ช่องว่างพร้อมใช้งาน</value>
   </data>
 
 </root>

@@ -142,10 +142,10 @@
     <value>Όνομα χρήστη SMTP</value>
   </data>
   <data name="Secret password for SMTP authentication." xml:space="preserve">
-    <value>Μυστικός κωδικός για τηuthentication SMTP.</value>
+    <value>Μυστικός κωδικός πρόσβασης για έλεγχο ταυτότητας SMTP.</value>
   </data>
   <data name="Secret server-side API key used to query Paddle transactions and customer details." xml:space="preserve">
-    <value>Κρυφό κλειδί API εξυπηρετητή που χρησιμοποιείται για τη truyήτηση συναλλαγών Paddle και λεπτομερειών πελατών.</value>
+    <value>Μυστικό κλειδί API διακομιστή που χρησιμοποιείται για την ανάκτηση συναλλαγών και στοιχείων πελατών από το Paddle.</value>
   </data>
   <data name="Secret signing key from the Paddle webhook destination used to verify Paddle-Signature headers." xml:space="preserve">
     <value>Μυστικό κλειφή υπογραφής από τον προορισμό webhook του Paddle που χρησιμοποιείται για την επαλήθευση των κεφαλίδων Paddle-Signature.</value>

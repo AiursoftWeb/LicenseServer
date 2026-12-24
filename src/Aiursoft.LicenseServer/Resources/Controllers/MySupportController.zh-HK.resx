@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
-    <value>需要有效的 AnduinOS 2 Pro 支援計劃，方可開啟新的支援票務。</value>
+    <value>需要有效的 AnduinOS 2 Pro 支援計劃，方可開啟新的支援工單。</value>
   </data>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>描述不能超過 8000 個字元。</value>
@@ -43,13 +43,13 @@
     <value>主題不得超過200個字元。</value>
   </data>
   <data name="Support ticket not found." xml:space="preserve">
-    <value>找不到支援票證。</value>
+    <value>找不到支援工單。</value>
   </data>
   <data name="Support ticket {0} has been created." xml:space="preserve">
-    <value>支援票務 {0} 已建立。</value>
+    <value>支援工單 {0} 已建立。</value>
   </data>
   <data name="The selected computer was not found under your account." xml:space="preserve">
-    <value>喺你嘅帳戶入面搵唔到你揀咗部電腦。</value>
+    <value>您的帳戶中找不到所選電腦。</value>
   </data>
   <data name="The uploaded attachment is invalid. Please upload the file again." xml:space="preserve">
     <value>上傳的附件無效。請重新上傳該檔案。</value>
@@ -61,7 +61,7 @@
     <value>工單已標記為已解決。</value>
   </data>
   <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
-    <value>搵唔到你上傳嘅附件。請重新上傳。</value>
+    <value>找不到您上傳的附件，請重新上傳。</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
     <value>你已用盡本支援年度內所有 {0} 張標準支援工單。</value>
