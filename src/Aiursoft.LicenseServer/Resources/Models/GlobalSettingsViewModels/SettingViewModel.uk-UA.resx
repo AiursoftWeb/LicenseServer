@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
+      <data name="Allowed Extensions" xml:space="preserve">
+    <value>Дозволені розширення</value>
+  </data>
+  <data name="Choice Options" xml:space="preserve">
+    <value>Варіанти вибору</value>
+  </data>
+  <data name="Default Value" xml:space="preserve">
+    <value>Значення за замовчуванням</value>
+  </data>
   <data name="Description" xml:space="preserve">
     <value>Опис</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
     <value>Налаштовано</value>
+  </data>
+  <data name="Is Overridden By Config" xml:space="preserve">
+    <value>Перевизначено конфігурацією</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Ключ</value>
@@ -49,16 +61,4 @@
     <value>Значення</value>
   </data>
 
-  <data name="Allowed Extensions" xml:space="preserve">
-    <value>Дозволені розширення</value>
-  </data>
-  <data name="Choice Options" xml:space="preserve">
-    <value>Варіанти вибору</value>
-  </data>
-  <data name="Default Value" xml:space="preserve">
-    <value>Значення за замовчуванням</value>
-  </data>
-  <data name="Is Overridden By Config" xml:space="preserve">
-    <value>Перевизначено конфігурацією</value>
-  </data>
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>長時間実行タスク（メールやAIなど）に対する「Fire-and-forget」サポート。キュー管理、並列処理、キャンセルを備えたGUIを備えています。</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro デスクトッププレビュー</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS ライセンスセンター</value>
@@ -802,7 +805,7 @@
     <value>新規プロジェクトを開始</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>1つの 'docker run' コマンドで開始します。</value>
+    <value>1つの &apos;docker run&apos; コマンドで開始します。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>設定不要で起動します</value>
@@ -979,7 +982,4 @@
     <value>java.time API 利用可能</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>AnduinOS 2 Pro デスクトッププレビュー</value>
-  </data>
 </root>

@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>"Fire-and-forget" podrška za duge zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>&quot;Fire-and-forget&quot; podrška za duge zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 hitna · 25 standardnih / god.</value>
@@ -74,6 +74,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>Pregled radne površine AnduinOS 2 Pro</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS centar za licence</value>
@@ -706,7 +709,7 @@
     <value>Pokreni novi projekt</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Pokrenite s jednom 'docker run' naredbom.</value>
+    <value>Pokrenite s jednom &apos;docker run&apos; naredbom.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Pokreće se bez ikakve konfiguracije</value>
@@ -856,7 +859,4 @@
     <value>java.time API dostupan</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>Pregled radne površine AnduinOS 2 Pro</value>
-  </data>
 </root>

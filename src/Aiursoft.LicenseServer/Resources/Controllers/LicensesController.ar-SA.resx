@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>تم إصدار رمز التفعيل بنجاح.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>لا يمكن إرجاع ترخيص تم إصداره بالفعل إلى المخزون. استخدم «ملغى» أو «مسترد» بدلاً من ذلك.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>تعذر تحديث ملكية الترخيص.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>تمت إزالة الجهاز.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>تم إلغاء الترخيص رقم {0} واستبداله بهذا الرمز الجديد للتفعيل ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>لم يتم تهيئة مجموعة التراخيص بعد.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>تم تحديث حالة الترخيص والحدود.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>تم فك ارتباط الترخيص من {0}. يمكن الآن استبداله أو ربطه بحساب آخر.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>لا يمكن إلغاء ترخيص واستبداله إلا إذا كان ترخيصًا نشطًا ومنحًا مسبقًا.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>تمت إعادة تعيين {0} من الأجهزة المرتبطة النشطة.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>هذا الترخيص مرتبط بالفعل بـ {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>هذا الترخيص غير مرتبط بأي حساب.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>تم إصدار رمز التفعيل بنجاح.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>تم تحديث حالة الترخيص والحدود.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>تمت إعادة تعيين {0} من الأجهزة المرتبطة النشطة.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>تمت إزالة الجهاز.</value>
-  </data>
 </root>

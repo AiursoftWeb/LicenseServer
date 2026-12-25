@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Aktivointikoodi myönnetty onnistuneesti.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Jo aiemmin myönnettyä lisenssiä ei voi palauttaa varastoon. Käytä sen sijaan kumottu tai palautettu.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Lisenssin omistusta ei voitu päivittää.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Laite poistettu.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Lisenssi #{0} on kumottu ja sen tilalle on myönnetty tämä uusi aktivointikoodi ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Lisenssipuuta ei ole vielä alustettu.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Lisenssin tila ja rajoitukset päivitetty.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Lisenssi irrotettu kohteesta {0}. Sen voi nyt lunastaa tai liittää toiseen tiliin.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Vain aktiivinen myönnetty lisenssi voidaan kumota ja korvata.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Nollattiin {0} aktiivista liitettyä laitetta.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Tämä lisenssi on jo sidottu kohdetta {0} vastaavaan.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Tämä lisenssi ei ole sidottu mihinkään tiliihin.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Aktivointikoodi myönnetty onnistuneesti.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Lisenssin tila ja rajoitukset päivitetty.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Nollattiin {0} aktiivista liitettyä laitetta.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Laite poistettu.</value>
-  </data>
 </root>

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>ออกรหัสเปิดใช้งานเรียบร้อยแล้ว</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>ไลเซนส์ที่ออกแล้วไม่สามารถคืนกลับเข้าคลังได้ กรุณาใช้สถานะ &quot;ถูกเพิกถอน&quot; หรือ &quot;คืนเงิน&quot; แทน</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>ไม่สามารถอัปเดตความเป็นเจ้าของใบอนุญาตได้</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>ลบอุปกรณ์แล้ว</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>ใบอนุญาต #{0} ได้ถูกเพิกถอนและแทนที่ด้วยรหัสการเปิดใช้งานใหม่ ({1}) นี้แล้ว</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>ยังไม่ได้เริ่มต้นพูลของใบอนุญาต</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>อัปเดตสถานะและขีดจำกัดใบอนุญาตแล้ว</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>ปลดผูกไลเซนส์จาก {0} แล้ว สามารถแลกหรือผูกกับบัญชีอื่นได้ทันที</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>เฉพาะใบอนุญาตที่ออกแล้วและมีสถานะใช้งานอยู่เท่านั้นที่สามารถยกเลิกและแทนที่ได้</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>รีเซ็ตอุปกรณ์ที่ผูกอยู่และใช้งานอยู่จำนวน {0} เครื่องแล้ว</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>ไลเซนส์นี้ถูกผูกกับ {0} อยู่แล้ว</value>
   </data>
@@ -61,16 +73,4 @@
     <value>ใบอนุญาตนี้ไม่ได้ผูกกับบัญชีใด</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>ออกรหัสเปิดใช้งานเรียบร้อยแล้ว</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>อัปเดตสถานะและขีดจำกัดใบอนุญาตแล้ว</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>รีเซ็ตอุปกรณ์ที่ผูกอยู่และใช้งานอยู่จำนวน {0} เครื่องแล้ว</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>ลบอุปกรณ์แล้ว</value>
-  </data>
 </root>

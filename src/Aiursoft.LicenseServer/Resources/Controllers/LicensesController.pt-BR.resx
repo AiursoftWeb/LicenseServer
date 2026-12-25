@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Código de ativação emitido com sucesso.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Uma licença já emitida não pode ser devolvida ao estoque. Use Revogada ou Reembolsada em vez disso.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Não foi possível atualizar a propriedade da licença.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Dispositivo removido.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>A licença #{0} foi revogada e substituída por este novo código de ativação ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>O pool de licenças ainda não foi iniciado.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Status e limites da licença atualizados.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Licença desvinculada de {0}. Agora ela pode ser resgatada por ou vinculada a outra conta.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Somente uma licença emitida e ativa pode ser revogada e substituída.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} dispositivo(s) vinculado(s) ativo(s) redefinido(s).</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Esta licença já está vinculada a {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Esta licença não está vinculada a nenhuma conta.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Código de ativação emitido com sucesso.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Status e limites da licença atualizados.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>{0} dispositivo(s) vinculado(s) ativo(s) redefinido(s).</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Dispositivo removido.</value>
-  </data>
 </root>

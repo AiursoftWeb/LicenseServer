@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>دعم "Fire-and-forget" للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>دعم &quot;Fire-and-forget&quot; للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 عاجل · 25 قياسي / سنة</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>معاينة سطح مكتب AnduinOS 2 Pro</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>مركز تراخيص AnduinOS</value>
@@ -802,7 +805,7 @@
     <value>بدء مشروع جديد</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>ابدأ بتنفيذ أمر واحد فقط هو 'docker run'.</value>
+    <value>ابدأ بتنفيذ أمر واحد فقط هو &apos;docker run&apos;.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>يبدأ بدون أي إعداد</value>
@@ -979,7 +982,4 @@
     <value>توفر واجهة برمجة التطبيقات java.time</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>معاينة سطح مكتب AnduinOS 2 Pro</value>
-  </data>
 </root>

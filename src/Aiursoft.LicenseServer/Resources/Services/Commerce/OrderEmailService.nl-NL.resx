@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+      <data name="1 year from purchase" xml:space="preserve">
     <value>1 jaar vanaf aankoopdatum</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -30,8 +30,11 @@
   <data name="AnduinOS 2 Pro · Sandbox Test" xml:space="preserve">
     <value>AnduinOS 2 Pro · Sandbox-test</value>
   </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS Licentiecentrum</value>
+  </data>
   <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
-    <value>Voer deze code in tijdens de installatie of in de ingebouwde activatietool van AnduinOS. Geldig voor maximaal 7 actieve pc's voor één individuele gebruiker binnen de AnduinOS 2.x-reeks.</value>
+    <value>Voer deze code in tijdens de installatie of in de ingebouwde activatietool van AnduinOS. Geldig voor maximaal 7 actieve pc&apos;s voor één individuele gebruiker binnen de AnduinOS 2.x-reeks.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>Installatiegids</value>
@@ -118,7 +121,4 @@
     <value>[Sandbox-test] {0}</value>
   </data>
 
-  <data name="AnduinOS License Center" xml:space="preserve">
-    <value>AnduinOS Licentiecentrum</value>
-  </data>
 </root>

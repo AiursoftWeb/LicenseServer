@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>सक्रियण कोड सफलतापूर्वक जारी किया गया।</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>पहले से जारी की गई लाइसेंस को स्टॉक में वापस नहीं किया जा सकता। इसके बजाय Revoked या Refunded का उपयोग करें।</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>लाइसेंस स्वामित्व अपडेट नहीं कर सका।</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>डिवाइस हटा दिया गया।</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>लाइसेंस #{0} को रद्द कर दिया गया है और इसे इस नए सक्रियण कोड ({1}) से बदल दिया गया है।</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>लाइसेंस पूल अभी तक प्रारंभ नहीं किया गया है।</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>लाइसेंस की स्थिति और सीमाएँ अपडेट की गईं।</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>{0} से लाइसेंस अनबाउंड किया गया है। अब इसे किसी अन्य खाते द्वारा रिडीम किया जा सकता है या उससे बाँधा जा सकता है।</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>केवल सक्रिय जारी लाइसेंस ही रद्द और प्रतिस्थापित किया जा सकता है।</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} सक्रिय जुड़े डिवाइस रीसेट किए गए।</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>यह लाइसेंस पहले से ही {0} से बंधा हुआ है।</value>
   </data>
@@ -61,16 +73,4 @@
     <value>यह लाइसेंस किसी खाते से नहीं जुड़ा है।</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>सक्रियण कोड सफलतापूर्वक जारी किया गया।</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>लाइसेंस की स्थिति और सीमाएँ अपडेट की गईं।</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>{0} सक्रिय जुड़े डिवाइस रीसेट किए गए।</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>डिवाइस हटा दिया गया।</value>
-  </data>
 </root>

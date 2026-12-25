@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+      <data name="1 year from purchase" xml:space="preserve">
     <value>1 år fra købsdatoen</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -30,8 +30,11 @@
   <data name="AnduinOS 2 Pro · Sandbox Test" xml:space="preserve">
     <value>AnduinOS 2 Pro · Sandkassetest</value>
   </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS licenscenter</value>
+  </data>
   <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
-    <value>Indtast denne kode under opsætningen eller i det indbyggede aktiveringsværktøj i AnduinOS. Dækker op til 7 aktive pc'er for én privat bruger i AnduinOS 2.x-serien.</value>
+    <value>Indtast denne kode under opsætningen eller i det indbyggede aktiveringsværktøj i AnduinOS. Dækker op til 7 aktive pc&apos;er for én privat bruger i AnduinOS 2.x-serien.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>Installationsguide</value>
@@ -118,7 +121,4 @@
     <value>[Sandkassetest] {0}</value>
   </data>
 
-  <data name="AnduinOS License Center" xml:space="preserve">
-    <value>AnduinOS licenscenter</value>
-  </data>
 </root>

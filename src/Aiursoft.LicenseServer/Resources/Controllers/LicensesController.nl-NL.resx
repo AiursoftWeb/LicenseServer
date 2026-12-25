@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Activatiecode succesvol uitgegeven.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Een reeds uitgegeven licentie kan niet naar de voorraad worden teruggevoerd. Gebruik in plaats daarvan Geannuleerd of Gerestitueerd.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Kon het licentie-eigendom niet bijwerken.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Apparaat verwijderd.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Licentie #{0} is ingetrokken en vervangen door deze nieuwe activeringscode ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>De licentiepool is nog niet geïnitialiseerd.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Licentiestatus en limieten bijgewerkt.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Licentie losgekoppeld van {0}. Deze kan nu worden ingelost of aan een ander account gekoppeld.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Alleen een actieve, uitgegeven licentie kan worden ingetrokken en vervangen.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} actieve gekoppelde apparaat/apparaten gereset.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Deze licentie is al gekoppeld aan {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Dit licentie is niet gekoppeld aan een account.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Activatiecode succesvol uitgegeven.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Licentiestatus en limieten bijgewerkt.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>{0} actieve gekoppelde apparaat/apparaten gereset.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Apparaat verwijderd.</value>
-  </data>
 </root>

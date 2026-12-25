@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Aktivacijski kod je uspješno izdan.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Već izdana licenca ne može se vratiti na zalihe. Umjesto toga, koristite Opozvana ili Poništena.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Nije moguće ažurirati vlasništvo licence.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Uređaj je uklonjen.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Licenca #{0} je opozvana i zamijenjena s ovim novim aktivacijskim kôdom ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Skup licenci još nije inicijaliziran.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Status i ograničenja licence su ažurirani.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Licenca je odvezana od {0}. Sada je može otkupiti ili vezati na drugi račun.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Samo aktivna izdana licenca može biti opozvana i zamijenjena.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Resetirano aktivnih povezanih uređaja: {0}.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Ova licenca već je vezana za {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Ova licenca nije vezana za nikakav račun.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Aktivacijski kod je uspješno izdan.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Status i ograničenja licence su ažurirani.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Resetirano aktivnih povezanih uređaja: {0}.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Uređaj je uklonjen.</value>
-  </data>
 </root>

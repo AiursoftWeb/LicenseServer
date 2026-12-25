@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+      <data name="1 year from purchase" xml:space="preserve">
     <value>खरीद से 1 वर्ष</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -29,6 +29,9 @@
   </data>
   <data name="AnduinOS 2 Pro · Sandbox Test" xml:space="preserve">
     <value>AnduinOS 2 Pro · सैंडबॉक्स परीक्षण</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS लाइसेंस सेंटर</value>
   </data>
   <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>सेटअप के दौरान या AnduinOS के अंतर्निहित सक्रियण टूल में यह कोड दर्ज करें। यह AnduinOS 2.x श्रृंखला पर एक व्यक्तिगत उपयोगकर्ता के लिए अधिकतम 7 सक्रिय PC को कवर करता है।</value>
@@ -118,7 +121,4 @@
     <value>[सैंडबॉक्स परीक्षण] {0}</value>
   </data>
 
-  <data name="AnduinOS License Center" xml:space="preserve">
-    <value>AnduinOS लाइसेंस सेंटर</value>
-  </data>
 </root>
