@@ -993,7 +993,9 @@
 }
 
 .lp-navbar-nav {
+    direction: inherit;
     margin-inline-start: auto;
+    padding-inline-start: 0;
     align-items: center;
     gap: 0.25rem;
 }
