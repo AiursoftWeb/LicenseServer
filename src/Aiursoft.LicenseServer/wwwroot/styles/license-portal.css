@@ -488,7 +488,7 @@
 .pro-buy-laptop-base {
     height: 11px;
     width: 106%;
-    margin-left: -3%;
+    margin-inline: -3%;
     background: linear-gradient(180deg, #e2e8f0 0%, #cbd5e1 65%, #94a3b8 100%);
     border-radius: 2px 2px 12px 12px;
     position: relative;
@@ -819,7 +819,7 @@
     border-bottom: 2px solid #94a3b8;
     transform: rotate(45deg);
     transition: transform 0.2s ease;
-    margin-right: 4px;
+    margin-inline-end: 4px;
 }
 
 .pro-buy-faq-item[open] .pro-buy-faq-chevron {
@@ -973,4 +973,149 @@
 
 .lp-license-highlight {
     animation: lpLicensePulse 1.3s ease-out;
+}
+
+/* =========================================
+   Marketing Navbar — Logical Spacing & Compact Mobile Wrap (29 Locales)
+   ========================================= */
+
+.lp-navbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.75rem;
+}
+
+.lp-navbar-inner .navbar-brand {
+    margin-inline-end: 0;
+    min-width: 0;
+}
+
+.lp-navbar-nav {
+    margin-inline-start: auto;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.lp-navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-inline-start: 0.75rem;
+}
+
+.lp-navbar-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    padding-inline: 0.9rem;
+    white-space: nowrap;
+}
+
+.lp-navbar-btn svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 767.98px) {
+    .landing-navbar {
+        padding-top: 0.65rem;
+        padding-bottom: 0.65rem;
+    }
+
+    .lp-navbar-inner {
+        gap: 0.55rem;
+    }
+
+    .lp-navbar-actions {
+        width: 100%;
+        margin-inline-start: 0;
+    }
+
+    .lp-navbar-btn {
+        flex: 1 1 0;
+        padding: 0.42rem 0.65rem;
+        font-size: 0.875rem;
+    }
+}
+
+/* =========================================
+   RTL Logical Spacing, BiDi & Non-Latin Script Protection
+   (Compensates for LTR-compiled UiStack Bootstrap utilities under dir="rtl")
+   ========================================= */
+
+[dir="rtl"] .lp-rtl-flip,
+[dir="rtl"] svg.lucide-arrow-left,
+[dir="rtl"] svg.lucide-arrow-right,
+[dir="rtl"] svg.lucide-chevron-right,
+[dir="rtl"] svg.lucide-chevron-left {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .pro-buy-price-row {
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .pro-buy-title-inline {
+    text-align: right;
+}
+
+[dir="rtl"] .lp-hero-section .me-1,
+[dir="rtl"] .pro-buy-shell .me-1,
+[dir="rtl"] .lp-card .me-1,
+[dir="rtl"] .modal .me-1,
+[dir="rtl"] .btn .me-1,
+[dir="rtl"] .badge .me-1,
+[dir="rtl"] .alert .me-1 {
+    margin-right: 0 !important;
+    margin-inline-end: 0.25rem !important;
+}
+
+[dir="rtl"] .lp-hero-section .me-2,
+[dir="rtl"] .pro-buy-shell .me-2,
+[dir="rtl"] .lp-card .me-2,
+[dir="rtl"] .modal .me-2,
+[dir="rtl"] .btn .me-2 {
+    margin-right: 0 !important;
+    margin-inline-end: 0.5rem !important;
+}
+
+[dir="rtl"] .lp-hero-section .ms-1,
+[dir="rtl"] .pro-buy-shell .ms-1,
+[dir="rtl"] .lp-card .ms-1,
+[dir="rtl"] .modal .ms-1,
+[dir="rtl"] .btn .ms-1 {
+    margin-left: 0 !important;
+    margin-inline-start: 0.25rem !important;
+}
+
+[dir="rtl"] .lp-hero-section .ms-2,
+[dir="rtl"] .pro-buy-shell .ms-2,
+[dir="rtl"] .lp-card .ms-2,
+[dir="rtl"] .modal .ms-2 {
+    margin-left: 0 !important;
+    margin-inline-start: 0.5rem !important;
+}
+
+[dir="rtl"] .lp-hero-section .ms-3,
+[dir="rtl"] .pro-buy-shell .ms-3,
+[dir="rtl"] .lp-card .ms-3 {
+    margin-left: 0 !important;
+    margin-inline-start: 1rem !important;
+}
+
+[dir="rtl"] footer .form-select {
+    background-position: left 0.75rem center;
+    padding-left: 2.25rem;
+    padding-right: 0.75rem;
+}
+
+:is([dir="rtl"], :lang(hi), :lang(th)) .pro-buy-extra-header,
+:is([dir="rtl"], :lang(hi), :lang(th)) .pro-buy-cta-btn,
+:is([dir="rtl"], :lang(hi), :lang(th)) .tracking-wider {
+    letter-spacing: 0;
 }

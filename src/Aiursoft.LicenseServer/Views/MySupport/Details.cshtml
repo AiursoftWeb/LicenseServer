@@ -5,6 +5,10 @@
 @using Aiursoft.LicenseServer.Services.Support
 @model Aiursoft.LicenseServer.Models.MySupportViewModels.DetailsViewModel
 @inject StorageService StorageService
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+}
 
 @{
     var statusBadge = Model.Ticket.Status switch

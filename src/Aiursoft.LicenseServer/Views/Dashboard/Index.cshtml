@@ -136,11 +136,13 @@
                             <div>
                                 <div class="text-muted small mb-1">@Localizer["Active Devices"]</div>
                                 <h2 class="mb-0 fw-semibold">
-                                    @Model.TotalActiveDevices
-                                    @if (Model.TotalDeviceSlots > 0)
-                                    {
-                                        <span class="fs-5 text-muted fw-normal">/ @Model.TotalDeviceSlots</span>
-                                    }
+                                    <span dir="ltr">
+                                        @Model.TotalActiveDevices
+                                        @if (Model.TotalDeviceSlots > 0)
+                                        {
+                                            <span class="fs-5 text-muted fw-normal">/ @Model.TotalDeviceSlots</span>
+                                        }
+                                    </span>
                                 </h2>
                             </div>
                             <span class="lp-stat-icon lp-icon-laptop">
@@ -181,7 +183,7 @@
                         <div class="d-flex align-items-center justify-content-between small">
                             <span class="text-muted">@Localizer["AnduinOS 2 Pro"]</span>
                             <a asp-controller="MyLicenses" asp-action="Index" class="text-decoration-none fw-medium">
-                                @Localizer["Manage"] &rarr;
+                                @Localizer["Manage"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
                             </a>
                         </div>
                     </div>
@@ -222,7 +224,7 @@
                                     <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
                                 </span>
                                 <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium flex-shrink-0">
-                                    @Localizer["Get Help"] &rarr;
+                                    @Localizer["Get Help"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
                                 </a>
                             </div>
                         }
@@ -338,6 +340,7 @@
                             <input id="dashboardRedeemCodeInput"
                                    name="redeemCodeInput"
                                    type="text"
+                                   dir="ltr"
                                    class="form-control form-control-lg font-monospace text-center lp-redeem-input"
                                    placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
                                    maxlength="32"
