@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Lisensi yang sudah diterbitkan tidak dapat dikembalikan ke stok. Gunakan Dicabut atau Dikembalikan sebagai gantinya.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Tidak dapat mengikat lisens persediaan yang belum diterbitkan. Terbitkan lisens terlebih dahulu.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Gagal mencabut dan mengganti lisensi ini.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Lisensi ini tidak terikat pada akun mana pun.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Kode aktivasi berhasil diterbitkan.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Status dan batas lisensi telah diperbarui.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Mereset {0} perangkat aktif yang terhubung.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Perangkat dihapus.</value>
+  </data>
 </root>

@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation.</value>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>"Fire-and-forget" support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgent · 25 Standard / yr</value>
@@ -73,7 +73,7 @@
     <value>Aiursoft Template</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management.</value>
+    <value>Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>All dependencies are automatically registered and always available via constructor injection.</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS Licence Centre</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Artificial Intelligence Translation</value>
@@ -142,7 +145,7 @@
     <value>Background Job Processing</value>
   </data>
   <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
-    <value>Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC.</value>
+    <value>Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Beginner Friendly</value>
@@ -298,7 +301,7 @@
     <value>DevOps Native</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone.</value>
+    <value>Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Developer Experience</value>
@@ -340,7 +343,7 @@
     <value>Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
-    <value>Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever.</value>
+    <value>Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever.</value>
@@ -478,7 +481,7 @@
     <value>Here are some of the answers you might be looking for.</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>Here&apos;s what developers from our community have to say.</value>
+    <value>Here's what developers from our community have to say.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>High Quality</value>
@@ -499,7 +502,7 @@
     <value>How do I deploy my application?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic.</value>
+    <value>I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Support</value>
@@ -781,10 +784,10 @@
     <value>Smart Configuration Overrides</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart dark mode that adapts to the user&apos;s system settings.</value>
+    <value>Smart dark mode that adapts to the user's system settings.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>An intelligent dark mode that automatically adapts to the user&apos;s system settings.</value>
+    <value>An intelligent dark mode that automatically adapts to the user's system settings.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>Standard OpenID</value>
@@ -799,7 +802,7 @@
     <value>Start a new project</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Start with a single &apos;docker run&apos; command.</value>
+    <value>Start with a single 'docker run' command.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Starts without any configuration</value>
@@ -856,7 +859,7 @@
     <value>The Philosophy</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to.</value>
+    <value>The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>The navigation bar automatically adjusts based on user roles and permissions.</value>
@@ -877,7 +880,7 @@
     <value>Timezone-aware fields</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it.</value>
+    <value>Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Unified Env</value>
@@ -940,7 +943,7 @@
     <value>You can obtain community support via GitHub Discussions. Please visit our</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>You&apos;ll need the .NET 10 SDK, npm and your favourite IDE, such as Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation.</value>
+    <value>You'll need the .NET 10 SDK, npm and your favourite IDE, such as Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation.</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>Your AnduinOS Devices,</value>
@@ -949,7 +952,7 @@
     <value>Your Files Always Stay Yours</value>
   </data>
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
-    <value>Your enterprise users don&apos;t need to register repeatedly.</value>
+    <value>Your enterprise users don't need to register repeatedly.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>
@@ -976,4 +979,7 @@
     <value>java.time API available</value>
   </data>
 
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro desktop preview</value>
+  </data>
 </root>

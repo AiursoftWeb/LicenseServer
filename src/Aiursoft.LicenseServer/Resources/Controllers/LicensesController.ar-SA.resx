@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>لا يمكن إرجاع ترخيص تم إصداره بالفعل إلى المخزون. استخدم «ملغى» أو «مسترد» بدلاً من ذلك.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>لا يمكن ربط ترخيص مخزون غير صادر. قم بإصدار الترخيص أولاً.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>تعذر إبطال هذه الرخصة واستبدالها.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>هذا الترخيص غير مرتبط بأي حساب.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>تم إصدار رمز التفعيل بنجاح.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>تم تحديث حالة الترخيص والحدود.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>تمت إعادة تعيين {0} من الأجهزة المرتبطة النشطة.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>تمت إزالة الجهاز.</value>
+  </data>
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Bir kez etkinleştirin. Sonsuza kadar çevrimdışı çalışır. Sıfır telemetri, sıfır filigran.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -47,6 +47,9 @@
   </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro masaüstü önizlemesi</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS Lisans Merkezi</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
     <value>Yedek kod, ödeme sırasında girdiğiniz e-posta adresine gönderilir</value>
@@ -79,19 +82,19 @@
     <value>AnduinOS açık kaynak geliştirmesine doğrudan katkıda bulunur</value>
   </data>
   <data name="Directly funds the open-source development of AnduinOS." xml:space="preserve">
-    <value>AnduinOS&apos;un açık kaynak geliştirilmesine doğrudan fon sağlar.</value>
+    <value>AnduinOS'un açık kaynak geliştirilmesine doğrudan fon sağlar.</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Aktivasyon için internet gerekli mi? Yeniden yüklersem veya bilgisayarı değiştirirsem ne olur?</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
-    <value>Her aktif destek yılı, en fazla 4 Acil talep (7/24 kapsam, 25 dakikalık ilk yanıt hedefi) ve en fazla 25 Standart talep (24 saatlik ilk yanıt hedefi) içerir; bu talepler en fazla 7 aktif bilgisayarda resmi AnduinOS&apos;un kurulumu, etkinleştirilmesi, güncellenmesi ve kullanımı için geçerlidir. Kapsam detayları için {0} bölümüne bakın.</value>
+    <value>Her aktif destek yılı, en fazla 4 Acil talep (7/24 kapsam, 25 dakikalık ilk yanıt hedefi) ve en fazla 25 Standart talep (24 saatlik ilk yanıt hedefi) içerir; bu talepler en fazla 7 aktif bilgisayarda resmi AnduinOS'un kurulumu, etkinleştirilmesi, güncellenmesi ve kullanımı için geçerlidir. Kapsam detayları için {0} bölümüne bakın.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS&apos;un yerleşik etkinleştirme aracının içinde girin — Aiursoft hesabı gerekmez.</value>
+    <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS'un yerleşik etkinleştirme aracının içinde girin — Aiursoft hesabı gerekmez.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya aosver içinde girin — Aiursoft hesabı gerekmez.</value>
@@ -100,7 +103,7 @@
     <value>Tek seferlik çevrimiçi etkinleştirme için kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin; ardından sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makineye yeniden kurulum yapmak mevcut yuvayı yeniden kullanır; bilgisayar değiştirirseniz eski cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS&apos;un yerleşik etkinleştirme aracının içinde girerek tek seferlik çevrimiçi etkinleştirme yapın; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makinede yeniden kurulum, mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz, kullanımdan kaldırılan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
+    <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS'un yerleşik etkinleştirme aracının içinde girerek tek seferlik çevrimiçi etkinleştirme yapın; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makinede yeniden kurulum, mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz, kullanımdan kaldırılan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya aosver içinde tek seferlik çevrimiçi etkinleştirme için girin; sonrasında sisteminiz sıfır arka plan telemetrisiyle çevrimdışı olarak etkin kalır. Aynı makineye yeniden kurulum, mevcut yuvasını yeniden kullanır ve bilgisayar değiştirirseniz, kullanılmayan cihazları Cihazlarım bölümünden kaldırabilirsiniz.</value>
@@ -244,7 +247,7 @@
     <value>Sandbox</value>
   </data>
   <data name="See what&apos;s included in Pro" xml:space="preserve">
-    <value>Pro&apos;da nelerin yer aldığına göz atın</value>
+    <value>Pro'da nelerin yer aldığına göz atın</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Seç &amp; Ctrl+C</value>
@@ -262,7 +265,7 @@
     <value>Destek Koşulları</value>
   </data>
   <data name="Supports AnduinOS." xml:space="preserve">
-    <value>AnduinOS&apos;u Destekler.</value>
+    <value>AnduinOS'u Destekler.</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Şartlar</value>

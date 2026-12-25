@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>ไลเซนส์ที่ออกแล้วไม่สามารถคืนกลับเข้าคลังได้ กรุณาใช้สถานะ &quot;ถูกเพิกถอน&quot; หรือ &quot;คืนเงิน&quot; แทน</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>ไม่สามารถผูกใบอนุญาตในสต็อกที่ยังไม่ได้ออกใช้งาน กรุณาออกใบอนุญาตก่อน</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>ไม่สามารถเพิกถอนและแทนที่ใบอนุญาตนี้อย่างถูกต้อง</value>
   </data>
@@ -64,4 +61,16 @@
     <value>ใบอนุญาตนี้ไม่ได้ผูกกับบัญชีใด</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>ออกรหัสเปิดใช้งานเรียบร้อยแล้ว</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>อัปเดตสถานะและขีดจำกัดใบอนุญาตแล้ว</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>รีเซ็ตอุปกรณ์ที่ผูกอยู่และใช้งานอยู่จำนวน {0} เครื่องแล้ว</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>ลบอุปกรณ์แล้ว</value>
+  </data>
 </root>

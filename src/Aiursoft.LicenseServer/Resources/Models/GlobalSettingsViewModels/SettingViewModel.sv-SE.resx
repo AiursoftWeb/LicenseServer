@@ -18,23 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allowed extensions" xml:space="preserve">
-    <value>Tillåtna filändelser</value>
-  </data>
-  <data name="Choice options" xml:space="preserve">
-    <value>Valmöjligheter</value>
-  </data>
-  <data name="Default value" xml:space="preserve">
-    <value>Standardvärde</value>
-  </data>
   <data name="Description" xml:space="preserve">
     <value>Beskrivning</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
     <value>Är konfigurerad</value>
-  </data>
-  <data name="Is overridden by config" xml:space="preserve">
-    <value>Åsidosatt av konfiguration</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Nyckel</value>
@@ -61,4 +49,16 @@
     <value>Värde</value>
   </data>
 
+  <data name="Allowed Extensions" xml:space="preserve">
+    <value>Tillåtna filändelser</value>
+  </data>
+  <data name="Choice Options" xml:space="preserve">
+    <value>Valalternativ</value>
+  </data>
+  <data name="Default Value" xml:space="preserve">
+    <value>Standardvärde</value>
+  </data>
+  <data name="Is Overridden By Config" xml:space="preserve">
+    <value>Åsidosatt av konfiguration</value>
+  </data>
 </root>

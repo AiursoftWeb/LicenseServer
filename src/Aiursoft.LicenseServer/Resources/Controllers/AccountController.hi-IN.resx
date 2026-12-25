@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Invalid login attempt. Please check username and password." xml:space="preserve">
+  <data name="Error from external provider: {0}" xml:space="preserve">
+    <value>बाहरी प्रदाता से त्रुटि: {0}</value>
+  </data>
+  <data name="Failed to associate external login. The user may not exist locally." xml:space="preserve">
+    <value>बाहरी लॉगिन संबद्ध करने में विफल। उपयोगकर्ता स्थानीय रूप से मौजूद नहीं हो सकता है।</value>
+  </data>
+  <data name="Invalid login attempt. Please check username and password." xml:space="preserve">
     <value>अमान्य लॉगिन प्रयास। कृपया उपयोगकर्ता नाम और पासवर्ड जांचें।</value>
   </data>
   <data name="The username already exists. Please try another username." xml:space="preserve">

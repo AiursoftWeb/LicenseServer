@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Una licenza già emessa non può essere restituita all&apos;inventario. Utilizzare invece Revoked o Refunded.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Impossibile associare una licenza di magazzino non emessa. Emettere prima la licenza.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Non è stato possibile revocare e sostituire questa licenza.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Questa licenza non è associata ad alcun account.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Codice di attivazione emesso correttamente.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Stato e limiti della licenza aggiornati.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Ripristinati {0} dispositivi attivi associati.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Dispositivo rimosso.</value>
+  </data>
 </root>

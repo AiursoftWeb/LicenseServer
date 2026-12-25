@@ -43,7 +43,7 @@ public class ErrorController : Controller
                 model.PageTitle = "Internal Server Error";
                 break;
             default:
-                model.PageTitle = $"Error {code}";
+                model.PageTitle = "Error";
                 break;
         }
 

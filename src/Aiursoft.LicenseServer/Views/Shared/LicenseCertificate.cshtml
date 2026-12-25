@@ -2,11 +2,15 @@
 @model Aiursoft.LicenseServer.Models.MyLicensesViewModels.CertificateViewModel
 @{
     Layout = null;
+    var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
     var issuedDateText = Model.IssuedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
     var supportExpiryText = Model.SupportExpiresAtUtc?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    var displaySupportExpiryText = isRtl && !string.IsNullOrWhiteSpace(supportExpiryText)
+        ? $"\u2066{supportExpiryText}\u2069"
+        : supportExpiryText;
 }
 <!DOCTYPE html>
-<html lang="@CultureInfo.CurrentUICulture.Name">
+<html lang="@CultureInfo.CurrentUICulture.Name" dir="@(isRtl ? "rtl" : "ltr")">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,7 +23,7 @@
     <header class="coa-toolbar" role="toolbar" aria-label="@Localizer["Certificate controls"]">
         <div class="coa-toolbar-group">
             <a href="@Model.BackUrl" class="coa-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                <svg class="coa-back-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
                 <span>@(Model.BackLabel switch { "Back to Checkout" => Localizer["Back to Checkout"], "Back to License Details" => Localizer["Back to License Details"], "Back to My Licenses" => Localizer["Back to My Licenses"], _ => Localizer["Back"] })</span>
             </a>
             <button type="button" class="coa-btn" id="coaCopyKeyBtn" data-key="@Model.FormattedCode" data-label-default="@Localizer["Copy Key"]" data-label-copied="@Localizer["Copied!"]">
@@ -84,7 +88,7 @@
                 <img src="~/images/anduinos-logo.svg" asp-append-version="true" alt="" class="coa-watermark" aria-hidden="true" />
 
                 @* Layer 4: Iridescent Holographic Security Ribbon *@
-                <div class="coa-holo-ribbon" aria-hidden="true">
+                <div class="coa-holo-ribbon" dir="ltr" aria-hidden="true">
                     <div class="coa-holo-microtext">ANDUINOS 2 PRO &bull; GENUINE &bull; AIURSOFT LIMITED &bull; ANDUINOS 2 PRO &bull; GENUINE</div>
                 </div>
 
@@ -105,7 +109,7 @@
                                  class="coa-brand-logo" />
                             <div>
                                 <div class="coa-kicker">@Localizer["Certificate of Authenticity"]</div>
-                                <div class="coa-title-row">
+                                <div class="coa-title-row" dir="ltr">
                                     <h1 class="coa-title">AnduinOS 2</h1>
                                     <span class="coa-pro-pill">Pro</span>
                                 </div>
@@ -113,20 +117,20 @@
                         </div>
 
                         <div class="coa-registry">
-                            <div class="coa-reg-no">@Model.CertificateNumber</div>
-                            <div class="coa-reg-date">@issuedDateText</div>
+                            <div class="coa-reg-no" dir="ltr">@Model.CertificateNumber</div>
+                            <div class="coa-reg-date" dir="ltr">@issuedDateText</div>
                         </div>
                     </div>
 
                     @* Center Hero Vault: Product Key & Code 128B Barcode *@
                     <section class="coa-vault" aria-label="@Localizer["Product Key"]">
                         <div class="coa-vault-label">@Localizer["Product Key"]</div>
-                        <div class="coa-key-display">@Model.FormattedCode</div>
-                        <div class="coa-barcode-wrap">
+                        <div class="coa-key-display" dir="ltr">@Model.FormattedCode</div>
+                        <div class="coa-barcode-wrap" dir="ltr">
                             @Html.Raw(Model.BarcodeSvg)
                         </div>
                         <div class="coa-vault-foot">
-                            <span>@Model.CertificateNumber &middot; @Model.VerificationDigest</span>
+                            <span class="coa-vault-serial" dir="ltr">@Model.CertificateNumber &middot; @Model.VerificationDigest</span>
                             <span>@Localizer["Activate once inside AnduinOS 2 Pro setup or About AnduinOS — works offline forever"]</span>
                         </div>
                     </section>
@@ -136,7 +140,14 @@
                         <div class="coa-spec-cell">
                             <div class="coa-spec-label">@Localizer["Licensed To"]</div>
                             <div class="coa-spec-value">
-                                @(!string.IsNullOrWhiteSpace(Model.HolderName) ? Model.HolderName : Localizer["Authorized Holder"].Value)
+                                @if (!string.IsNullOrWhiteSpace(Model.HolderName))
+                                {
+                                    <bdi>@Model.HolderName</bdi>
+                                }
+                                else
+                                {
+                                    @Localizer["Authorized Holder"]
+                                }
                             </div>
                         </div>
 
@@ -150,9 +161,9 @@
                         <div class="coa-spec-cell">
                             <div class="coa-spec-label">@Localizer["Official Support"]</div>
                             <div class="coa-spec-value">
-                                @if (!string.IsNullOrWhiteSpace(supportExpiryText))
+                                @if (!string.IsNullOrWhiteSpace(displaySupportExpiryText))
                                 {
-                                    @Localizer["Through {0}", supportExpiryText]
+                                    @Localizer["Through {0}", displaySupportExpiryText]
                                 }
                                 else
                                 {
@@ -196,8 +207,8 @@
                                           stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
                                     <path d="M12 22 C24 20, 35 20, 44 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
                                 </svg>
-                                <div class="coa-issuer-name">AIURSOFT LIMITED</div>
-                                <div class="coa-issuer-meta">Anduin Xue &middot; @Localizer["Founder, AnduinOS"]</div>
+                                <div class="coa-issuer-name" dir="ltr">AIURSOFT LIMITED</div>
+                                <div class="coa-issuer-meta"><bdi>Anduin Xue</bdi> &middot; @Localizer["Founder, AnduinOS"]</div>
                             </div>
                         </div>
 
@@ -208,7 +219,7 @@
                                rel="noopener noreferrer">
                                 <div class="coa-qr-caption">
                                     <strong>@Localizer["Download AnduinOS"]</strong>
-                                    <span>anduinos.com</span>
+                                    <span dir="ltr">anduinos.com</span>
                                     <span>@Localizer["Scan to download ISO"]</span>
                                 </div>
                                 @Html.Raw(Model.DownloadQrSvg)
@@ -220,7 +231,7 @@
                                rel="noopener noreferrer">
                                 <div class="coa-qr-caption">
                                     <strong>@Localizer["Manage & Verify"]</strong>
-                                    <span>licenses.anduinos.com</span>
+                                    <span dir="ltr">licenses.anduinos.com</span>
                                     <span>@Localizer["Scan for portal & support"]</span>
                                 </div>
                                 @Html.Raw(Model.VerificationQrSvg)
@@ -237,11 +248,11 @@
             @* Cut-out 70mm x 21mm Case Sticker + Minimal Notes *@
             <section class="coa-cutout-section" aria-label="@Localizer["Cut-out Case Label"]">
                 <div class="coa-cut-line">
-                    <span>&#9986; @Localizer["Case Label · 70mm × 21mm"]</span>
+                    <span><span aria-hidden="true">&#9986;</span> @Localizer["Case Label · 70mm × 21mm"]</span>
                 </div>
 
                 <div class="coa-cutout-row">
-                    <div class="coa-sticker">
+                    <div class="coa-sticker" dir="ltr">
                         <div class="coa-sticker-holo" aria-hidden="true"></div>
                         <div class="coa-sticker-main">
                             <div class="coa-sticker-top">

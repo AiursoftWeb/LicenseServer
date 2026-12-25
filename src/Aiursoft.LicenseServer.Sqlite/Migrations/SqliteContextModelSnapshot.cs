@@ -51,6 +51,10 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                         .HasMaxLength(256)
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("CustomerLocale")
+                        .HasMaxLength(16)
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("DeliveryEmailError")
                         .HasMaxLength(500)
                         .HasColumnType("TEXT");

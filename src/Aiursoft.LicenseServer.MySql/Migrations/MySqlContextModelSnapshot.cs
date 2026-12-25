@@ -58,6 +58,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .HasMaxLength(256)
                         .HasColumnType("varchar(256)");
 
+                    b.Property<string>("CustomerLocale")
+                        .HasMaxLength(16)
+                        .HasColumnType("varchar(16)");
+
                     b.Property<string>("DeliveryEmailError")
                         .HasMaxLength(500)
                         .HasColumnType("varchar(500)");

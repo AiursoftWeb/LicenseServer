@@ -433,6 +433,7 @@ public class PaddleWebhookService(
 
     public async Task<OrderRetryFulfillmentResult> ResendOrderEmailAsync(
         int orderId,
+        string? localeOverride = null,
         CancellationToken cancellationToken = default)
     {
         var order = await db.CommerceOrders
@@ -462,6 +463,12 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, "No active issued license codes are attached to this order.");
         }
 
+        var normalizedOverride = OrderEmailService.NormalizeLocale(localeOverride);
+        if (!string.IsNullOrWhiteSpace(normalizedOverride))
+        {
+            order.CustomerLocale = normalizedOverride;
+        }
+
         var result = await orderEmailService.TrySendOrderFulfillmentEmailAsync(
             order,
             orderLicenseCodes,
@@ -469,8 +476,9 @@ public class PaddleWebhookService(
         order.UpdatedAtUtc = DateTime.UtcNow;
         await db.SaveChangesAsync(cancellationToken);
 
+        var effectiveLocale = OrderEmailService.NormalizeLocale(order.CustomerLocale) ?? "en-US";
         return result.Sent
-            ? new OrderRetryFulfillmentResult(true, $"Activation email sent to {order.CustomerEmail}.")
+            ? new OrderRetryFulfillmentResult(true, $"Activation email sent to {order.CustomerEmail} ({effectiveLocale}).")
             : new OrderRetryFulfillmentResult(false, result.ErrorMessage ?? "Failed to send activation email.");
     }
 
@@ -538,6 +546,10 @@ public class PaddleWebhookService(
                             ?? "USD").ToUpperInvariant();
         var billingCountry = (GetString(address, "country_code")
                               ?? GetString(billingDetails, "country_code"))?.ToUpperInvariant();
+        var customerLocale = OrderEmailService.NormalizeLocale(
+            GetString(customData, "ui_locale")
+            ?? GetString(customData, "locale")
+            ?? GetString(customer, "locale"));
         var claimTokenHash = ComputeClaimTokenHash(GetString(customData, "claim_token"));
 
         var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);
@@ -571,9 +583,19 @@ public class PaddleWebhookService(
             }
         }
 
-        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId))
+        if ((string.IsNullOrWhiteSpace(customerEmail) || string.IsNullOrWhiteSpace(customerLocale)) &&
+            !string.IsNullOrWhiteSpace(customerId))
         {
-            customerEmail = await paddleApiClient.GetCustomerEmailAsync(settings, customerId, cancellationToken);
+            var customerProfile = await paddleApiClient.GetCustomerAsync(settings, customerId, cancellationToken);
+            if (string.IsNullOrWhiteSpace(customerEmail))
+            {
+                customerEmail = customerProfile?.Email;
+            }
+
+            if (string.IsNullOrWhiteSpace(customerLocale))
+            {
+                customerLocale = OrderEmailService.NormalizeLocale(customerProfile?.Locale);
+            }
         }
 
         if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(buyerUser?.Email))
@@ -617,6 +639,7 @@ public class PaddleWebhookService(
                     UserId = buyerUser?.Id,
                     CustomerEmail = customerEmail,
                     BillingCountry = billingCountry,
+                    CustomerLocale = customerLocale,
                     CurrencyCode = currencyCode,
                     SubtotalMinor = subtotalMinor,
                     DiscountMinor = discountMinor,
@@ -648,14 +671,14 @@ public class PaddleWebhookService(
                                  o.ProviderTransactionId == transactionId,
                             cancellationToken);
                     ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                        invoiceNumber, customerEmail, billingCountry, feeMinor, earningsMinor, buyerUser, now);
+                        invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
                 }
             }
             else
             {
                 order = existingOrder;
                 ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                    invoiceNumber, customerEmail, billingCountry, feeMinor, earningsMinor, buyerUser, now);
+                    invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
             }
 
             // FINANCIAL INVARIANT (MR !77): Canceled is a terminal Paddle transaction state alongside
@@ -724,6 +747,7 @@ public class PaddleWebhookService(
         string? invoiceNumber,
         string? customerEmail,
         string? billingCountry,
+        string? customerLocale,
         long? feeMinor,
         long? earningsMinor,
         User? buyerUser,
@@ -746,6 +770,11 @@ public class PaddleWebhookService(
         if (!string.IsNullOrWhiteSpace(billingCountry) && string.IsNullOrWhiteSpace(order.BillingCountry))
         {
             order.BillingCountry = billingCountry;
+        }
+
+        if (!string.IsNullOrWhiteSpace(customerLocale) && string.IsNullOrWhiteSpace(order.CustomerLocale))
+        {
+            order.CustomerLocale = customerLocale;
         }
 
         if (feeMinor.HasValue)

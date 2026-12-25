@@ -6,15 +6,24 @@ namespace Aiursoft.LicenseServer.Tests;
 [TestClass]
 public partial class LocalizationQualityTests
 {
-    private static string ResourcesRoot =>
+    private static string SourceRoot =>
         Path.GetFullPath(Path.Combine(
             AppContext.BaseDirectory, "..", "..", "..", "..",
-            "src", "Aiursoft.LicenseServer", "Resources"));
+            "src", "Aiursoft.LicenseServer"));
+
+    private static string ResourcesRoot =>
+        Path.Combine(SourceRoot, "Resources");
 
     private static string ViewsRoot =>
-        Path.GetFullPath(Path.Combine(
-            AppContext.BaseDirectory, "..", "..", "..", "..",
-            "src", "Aiursoft.LicenseServer", "Views"));
+        Path.Combine(SourceRoot, "Views");
+
+    private static readonly string[] Expected28Locales =
+    [
+        "ar-SA", "da-DK", "de-DE", "el-GR", "en-GB", "es-ES", "fi-FI",
+        "fr-FR", "hi-IN", "hr-HR", "id-ID", "it-IT", "ja-JP", "ko-KR",
+        "nl-NL", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sv-SE",
+        "th-TH", "tr-TR", "uk-UA", "vi-VN", "zh-CN", "zh-HK", "zh-TW"
+    ];
 
     private static readonly HashSet<string> CjkLocales =
     [
@@ -400,6 +409,384 @@ public partial class LocalizationQualityTests
         Assert.AreEqual(0, violations.Count, "Case-only Localizer key mismatches found:\n" + string.Join("\n", violations));
     }
 
+    private static string UnescapeCSharpString(string raw) =>
+        raw.Replace("\\\"", "\"")
+            .Replace("\\'", "'")
+            .Replace("\\n", "\n")
+            .Replace("\\\\", "\\");
+
+    private static Dictionary<string, string> LoadResxMap(string resxPath)
+    {
+        var doc = XDocument.Load(resxPath);
+        return doc.Root!.Elements("data")
+            .Where(e => !string.IsNullOrWhiteSpace(e.Attribute("name")?.Value))
+            .GroupBy(e => e.Attribute("name")!.Value, StringComparer.Ordinal)
+            .ToDictionary(
+                g => g.Key,
+                g => g.First().Element("value")?.Value ?? string.Empty,
+                StringComparer.Ordinal);
+    }
+
+    private static void AssertKeysExistInAll28Locales(
+        Dictionary<string, HashSet<string>> keysByResourceBase,
+        string scopeDescription)
+    {
+        var missing = new List<string>();
+        foreach (var (resBaseRel, keys) in keysByResourceBase.OrderBy(kv => kv.Key, StringComparer.Ordinal))
+        {
+            if (keys.Count == 0)
+            {
+                continue;
+            }
+
+            foreach (var locale in Expected28Locales)
+            {
+                var resxPath = Path.Combine(ResourcesRoot, $"{resBaseRel}.{locale}.resx");
+                if (!File.Exists(resxPath))
+                {
+                    missing.Add($"[Missing file] {resBaseRel}.{locale}.resx (needed by {keys.Count} keys)");
+                    continue;
+                }
+
+                var map = LoadResxMap(resxPath);
+                var lowerMap = map.Keys
+                    .GroupBy(k => k.ToLowerInvariant(), StringComparer.Ordinal)
+                    .ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
+
+                foreach (var key in keys.OrderBy(k => k, StringComparer.Ordinal))
+                {
+                    if (!map.TryGetValue(key, out var val) || string.IsNullOrWhiteSpace(val))
+                    {
+                        var hint = lowerMap.TryGetValue(key.ToLowerInvariant(), out var actual)
+                            ? $" (case mismatch: resx has '{actual}')"
+                            : string.Empty;
+                        missing.Add($"[{resBaseRel}.{locale}.resx] missing key: {key}{hint}");
+                    }
+                }
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            missing.Count,
+            $"Missing {scopeDescription} across 28 locales ({missing.Count} total):\n" +
+            string.Join("\n", missing.Take(40)));
+    }
+
+    [TestMethod]
+    public void AllLocalizerKeysUsedInSourceExistInAll28Locales()
+    {
+        // Map C# class names in Controllers/Services/Configuration/Authorization to their .resx base path
+        // so typed injections like IStringLocalizer<AppPermissions> or IStringLocalizer<SettingsMap> resolve accurately.
+        var typeToResourceBase = new Dictionary<string, string>(StringComparer.Ordinal);
+        string[] csDirectories = ["Controllers", "Services", "Configuration", "Authorization"];
+        var csFiles = new List<string>();
+        foreach (var dir in csDirectories)
+        {
+            var fullDir = Path.Combine(SourceRoot, dir);
+            if (!Directory.Exists(fullDir))
+            {
+                continue;
+            }
+
+            foreach (var cs in Directory.GetFiles(fullDir, "*.cs", SearchOption.AllDirectories)
+                         .OrderBy(p => p, StringComparer.Ordinal))
+            {
+                csFiles.Add(cs);
+                var relBase = Path.GetRelativePath(SourceRoot, cs).Replace('\\', '/')[..^".cs".Length];
+                var className = Path.GetFileNameWithoutExtension(cs);
+                typeToResourceBase.TryAdd(className, relBase);
+            }
+        }
+
+        var allSourceFiles = new List<(string Path, string DefaultResourceBase)>();
+        foreach (var view in Directory.GetFiles(ViewsRoot, "*.cshtml", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(SourceRoot, view).Replace('\\', '/');
+            if (rel.EndsWith("_ViewImports.cshtml", StringComparison.Ordinal) ||
+                rel.EndsWith("_ViewStart.cshtml", StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            allSourceFiles.Add((view, rel[..^".cshtml".Length]));
+        }
+
+        foreach (var viewCs in Directory.GetFiles(ViewsRoot, "*.cs", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(SourceRoot, viewCs).Replace('\\', '/');
+            allSourceFiles.Add((viewCs, rel[..^".cs".Length]));
+        }
+
+        foreach (var cs in csFiles)
+        {
+            var rel = Path.GetRelativePath(SourceRoot, cs).Replace('\\', '/');
+            allSourceFiles.Add((cs, rel[..^".cs".Length]));
+        }
+
+        var keysByResourceBase = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+        foreach (var (sourcePath, defaultResBase) in allSourceFiles)
+        {
+            var content = File.ReadAllText(sourcePath);
+
+            // Resolve typed IStringLocalizer<TargetType> varName declarations in this file.
+            var varToResourceBase = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (Match inj in TypedLocalizerDeclRegex().Matches(content))
+            {
+                var targetType = inj.Groups[1].Value;
+                var varName = inj.Groups[2].Value;
+                if (typeToResourceBase.TryGetValue(targetType, out var resolvedBase))
+                {
+                    varToResourceBase[varName] = resolvedBase;
+                }
+            }
+
+            foreach (Match call in AnyLocalizerKeyRegex().Matches(content))
+            {
+                var varName = call.Groups[1].Value;
+                var key = UnescapeCSharpString(call.Groups[2].Value);
+                if (string.IsNullOrEmpty(key))
+                {
+                    continue;
+                }
+
+                var targetBase = varToResourceBase.GetValueOrDefault(varName, defaultResBase);
+                if (!keysByResourceBase.TryGetValue(targetBase, out var set))
+                {
+                    set = new HashSet<string>(StringComparer.Ordinal);
+                    keysByResourceBase[targetBase] = set;
+                }
+
+                set.Add(key);
+            }
+        }
+
+        Assert.IsGreaterThanOrEqualTo(
+            40,
+            keysByResourceBase.Count,
+            "Expected auto-discovery to cover Views, Controllers, Services, Configuration, and Authorization.");
+        AssertKeysExistInAll28Locales(keysByResourceBase, "Localizer[...] keys");
+    }
+
+    [TestMethod]
+    public void AllModelDataAnnotationsKeysExistInAll28Locales()
+    {
+        var modelsRoot = Path.Combine(SourceRoot, "Models");
+        var keysByResourceBase = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+
+        foreach (var modelCs in Directory.GetFiles(modelsRoot, "*.cs", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var content = File.ReadAllText(modelCs);
+            var keys = new HashSet<string>(StringComparer.Ordinal);
+            foreach (Match m in ModelDataAnnotationKeyRegex().Matches(content))
+            {
+                var raw = m.Groups[1].Success ? m.Groups[1].Value : m.Groups[2].Value;
+                var key = UnescapeCSharpString(raw);
+                if (!string.IsNullOrWhiteSpace(key))
+                {
+                    keys.Add(key);
+                }
+            }
+
+            if (keys.Count > 0)
+            {
+                var relBase = Path.GetRelativePath(SourceRoot, modelCs).Replace('\\', '/')[..^".cs".Length];
+                keysByResourceBase[relBase] = keys;
+            }
+        }
+
+        Assert.IsGreaterThanOrEqualTo(25, keysByResourceBase.Count, "Expected full Models DataAnnotations coverage.");
+        AssertKeysExistInAll28Locales(keysByResourceBase, "Model DataAnnotations ([Display]/[ErrorMessage]) keys");
+    }
+
+    [TestMethod]
+    public void AllDynamicPageTitlesAndNavBarLabelsExistInAll28Locales()
+    {
+        var dynamicKeys = new HashSet<string>(StringComparer.Ordinal);
+        foreach (var cs in Directory.GetFiles(SourceRoot, "*.cs", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(SourceRoot, cs).Replace('\\', '/');
+            if (rel.StartsWith("obj/", StringComparison.Ordinal) ||
+                rel.StartsWith("bin/", StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            var content = File.ReadAllText(cs);
+            foreach (Match m in DynamicTitleOrNavRegex().Matches(content))
+            {
+                var key = UnescapeCSharpString(m.Groups[1].Value);
+                if (!string.IsNullOrWhiteSpace(key))
+                {
+                    dynamicKeys.Add(key);
+                }
+            }
+        }
+
+        Assert.IsGreaterThanOrEqualTo(30, dynamicKeys.Count, "Expected dynamic PageTitle and RenderInNavBar keys.");
+        var keysByResourceBase = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal)
+        {
+            ["Services/ViewModelArgsInjector"] = dynamicKeys
+        };
+        AssertKeysExistInAll28Locales(keysByResourceBase, "dynamic PageTitle / RenderInNavBar keys");
+    }
+
+    [TestMethod]
+    public void EveryResourceGroupHasExact28LocalesAndNoDuplicateKeys()
+    {
+        var expectedSet = Expected28Locales.ToHashSet(StringComparer.Ordinal);
+        var groups = new Dictionary<string, HashSet<string>>(StringComparer.Ordinal);
+        var violations = new List<string>();
+
+        foreach (var file in Directory.GetFiles(ResourcesRoot, "*.resx", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(ResourcesRoot, file).Replace('\\', '/');
+            var m = LocaleSuffixRegex().Match(rel);
+            if (!m.Success)
+            {
+                violations.Add($"[Invalid locale filename] {rel}");
+                continue;
+            }
+
+            var locale = m.Groups[1].Value;
+            if (!expectedSet.Contains(locale))
+            {
+                violations.Add($"[Unexpected locale '{locale}'] {rel}");
+                continue;
+            }
+
+            var baseRel = rel[..m.Index];
+            if (!groups.TryGetValue(baseRel, out var locs))
+            {
+                locs = new HashSet<string>(StringComparer.Ordinal);
+                groups[baseRel] = locs;
+            }
+
+            locs.Add(locale);
+
+            var doc = XDocument.Load(file);
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var data in doc.Root!.Elements("data"))
+            {
+                var key = data.Attribute("name")?.Value;
+                if (!string.IsNullOrWhiteSpace(key) && !seen.Add(key))
+                {
+                    violations.Add($"[Duplicate key (case-insensitive MSB3568)] {rel} :: {key}");
+                }
+            }
+        }
+
+        foreach (var (baseRel, locs) in groups.OrderBy(kv => kv.Key, StringComparer.Ordinal))
+        {
+            var missingLocs = Expected28Locales.Where(l => !locs.Contains(l)).ToList();
+            if (missingLocs.Count > 0)
+            {
+                violations.Add($"[Incomplete group {locs.Count}/28] {baseRel} missing: {string.Join(", ", missingLocs)}");
+            }
+        }
+
+        Assert.IsGreaterThanOrEqualTo(80, groups.Count, "Expected full 80+ resource groups.");
+        Assert.AreEqual(
+            0,
+            violations.Count,
+            $"Resource group completeness / duplicate-key violations ({violations.Count} total):\n" +
+            string.Join("\n", violations.Take(30)));
+    }
+
+    [TestMethod]
+    public void NoOrphanResxFilesWithoutMatchingSourceFile()
+    {
+        var orphans = new List<string>();
+        foreach (var file in Directory.GetFiles(ResourcesRoot, "*.resx", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(ResourcesRoot, file).Replace('\\', '/');
+            var m = LocaleSuffixRegex().Match(rel);
+            if (!m.Success)
+            {
+                continue;
+            }
+
+            var baseRel = rel[..m.Index];
+            if (baseRel.StartsWith("Views/", StringComparison.Ordinal))
+            {
+                var viewPath = Path.Combine(SourceRoot, $"{baseRel}.cshtml");
+                if (!File.Exists(viewPath))
+                {
+                    orphans.Add(rel);
+                }
+            }
+            else if (baseRel.StartsWith("Controllers/", StringComparison.Ordinal) ||
+                     baseRel.StartsWith("Services/", StringComparison.Ordinal) ||
+                     baseRel.StartsWith("Models/", StringComparison.Ordinal) ||
+                     baseRel.StartsWith("Configuration/", StringComparison.Ordinal) ||
+                     baseRel.StartsWith("Authorization/", StringComparison.Ordinal))
+            {
+                var csPath = Path.Combine(SourceRoot, $"{baseRel}.cs");
+                if (!File.Exists(csPath))
+                {
+                    orphans.Add(rel);
+                }
+            }
+            else
+            {
+                orphans.Add(rel);
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            orphans.Count,
+            "Orphan .resx files with no matching source file:\n" + string.Join("\n", orphans.Take(30)));
+    }
+
+    [TestMethod]
+    public void SiteBrandNameIsConsistentAcrossAll28Locales()
+    {
+        const string brandKey = "AnduinOS License Center";
+        string[] brandResourceBases =
+        [
+            "Views/Home/Index",
+            "Views/Buy/Index",
+            "Views/Dashboard/Index",
+            "Views/Shared/Components/MarketingFooter/Default",
+            "Services/ViewModelArgsInjector",
+            "Services/Commerce/OrderEmailService"
+        ];
+
+        var mismatches = new List<string>();
+        foreach (var locale in Expected28Locales)
+        {
+            var values = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (var baseRel in brandResourceBases)
+            {
+                var path = Path.Combine(ResourcesRoot, $"{baseRel}.{locale}.resx");
+                var doc = XDocument.Load(path);
+                var val = doc.Root!.Elements("data")
+                    .FirstOrDefault(e => e.Attribute("name")?.Value == brandKey)
+                    ?.Element("value")?.Value ?? "<MISSING>";
+                values[baseRel] = val;
+            }
+
+            if (values.Values.Distinct(StringComparer.Ordinal).Count() > 1)
+            {
+                var summary = string.Join(", ", values.Select(kv => $"{kv.Key}='{kv.Value}'"));
+                mismatches.Add($"[{locale}] {summary}");
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            mismatches.Count,
+            "Inconsistent localized 'AnduinOS License Center' brand name across views/services:\n" +
+            string.Join("\n", mismatches));
+    }
+
     [GeneratedRegex(@"\.([a-z]{2}-[A-Z]{2})\.resx$")]
     private static partial Regex LocaleSuffixRegex();
 
@@ -459,4 +846,16 @@ public partial class LocalizationQualityTests
 
     [GeneratedRegex(@"Localizer\[\s*""((?:\\.|[^""\\])*)""\s*(?:,|\])")]
     private static partial Regex ViewLocalizerKeyRegex();
+
+    [GeneratedRegex(@"IStringLocalizer<([A-Za-z_][A-Za-z0-9_]*)>\s+([A-Za-z_][A-Za-z0-9_]*)")]
+    private static partial Regex TypedLocalizerDeclRegex();
+
+    [GeneratedRegex(@"\b([A-Za-z_]?[A-Za-z0-9_]*[Ll]ocalizer)\[\s*""((?:\\.|[^""\\])*)""\s*(?:,|\])")]
+    private static partial Regex AnyLocalizerKeyRegex();
+
+    [GeneratedRegex(@"(?:Display\s*\([^)]*Name\s*=\s*""((?:\\.|[^""\\])*)""|ErrorMessage\s*=\s*""((?:\\.|[^""\\])*)"")")]
+    private static partial Regex ModelDataAnnotationKeyRegex();
+
+    [GeneratedRegex(@"(?:PageTitle|NavGroupName|CascadedLinksGroupName|LinkText)\s*=\s*""((?:\\.|[^""\\])*)""")]
+    private static partial Regex DynamicTitleOrNavRegex();
 }

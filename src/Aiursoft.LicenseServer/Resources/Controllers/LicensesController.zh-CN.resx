@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>已签发的许可证无法退回库存，请改用“已吊销”或“已退款”。</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>无法绑定未发行的库存许可证。请先发行该许可证。</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>无法吊销并替换此许可证。</value>
   </data>
@@ -64,4 +61,16 @@
     <value>该许可证未绑定到任何账户。</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>激活码已成功签发。</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>许可状态与设备上限已更新。</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>已重置 {0} 台已绑定的活跃设备。</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>设备已移除。</value>
+  </data>
 </root>

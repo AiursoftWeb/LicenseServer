@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Een reeds uitgegeven licentie kan niet naar de voorraad worden teruggevoerd. Gebruik in plaats daarvan Geannuleerd of Gerestitueerd.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Een niet-uitgegeven voorraadlicentie kan niet worden gekoppeld. Geef de licentie eerst uit.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Kon deze licentie niet intrekken en vervangen.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Dit licentie is niet gekoppeld aan een account.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Activatiecode succesvol uitgegeven.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Licentiestatus en limieten bijgewerkt.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} actieve gekoppelde apparaat/apparaten gereset.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Apparaat verwijderd.</value>
+  </data>
 </root>

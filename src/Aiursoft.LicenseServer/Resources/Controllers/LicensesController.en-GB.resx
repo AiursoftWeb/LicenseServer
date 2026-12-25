@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>An already issued licence cannot be returned to stock. Use Revoked or Refunded instead.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Cannot bind an unissued stock licence. Issue the licence first.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Could not revoke and replace this licence.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>This licence is not bound to any account.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Activation code issued successfully.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Licence status and limits updated.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Reset {0} active bound device(s).</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Device removed.</value>
+  </data>
 </root>

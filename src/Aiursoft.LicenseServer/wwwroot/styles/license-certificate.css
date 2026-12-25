@@ -14,7 +14,7 @@
     --coa-violet: #7c3aed;
     --coa-border: #bfdbfe;
     --coa-border-strong: #1d4ed8;
-    --coa-font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+    --coa-font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", "Noto Sans Arabic", "Noto Sans Devanagari", "Noto Sans Thai", "Noto Sans CJK SC", "Noto Sans JP", sans-serif;
     --coa-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 }
 
@@ -622,7 +622,6 @@ body {
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 0.12em;
-    text-transform: uppercase;
 }
 
 .coa-cut-line::before,
@@ -819,16 +818,91 @@ body {
     color: #64748b;
 }
 
+/* ---------- Right-to-Left (RTL) Support (e.g., Arabic ar-SA) ---------- */
+
+[dir="rtl"] .coa-back-arrow {
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .coa-certificate {
+    padding: 24px 58px 20px 28px;
+}
+
+[dir="rtl"] .coa-watermark {
+    left: 48%;
+}
+
+[dir="rtl"] .coa-holo-ribbon {
+    left: auto;
+    right: 16px;
+}
+
+[dir="rtl"] .coa-title-row {
+    justify-content: flex-end;
+}
+
+[dir="rtl"] .coa-registry,
+[dir="rtl"] .coa-qr-caption {
+    text-align: left;
+}
+
+/* Preserve cursive Arabic ligatures, Devanagari shirorekha/matras, and Thai tone marks:
+   positive letter-spacing fractures connected scripts into detached glyphs. */
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-sandbox-banner,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-kicker,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-subtitle,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-vault-label,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-vault-foot,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-spec-label,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-cut-line,
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-notes-title {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-vault-foot {
+    font-family: var(--coa-font-sans);
+}
+
+:is([dir="rtl"], :lang(hi), :lang(th)) .coa-vault-serial {
+    font-family: var(--coa-font-mono);
+    letter-spacing: 0.05em;
+}
+
+[dir="rtl"] .coa-issuer-name {
+    text-align: right;
+}
+
 /* ---------- Responsive Screen Layout (Never apply vertical stacking when printing!) ---------- */
 
 @media screen and (max-width: 780px) {
     .coa-certificate {
-        padding: 18px 16px 16px 46px;
+        padding: 18px 16px 16px 38px;
+    }
+
+    [dir="rtl"] .coa-certificate {
+        padding: 18px 38px 16px 16px;
+    }
+
+    .coa-holo-ribbon {
+        left: 10px;
+        width: 18px;
+    }
+
+    [dir="rtl"] .coa-holo-ribbon {
+        left: auto;
+        right: 10px;
+    }
+
+    .coa-vault {
+        padding: 16px 14px 12px;
     }
 
     .coa-key-display {
-        font-size: 20px;
-        letter-spacing: 0.08em;
+        font-size: clamp(14px, 4.3vw, 20px);
+        letter-spacing: 0.05em;
+        word-break: normal;
+        overflow-wrap: break-word;
     }
 
     .coa-specs {
@@ -845,9 +919,18 @@ body {
         text-align: left;
     }
 
+    [dir="rtl"] .coa-registry {
+        text-align: right;
+    }
+
     .coa-qr-group {
         flex-wrap: wrap;
         width: 100%;
+    }
+
+    .coa-qr-block {
+        flex: 1 1 220px;
+        justify-content: space-between;
     }
 }
 
@@ -922,6 +1005,10 @@ body {
         display: flex;
         flex-direction: column;
         padding: 26px 34px 20px 64px;
+    }
+
+    [dir="rtl"] .coa-certificate {
+        padding: 26px 64px 20px 34px;
     }
 
     .coa-content {
@@ -1043,9 +1130,18 @@ body {
         padding: 16px 18px 14px 48px;
     }
 
+    [dir="rtl"] .coa-certificate {
+        padding: 16px 48px 14px 18px;
+    }
+
     .coa-holo-ribbon {
         left: 12px;
         width: 20px;
+    }
+
+    [dir="rtl"] .coa-holo-ribbon {
+        left: auto;
+        right: 12px;
     }
 
     .coa-brand-logo {

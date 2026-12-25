@@ -73,6 +73,9 @@ public class CommerceOrder
     public string? BillingCountry { get; set; }
 
     [MaxLength(16)]
+    public string? CustomerLocale { get; set; }
+
+    [MaxLength(16)]
     public string CurrencyCode { get; set; } = "USD";
 
     public long SubtotalMinor { get; set; }

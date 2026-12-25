@@ -68,6 +68,7 @@ public class LicenseCertificateTests : TestBase
 
     protected override string[] ServerArguments =>
     [
+        $"applicationName={typeof(Startup).Assembly.GetName().Name}",
         "GlobalSettings:Paddle_Enabled=True",
         "GlobalSettings:Paddle_Environment=Live",
         $"GlobalSettings:Paddle_ClientToken={TestClientToken}",
@@ -342,5 +343,50 @@ public class LicenseCertificateTests : TestBase
         // 3. Signed-in user visiting plain /MyLicenses does not auto-open the modal
         var normalHtml = await (await Http.GetAsync("/MyLicenses")).Content.ReadAsStringAsync();
         Assert.Contains("id=\"redeemCodeModal\" data-lp-auto-open=\"false\"", normalHtml);
+    }
+
+    [TestMethod]
+    public async Task TestArabicCertificateRendersRtlDocumentWithLtrKeyIsolation()
+    {
+        await LoginAsAdmin();
+
+        LicenseCode giftLicense;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var admin = await db.Users.SingleAsync(u => u.UserName == "admin");
+
+            giftLicense = await licenseService.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Gift,
+                issuedByUserId: admin.Id,
+                ownerUserId: null,
+                recipientNote: "Arabic RTL Holder",
+                issueReason: "RTL COA test",
+                ipAddress: "127.0.0.1");
+        }
+
+        using var req = new HttpRequestMessage(HttpMethod.Get, $"/Licenses/Certificate/{giftLicense.Id}");
+        req.Headers.AcceptLanguage.ParseAdd("ar-SA");
+        using var resp = await Http.SendAsync(req);
+        Assert.AreEqual(HttpStatusCode.OK, resp.StatusCode);
+
+        var html = await resp.Content.ReadAsStringAsync();
+        Assert.Contains("<html lang=\"ar-SA\" dir=\"rtl\">", html, StringComparison.Ordinal);
+        Assert.Contains("<div class=\"coa-key-display\" dir=\"ltr\">", html, StringComparison.Ordinal);
+        Assert.Contains("<div class=\"coa-sticker\" dir=\"ltr\">", html, StringComparison.Ordinal);
+        Assert.Contains("<bdi>Arabic RTL Holder</bdi>", html, StringComparison.Ordinal);
+        Assert.Contains("<bdi>Anduin Xue</bdi>", html, StringComparison.Ordinal);
+        Assert.Contains("شهادة الأصالة", html, StringComparison.Ordinal);
+        Assert.Contains("شهادة أصالة AnduinOS 2 Pro", html, StringComparison.Ordinal);
+
+        // Verify Hindi (hi-IN) renders lang="hi-IN" so CSS disables letter-spacing on Devanagari headings.
+        using var hiReq = new HttpRequestMessage(HttpMethod.Get, $"/Licenses/Certificate/{giftLicense.Id}");
+        hiReq.Headers.AcceptLanguage.ParseAdd("hi-IN");
+        using var hiResp = await Http.SendAsync(hiReq);
+        Assert.AreEqual(HttpStatusCode.OK, hiResp.StatusCode);
+        var hiHtml = await hiResp.Content.ReadAsStringAsync();
+        Assert.Contains("<html lang=\"hi-IN\" dir=\"ltr\">", hiHtml, StringComparison.Ordinal);
+        Assert.Contains("प्रामाणिकता प्रमाण पत्र", hiHtml, StringComparison.Ordinal);
     }
 }
