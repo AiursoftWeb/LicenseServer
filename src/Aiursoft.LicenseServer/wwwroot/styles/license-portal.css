@@ -989,7 +989,7 @@
 
 .lp-navbar-inner .navbar-brand {
     margin-inline-end: 0;
-    min-width: 0;
+    flex-shrink: 0;
 }
 
 .lp-navbar-nav {
@@ -998,6 +998,10 @@
     padding-inline-start: 0;
     align-items: center;
     gap: 0.25rem;
+}
+
+.lp-navbar-nav .nav-link {
+    white-space: nowrap;
 }
 
 .lp-navbar-actions {
@@ -1120,4 +1124,12 @@
 :is([dir="rtl"], :lang(hi), :lang(th)) .pro-buy-cta-btn,
 :is([dir="rtl"], :lang(hi), :lang(th)) .tracking-wider {
     letter-spacing: 0;
+}
+
+:lang(ko) .pro-buy-checklist,
+:lang(ko) .pro-buy-reassurance,
+:lang(ko) .pro-buy-faq-a,
+:lang(ko) .pro-buy-subtitle,
+:lang(ko) .lp-card p {
+    word-break: keep-all;
 }
