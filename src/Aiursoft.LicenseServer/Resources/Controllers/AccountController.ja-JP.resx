@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Invalid login attempt." xml:space="preserve">
+  <data name="Error from external provider: {0}" xml:space="preserve">
+    <value>外部プロバイダーからのエラー: {0}</value>
+  </data>
+  <data name="Failed to associate external login. The user may not exist locally." xml:space="preserve">
+    <value>外部ログインの関連付けに失敗しました。ローカルにユーザーが存在しない可能性があります。</value>
+  </data>
+  <data name="Invalid login attempt." xml:space="preserve">
     <value>無効なログイン試行です。</value>
   </data>
   <data name="Invalid login attempt. Please check username and password." xml:space="preserve">

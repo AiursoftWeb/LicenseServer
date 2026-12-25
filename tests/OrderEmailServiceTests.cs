@@ -1,6 +1,9 @@
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Commerce;
+using Microsoft.Extensions.Localization;
+using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Tests;
 
@@ -152,5 +155,92 @@ public class OrderEmailServiceTests
 
         var unauthenticatedRelay = configured with { Username = "", Password = "" };
         Assert.IsTrue(unauthenticatedRelay.IsConfigured);
+    }
+
+    [TestMethod]
+    public void NormalizeLocale_ShouldMapSupportedTagsAndRejectInvalidInput()
+    {
+        Assert.AreEqual("zh-CN", OrderEmailService.NormalizeLocale("zh-CN"));
+        Assert.AreEqual("zh-CN", OrderEmailService.NormalizeLocale("zh_Hans"));
+        Assert.AreEqual("zh-CN", OrderEmailService.NormalizeLocale("zh-Hans-CN"));
+        Assert.AreEqual("zh-HK", OrderEmailService.NormalizeLocale("zh-HK"));
+        Assert.AreEqual("zh-TW", OrderEmailService.NormalizeLocale("zh-TW"));
+        Assert.AreEqual("zh-TW", OrderEmailService.NormalizeLocale("zh-Hant"));
+        Assert.AreEqual("ja-JP", OrderEmailService.NormalizeLocale("ja"));
+        Assert.AreEqual("ja-JP", OrderEmailService.NormalizeLocale("ja-JP"));
+        Assert.AreEqual("ar-SA", OrderEmailService.NormalizeLocale("ar"));
+        Assert.AreEqual("pt-BR", OrderEmailService.NormalizeLocale("pt-BR"));
+        Assert.AreEqual("pt-PT", OrderEmailService.NormalizeLocale("pt"));
+        Assert.AreEqual("en-GB", OrderEmailService.NormalizeLocale("en-GB"));
+        Assert.AreEqual("en-US", OrderEmailService.NormalizeLocale("en"));
+        Assert.IsNull(OrderEmailService.NormalizeLocale(null));
+        Assert.IsNull(OrderEmailService.NormalizeLocale(""));
+        Assert.IsNull(OrderEmailService.NormalizeLocale("../../etc/passwd"));
+        Assert.IsNull(OrderEmailService.NormalizeLocale("xx-ZZ"));
+    }
+
+    [TestMethod]
+    public void BuildFulfillmentEmail_WithResxLocalizer_ShouldRenderLocalizedZhCnJaJpAndArSaRtl()
+    {
+        var factory = new ResourceManagerStringLocalizerFactory(
+            Options.Create(new LocalizationOptions { ResourcesPath = "Resources" }),
+            NullLoggerFactory.Instance);
+        var localizer = factory.Create(typeof(OrderEmailService));
+
+        var codes = new List<LicenseCode>
+        {
+            new()
+            {
+                Id = 10,
+                Code = "ABCDE12345FGHIJ67890",
+                Status = LicenseCodeStatus.Issued,
+                SupportExpiresAtUtc = new DateTime(2027, 12, 25, 0, 0, 0, DateTimeKind.Utc)
+            }
+        };
+
+        CommerceOrder MakeOrder(string? locale, CommerceEnvironment env = CommerceEnvironment.Live) => new()
+        {
+            Id = 99,
+            Environment = env,
+            Channel = LicenseIssueChannel.Paddle,
+            ProviderTransactionId = "txn_01i18n_test",
+            CustomerEmail = "buyer@example.com",
+            CustomerLocale = locale,
+            Quantity = 1,
+            TotalMinor = 2900,
+            CurrencyCode = "USD",
+            SellerParty = "Paddle",
+            OurLegalEntity = "AIURSOFT LIMITED"
+        };
+
+        // 1. Simplified Chinese (zh-CN)
+        var zhEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("zh-CN"), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("您的 AnduinOS 2 Pro 激活码", zhEmail.Subject);
+        Assert.Contains("lang=\"zh-CN\" dir=\"ltr\"", zhEmail.HtmlBody);
+        Assert.Contains("订单摘要", zhEmail.HtmlBody);
+        Assert.Contains("安装指南", zhEmail.TextBody);
+        Assert.Contains("ABCDE-12345-FGHIJ-67890", zhEmail.HtmlBody);
+
+        // 2. Japanese (ja-JP) with Sandbox prefix
+        var jaEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("ja-JP", CommerceEnvironment.Sandbox), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("[サンドボックステスト] AnduinOS 2 Pro アクティベーションコードのご案内", jaEmail.Subject);
+        Assert.Contains("lang=\"ja-JP\" dir=\"ltr\"", jaEmail.HtmlBody);
+        Assert.Contains("注文概要", jaEmail.HtmlBody);
+        Assert.Contains("インストールガイド", jaEmail.TextBody);
+
+        // 3. Arabic (ar-SA) with full RTL layout and LTR code isolation
+        var arEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("ar-SA"), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("رمز تفعيل AnduinOS 2 Pro الخاص بك", arEmail.Subject);
+        Assert.Contains("lang=\"ar-SA\" dir=\"rtl\"", arEmail.HtmlBody);
+        Assert.Contains("border-right:4px solid #175cd3", arEmail.HtmlBody);
+        Assert.Contains("dir=\"ltr\"", arEmail.HtmlBody);
+        Assert.Contains("ملخص الطلب", arEmail.HtmlBody);
+        Assert.Contains("ABCDE-12345-FGHIJ-67890", arEmail.HtmlBody);
+
+        // 4. Null / unknown locale cleanly falls back to English
+        var enEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder(null), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("Your AnduinOS 2 Pro Activation Code", enEmail.Subject);
+        Assert.Contains("lang=\"en-US\" dir=\"ltr\"", enEmail.HtmlBody);
+        Assert.Contains("Order Summary", enEmail.HtmlBody);
     }
 }

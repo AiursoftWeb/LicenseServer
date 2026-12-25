@@ -14,7 +14,7 @@
     --coa-violet: #7c3aed;
     --coa-border: #bfdbfe;
     --coa-border-strong: #1d4ed8;
-    --coa-font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+    --coa-font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, "Noto Sans", "Noto Sans Arabic", "Noto Sans CJK SC", "Noto Sans JP", sans-serif;
     --coa-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 }
 
@@ -819,11 +819,65 @@ body {
     color: #64748b;
 }
 
+/* ---------- Right-to-Left (RTL) Support (e.g., Arabic ar-SA) ---------- */
+
+[dir="rtl"] .coa-back-arrow {
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .coa-certificate {
+    padding: 24px 58px 20px 28px;
+}
+
+[dir="rtl"] .coa-watermark {
+    left: 48%;
+}
+
+[dir="rtl"] .coa-holo-ribbon {
+    left: auto;
+    right: 16px;
+}
+
+[dir="rtl"] .coa-registry,
+[dir="rtl"] .coa-qr-caption {
+    text-align: left;
+}
+
+/* Preserve cursive Arabic ligatures: positive letter-spacing breaks connected Arabic script. */
+[dir="rtl"] .coa-sandbox-banner,
+[dir="rtl"] .coa-kicker,
+[dir="rtl"] .coa-subtitle,
+[dir="rtl"] .coa-vault-label,
+[dir="rtl"] .coa-vault-foot,
+[dir="rtl"] .coa-spec-label,
+[dir="rtl"] .coa-cut-line,
+[dir="rtl"] .coa-notes-title {
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+[dir="rtl"] .coa-vault-foot {
+    font-family: var(--coa-font-sans);
+}
+
+[dir="rtl"] .coa-vault-serial {
+    font-family: var(--coa-font-mono);
+    letter-spacing: 0.05em;
+}
+
+[dir="rtl"] .coa-issuer-name {
+    text-align: right;
+}
+
 /* ---------- Responsive Screen Layout (Never apply vertical stacking when printing!) ---------- */
 
 @media screen and (max-width: 780px) {
     .coa-certificate {
         padding: 18px 16px 16px 46px;
+    }
+
+    [dir="rtl"] .coa-certificate {
+        padding: 18px 46px 16px 16px;
     }
 
     .coa-key-display {
@@ -843,6 +897,10 @@ body {
 
     .coa-registry {
         text-align: left;
+    }
+
+    [dir="rtl"] .coa-registry {
+        text-align: right;
     }
 
     .coa-qr-group {
@@ -922,6 +980,10 @@ body {
         display: flex;
         flex-direction: column;
         padding: 26px 34px 20px 64px;
+    }
+
+    [dir="rtl"] .coa-certificate {
+        padding: 26px 64px 20px 34px;
     }
 
     .coa-content {
@@ -1043,9 +1105,18 @@ body {
         padding: 16px 18px 14px 48px;
     }
 
+    [dir="rtl"] .coa-certificate {
+        padding: 16px 48px 14px 18px;
+    }
+
     .coa-holo-ribbon {
         left: 12px;
         width: 20px;
+    }
+
+    [dir="rtl"] .coa-holo-ribbon {
+        left: auto;
+        right: 12px;
     }
 
     .coa-brand-logo {

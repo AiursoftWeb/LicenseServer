@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Suporte &quot;Fire-and-forget&quot; para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gerenciamento de fila, processamento paralelo e cancelamento.</value>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Suporte "Fire-and-forget" para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gerenciamento de fila, processamento paralelo e cancelamento.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgentes · 25 Padrão / ano</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>Central de Licenças do AnduinOS</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Tradução por Inteligência Artificial</value>
@@ -634,7 +637,7 @@
     <value>Requer plugins de terceiros</value>
   </data>
   <data name="No background service, no watermark on your desktop, and no constant internet check-ins. Once activated, your AnduinOS 2 Pro machine stays ready permanently—even completely offline." xml:space="preserve">
-    <value>Nenhum serviço em segundo plano, nenhuma marca d&apos;água na sua área de trabalho e nenhuma verificação constante na internet. Uma vez ativado, seu computador com AnduinOS 2 Pro fica pronto permanentemente — mesmo completamente offline.</value>
+    <value>Nenhum serviço em segundo plano, nenhuma marca d'água na sua área de trabalho e nenhuma verificação constante na internet. Uma vez ativado, seu computador com AnduinOS 2 Pro fica pronto permanentemente — mesmo completamente offline.</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Sem dependência de nenhum fornecedor de nuvem. Execute em qualquer lugar, a qualquer momento.</value>
@@ -799,7 +802,7 @@
     <value>Iniciar um novo projeto</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Comece com um único comando &apos;docker run&apos;.</value>
+    <value>Comece com um único comando 'docker run'.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Inicia sem nenhuma configuração</value>

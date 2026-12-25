@@ -109,6 +109,7 @@
             priceId: d.paddlePriceId || '',
             environment: d.paddleEnvironment || 'Sandbox',
             locale: (d.paddleLocale || '').trim(),
+            uiLocale: (d.uiLocale || document.documentElement.lang || '').trim(),
             userId: d.paddleUserId || '',
             userBindToken: d.paddleUserBindToken || '',
             email: d.paddleEmail || '',
@@ -519,6 +520,9 @@
         const customData = {
             environment: config.environment
         };
+        if (config.uiLocale) {
+            customData.ui_locale = config.uiLocale;
+        }
         if (!forceGuest && config.userId && config.userBindToken) {
             customData.user_id = config.userId;
             customData.user_bind_token = config.userBindToken;

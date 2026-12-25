@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktiver engang. Fungerer offline for evigt. Ingen telemetri, ingen vandmærker.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -47,6 +47,9 @@
   </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro skrivebord forhåndsvisning</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS licenscenter</value>
   </data>
   <data name="Backup code emailed to your checkout address" xml:space="preserve">
     <value>Reservekode sendt pr. e-mail til din checkout-adresse</value>
@@ -91,7 +94,7 @@
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
+    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i aosver — der kræves ikke en Aiursoft-konto.</value>
@@ -100,7 +103,7 @@
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i Om AnduinOS for en engangs online-aktivering; derefter forbliver dit system aktiveret offline uden baggrundstelemetri. Geninstallation på samme maskine genbruger dens eksisterende plads, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
+    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i aosver for en engangso online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udmeldte enheder i Mine enheder.</value>
@@ -274,7 +277,7 @@
     <value>Test gæstecheckout (ubundet)</value>
   </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Op til 7 aktive PC&apos;er.</value>
+    <value>Op til 7 aktive PC'er.</value>
   </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Op til 7 aktive computere</value>

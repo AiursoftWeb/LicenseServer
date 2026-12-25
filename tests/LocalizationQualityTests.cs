@@ -6,15 +6,24 @@ namespace Aiursoft.LicenseServer.Tests;
 [TestClass]
 public partial class LocalizationQualityTests
 {
-    private static string ResourcesRoot =>
+    private static string SourceRoot =>
         Path.GetFullPath(Path.Combine(
             AppContext.BaseDirectory, "..", "..", "..", "..",
-            "src", "Aiursoft.LicenseServer", "Resources"));
+            "src", "Aiursoft.LicenseServer"));
+
+    private static string ResourcesRoot =>
+        Path.Combine(SourceRoot, "Resources");
 
     private static string ViewsRoot =>
-        Path.GetFullPath(Path.Combine(
-            AppContext.BaseDirectory, "..", "..", "..", "..",
-            "src", "Aiursoft.LicenseServer", "Views"));
+        Path.Combine(SourceRoot, "Views");
+
+    private static readonly string[] Expected28Locales =
+    [
+        "ar-SA", "da-DK", "de-DE", "el-GR", "en-GB", "es-ES", "fi-FI",
+        "fr-FR", "hi-IN", "hr-HR", "id-ID", "it-IT", "ja-JP", "ko-KR",
+        "nl-NL", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sv-SE",
+        "th-TH", "tr-TR", "uk-UA", "vi-VN", "zh-CN", "zh-HK", "zh-TW"
+    ];
 
     private static readonly HashSet<string> CjkLocales =
     [
@@ -400,6 +409,124 @@ public partial class LocalizationQualityTests
         Assert.AreEqual(0, violations.Count, "Case-only Localizer key mismatches found:\n" + string.Join("\n", violations));
     }
 
+    [TestMethod]
+    public void AllLocalizerKeysUsedInSourceExistInAll28Locales()
+    {
+        var sourceTargets = new List<(string SourcePath, string ResourceBaseRelative)>();
+        foreach (var view in Directory.GetFiles(ViewsRoot, "*.cshtml", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(SourceRoot, view).Replace('\\', '/');
+            if (rel.EndsWith("_ViewImports.cshtml", StringComparison.Ordinal) ||
+                rel.EndsWith("_ViewStart.cshtml", StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            sourceTargets.Add((view, rel[..^".cshtml".Length]));
+        }
+
+        var controllersRoot = Path.Combine(SourceRoot, "Controllers");
+        foreach (var ctrl in Directory.GetFiles(controllersRoot, "*.cs", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(SourceRoot, ctrl).Replace('\\', '/');
+            sourceTargets.Add((ctrl, rel[..^".cs".Length]));
+        }
+
+        var orderEmailSvc = Path.Combine(SourceRoot, "Services", "Commerce", "OrderEmailService.cs");
+        sourceTargets.Add((orderEmailSvc, "Services/Commerce/OrderEmailService"));
+
+        var missing = new List<string>();
+        foreach (var (sourcePath, resBaseRel) in sourceTargets)
+        {
+            var content = File.ReadAllText(sourcePath);
+            var keys = AnyLocalizerKeyRegex().Matches(content)
+                .Select(m => m.Groups[1].Value
+                    .Replace("\\\"", "\"")
+                    .Replace("\\'", "'")
+                    .Replace("\\n", "\n")
+                    .Replace("\\\\", "\\"))
+                .Distinct(StringComparer.Ordinal)
+                .ToList();
+            if (keys.Count == 0)
+            {
+                continue;
+            }
+
+            foreach (var locale in Expected28Locales)
+            {
+                var resxPath = Path.Combine(ResourcesRoot, $"{resBaseRel}.{locale}.resx");
+                if (!File.Exists(resxPath))
+                {
+                    missing.Add($"[Missing file] {resBaseRel}.{locale}.resx (needed by {keys.Count} keys)");
+                    continue;
+                }
+
+                var doc = XDocument.Load(resxPath);
+                var map = doc.Root!.Elements("data")
+                    .Where(e => !string.IsNullOrWhiteSpace(e.Attribute("name")?.Value))
+                    .ToDictionary(
+                        e => e.Attribute("name")!.Value,
+                        e => e.Element("value")?.Value ?? string.Empty,
+                        StringComparer.Ordinal);
+
+                foreach (var key in keys)
+                {
+                    if (!map.TryGetValue(key, out var val) || string.IsNullOrWhiteSpace(val))
+                    {
+                        missing.Add($"[{resBaseRel}.{locale}.resx] missing key: {key}");
+                    }
+                }
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            missing.Count,
+            $"Missing Localizer keys across 28 locales ({missing.Count} total):\n" + string.Join("\n", missing.Take(30)));
+    }
+
+    [TestMethod]
+    public void NoOrphanResxFilesWithoutMatchingSourceFile()
+    {
+        var orphans = new List<string>();
+        foreach (var file in Directory.GetFiles(ResourcesRoot, "*.resx", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            var rel = Path.GetRelativePath(ResourcesRoot, file).Replace('\\', '/');
+            var m = LocaleSuffixRegex().Match(rel);
+            if (!m.Success)
+            {
+                continue;
+            }
+
+            var baseRel = rel[..m.Index];
+            if (baseRel.StartsWith("Views/", StringComparison.Ordinal))
+            {
+                var viewPath = Path.Combine(SourceRoot, $"{baseRel}.cshtml");
+                if (!File.Exists(viewPath))
+                {
+                    orphans.Add(rel);
+                }
+            }
+            else if (baseRel.StartsWith("Controllers/", StringComparison.Ordinal) ||
+                     baseRel.StartsWith("Services/", StringComparison.Ordinal))
+            {
+                var csPath = Path.Combine(SourceRoot, $"{baseRel}.cs");
+                if (!File.Exists(csPath))
+                {
+                    orphans.Add(rel);
+                }
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            orphans.Count,
+            "Orphan .resx files with no matching source file:\n" + string.Join("\n", orphans.Take(30)));
+    }
+
     [GeneratedRegex(@"\.([a-z]{2}-[A-Z]{2})\.resx$")]
     private static partial Regex LocaleSuffixRegex();
 
@@ -459,4 +586,7 @@ public partial class LocalizationQualityTests
 
     [GeneratedRegex(@"Localizer\[\s*""((?:\\.|[^""\\])*)""\s*(?:,|\])")]
     private static partial Regex ViewLocalizerKeyRegex();
+
+    [GeneratedRegex(@"(?:Localizer|localizer|emailLocalizer)\[\s*""((?:\\.|[^""\\])*)""\s*(?:,|\])")]
+    private static partial Regex AnyLocalizerKeyRegex();
 }

@@ -538,6 +538,8 @@ public class PaddleWebhookService(
                             ?? "USD").ToUpperInvariant();
         var billingCountry = (GetString(address, "country_code")
                               ?? GetString(billingDetails, "country_code"))?.ToUpperInvariant();
+        var customerLocale = OrderEmailService.NormalizeLocale(
+            GetString(customData, "ui_locale") ?? GetString(customData, "locale"));
         var claimTokenHash = ComputeClaimTokenHash(GetString(customData, "claim_token"));
 
         var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);
@@ -617,6 +619,7 @@ public class PaddleWebhookService(
                     UserId = buyerUser?.Id,
                     CustomerEmail = customerEmail,
                     BillingCountry = billingCountry,
+                    CustomerLocale = customerLocale,
                     CurrencyCode = currencyCode,
                     SubtotalMinor = subtotalMinor,
                     DiscountMinor = discountMinor,
@@ -648,14 +651,14 @@ public class PaddleWebhookService(
                                  o.ProviderTransactionId == transactionId,
                             cancellationToken);
                     ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                        invoiceNumber, customerEmail, billingCountry, feeMinor, earningsMinor, buyerUser, now);
+                        invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
                 }
             }
             else
             {
                 order = existingOrder;
                 ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                    invoiceNumber, customerEmail, billingCountry, feeMinor, earningsMinor, buyerUser, now);
+                    invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
             }
 
             // FINANCIAL INVARIANT (MR !77): Canceled is a terminal Paddle transaction state alongside
@@ -724,6 +727,7 @@ public class PaddleWebhookService(
         string? invoiceNumber,
         string? customerEmail,
         string? billingCountry,
+        string? customerLocale,
         long? feeMinor,
         long? earningsMinor,
         User? buyerUser,
@@ -746,6 +750,11 @@ public class PaddleWebhookService(
         if (!string.IsNullOrWhiteSpace(billingCountry) && string.IsNullOrWhiteSpace(order.BillingCountry))
         {
             order.BillingCountry = billingCountry;
+        }
+
+        if (!string.IsNullOrWhiteSpace(customerLocale) && string.IsNullOrWhiteSpace(order.CustomerLocale))
+        {
+            order.CustomerLocale = customerLocale;
         }
 
         if (feeMinor.HasValue)

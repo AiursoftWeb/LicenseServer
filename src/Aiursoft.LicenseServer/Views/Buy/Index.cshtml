@@ -1,10 +1,12 @@
+@using System.Globalization
 @model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
     <meta name="description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/Buy" />
     <meta property="og:type" content="product" />
-    <meta property="og:site_name" content="AnduinOS Licensing Center" />
+    <meta property="og:locale" content="@CultureInfo.CurrentUICulture.Name.Replace('-', '_')" />
+    <meta property="og:site_name" content="@Localizer["AnduinOS License Center"]" />
     <meta property="og:url" content="https://licenses.anduinos.com/Buy" />
     <meta property="og:title" content="@Localizer["Buy AnduinOS 2 Pro"].Value" />
     <meta property="og:description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
@@ -76,6 +78,7 @@
          data-paddle-price-id="@Model.PaddleProPriceId"
          data-paddle-environment="@Model.PaddleEnvironmentName"
          data-paddle-locale="@Model.PaddleLocale"
+         data-ui-locale="@CultureInfo.CurrentUICulture.Name"
          data-paddle-user-id="@Model.CurrentUserId"
          data-paddle-user-bind-token="@Model.CurrentUserBindToken"
          data-paddle-email="@Model.CurrentUserEmail"

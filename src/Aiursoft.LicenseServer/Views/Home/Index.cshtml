@@ -1,12 +1,14 @@
+@using System.Globalization
 @model Aiursoft.LicenseServer.Models.HomeViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
     <meta name="description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="AnduinOS Licensing Center" />
+    <meta property="og:locale" content="@CultureInfo.CurrentUICulture.Name.Replace('-', '_')" />
+    <meta property="og:site_name" content="@Localizer["AnduinOS License Center"]" />
     <meta property="og:url" content="https://licenses.anduinos.com/" />
-    <meta property="og:title" content="AnduinOS Licensing Center" />
+    <meta property="og:title" content="@Localizer["AnduinOS License Center"]" />
     <meta property="og:description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <meta property="og:image" content="https://licenses.anduinos.com/images/og-buy.png" />
     <meta property="og:image:secure_url" content="https://licenses.anduinos.com/images/og-buy.png" />
@@ -14,7 +16,7 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="AnduinOS Licensing Center" />
+    <meta name="twitter:title" content="@Localizer["AnduinOS License Center"]" />
     <meta name="twitter:description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <meta name="twitter:image" content="https://licenses.anduinos.com/images/og-buy.png" />
     <link rel="stylesheet" href="~/styles/site.css" asp-append-version="true" />

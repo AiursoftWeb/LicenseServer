@@ -7,6 +7,7 @@ using Aiursoft.LicenseServer.Services;
 using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
@@ -73,7 +74,8 @@ public class PaddleBillingTests : TestBase
         string? earnings = null,
         string? claimToken = null,
         string? userBindToken = null,
-        bool includeValidUserBindToken = true)
+        bool includeValidUserBindToken = true,
+        string? uiLocale = null)
     {
         var effectiveBindToken = userBindToken ?? (includeValidUserBindToken && !string.IsNullOrWhiteSpace(userId)
             ? PaddleWebhookService.ComputeUserBindToken(userId, TestWebhookSecret)
@@ -98,7 +100,8 @@ public class PaddleBillingTests : TestBase
                     user_bind_token = effectiveBindToken,
                     customer_email = email,
                     environment,
-                    claim_token = claimToken
+                    claim_token = claimToken,
+                    ui_locale = uiLocale
                 },
                 items = new[]
                 {
@@ -843,7 +846,7 @@ public class PaddleLiveCheckoutTests : TestBase
 
         // Verify the compiled zh-CN satellite resource bundle resolves the localized checkout feedback strings.
         using var scope = Server!.Services.CreateScope();
-        var localizerFactory = scope.ServiceProvider.GetRequiredService<Microsoft.Extensions.Localization.IStringLocalizerFactory>();
+        var localizerFactory = scope.ServiceProvider.GetRequiredService<IStringLocalizerFactory>();
         var buyLocalizer = localizerFactory.Create("Views.Buy.Index", typeof(Startup).Assembly.GetName().Name!);
         var originalUiCulture = System.Globalization.CultureInfo.CurrentUICulture;
         try
@@ -1289,6 +1292,7 @@ public class PaddleLiveCheckoutTests : TestBase
                 new FakeConfiguredSmtpSettingsProvider(),
                 capturingTransport,
                 scope.ServiceProvider.GetRequiredService<GlobalSettingsService>(),
+                scope.ServiceProvider.GetRequiredService<IStringLocalizer<OrderEmailService>>(),
                 scope.ServiceProvider.GetRequiredService<ILogger<OrderEmailService>>());
             var webhookService = new PaddleWebhookService(
                 db,
@@ -1566,6 +1570,89 @@ public class PaddleLiveCheckoutTests : TestBase
             Assert.AreEqual(CommerceOrderStatus.FulfillmentFailed, overflowOrder.Status);
             Assert.IsEmpty(overflowOrder.LicenseCodes, "Overflow quantity payload must be blocked by the auto-fulfill safety cap.");
         }
+    }
+
+    [TestMethod]
+    public async Task Webhook_CustomDataUiLocale_PersistsCustomerLocaleAndSendsLocalizedEmail()
+    {
+        var txId = $"txn_locale_{Guid.NewGuid():N}";
+        const string buyerEmail = "tokyo-buyer@example.com";
+
+        var webhookResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_locale_{Guid.NewGuid():N}",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_locale_1",
+            data = new
+            {
+                id = txId,
+                status = "completed",
+                customer_id = "ctm_01locale1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = buyerEmail,
+                    ui_locale = "ja-JP"
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new
+                        {
+                            id = LiveProPriceId,
+                            product_id = "pro_01live"
+                        }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, webhookResp.StatusCode);
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var order = await db.CommerceOrders.SingleAsync(o => o.ProviderTransactionId == txId);
+        Assert.AreEqual("ja-JP", order.CustomerLocale);
+
+        var capturingTransport = new CapturingSmtpEmailTransport();
+        var emailService = new OrderEmailService(
+            new FakeConfiguredSmtpSettingsProvider(),
+            capturingTransport,
+            scope.ServiceProvider.GetRequiredService<GlobalSettingsService>(),
+            scope.ServiceProvider.GetRequiredService<IStringLocalizer<OrderEmailService>>(),
+            scope.ServiceProvider.GetRequiredService<ILogger<OrderEmailService>>());
+        var webhookService = new PaddleWebhookService(
+            db,
+            scope.ServiceProvider.GetRequiredService<LicenseManagementService>(),
+            scope.ServiceProvider.GetRequiredService<IPaddleApiClient>(),
+            emailService,
+            scope.ServiceProvider.GetRequiredService<ServiceTaskQueue>(),
+            scope.ServiceProvider.GetRequiredService<ILogger<PaddleWebhookService>>());
+
+        var resendRes = await webhookService.ResendOrderEmailAsync(order.Id);
+        Assert.IsTrue(resendRes.Success, resendRes.Message);
+        Assert.HasCount(1, capturingTransport.SentMessages);
+
+        var sent = capturingTransport.SentMessages[0];
+        Assert.AreEqual(buyerEmail, sent.ToAddress);
+        Assert.Contains("アクティベーションコードのご案内", sent.Subject);
+        Assert.Contains("lang=\"ja-JP\"", sent.HtmlBody);
+        Assert.Contains("注文概要", sent.HtmlBody);
+        Assert.Contains("インストールガイド", sent.TextBody);
     }
 
     private sealed class FakeConfiguredSmtpSettingsProvider : ISmtpSettingsProvider

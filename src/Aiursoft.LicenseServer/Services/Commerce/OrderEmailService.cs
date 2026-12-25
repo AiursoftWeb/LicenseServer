@@ -3,10 +3,13 @@ using System.Net;
 using System.Net.Mail;
 using System.Net.Mime;
 using System.Text;
+using System.Text.RegularExpressions;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.Scanner.Abstractions;
+using Aiursoft.WebTools.OfficialPlugins;
+using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.LicenseServer.Services.Commerce;
 
@@ -60,12 +63,98 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
 
 public sealed record OrderEmailSendResult(bool Sent, string? ErrorMessage);
 
-public class OrderEmailService(
+public partial class OrderEmailService(
     ISmtpSettingsProvider smtpSettingsProvider,
     ISmtpEmailTransport emailTransport,
     GlobalSettingsService globalSettings,
+    IStringLocalizer<OrderEmailService> localizer,
     ILogger<OrderEmailService> logger) : IScopedDependency
 {
+    private sealed class PassthroughLocalizer : IStringLocalizer
+    {
+        public static readonly PassthroughLocalizer Instance = new();
+
+        public LocalizedString this[string name] => new(name, name, resourceNotFound: false);
+
+        public LocalizedString this[string name, params object[] arguments] =>
+            new(name, string.Format(CultureInfo.CurrentUICulture, name, arguments), resourceNotFound: false);
+
+        public IEnumerable<LocalizedString> GetAllStrings(bool includeParentCultures) => [];
+    }
+
+    public static string? NormalizeLocale(string? rawLocale)
+    {
+        if (string.IsNullOrWhiteSpace(rawLocale))
+        {
+            return null;
+        }
+
+        var normalized = rawLocale.Trim().Replace('_', '-');
+        if (normalized.Length > 16 || !LocaleTagRegex().IsMatch(normalized))
+        {
+            return null;
+        }
+
+        var supportedKeys = LocalizationPlugin.SupportedCultures.Keys;
+        foreach (var key in supportedKeys)
+        {
+            if (string.Equals(key, normalized, StringComparison.OrdinalIgnoreCase))
+            {
+                return key;
+            }
+        }
+
+        var segments = normalized.Split('-', StringSplitOptions.RemoveEmptyEntries);
+        if (segments.Length == 0)
+        {
+            return null;
+        }
+
+        var lang = segments[0].ToLowerInvariant();
+        if (lang == "zh")
+        {
+            var isTraditional = segments.Skip(1).Any(s =>
+                s.Equals("hant", StringComparison.OrdinalIgnoreCase) ||
+                s.Equals("tw", StringComparison.OrdinalIgnoreCase) ||
+                s.Equals("mo", StringComparison.OrdinalIgnoreCase));
+            var isHongKong = segments.Skip(1).Any(s => s.Equals("hk", StringComparison.OrdinalIgnoreCase));
+            if (isHongKong)
+            {
+                return "zh-HK";
+            }
+
+            return isTraditional ? "zh-TW" : "zh-CN";
+        }
+
+        if (lang == "pt")
+        {
+            var isBrazil = segments.Skip(1).Any(s => s.Equals("br", StringComparison.OrdinalIgnoreCase));
+            return isBrazil ? "pt-BR" : "pt-PT";
+        }
+
+        if (lang == "en")
+        {
+            var isGb = segments.Skip(1).Any(s => s.Equals("gb", StringComparison.OrdinalIgnoreCase));
+            return isGb ? "en-GB" : "en-US";
+        }
+
+        foreach (var key in supportedKeys)
+        {
+            if (key.StartsWith(lang + "-", StringComparison.OrdinalIgnoreCase))
+            {
+                return key;
+            }
+        }
+
+        return null;
+    }
+
+    public static CultureInfo ResolveEmailCulture(string? customerLocale)
+    {
+        var normalized = NormalizeLocale(customerLocale) ?? "en-US";
+        return CultureInfo.GetCultureInfo(normalized);
+    }
+
     public async Task<OrderEmailSendResult> TrySendOrderFulfillmentEmailAsync(
         CommerceOrder order,
         IReadOnlyList<LicenseCode> codes,
@@ -109,7 +198,7 @@ public class OrderEmailService(
             portalBaseUrl = "https://licenses.anduinos.com";
         }
 
-        var payload = BuildFulfillmentEmail(order, activeCodes, portalBaseUrl);
+        var payload = BuildFulfillmentEmail(order, activeCodes, portalBaseUrl, localizer);
 
         try
         {
@@ -117,8 +206,8 @@ public class OrderEmailService(
             order.DeliveryEmailSentAtUtc = DateTime.UtcNow;
             order.DeliveryEmailError = null;
             logger.LogInformation(
-                "Sent AnduinOS 2 Pro fulfillment email for CommerceOrder #{OrderId} ({TransactionId}) to {Recipient}.",
-                order.Id, order.ProviderTransactionId, recipient);
+                "Sent AnduinOS 2 Pro fulfillment email for CommerceOrder #{OrderId} ({TransactionId}) to {Recipient} (locale={Locale}).",
+                order.Id, order.ProviderTransactionId, recipient, NormalizeLocale(order.CustomerLocale) ?? "en-US");
             return new OrderEmailSendResult(true, null);
         }
         catch (Exception ex)
@@ -136,15 +225,55 @@ public class OrderEmailService(
     public static EmailMessagePayload BuildFulfillmentEmail(
         CommerceOrder order,
         IReadOnlyList<LicenseCode> activeCodes,
-        string portalBaseUrl)
+        string portalBaseUrl,
+        IStringLocalizer? localizer = null)
+    {
+        var culture = ResolveEmailCulture(order.CustomerLocale);
+        var previousCulture = CultureInfo.CurrentCulture;
+        var previousUiCulture = CultureInfo.CurrentUICulture;
+        CultureInfo.CurrentCulture = culture;
+        CultureInfo.CurrentUICulture = culture;
+        try
+        {
+            return BuildFulfillmentEmailCore(
+                order,
+                activeCodes,
+                portalBaseUrl,
+                culture,
+                localizer ?? PassthroughLocalizer.Instance);
+        }
+        finally
+        {
+            CultureInfo.CurrentCulture = previousCulture;
+            CultureInfo.CurrentUICulture = previousUiCulture;
+        }
+    }
+
+    private static EmailMessagePayload BuildFulfillmentEmailCore(
+        CommerceOrder order,
+        IReadOnlyList<LicenseCode> activeCodes,
+        string portalBaseUrl,
+        CultureInfo culture,
+        IStringLocalizer emailLocalizer)
     {
         var isSandbox = order.Environment == CommerceEnvironment.Sandbox;
-        var subjectPrefix = isSandbox ? "[Sandbox Test] " : string.Empty;
-        var subject = $"{subjectPrefix}Your AnduinOS 2 Pro Activation Code";
+        var isRtl = culture.TextInfo.IsRightToLeft;
+        var dir = isRtl ? "rtl" : "ltr";
+        var textAlign = isRtl ? "right" : "left";
+        var borderStartSide = isRtl ? "border-right" : "border-left";
+        var buttonGapSide = isRtl ? "padding-right" : "padding-left";
 
         var formattedCodes = activeCodes
             .Select(c => LicenseCodeFormatter.FormatDisplay(c.Code))
             .ToList();
+
+        var baseSubject = formattedCodes.Count == 1
+            ? emailLocalizer["Your AnduinOS 2 Pro Activation Code"].Value
+            : emailLocalizer["Your AnduinOS 2 Pro Activation Codes"].Value;
+        var subject = isSandbox
+            ? emailLocalizer["[Sandbox Test] {0}", baseSubject].Value
+            : baseSubject;
+
         var amountFormatted = CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode);
         var supportExpiry = activeCodes
             .Where(c => c.SupportExpiresAtUtc.HasValue)
@@ -153,104 +282,127 @@ public class OrderEmailService(
             .FirstOrDefault();
         var supportExpiryText = supportExpiry != default
             ? supportExpiry.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + " UTC"
-            : "1 year from purchase";
+            : emailLocalizer["1 year from purchase"].Value;
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
         var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
         var certificatePortalUrl = isBound ? myLicensesUrl : $"{myLicensesUrl}?redeem=true";
         const string docsUrl = "https://docs.anduinos.com";
 
+        var instructions = emailLocalizer["Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series."].Value;
+        var installGuideLabel = emailLocalizer["Installation Guide"].Value;
+        var manageLabel = emailLocalizer["Manage Devices & Support"].Value;
+        var printableCoaLabel = emailLocalizer["Printable Certificate of Authenticity"].Value;
+        var accountLabel = emailLocalizer["Account"].Value;
+        var linkedAccountText = emailLocalizer["Linked to your Aiursoft account"].Value;
+        var orderSummaryTitle = emailLocalizer["Order Summary"].Value;
+        var productLabel = emailLocalizer["Product"].Value;
+        var amountPaidLabel = emailLocalizer["Amount Paid"].Value;
+        var transactionIdLabel = emailLocalizer["Transaction ID"].Value;
+        var invoiceLabel = emailLocalizer["Invoice"].Value;
+        var supportUntilLabel = emailLocalizer["Support Until"].Value;
+        var merchantLabel = emailLocalizer["Merchant of Record"].Value;
+        var supplierLabel = emailLocalizer["Supplier"].Value;
+        var keepRecordsText = emailLocalizer["Keep this email for your records."].Value;
+        var invoicesRefundsLabel = emailLocalizer["Invoices & refunds"].Value;
+        var termsLabel = emailLocalizer["Terms"].Value;
+        var privacyLabel = emailLocalizer["Privacy"].Value;
+        var refundPolicyLabel = emailLocalizer["Refund Policy"].Value;
+
         // Plain-text version
         var text = new StringBuilder();
         if (isSandbox)
         {
-            text.AppendLine("[SANDBOX TEST ORDER — No real money was charged]");
+            text.AppendLine(emailLocalizer["[SANDBOX TEST ORDER — No real money was charged]"].Value);
             text.AppendLine();
         }
 
         text.AppendLine(formattedCodes.Count == 1
-            ? "Your AnduinOS 2 Pro activation code:"
-            : "Your AnduinOS 2 Pro activation codes:");
+            ? emailLocalizer["Your AnduinOS 2 Pro activation code:"].Value
+            : emailLocalizer["Your AnduinOS 2 Pro activation codes:"].Value);
         foreach (var code in formattedCodes)
         {
             text.AppendLine($"  {code}");
         }
 
         text.AppendLine();
-        text.AppendLine("Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series.");
+        text.AppendLine(instructions);
         text.AppendLine();
-        text.AppendLine($"Installation Guide: {docsUrl}");
-        text.AppendLine($"Manage Devices & Support: {myLicensesUrl}");
-        text.AppendLine($"Printable Certificate of Authenticity: {certificatePortalUrl}");
+        text.AppendLine($"{installGuideLabel}: {docsUrl}");
+        text.AppendLine($"{manageLabel}: {myLicensesUrl}");
+        text.AppendLine($"{printableCoaLabel}: {certificatePortalUrl}");
         if (isBound)
         {
-            text.AppendLine("Account: Linked to your Aiursoft account.");
+            text.AppendLine($"{accountLabel}: {linkedAccountText}.");
         }
 
         text.AppendLine();
-        text.AppendLine("Order Summary:");
-        text.AppendLine($"  Product: AnduinOS 2 Pro x{order.Quantity}");
-        text.AppendLine($"  Amount Paid: {amountFormatted}");
-        text.AppendLine($"  Transaction ID: {order.ProviderTransactionId}");
+        text.AppendLine($"{orderSummaryTitle}:");
+        text.AppendLine($"  {productLabel}: AnduinOS 2 Pro x{order.Quantity}");
+        text.AppendLine($"  {amountPaidLabel}: {amountFormatted}");
+        text.AppendLine($"  {transactionIdLabel}: {order.ProviderTransactionId}");
         if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
         {
-            text.AppendLine($"  Invoice: {order.ProviderInvoiceNumber}");
+            text.AppendLine($"  {invoiceLabel}: {order.ProviderInvoiceNumber}");
         }
 
-        text.AppendLine($"  Support Until: {supportExpiryText}");
-        text.AppendLine($"  Merchant of Record: {order.SellerParty}");
-        text.AppendLine($"  Supplier: {order.OurLegalEntity}");
+        text.AppendLine($"  {supportUntilLabel}: {supportExpiryText}");
+        text.AppendLine($"  {merchantLabel}: {order.SellerParty}");
+        text.AppendLine($"  {supplierLabel}: {order.OurLegalEntity}");
         text.AppendLine();
-        text.AppendLine("Keep this email for your records.");
-        text.AppendLine("Invoices & refunds: https://paddle.net/ | Terms: https://www.anduinos.com/terms.html | Privacy: https://www.anduinos.com/privacy.html | Refund Policy: https://www.anduinos.com/refund.html");
+        text.AppendLine(keepRecordsText);
+        text.AppendLine($"{invoicesRefundsLabel}: https://paddle.net/ | {termsLabel}: https://www.anduinos.com/terms.html | {privacyLabel}: https://www.anduinos.com/privacy.html | {refundPolicyLabel}: https://www.anduinos.com/refund.html");
 
         // HTML version (table-based, minimal & scannable, aligned with AlertCenter & DMS)
         var headerBg = isSandbox ? "#f7c948" : "#175cd3";
         var headerFg = isSandbox ? "#382600" : "#ffffff";
         var headerTitle = isSandbox
-            ? "AnduinOS 2 Pro &middot; Sandbox Test"
+            ? Encode(emailLocalizer["AnduinOS 2 Pro · Sandbox Test"].Value)
             : "AnduinOS 2 Pro";
         var headingText = formattedCodes.Count == 1
-            ? "Your activation code"
-            : "Your activation codes";
+            ? emailLocalizer["Your activation code"].Value
+            : emailLocalizer["Your activation codes"].Value;
 
         var codeRows = new StringBuilder();
         for (var i = 0; i < formattedCodes.Count; i++)
         {
             var topPadding = i == 0 ? "0" : "10px";
             codeRows.AppendLine(
-                $"<div style=\"padding-top:{topPadding};font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:2px;color:#0f172a;overflow-wrap:anywhere;word-break:break-word;\">{Encode(formattedCodes[i])}</div>");
+                $"<div dir=\"ltr\" style=\"padding-top:{topPadding};font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:2px;color:#0f172a;text-align:left;unicode-bidi:isolate;overflow-wrap:anywhere;word-break:break-word;\">{Encode(formattedCodes[i])}</div>");
         }
 
         var sandboxNoticeHtml = isSandbox
-            ? "<p style=\"margin:0 0 18px;padding:10px 14px;background-color:#fffbeb;border:1px solid #fcd34d;border-radius:6px;font-size:13px;line-height:1.5;color:#92400e;\"><strong>SANDBOX TEST ORDER</strong> &mdash; No real money was charged.</p>"
+            ? $"<p style=\"margin:0 0 18px;padding:10px 14px;background-color:#fffbeb;border:1px solid #fcd34d;border-radius:6px;font-size:13px;line-height:1.5;color:#92400e;\"><strong>{Encode(emailLocalizer["SANDBOX TEST ORDER"].Value)}</strong> &mdash; {Encode(emailLocalizer["No real money was charged."].Value)}</p>"
             : string.Empty;
 
         var summaryRows = new StringBuilder();
-        AppendSummaryRow(summaryRows, "Product", $"AnduinOS 2 Pro &times; {order.Quantity}", rawValue: true);
-        AppendSummaryRow(summaryRows, "Amount Paid", amountFormatted);
-        AppendSummaryRow(summaryRows, "Transaction ID", order.ProviderTransactionId);
+        AppendSummaryRow(summaryRows, productLabel, $"AnduinOS 2 Pro &times; {order.Quantity}", textAlign, rawValue: true, forceLtr: true);
+        AppendSummaryRow(summaryRows, amountPaidLabel, amountFormatted, textAlign, forceLtr: true);
+        AppendSummaryRow(summaryRows, transactionIdLabel, order.ProviderTransactionId, textAlign, forceLtr: true);
         if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
         {
-            AppendSummaryRow(summaryRows, "Invoice", order.ProviderInvoiceNumber);
+            AppendSummaryRow(summaryRows, invoiceLabel, order.ProviderInvoiceNumber, textAlign, forceLtr: true);
         }
 
-        AppendSummaryRow(summaryRows, "Support Until", supportExpiryText);
+        AppendSummaryRow(summaryRows, supportUntilLabel, supportExpiryText, textAlign, forceLtr: supportExpiry != default);
         if (isBound)
         {
-            AppendSummaryRow(summaryRows, "Account", "Linked to your Aiursoft account");
+            AppendSummaryRow(summaryRows, accountLabel, linkedAccountText, textAlign);
         }
 
-        AppendSummaryRow(summaryRows, "Merchant of Record", order.SellerParty);
-        AppendSummaryRow(summaryRows, "Supplier", order.OurLegalEntity);
+        AppendSummaryRow(summaryRows, merchantLabel, order.SellerParty, textAlign, forceLtr: true);
+        AppendSummaryRow(summaryRows, supplierLabel, order.OurLegalEntity, textAlign, forceLtr: true);
+
+        var coaQuestion = emailLocalizer["Want to print your official Certificate of Authenticity & 70×21mm case label?"].Value;
+        var coaLinkText = emailLocalizer["Open your license portal to view or print anytime"].Value;
 
         var html = $$"""
             <!doctype html>
-            <html lang="en">
+            <html lang="{{Encode(culture.Name)}}" dir="{{dir}}">
             <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
-            <body style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,Helvetica,sans-serif;">
+            <body dir="{{dir}}" style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;text-align:{{textAlign}};font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,Helvetica,sans-serif;">
             <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f1f5f9;">
             <tr><td align="center" style="padding:24px 12px;">
-            <table role="presentation" width="600" bgcolor="#ffffff" cellspacing="0" cellpadding="0" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;">
+            <table role="presentation" width="600" bgcolor="#ffffff" cellspacing="0" cellpadding="0" dir="{{dir}}" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;text-align:{{textAlign}};">
               <tr>
                 <td style="padding:18px 28px;background-color:{{headerBg}};border-radius:12px 12px 0 0;color:{{headerFg}};font-size:18px;font-weight:bold;letter-spacing:-0.01em;">
                   {{headerTitle}}
@@ -258,10 +410,10 @@ public class OrderEmailService(
               </tr>
               <tr>
                 <td bgcolor="#ffffff" style="padding:28px;background-color:#ffffff;color:#172b4d;">
-                  <h1 style="margin:0 0 8px;font-size:24px;line-height:1.3;color:#102a43;">{{headingText}}</h1>
-                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">Enter this code during setup or in <strong>AnduinOS's built-in activation tool</strong>. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series.</p>
+                  <h1 style="margin:0 0 8px;font-size:24px;line-height:1.3;color:#102a43;">{{Encode(headingText)}}</h1>
+                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">{{Encode(instructions)}}</p>
                   {{sandboxNoticeHtml}}
-                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 22px;background-color:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #175cd3;border-radius:8px;">
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 22px;background-color:#f8fafc;border:1px solid #cbd5e1;{{borderStartSide}}:4px solid #175cd3;border-radius:8px;">
                     <tr>
                       <td style="padding:18px 20px;">
                         {{codeRows}}
@@ -271,17 +423,17 @@ public class OrderEmailService(
                   <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 0 26px;">
                     <tr>
                       <td bgcolor="#175cd3" style="border-radius:6px;">
-                        <a href="{{Encode(docsUrl)}}" style="display:inline-block;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">Installation Guide</a>
+                        <a href="{{Encode(docsUrl)}}" style="display:inline-block;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
                       </td>
-                      <td style="padding-left:12px;">
-                        <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">Manage Devices &amp; Support</a>
+                      <td style="{{buttonGapSide}}:12px;">
+                        <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">{{Encode(manageLabel)}}</a>
                       </td>
                     </tr>
                   </table>
                   <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
-                    Want to print your official <strong>Certificate of Authenticity</strong> &amp; 70&times;21mm case label? <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">Open your license portal</a> to view or print anytime.
+                    {{Encode(coaQuestion)}} <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(coaLinkText)}}</a>
                   </p>
-                  <h2 style="margin:0 0 10px;font-size:14px;line-height:1.5;color:#102a43;">Order Summary</h2>
+                  <h2 style="margin:0 0 10px;font-size:14px;line-height:1.5;color:#102a43;">{{Encode(orderSummaryTitle)}}</h2>
                   <table width="100%" cellspacing="0" cellpadding="0" style="width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6;">
                     {{summaryRows}}
                   </table>
@@ -289,7 +441,7 @@ public class OrderEmailService(
               </tr>
               <tr>
                 <td style="padding:16px 28px;background-color:#f8fafc;border-top:1px solid #e2e8f0;border-radius:0 0 12px 12px;font-size:12px;line-height:1.6;color:#526579;">
-                  Keep this email for your records. Invoices &amp; refunds: <a href="https://paddle.net/" style="color:#175cd3;text-decoration:underline;">paddle.net</a> &middot; <a href="https://www.anduinos.com/terms.html" style="color:#175cd3;text-decoration:underline;">Terms</a> &middot; <a href="https://www.anduinos.com/privacy.html" style="color:#175cd3;text-decoration:underline;">Privacy</a> &middot; <a href="https://www.anduinos.com/refund.html" style="color:#175cd3;text-decoration:underline;">Refund Policy</a>
+                  {{Encode(keepRecordsText)}} {{Encode(invoicesRefundsLabel)}}: <a href="https://paddle.net/" dir="ltr" style="color:#175cd3;text-decoration:underline;">paddle.net</a> &middot; <a href="https://www.anduinos.com/terms.html" style="color:#175cd3;text-decoration:underline;">{{Encode(termsLabel)}}</a> &middot; <a href="https://www.anduinos.com/privacy.html" style="color:#175cd3;text-decoration:underline;">{{Encode(privacyLabel)}}</a> &middot; <a href="https://www.anduinos.com/refund.html" style="color:#175cd3;text-decoration:underline;">{{Encode(refundPolicyLabel)}}</a>
                 </td>
               </tr>
             </table>
@@ -306,12 +458,21 @@ public class OrderEmailService(
             HtmlBody: html);
     }
 
-    private static void AppendSummaryRow(StringBuilder html, string label, string value, bool rawValue = false)
+    private static void AppendSummaryRow(
+        StringBuilder html,
+        string label,
+        string value,
+        string textAlign,
+        bool rawValue = false,
+        bool forceLtr = false)
     {
         var encodedValue = rawValue ? value : Encode(value);
+        var innerValue = forceLtr
+            ? $"<span dir=\"ltr\" style=\"unicode-bidi:isolate;\">{encodedValue}</span>"
+            : encodedValue;
         html.AppendLine("<tr>");
-        html.AppendLine($"<th scope=\"row\" style=\"width:36%;padding:9px 12px;text-align:left;vertical-align:top;background-color:#f1f5f9;color:#334155;border:1px solid #e2e8f0;font-weight:600;overflow-wrap:anywhere;word-break:break-word;\">{Encode(label)}</th>");
-        html.AppendLine($"<td style=\"padding:9px 12px;vertical-align:top;background-color:#ffffff;color:#102a43;border:1px solid #e2e8f0;overflow-wrap:anywhere;word-break:break-word;\">{encodedValue}</td>");
+        html.AppendLine($"<th scope=\"row\" style=\"width:36%;padding:9px 12px;text-align:{textAlign};vertical-align:top;background-color:#f1f5f9;color:#334155;border:1px solid #e2e8f0;font-weight:600;overflow-wrap:anywhere;word-break:break-word;\">{Encode(label)}</th>");
+        html.AppendLine($"<td style=\"padding:9px 12px;text-align:{textAlign};vertical-align:top;background-color:#ffffff;color:#102a43;border:1px solid #e2e8f0;overflow-wrap:anywhere;word-break:break-word;\">{innerValue}</td>");
         html.AppendLine("</tr>");
     }
 
@@ -321,4 +482,7 @@ public class OrderEmailService(
     {
         return value.Length <= maxLength ? value : value[..maxLength];
     }
+
+    [GeneratedRegex("^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8}){0,2}$")]
+    private static partial Regex LocaleTagRegex();
 }

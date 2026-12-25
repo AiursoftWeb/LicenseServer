@@ -3,6 +3,11 @@ namespace Aiursoft.LicenseServer.Tests.IntegrationTests;
 [TestClass]
 public class HomeControllerTests : TestBase
 {
+    protected override string[] ServerArguments =>
+    [
+        $"applicationName={typeof(Startup).Assembly.GetName().Name}"
+    ];
+
     [TestMethod]
     public async Task GetIndex()
     {
@@ -62,6 +67,8 @@ public class HomeControllerTests : TestBase
         Assert.Contains("25-minute initial response target", decoded, StringComparison.Ordinal);
         Assert.Contains("<link rel=\"canonical\" href=\"https://licenses.anduinos.com/Buy\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:type\" content=\"product\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale\" content=\"en_US\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS License Center\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image:type\" content=\"image/png\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image:width\" content=\"1200\" />", html, StringComparison.Ordinal);
@@ -72,6 +79,16 @@ public class HomeControllerTests : TestBase
         Assert.Contains("\"@type\": \"Product\"", html, StringComparison.Ordinal);
         Assert.Contains("\"price\": \"29.00\"", html, StringComparison.Ordinal);
         Assert.Contains("\"priceCurrency\": \"USD\"", html, StringComparison.Ordinal);
+
+        // Verify Simplified Chinese /Buy renders localized og:locale, og:site_name, and og:description (no English fallback).
+        using var zhReq = new HttpRequestMessage(HttpMethod.Get, "/Buy");
+        zhReq.Headers.AcceptLanguage.ParseAdd("zh-CN");
+        using var zhResp = await Http.SendAsync(zhReq);
+        zhResp.EnsureSuccessStatusCode();
+        var zhDecoded = System.Net.WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        Assert.Contains("<meta property=\"og:locale\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS 许可中心\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("更多可能，同样自由", zhDecoded, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");
         ogImageResp.EnsureSuccessStatusCode();
