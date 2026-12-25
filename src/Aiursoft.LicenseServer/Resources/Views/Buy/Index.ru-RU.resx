@@ -31,7 +31,7 @@
     <value>1 год официальной поддержки команды</value>
   </data>
   <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
-    <value>1 год поддержки через тикеты (срочные — 25 мин · стандартные — 24 ч)</value>
+    <value>1 год поддержки через тикеты (срочные — 25 мин · стандартные — 24 ч)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>Поддержка на 1 год</value>
@@ -51,7 +51,7 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Центр лицензий AnduinOS</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
     <value>Резервная копия кода отправляется на email, указанный при оплате</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Ваш код активации AnduinOS 2 Pro выпущен!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Ваш код активации появляется прямо на этой странице через несколько секунд после оплаты, а резервная копия отправляется на ваш адрес электронной почты, указанный при оформлении заказа, — обновление или закрытие страницы не приведут к его потере. Если вы вошли в систему, код также автоматически сохраняется в разделе «Мои устройства».</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Ваш email для заказа (__EMAIL__) зафиксирован. Доставка письма может занять некоторое время — пожалуйста, скопируйте и сохраните ваш код выше.</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Разовая покупка для серии выпусков AnduinOS 2.x с полным шифрованием диска, независимой средой восстановления, офлайн-обновлениями, поддержкой до 7 активных компьютеров и 1 годом официальной поддержки через тикеты.</value>
+  </data>
 </root>

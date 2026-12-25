@@ -248,6 +248,7 @@
 
             const codeEl = document.createElement('code');
             codeEl.className = 'fs-4 fw-bold text-body user-select-all';
+            codeEl.dir = 'ltr';
             codeEl.textContent = code;
 
             const actions = document.createElement('div');

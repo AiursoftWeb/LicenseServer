@@ -1,4 +1,5 @@
 @using System.Globalization
+@using System.Text.Json
 @using Aiursoft.LicenseServer.Services.Commerce
 @using Aiursoft.WebTools.OfficialPlugins
 @model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
@@ -7,6 +8,7 @@
     @{
         var currentCulture = OrderEmailService.NormalizeLocale(CultureInfo.CurrentUICulture.Name) ?? "en-US";
         var ogLocale = currentCulture.Replace('-', '_');
+        var productDescription = Localizer["One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support."].Value;
     }
     <meta name="description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/Buy" />
@@ -43,7 +45,7 @@
       "@@context": "https://schema.org",
       "@@type": "Product",
       "name": "AnduinOS 2 Pro",
-      "description": "One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support.",
+      "description": @Html.Raw(JsonSerializer.Serialize(productDescription)),
       "image": "https://licenses.anduinos.com/images/og-buy.png",
       "url": "https://licenses.anduinos.com/Buy",
       "inLanguage": "@currentCulture",
@@ -151,7 +153,7 @@
                     <i data-lucide="check-circle" style="width: 20px; height: 20px;"></i>
                     <h4 class="mb-0 fw-semibold">@Localizer["Your AnduinOS 2 Pro Activation Code is Ready"]</h4>
                 </div>
-                <span id="paddleDeliveryTransactionBadge" class="badge bg-light text-dark border font-monospace"></span>
+                <span id="paddleDeliveryTransactionBadge" class="badge bg-light text-dark border font-monospace" dir="ltr"></span>
             </div>
             <div class="card-body p-4">
                 <p class="text-muted mb-3">
@@ -166,7 +168,7 @@
                         <i class="align-middle me-1" data-lucide="laptop"></i>
                         @Localizer["Manage Devices / Redeem (Optional)"]
                     </a>
-                    <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary rounded-3">
+                    <a href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary rounded-3">
                         @Localizer["Installation Guide"]
                     </a>
                 </div>
@@ -177,7 +179,7 @@
             <div class="row g-4 align-items-center">
                 <div class="col-12 col-lg-7">
                     <div class="pro-buy-header">
-                        <h1 class="pro-buy-title-inline">
+                        <h1 class="pro-buy-title-inline" dir="ltr">
                             <span>AnduinOS 2</span>
                             <span class="pro-buy-title-accent">Pro</span>
                         </h1>
@@ -229,7 +231,7 @@
                             </div>
                         }
 
-                        <div class="pro-buy-price-row">
+                        <div class="pro-buy-price-row" dir="ltr">
                             <span class="pro-buy-price-amount">$29</span>
                             <span class="pro-buy-price-currency">USD</span>
                         </div>
@@ -268,7 +270,7 @@
                                 <i data-lucide="flask-conical" style="width: 16px; height: 16px;"></i>
                                 <span>
                                     @Localizer["Checkout is in internal Sandbox verification."]
-                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Sign in or Redeem"] &rsaquo;</a>
+                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Sign in or Redeem"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></a>
                                 </span>
                             </div>
                         }
@@ -277,7 +279,7 @@
                             <div class="pro-buy-sandbox-pill mt-3">
                                 <span>
                                     @Localizer["Online checkout is temporarily unavailable."]
-                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Redeem a code"] &rsaquo;</a>
+                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Redeem a code"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></a>
                                 </span>
                             </div>
                         }
@@ -289,7 +291,7 @@
                             </li>
                             <li>
                                 <i data-lucide="mail"></i>
-                                <span>@Localizer["Backup code emailed to your checkout address"]</span>
+                                <span>@Localizer["Backup code emailed to your checkout email"]</span>
                             </li>
                             <li>
                                 <i data-lucide="heart"></i>
@@ -300,16 +302,16 @@
                         <div class="pro-buy-panel-links">
                             <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="pro-buy-secondary-link">
                                 <span>@Localizer["See what's included in Pro"]</span>
-                                <span aria-hidden="true">&rsaquo;</span>
+                                <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span>
                             </a>
                             <a asp-controller="MyLicenses" asp-action="Index" class="pro-buy-account-link">
                                 @if (Model.IsSignedIn)
                                 {
-                                    <span>@Localizer["Signed in as"] @Model.CurrentUserEmail &middot; @Localizer["My Devices"] &rsaquo;</span>
+                                    <span>@Localizer["Signed in as"] <bdi>@Model.CurrentUserEmail</bdi> &middot; @Localizer["My Devices"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></span>
                                 }
                                 else
                                 {
-                                    <span>@Localizer["Already have a code? Sign in & Redeem"] &rsaquo;</span>
+                                    <span>@Localizer["Already have a code? Sign in & Redeem"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></span>
                                 }
                             </a>
                         </div>
@@ -327,7 +329,7 @@
                         <span class="pro-buy-faq-chevron" aria-hidden="true"></span>
                     </summary>
                     <div class="pro-buy-faq-a">
-                        @Localizer["Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices."]
+                        @Localizer["Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices."]
                     </div>
                 </details>
                 <details class="pro-buy-faq-item">

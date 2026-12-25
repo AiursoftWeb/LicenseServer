@@ -31,7 +31,7 @@
     <value>1 rok oficjalnego wsparcia zespołu</value>
   </data>
   <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
-    <value>1 rok wsparcia zgłoszeniowego (pilne 25 min · standardowe 24 h)</value>
+    <value>1 rok wsparcia zgłoszeniowego (pilne 25 min · standardowe 24 h)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>1-letni support</value>
@@ -51,7 +51,7 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centrum licencji AnduinOS</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
     <value>Kod zapasowy wysłany mailem na adres z formularza zamówienia</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Kod aktywacji Twojego AnduinOS 2 Pro został wydany!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Kod aktywacji pojawia się na tej stronie kilka sekund po dokonaniu płatności, a kopia zapasowa jest wysyłana na adres e-mail podany przy zakupie — odświeżenie lub zamknięcie strony nie spowoduje jego utraty. Jeśli jesteś zalogowany, kod zostanie również automatycznie zapisany w sekcji Moje urządzenia.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Twój adres e-mail zamówienia (__EMAIL__) został zarejestrowany. Dostarczenie e-maila może chwilę potrwać — skopiuj i zapisz swój kod powyżej.</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Jednorazowy zakup obejmujący serię wydań AnduinOS 2.x z pełnym szyfrowaniem dysku, niezależnym środowiskiem odzyskiwania, aktualizacjami offline, obsługą do 7 aktywnych komputerów oraz 1 rokiem oficjalnego wsparcia zgłoszeniowego.</value>
+  </data>
 </root>

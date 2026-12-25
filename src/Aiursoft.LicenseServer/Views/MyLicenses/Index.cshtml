@@ -165,14 +165,14 @@
                                 @Localizer["Through"]
                                 <span data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
                                 &middot;
-                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["Get Help"] &rarr;</a>
+                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["Get Help"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span></a>
                             </div>
                         }
                         else
                         {
                             <div class="h4 mb-0 fw-semibold text-muted">@Localizer["Not Active"]</div>
                             <div class="small text-muted">
-                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["View Support"] &rarr;</a>
+                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["View Support"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span></a>
                             </div>
                         }
                     </div>
@@ -284,6 +284,7 @@
 
                             <div class="d-flex flex-wrap align-items-center gap-2">
                                 <div class="lp-code-pill font-monospace"
+                                     dir="ltr"
                                      data-lp-code-pill
                                      data-lp-masked-code="@maskedCode"
                                      data-lp-full-code="@formattedCode"
@@ -529,6 +530,7 @@
                                 <td>
                                     <button type="button"
                                             class="lp-license-chip"
+                                            dir="ltr"
                                             data-lp-jump-license="license-card-@license.Id"
                                             title="@editionName · @maskedCode">
                                         <i data-lucide="key-round"></i>
@@ -630,23 +632,23 @@
                             };
                             <tr>
                                 <td>
-                                    <div class="font-monospace small">@order.ProviderTransactionId</div>
+                                    <div class="font-monospace small" dir="ltr">@order.ProviderTransactionId</div>
                                     @if (order.Environment == CommerceEnvironment.Sandbox)
                                     {
                                         <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
                                     }
                                     @if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
                                     {
-                                        <span class="small text-muted ms-1">#@order.ProviderInvoiceNumber</span>
+                                        <span class="small text-muted ms-1" dir="ltr">#@order.ProviderInvoiceNumber</span>
                                     }
                                 </td>
                                 <td class="small">@order.SellerParty</td>
                                 <td>@order.Quantity</td>
                                 <td>
-                                    <div class="fw-medium">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode)</div>
+                                    <div class="fw-medium"><span dir="ltr">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode)</span></div>
                                     @if (order.TaxMinor > 0)
                                     {
-                                        <div class="small text-muted">@Localizer["incl. tax"] @CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</div>
+                                        <div class="small text-muted">@Localizer["incl. tax"] <span dir="ltr">@CurrencyFormatter.FormatMinorAmount(order.TaxMinor, order.CurrencyCode)</span></div>
                                     }
                                 </td>
                                 <td>
@@ -682,6 +684,7 @@
                     <div class="mb-2">
                         <label asp-for="RedeemCodeInput" class="form-label fw-medium"></label>
                         <input asp-for="RedeemCodeInput"
+                               dir="ltr"
                                class="form-control form-control-lg font-monospace text-center lp-redeem-input"
                                placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
                                data-lp-format-code

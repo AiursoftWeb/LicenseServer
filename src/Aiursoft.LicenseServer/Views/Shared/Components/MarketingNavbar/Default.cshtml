@@ -1,27 +1,31 @@
 @model Aiursoft.LicenseServer.Views.Shared.Components.MarketingNavbar.MarketingNavbarViewModel
 
 <nav class="navbar navbar-expand-md navbar-dark bg-dark landing-navbar">
-    <div class="container">
-        <a class="navbar-brand landing-brand text-white d-flex align-items-center gap-2" href="/">
+    <div class="container lp-navbar-inner">
+        <a class="navbar-brand landing-brand text-white d-flex align-items-center gap-2 me-0" href="/">
             <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" />
             <span>@Model.ProjectName</span>
         </a>
-        <ul class="navbar-nav ms-auto">
+        <ul class="navbar-nav lp-navbar-nav d-none d-md-flex">
             <li class="nav-item">
                 <a class="nav-link active text-lg px-lg-3" href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS"]</a>
             </li>
-            <li class="nav-item d-none d-md-inline-block">
+            <li class="nav-item">
                 <a class="nav-link active text-lg px-lg-3" href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS Pro"]</a>
             </li>
-            <li class="nav-item d-none d-md-inline-block">
+            <li class="nav-item">
                 <a class="nav-link active text-lg px-lg-3" href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["Documentation"]</a>
             </li>
         </ul>
-        <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-pill px-3 my-2 my-sm-0 ms-3">
-            <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy Pro"]
-        </a>
-        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-light btn-pill px-3 my-2 my-sm-0 ms-2">
-            <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["My Devices"]
-        </a>
+        <div class="lp-navbar-actions">
+            <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-pill lp-navbar-btn">
+                <i class="align-middle" data-lucide="shopping-cart"></i>
+                <span>@Localizer["Buy Pro"]</span>
+            </a>
+            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-light btn-pill lp-navbar-btn">
+                <i class="align-middle" data-lucide="laptop"></i>
+                <span>@Localizer["My Devices"]</span>
+            </a>
+        </div>
     </div>
 </nav>

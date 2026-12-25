@@ -51,7 +51,7 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS Licentiecentrum</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
     <value>Back-upcode verzonden naar het e-mailadres dat u bij het afrekenen opgeeft</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
@@ -157,7 +157,7 @@
     <value>Apparaten beheren / Inwisselen (optioneel)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
-    <value>Meer mogelijkheden. Dezelfde vrijheid. Extra bescherming en officiële ondersteuning voor je dagelijkse desktop.</value>
+    <value>Meer mogelijkheden. Dezelfde vrijheid. Extra bescherming en officiële ondersteuning voor uw dagelijkse desktop.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>Mijn apparaten</value>
@@ -217,7 +217,7 @@
     <value>Betaling ontvangen (__TX__). Uw activeringscode wordt gegenereerd en een kopie wordt per e-mail verstuurd naar __EMAIL__. Als u deze pagina ververst of sluit, verliest u uw code niet.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Betaling ontvangen (__TX__). Uw activeringscode wordt gegenereerd en een kopie wordt per e-mail verzonden naar uw afrekeningse-mailadres. Als u deze pagina ververs of sluit, raakt u uw code niet kwijt.</value>
+    <value>Betaling ontvangen (__TX__). Uw activeringscode wordt gegenereerd en een kopie wordt verzonden naar het e-mailadres dat u bij het afrekenen heeft opgegeven. Als u deze pagina ververst of sluit, raakt u uw code niet kwijt.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Kopieer en bewaar uw activeringscode hierboven.</value>
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-activeringscode is uitgegeven!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Uw activeringscode verschijnt op deze pagina enkele seconden na de betaling, en een back-up wordt per e-mail verzonden naar uw afrekenadres — verversen of sluiten van de pagina zorgt niet voor verlies. Als u bent ingelogd, wordt deze ook automatisch opgeslagen onder Mijn apparaten.</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Uw activeringscode verschijnt op deze pagina enkele seconden na de betaling, en een back-up wordt verzonden naar het e-mailadres dat u bij het afrekenen heeft opgegeven — verversen of sluiten van de pagina zorgt niet voor verlies. Als u bent ingelogd, wordt deze ook automatisch opgeslagen onder Mijn apparaten.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Uw bestel-e-mail (__EMAIL__) is geregistreerd. De bezorging van de e-mail kan even duren — kopieer en bewaar alstublieft uw code hierboven.</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Eenmalige aankoop voor de AnduinOS 2.x-reeks met volledige schijfversleuteling, zelfstandige herstelomgeving, offline updates, maximaal 7 actieve computers en 1 jaar officiële ticketondersteuning.</value>
+  </data>
 </root>

@@ -51,7 +51,7 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS 授權中心</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
     <value>系統會將啟用碼備份寄送至您的結帳電子郵件</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 啟用碼已發行！</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>您的啟用碼會在付款完成後幾秒內直接顯示在此頁面上，同時也會將備份副本寄送至您的結帳地址——重新整理或關閉頁面都不會導致遺失。若您已登入，系統也會自動將其儲存在「我的裝置」中。</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>您的啟用碼會在付款完成後幾秒內直接顯示在此頁面上，同時也會將備份副本寄送至您的結帳電子郵件信箱——重新整理或關閉頁面都不會導致遺失。若您已登入，系統也會自動將其儲存在「我的裝置」中。</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>您的訂單電子郵件（__EMAIL__）已記錄。電子郵件發送可能需要一點時間——請複製並儲存上方的代碼。</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>一次性買斷，涵蓋整個 AnduinOS 2.x 系列版本，包含全磁碟加密、獨立復原環境、離線更新、最多 7 台活躍電腦授權，以及 1 年官方工單技術支援。</value>
+  </data>
 </root>

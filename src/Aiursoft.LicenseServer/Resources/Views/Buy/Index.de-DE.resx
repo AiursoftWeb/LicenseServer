@@ -51,7 +51,7 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS Lizenz-Center</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
     <value>Sicherungskopie des Codes per E-Mail an Ihre Checkout-E-Mail-Adresse</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
@@ -217,7 +217,7 @@
     <value>Zahlung erhalten (__TX__). Ihr Aktivierungscode wird ausgestellt und eine Kopie an __EMAIL__ gesendet. Beim Aktualisieren oder Schließen dieser Seite geht Ihr Code nicht verloren.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Zahlung erhalten (__TX__). Ihr Aktivierungscode wird ausgestellt und eine Kopie an Ihre Kassen-E-Mail-Adresse gesendet. Durch Aktualisieren oder Schließen dieser Seite geht Ihr Code nicht verloren.</value>
+    <value>Zahlung erhalten (__TX__). Ihr Aktivierungscode wird ausgestellt und eine Kopie an Ihre Checkout-E-Mail-Adresse gesendet. Durch Aktualisieren oder Schließen dieser Seite geht Ihr Code nicht verloren.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Bitte kopieren und speichern Sie Ihren Aktivierungscode oben.</value>
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Ihr AnduinOS 2 Pro Aktivierungscode wurde ausgestellt!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Ihr Aktivierungscode erscheint wenige Sekunden nach der Zahlung direkt auf dieser Seite, und eine Sicherungskopie wird per E-Mail an Ihre Checkout-E-Mail-Adresse gesendet – das Aktualisieren oder Schließen der Seite führt nicht zum Verlust des Codes. Wenn Sie angemeldet sind, wird er zusätzlich automatisch unter „Meine Geräte“ gespeichert.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Ihre Bestell-E-Mail (__EMAIL__) wurde erfasst. Die Zustellung der E-Mail kann einen Moment dauern – bitte kopieren und speichern Sie Ihren Code oben.</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Einmalkauf für die AnduinOS 2.x-Versionsreihe mit vollständiger Festplattenverschlüsselung, unabhängiger Wiederherstellungsumgebung, Offline-Updates, bis zu 7 aktiven Computern und 1 Jahr offiziellem Ticket-Support.</value>
+  </data>
 </root>

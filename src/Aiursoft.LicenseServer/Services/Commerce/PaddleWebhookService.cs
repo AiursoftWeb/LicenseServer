@@ -32,9 +32,11 @@ public class PaddleWebhookService(
     IPaddleApiClient paddleApiClient,
     OrderEmailService orderEmailService,
     ServiceTaskQueue taskQueue,
-    ILogger<PaddleWebhookService> logger) : IScopedDependency
+    ILogger<PaddleWebhookService> logger,
+    CommerceAlertService? commerceAlertService = null) : IScopedDependency
 {
     public const string FulfillmentEmailQueueName = "Paddle Order Emails";
+    public const string CommerceAlertQueueName = "Commerce Alerts";
     private const int MaxAutoFulfillQuantity = 50;
     private const int MinClaimTokenLength = 24;
 
@@ -606,6 +608,7 @@ public class PaddleWebhookService(
         // Layer 2 idempotency + concurrency lock: unique order per (Environment, Channel, ProviderTransactionId).
         CommerceOrder order;
         var shouldSendEmail = false;
+        (CommerceOrderAlertSnapshot Snapshot, string ErrorDetail)? fulfillmentFailureAlert = null;
         WebhookEventStatus resultStatus;
         string resultNote;
 
@@ -702,6 +705,7 @@ public class PaddleWebhookService(
                 order.FulfillmentError = $"Quantity {order.Quantity} exceeds automatic fulfillment safety cap ({MaxAutoFulfillQuantity}). Manual review required.";
                 order.UpdatedAtUtc = DateTime.UtcNow;
                 await db.SaveChangesAsync(cancellationToken);
+                fulfillmentFailureAlert = (CommerceOrderAlertSnapshot.FromOrder(order), order.FulfillmentError);
                 resultStatus = WebhookEventStatus.Processed;
                 resultNote = order.FulfillmentError;
             }
@@ -717,6 +721,11 @@ public class PaddleWebhookService(
 
                 await db.SaveChangesAsync(cancellationToken);
                 shouldSendEmail = fulfilled;
+                if (!fulfilled)
+                {
+                    fulfillmentFailureAlert = (CommerceOrderAlertSnapshot.FromOrder(order), order.FulfillmentError ?? note);
+                }
+
                 resultStatus = fulfilled ? WebhookEventStatus.Processed : WebhookEventStatus.Failed;
                 resultNote = note;
             }
@@ -724,6 +733,13 @@ public class PaddleWebhookService(
         finally
         {
             OrderFulfillmentLock.Release();
+        }
+
+        if (fulfillmentFailureAlert.HasValue)
+        {
+            EnqueueFulfillmentFailureAlert(
+                fulfillmentFailureAlert.Value.Snapshot,
+                fulfillmentFailureAlert.Value.ErrorDetail);
         }
 
         if (shouldSendEmail)
@@ -856,13 +872,78 @@ public class PaddleWebhookService(
                 return;
             }
 
-            await orderEmailService.TrySendOrderFulfillmentEmailAsync(order, codes, CancellationToken.None);
+            var emailResult = await orderEmailService.TrySendOrderFulfillmentEmailAsync(order, codes, CancellationToken.None);
             order.UpdatedAtUtc = DateTime.UtcNow;
             await db.SaveChangesAsync();
+
+            if (!emailResult.Sent &&
+                order.Environment == CommerceEnvironment.Live &&
+                commerceAlertService != null)
+            {
+                await commerceAlertService.TryNotifyEmailDeliveryFailedAsync(
+                    CommerceOrderAlertSnapshot.FromOrder(order),
+                    emailResult.ErrorMessage ?? "Unknown SMTP delivery failure.");
+            }
         }
         finally
         {
             InFlightEmailOrders.TryRemove(orderId, out _);
+        }
+    }
+
+    private void EnqueueFulfillmentFailureAlert(CommerceOrderAlertSnapshot snapshot, string errorDetail)
+    {
+        if (snapshot.Environment != CommerceEnvironment.Live)
+        {
+            return;
+        }
+
+        try
+        {
+            taskQueue.QueueWithDependency<CommerceAlertService>(
+                queueName: CommerceAlertQueueName,
+                taskName: $"AlertCenter fulfillment failure for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId})",
+                task: service => service.TryNotifyFulfillmentFailedAsync(snapshot, errorDetail));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(
+                ex,
+                "Failed to enqueue AlertCenter fulfillment-failure task for Live CommerceOrder #{OrderId} ({TransactionId}).",
+                snapshot.OrderId,
+                snapshot.ProviderTransactionId);
+        }
+    }
+
+    private void EnqueueChargebackAlert(
+        CommerceOrderAlertSnapshot snapshot,
+        string adjustmentId,
+        long adjustmentTotalMinor,
+        int revokedCodeCount)
+    {
+        if (snapshot.Environment != CommerceEnvironment.Live)
+        {
+            return;
+        }
+
+        try
+        {
+            taskQueue.QueueWithDependency<CommerceAlertService>(
+                queueName: CommerceAlertQueueName,
+                taskName: $"AlertCenter chargeback for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId})",
+                task: service => service.TryNotifyChargebackApprovedAsync(
+                    snapshot,
+                    adjustmentId,
+                    adjustmentTotalMinor,
+                    revokedCodeCount));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(
+                ex,
+                "Failed to enqueue AlertCenter chargeback task for Live CommerceOrder #{OrderId} ({TransactionId}).",
+                snapshot.OrderId,
+                snapshot.ProviderTransactionId);
         }
     }
 
@@ -1046,6 +1127,9 @@ public class PaddleWebhookService(
 
         // Serialize refund/chargeback mutations against concurrent transaction fulfillment/retry
         // so newly issued license codes can never slip past an approved refund sweep.
+        (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, int RevokedCodes)? chargebackAlert = null;
+        (WebhookEventStatus Status, string Note, int? OrderId) adjustmentResult;
+
         await OrderFulfillmentLock.WaitAsync(cancellationToken);
         try
         {
@@ -1130,41 +1214,64 @@ public class PaddleWebhookService(
                 order.RefundedAtUtc ??= now;
                 await db.SaveChangesAsync(cancellationToken);
 
-                return (WebhookEventStatus.Processed,
+                if (string.Equals(action, "chargeback", StringComparison.OrdinalIgnoreCase) &&
+                    !isSameAdjustmentReplay)
+                {
+                    chargebackAlert = (
+                        CommerceOrderAlertSnapshot.FromOrder(order, now),
+                        adjustmentId,
+                        adjustmentTotalMinor,
+                        revokedCodes);
+                }
+
+                adjustmentResult = (WebhookEventStatus.Processed,
                     $"Approved full {action} ({adjustmentId}) processed for order #{order.Id}: revoked {revokedCodes} license code(s).",
                     order.Id);
             }
-
-            // Partial refund: preserve active license entitlements per commerce guidelines; record audit trail for review.
-            if (order.Status != CommerceOrderStatus.Refunded)
+            else
             {
-                order.Status = CommerceOrderStatus.PartiallyRefunded;
-            }
-
-            if (!isSameAdjustmentReplay)
-            {
-                foreach (var code in orderLicenseCodes)
+                // Partial refund: preserve active license entitlements per commerce guidelines; record audit trail for review.
+                if (order.Status != CommerceOrderStatus.Refunded)
                 {
-                    db.LicenseAuditLogs.Add(new LicenseAuditLog
-                    {
-                        LicenseCodeId = code.Id,
-                        Action = "PartialRefundRecorded",
-                        Detail = $"Approved partial Paddle {action} ({adjustmentId}) for {CurrencyFormatter.FormatMinorAmount(adjustmentTotalMinor, order.CurrencyCode)} recorded. Commercial license entitlements preserved pending manual review.",
-                        IpAddress = remoteIp,
-                        CreatedAtUtc = now
-                    });
+                    order.Status = CommerceOrderStatus.PartiallyRefunded;
                 }
-            }
 
-            await db.SaveChangesAsync(cancellationToken);
-            return (WebhookEventStatus.Processed,
-                $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
-                order.Id);
+                if (!isSameAdjustmentReplay)
+                {
+                    foreach (var code in orderLicenseCodes)
+                    {
+                        db.LicenseAuditLogs.Add(new LicenseAuditLog
+                        {
+                            LicenseCodeId = code.Id,
+                            Action = "PartialRefundRecorded",
+                            Detail = $"Approved partial Paddle {action} ({adjustmentId}) for {CurrencyFormatter.FormatMinorAmount(adjustmentTotalMinor, order.CurrencyCode)} recorded. Commercial license entitlements preserved pending manual review.",
+                            IpAddress = remoteIp,
+                            CreatedAtUtc = now
+                        });
+                    }
+                }
+
+                await db.SaveChangesAsync(cancellationToken);
+                adjustmentResult = (WebhookEventStatus.Processed,
+                    $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
+                    order.Id);
+            }
         }
         finally
         {
             OrderFulfillmentLock.Release();
         }
+
+        if (chargebackAlert.HasValue)
+        {
+            EnqueueChargebackAlert(
+                chargebackAlert.Value.Snapshot,
+                chargebackAlert.Value.AdjustmentId,
+                chargebackAlert.Value.AdjustmentTotalMinor,
+                chargebackAlert.Value.RevokedCodes);
+        }
+
+        return adjustmentResult;
     }
 
     private static (int Quantity, string? PriceId) ExtractEligibleQuantityAndPrice(JObject data, string configuredProPriceId)

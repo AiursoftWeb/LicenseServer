@@ -28,5 +28,6 @@
     <None Include="../src/Aiursoft.LicenseServer/wwwroot/images/og-buy.png" TargetPath="wwwroot/images/og-buy.png" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.LicenseServer/wwwroot/logo.svg" TargetPath="wwwroot/logo.svg" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.LicenseServer/wwwroot/favicon.svg" TargetPath="wwwroot/favicon.svg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.LicenseServer/wwwroot/favicon.ico" TargetPath="wwwroot/favicon.ico" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

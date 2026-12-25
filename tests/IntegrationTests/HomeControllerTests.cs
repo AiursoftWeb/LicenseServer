@@ -160,7 +160,8 @@ public class HomeControllerTests : TestBase
         zhReq.Headers.AcceptLanguage.ParseAdd("zh-CN");
         using var zhResp = await Http.SendAsync(zhReq);
         zhResp.EnsureSuccessStatusCode();
-        var zhDecoded = WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        var zhRawHtml = await zhResp.Content.ReadAsStringAsync();
+        var zhDecoded = WebUtility.HtmlDecode(zhRawHtml);
         Assert.Contains("<title>购买 AnduinOS 2 Pro | AnduinOS 许可中心</title>", zhDecoded, StringComparison.Ordinal);
         Assert.DoesNotContain("Licensing Center", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:locale\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
@@ -171,10 +172,28 @@ public class HomeControllerTests : TestBase
         Assert.Contains("<meta name=\"twitter:title\" content=\"购买 AnduinOS 2 Pro\" />", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("\"inLanguage\": \"zh-CN\"", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("更多可能，同样自由", zhDecoded, StringComparison.Ordinal);
+        var ldStart = zhRawHtml.IndexOf("<script type=\"application/ld+json\">", StringComparison.Ordinal);
+        Assert.IsGreaterThanOrEqualTo(0, ldStart);
+        var ldContentStart = ldStart + "<script type=\"application/ld+json\">".Length;
+        var ldEnd = zhRawHtml.IndexOf("</script>", ldContentStart, StringComparison.Ordinal);
+        Assert.IsGreaterThan(ldContentStart, ldEnd);
+        using (var ldDoc = System.Text.Json.JsonDocument.Parse(zhRawHtml[ldContentStart..ldEnd]))
+        {
+            Assert.AreEqual("zh-CN", ldDoc.RootElement.GetProperty("inLanguage").GetString());
+            Assert.Contains("一次性买断，覆盖整个 AnduinOS 2.x 系列版本", ldDoc.RootElement.GetProperty("description").GetString() ?? string.Empty);
+        }
+        Assert.Contains("href=\"https://docs.anduinos.com\"", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("pro-buy-price-row\" dir=\"ltr\"", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("lp-rtl-flip", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("lp-navbar-actions", zhDecoded, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");
         ogImageResp.EnsureSuccessStatusCode();
         Assert.AreEqual("image/png", ogImageResp.Content.Headers.ContentType?.MediaType);
+
+        using var faviconResp = await Http.GetAsync("/favicon.ico");
+        faviconResp.EnsureSuccessStatusCode();
+        Assert.IsTrue((await faviconResp.Content.ReadAsByteArrayAsync()).Length > 100);
     }
 
     [TestMethod]

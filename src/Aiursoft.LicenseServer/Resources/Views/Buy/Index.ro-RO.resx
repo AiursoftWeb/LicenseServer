@@ -31,7 +31,7 @@
     <value>1 an de suport oficial din partea echipei</value>
   </data>
   <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
-    <value>1 an de suport prin tichete (urgent 25 min · standard 24 h)</value>
+    <value>1 an de suport prin tichete (urgent 25 min · standard 24 h)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>Suport de 1 an</value>
@@ -51,8 +51,8 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centrul de licențe AnduinOS</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Cod de rezervă trimis prin e-mail la adresa de plată</value>
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
+    <value>Cod de rezervă trimis la adresa de e-mail folosită la plată</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Înainte de a cumpăra</value>
@@ -157,7 +157,7 @@
     <value>Gestionează dispozitivele / Revendică (Opțional)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
-    <value>Mai multe posibilități. Același grad de libertate. Protecție suplimentară și suport oficial pentru desktopul tău de zi cu zi.</value>
+    <value>Mai multe posibilități. Aceeași libertate. Protecție suplimentară și suport oficial pentru desktopul dvs. de zi cu zi.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>Dispozitivele mele</value>
@@ -297,11 +297,14 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Codul dvs. de activare AnduinOS 2 Pro a fost emis!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Codul dvs. de activare apare chiar pe această pagină, câteva secunde după plată, iar o copie de rezervă este trimisă prin e-mail la adresa de la finalizarea comenzii — actualizarea sau închiderea paginii nu va duce la pierderea acestuia. Dacă sunteți autentificat, acesta este salvat și automat în secțiunea Dispozitivele mele.</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Codul dvs. de activare apare chiar pe această pagină, câteva secunde după plată, iar o copie de rezervă este trimisă la adresa de e-mail folosită la plată — actualizarea sau închiderea paginii nu va duce la pierderea acestuia. Dacă sunteți autentificat, acesta este salvat și automat în secțiunea Dispozitivele mele.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
   </data>
 
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Achiziție unică ce acoperă seria de versiuni AnduinOS 2.x cu criptare completă a discului, Mediu de recuperare independent, actualizări offline, până la 7 computere active și 1 an de suport oficial prin tichete.</value>
+  </data>
 </root>
