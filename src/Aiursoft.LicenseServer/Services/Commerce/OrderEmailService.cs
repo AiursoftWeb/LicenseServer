@@ -18,7 +18,8 @@ public sealed record EmailMessagePayload(
     string Subject,
     string TextBody,
     string HtmlBody,
-    string CultureName = "en-US");
+    string CultureName = "en-US",
+    string? FromDisplayName = null);
 
 public interface ISmtpEmailTransport
 {
@@ -30,10 +31,14 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
     public async Task SendAsync(SmtpSettings settings, EmailMessagePayload payload, CancellationToken cancellationToken = default)
     {
         using var message = new MailMessage();
-        message.From = new MailAddress(settings.FromAddress, settings.FromDisplayName, Encoding.UTF8);
+        var effectiveDisplayName = string.IsNullOrWhiteSpace(payload.FromDisplayName)
+            ? settings.FromDisplayName
+            : payload.FromDisplayName;
+        message.From = new MailAddress(settings.FromAddress, effectiveDisplayName, Encoding.UTF8);
         message.To.Add(new MailAddress(payload.ToAddress));
         message.Subject = payload.Subject;
         message.SubjectEncoding = Encoding.UTF8;
+        message.HeadersEncoding = Encoding.UTF8;
         message.Body = payload.TextBody;
         message.BodyEncoding = Encoding.UTF8;
         message.IsBodyHtml = false;
@@ -203,7 +208,7 @@ public partial class OrderEmailService(
             portalBaseUrl = "https://licenses.anduinos.com";
         }
 
-        var payload = BuildFulfillmentEmail(order, activeCodes, portalBaseUrl, localizer);
+        var payload = BuildFulfillmentEmail(order, activeCodes, portalBaseUrl, localizer, smtp.FromDisplayName);
 
         try
         {
@@ -231,7 +236,8 @@ public partial class OrderEmailService(
         CommerceOrder order,
         IReadOnlyList<LicenseCode> activeCodes,
         string portalBaseUrl,
-        IStringLocalizer? localizer = null)
+        IStringLocalizer? localizer = null,
+        string? configuredFromDisplayName = null)
     {
         var culture = ResolveEmailCulture(order.CustomerLocale);
         var previousCulture = CultureInfo.CurrentCulture;
@@ -245,7 +251,8 @@ public partial class OrderEmailService(
                 activeCodes,
                 portalBaseUrl,
                 culture,
-                localizer ?? PassthroughLocalizer.Instance);
+                localizer ?? PassthroughLocalizer.Instance,
+                configuredFromDisplayName);
         }
         finally
         {
@@ -259,7 +266,8 @@ public partial class OrderEmailService(
         IReadOnlyList<LicenseCode> activeCodes,
         string portalBaseUrl,
         CultureInfo culture,
-        IStringLocalizer emailLocalizer)
+        IStringLocalizer emailLocalizer,
+        string? configuredFromDisplayName)
     {
         var isSandbox = order.Environment == CommerceEnvironment.Sandbox;
         var isRtl = culture.TextInfo.IsRightToLeft;
@@ -399,12 +407,22 @@ public partial class OrderEmailService(
 
         var coaQuestion = emailLocalizer["Want to print your official Certificate of Authenticity & 70×21mm case label?"].Value;
         var coaLinkText = emailLocalizer["Open your license portal to view or print anytime"].Value;
+        var trimmedFrom = configuredFromDisplayName?.Trim();
+        var fromDisplayName = string.IsNullOrEmpty(trimmedFrom) ||
+                              string.Equals(trimmedFrom, "AnduinOS License Center", StringComparison.OrdinalIgnoreCase) ||
+                              string.Equals(trimmedFrom, "AnduinOS Licensing Center", StringComparison.OrdinalIgnoreCase)
+            ? emailLocalizer["AnduinOS License Center"].Value
+            : trimmedFrom;
+        var preheaderText = isSandbox
+            ? $"{emailLocalizer["SANDBOX TEST ORDER"].Value} — {instructions}"
+            : instructions;
 
         var html = $$"""
             <!doctype html>
             <html lang="{{Encode(culture.Name)}}" dir="{{dir}}">
-            <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+            <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{Encode(subject)}}</title></head>
             <body dir="{{dir}}" style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;text-align:{{textAlign}};font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Kaku Gothic ProN','Yu Gothic','Malgun Gothic','Noto Sans Arabic',Arial,Helvetica,sans-serif;">
+            <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{{Encode(preheaderText)}}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
             <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f1f5f9;">
             <tr><td align="center" style="padding:24px 12px;">
             <table role="presentation" width="600" bgcolor="#ffffff" cellspacing="0" cellpadding="0" dir="{{dir}}" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;text-align:{{textAlign}};">
@@ -455,7 +473,8 @@ public partial class OrderEmailService(
             Subject: subject,
             TextBody: text.ToString(),
             HtmlBody: html,
-            CultureName: culture.Name);
+            CultureName: culture.Name,
+            FromDisplayName: fromDisplayName);
     }
 
     private static void AppendSummaryRow(

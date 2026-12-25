@@ -540,7 +540,8 @@ public partial class LocalizationQualityTests
             "Views/Buy/Index",
             "Views/Dashboard/Index",
             "Views/Shared/Components/MarketingFooter/Default",
-            "Services/ViewModelArgsInjector"
+            "Services/ViewModelArgsInjector",
+            "Services/Commerce/OrderEmailService"
         ];
 
         var mismatches = new List<string>();

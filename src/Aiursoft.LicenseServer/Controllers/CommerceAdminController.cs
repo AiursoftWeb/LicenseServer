@@ -166,9 +166,9 @@ public class CommerceAdminController(
     [HttpPost]
     [ValidateAntiForgeryToken]
     [Authorize(Policy = AppPermissionNames.CanIssueLicenses)]
-    public async Task<IActionResult> ResendEmail(int id, CancellationToken cancellationToken)
+    public async Task<IActionResult> ResendEmail(int id, string? locale = null, CancellationToken cancellationToken = default)
     {
-        var result = await paddleWebhookService.ResendOrderEmailAsync(id, cancellationToken);
+        var result = await paddleWebhookService.ResendOrderEmailAsync(id, locale, cancellationToken);
         TempData[result.Success ? "StatusMessage" : "ErrorMessage"] = result.Message;
         return RedirectToAction(nameof(Index));
     }

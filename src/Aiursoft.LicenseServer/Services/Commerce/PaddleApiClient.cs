@@ -4,8 +4,12 @@ using Newtonsoft.Json.Linq;
 
 namespace Aiursoft.LicenseServer.Services.Commerce;
 
+public sealed record PaddleCustomerProfile(string? Email, string? Locale);
+
 public interface IPaddleApiClient
 {
+    Task<PaddleCustomerProfile?> GetCustomerAsync(PaddleSettings settings, string customerId, CancellationToken cancellationToken = default);
+
     Task<string?> GetCustomerEmailAsync(PaddleSettings settings, string customerId, CancellationToken cancellationToken = default);
 
     Task<JObject?> GetTransactionAsync(PaddleSettings settings, string transactionId, CancellationToken cancellationToken = default);
@@ -15,7 +19,7 @@ public sealed class PaddleApiClient(
     IHttpClientFactory httpClientFactory,
     ILogger<PaddleApiClient> logger) : IPaddleApiClient
 {
-    public async Task<string?> GetCustomerEmailAsync(
+    public async Task<PaddleCustomerProfile?> GetCustomerAsync(
         PaddleSettings settings,
         string customerId,
         CancellationToken cancellationToken = default)
@@ -49,8 +53,14 @@ public sealed class PaddleApiClient(
 
             var content = await response.Content.ReadAsStringAsync(timeoutCts.Token);
             var json = JObject.Parse(content);
-            var email = (json["data"] as JObject)?["email"] is JValue { Type: not JTokenType.Null } emailToken ? emailToken.Value<string>() : null;
-            return string.IsNullOrWhiteSpace(email) ? null : email.Trim();
+            var data = json["data"] as JObject;
+            var email = data?["email"] is JValue { Type: not JTokenType.Null } emailToken ? emailToken.Value<string>()?.Trim() : null;
+            var locale = data?["locale"] is JValue { Type: not JTokenType.Null } localeToken ? localeToken.Value<string>()?.Trim() : null;
+            var normalizedEmail = string.IsNullOrWhiteSpace(email) ? null : email;
+            var normalizedLocale = string.IsNullOrWhiteSpace(locale) ? null : locale;
+            return normalizedEmail == null && normalizedLocale == null
+                ? null
+                : new PaddleCustomerProfile(normalizedEmail, normalizedLocale);
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
@@ -61,6 +71,15 @@ public sealed class PaddleApiClient(
             logger.LogWarning(ex, "Failed to query Paddle customer {CustomerId} in {Environment}.", customerId, settings.EnvironmentName);
             return null;
         }
+    }
+
+    public async Task<string?> GetCustomerEmailAsync(
+        PaddleSettings settings,
+        string customerId,
+        CancellationToken cancellationToken = default)
+    {
+        var profile = await GetCustomerAsync(settings, customerId, cancellationToken);
+        return profile?.Email;
     }
 
     public async Task<JObject?> GetTransactionAsync(

@@ -433,6 +433,7 @@ public class PaddleWebhookService(
 
     public async Task<OrderRetryFulfillmentResult> ResendOrderEmailAsync(
         int orderId,
+        string? localeOverride = null,
         CancellationToken cancellationToken = default)
     {
         var order = await db.CommerceOrders
@@ -462,6 +463,12 @@ public class PaddleWebhookService(
             return new OrderRetryFulfillmentResult(false, "No active issued license codes are attached to this order.");
         }
 
+        var normalizedOverride = OrderEmailService.NormalizeLocale(localeOverride);
+        if (!string.IsNullOrWhiteSpace(normalizedOverride))
+        {
+            order.CustomerLocale = normalizedOverride;
+        }
+
         var result = await orderEmailService.TrySendOrderFulfillmentEmailAsync(
             order,
             orderLicenseCodes,
@@ -469,8 +476,9 @@ public class PaddleWebhookService(
         order.UpdatedAtUtc = DateTime.UtcNow;
         await db.SaveChangesAsync(cancellationToken);
 
+        var effectiveLocale = OrderEmailService.NormalizeLocale(order.CustomerLocale) ?? "en-US";
         return result.Sent
-            ? new OrderRetryFulfillmentResult(true, $"Activation email sent to {order.CustomerEmail}.")
+            ? new OrderRetryFulfillmentResult(true, $"Activation email sent to {order.CustomerEmail} ({effectiveLocale}).")
             : new OrderRetryFulfillmentResult(false, result.ErrorMessage ?? "Failed to send activation email.");
     }
 
@@ -575,9 +583,19 @@ public class PaddleWebhookService(
             }
         }
 
-        if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(customerId))
+        if ((string.IsNullOrWhiteSpace(customerEmail) || string.IsNullOrWhiteSpace(customerLocale)) &&
+            !string.IsNullOrWhiteSpace(customerId))
         {
-            customerEmail = await paddleApiClient.GetCustomerEmailAsync(settings, customerId, cancellationToken);
+            var customerProfile = await paddleApiClient.GetCustomerAsync(settings, customerId, cancellationToken);
+            if (string.IsNullOrWhiteSpace(customerEmail))
+            {
+                customerEmail = customerProfile?.Email;
+            }
+
+            if (string.IsNullOrWhiteSpace(customerLocale))
+            {
+                customerLocale = OrderEmailService.NormalizeLocale(customerProfile?.Locale);
+            }
         }
 
         if (string.IsNullOrWhiteSpace(customerEmail) && !string.IsNullOrWhiteSpace(buyerUser?.Email))

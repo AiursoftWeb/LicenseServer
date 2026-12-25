@@ -34,7 +34,7 @@
     <value>Syötä tämä koodi asennuksen aikana tai AnduinOS:n sisäänrakennetussa aktivointityökalussa. Kattaa enintään 7 aktiivista tietokonetta yhdelle yksityiskäyttäjälle AnduinOS 2.x -sarjassa.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
-    <value>Asennusopas</value>
+    <value>Asennusohje</value>
   </data>
   <data name="Invoice" xml:space="preserve">
     <value>Lasku</value>
@@ -73,7 +73,7 @@
     <value>Tuote</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
-    <value>Hyvityskäytäntö</value>
+    <value>Palautusehdot</value>
   </data>
   <data name="SANDBOX TEST ORDER" xml:space="preserve">
     <value>HIEKKALAATIKKOTESTITILAUS</value>
@@ -118,4 +118,7 @@
     <value>[Hiekkalaatikkotesti] {0}</value>
   </data>
 
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS-lisenssikeskus</value>
+  </data>
 </root>
