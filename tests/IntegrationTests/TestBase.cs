@@ -2,6 +2,7 @@ using System.Net;
 using System.Text.RegularExpressions;
 using Aiursoft.DbTools;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.WebTools.OfficialPlugins;
 using static Aiursoft.WebTools.Extends;
 
 namespace Aiursoft.LicenseServer.Tests.IntegrationTests;
@@ -35,7 +36,10 @@ public abstract class TestBase
         _storagePath = Directory.CreateTempSubdirectory("AiursoftTests-").FullName;
         try
         {
-            Server = await AppAsync<Startup>([..ServerArguments, $"Storage:Path={_storagePath}"], port: reservation.Port);
+            Server = await AppAsync<Startup>(
+                [..ServerArguments, $"Storage:Path={_storagePath}"],
+                port: reservation.Port,
+                disabledPlugins: [typeof(HandleRobotsPlugin)]);
             reservation.ConfigureServer(Server);
             await PrepareServerAsync(Server);
             await Server.UpdateDbAsync<TemplateDbContext>();

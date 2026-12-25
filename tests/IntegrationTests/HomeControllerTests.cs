@@ -176,4 +176,35 @@ public class HomeControllerTests : TestBase
         ogImageResp.EnsureSuccessStatusCode();
         Assert.AreEqual("image/png", ogImageResp.Content.Headers.ContentType?.MediaType);
     }
+
+    [TestMethod]
+    public async Task GetRobotsAndSitemapXmlExposePublicPagesAndExcludePrivateRoutes()
+    {
+        var robotsResp = await Http.GetAsync("/robots.txt");
+        robotsResp.EnsureSuccessStatusCode();
+        Assert.AreEqual("text/plain", robotsResp.Content.Headers.ContentType?.MediaType);
+        var robots = await robotsResp.Content.ReadAsStringAsync();
+        Assert.Contains("User-agent: *", robots, StringComparison.Ordinal);
+        Assert.Contains("Disallow: /Account/", robots, StringComparison.Ordinal);
+        Assert.Contains("Disallow: /MySupport/", robots, StringComparison.Ordinal);
+        Assert.Contains("Sitemap:", robots, StringComparison.Ordinal);
+        Assert.Contains("/sitemap.xml", robots, StringComparison.Ordinal);
+
+        var sitemapResp = await Http.GetAsync("/sitemap.xml");
+        sitemapResp.EnsureSuccessStatusCode();
+        Assert.AreEqual("application/xml", sitemapResp.Content.Headers.ContentType?.MediaType);
+        var sitemap = await sitemapResp.Content.ReadAsStringAsync();
+        var doc = System.Xml.Linq.XDocument.Parse(sitemap);
+        var locs = doc.Descendants()
+            .Where(e => e.Name.LocalName == "loc")
+            .Select(e => e.Value)
+            .ToArray();
+        Assert.AreEqual(2, locs.Length);
+        Assert.IsTrue(locs.Any(u => u.EndsWith("/", StringComparison.Ordinal)), "Expected root URL in sitemap.");
+        Assert.IsTrue(locs.Any(u => u.EndsWith("/Buy", StringComparison.Ordinal)), "Expected /Buy URL in sitemap.");
+        Assert.DoesNotContain("/Account", sitemap, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("/Manage", sitemap, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("/MySupport", sitemap, StringComparison.OrdinalIgnoreCase);
+        Assert.DoesNotContain("/Licenses", sitemap, StringComparison.OrdinalIgnoreCase);
+    }
 }
