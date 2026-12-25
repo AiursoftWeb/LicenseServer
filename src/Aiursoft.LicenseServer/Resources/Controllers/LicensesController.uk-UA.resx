@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Вже видану ліцензію неможливо повернути на склад. Замість цього використовуйте статуси «Відкликано» або «Повернуто».</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Неможливо прив&apos;язати невидану ліцензію зі складу. Спочатку видайте ліцензію.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Не вдалося анулювати та замінити цю ліцензію.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Цей ліцензійний ключ не прив&apos;язаний до жодного облікового запису.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Код активації успішно видано.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Статус і ліміти ліцензії оновлено.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Скинуто активних прив'язаних пристроїв: {0}.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Пристрій видалено.</value>
+  </data>
 </root>

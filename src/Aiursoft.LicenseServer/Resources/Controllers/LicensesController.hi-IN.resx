@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>पहले से जारी की गई लाइसेंस को स्टॉक में वापस नहीं किया जा सकता। इसके बजाय Revoked या Refunded का उपयोग करें।</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>अनइश्युड स्टॉक लाइसेंस को बाइंड नहीं किया जा सकता। पहले लाइसेंस जारी करें।</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>इस लाइसेंस को रद्द और बदला नहीं जा सका।</value>
   </data>
@@ -64,4 +61,16 @@
     <value>यह लाइसेंस किसी खाते से नहीं जुड़ा है।</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>सक्रियण कोड सफलतापूर्वक जारी किया गया।</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>लाइसेंस की स्थिति और सीमाएँ अपडेट की गईं।</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} सक्रिय जुड़े डिवाइस रीसेट किए गए।</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>डिवाइस हटा दिया गया।</value>
+  </data>
 </root>

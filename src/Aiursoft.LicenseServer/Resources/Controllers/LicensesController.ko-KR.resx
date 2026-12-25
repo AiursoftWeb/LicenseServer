@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>이미 발급된 라이선스는 재고로 되돌릴 수 없습니다. 대신 &apos;취소&apos; 또는 &apos;환불&apos; 상태를 사용하세요.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>발행되지 않은 재고 라이선스는 바인딩할 수 없습니다. 먼저 라이선스를 발행하세요.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>이 라이선스를 폐기하고 교체할 수 없습니다.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>이 라이선스는 어떤 계정에도 연결되어 있지 않습니다.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>정품 인증 코드가 발급되었습니다.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>라이선스 상태와 한도가 업데이트되었습니다.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>활성 연결된 기기 {0}대를 초기화했습니다.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>기기가 제거되었습니다.</value>
+  </data>
 </root>

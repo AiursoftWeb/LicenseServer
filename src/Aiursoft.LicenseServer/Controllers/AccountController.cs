@@ -33,7 +33,12 @@ public class AccountController(
     [HttpGet]
     public IActionResult Login(string? returnUrl = null)
     {
-        if (_appSettings.OIDCEnabled)
+        var externalError = TempData["ExternalLoginError"] as string;
+        if (!string.IsNullOrWhiteSpace(externalError))
+        {
+            ModelState.AddModelError(string.Empty, externalError);
+        }
+        else if (_appSettings.OIDCEnabled)
         {
             var provider = OpenIdConnectDefaults.AuthenticationScheme;
             var redirectUrl = Url.Action(nameof(ExternalLoginCallback), "Account", new { returnUrl });
@@ -174,7 +179,7 @@ public class AccountController(
     {
         if (remoteError != null)
         {
-            ModelState.AddModelError(string.Empty, localizer["Error from external provider: {0}", remoteError]);
+            TempData["ExternalLoginError"] = localizer["Error from external provider: {0}", remoteError].Value;
             return RedirectToAction(nameof(Login));
         }
 
@@ -198,8 +203,8 @@ public class AccountController(
         }
         else
         {
-            ModelState.AddModelError(string.Empty,
-                localizer["Failed to associate external login. The user may not exist locally."]);
+            TempData["ExternalLoginError"] =
+                localizer["Failed to associate external login. The user may not exist locally."].Value;
             return RedirectToAction(nameof(Login));
         }
     }

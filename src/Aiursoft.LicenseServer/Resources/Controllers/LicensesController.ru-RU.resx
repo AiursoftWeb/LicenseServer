@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Уже выданный лицензионный ключ нельзя вернуть на склад. Вместо этого используйте статусы «Отозван» или «Возвращен».</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Нельзя привязать неиспользованную лицензию из запаса. Сначала выдайте лицензию.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Не удалось отозвать и заменить эту лицензию.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Эта лицензия не привязана ни к одному аккаунту.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Код активации успешно выдан.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Статус и лимиты лицензии обновлены.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Сброшено активных привязанных устройств: {0}.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Устройство удалено.</value>
+  </data>
 </root>

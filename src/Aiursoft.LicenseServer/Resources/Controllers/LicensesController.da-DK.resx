@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>En allerede udstedt licens kan ikke returneres til lageret. Brug i stedet Ophævet eller Refunderet.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Kan ikke binde en udstedt lagerlicens. Udsted licensen først.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Kunne ikke ophæve og erstatte denne licens.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Denne licens er ikke bundet til nogen konto.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Aktiveringskoden blev udstedt.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Licensstatus og grænser er opdateret.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Nulstillede {0} aktiv(e) tilknyttede enhed(er).</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Enheden blev fjernet.</value>
+  </data>
 </root>

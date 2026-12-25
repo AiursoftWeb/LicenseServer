@@ -670,13 +670,13 @@ public partial class LocalizationQualityTests
             locs.Add(locale);
 
             var doc = XDocument.Load(file);
-            var seen = new HashSet<string>(StringComparer.Ordinal);
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (var data in doc.Root!.Elements("data"))
             {
                 var key = data.Attribute("name")?.Value;
                 if (!string.IsNullOrWhiteSpace(key) && !seen.Add(key))
                 {
-                    violations.Add($"[Duplicate key] {rel} :: {key}");
+                    violations.Add($"[Duplicate key (case-insensitive MSB3568)] {rel} :: {key}");
                 }
             }
         }

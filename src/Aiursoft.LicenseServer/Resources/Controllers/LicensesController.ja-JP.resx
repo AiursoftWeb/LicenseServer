@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>発行済みのライセンスは在庫に戻すことはできません。「取り消し」または「返金済み」を使用してください。</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>未発行の在庫ライセンスにはバインドできません。先にライセンスを発行してください。</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>このライセンスの無効化と差し替えに失敗しました。</value>
   </data>
@@ -64,4 +61,16 @@
     <value>このライセンスはどのアカウントにも紐付けられていません。</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>アクティベーションコードを発行しました。</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>ライセンスの状態と上限を更新しました。</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>有効な紐付け済みデバイス {0} 台をリセットしました。</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>デバイスを削除しました。</value>
+  </data>
 </root>

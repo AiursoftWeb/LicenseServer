@@ -208,7 +208,7 @@ public class LicensesController(
 
             TempData["NewlyIssuedCodeDisplay"] = LicenseCodeFormatter.FormatDisplay(issued.Code);
             TempData["NewlyIssuedLicenseId"] = issued.Id;
-            TempData["StatusMessage"] = "Activation code issued successfully.";
+            TempData["StatusMessage"] = localizer["Activation code issued successfully."].Value;
         }
         catch (InvalidOperationException ex)
         {
@@ -282,7 +282,7 @@ public class LicensesController(
             return RedirectToAction(nameof(Details), new { id });
         }
 
-        TempData["StatusMessage"] = "License status and limits updated.";
+        TempData["StatusMessage"] = localizer["License status and limits updated."].Value;
         return RedirectToAction(nameof(Details), new { id });
     }
 
@@ -299,7 +299,10 @@ public class LicensesController(
 
         var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
         var count = await licenseService.ResetAllDevicesAsync(id, user.Id, ip, cancellationToken);
-        TempData["StatusMessage"] = $"Reset {count} active bound device(s).";
+        TempData["StatusMessage"] = string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["Reset {0} active bound device(s)."].Value,
+            count);
         return RedirectToAction(nameof(Details), new { id });
     }
 
@@ -316,7 +319,7 @@ public class LicensesController(
 
         var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
         await licenseService.RemoveDeviceAsync(id, activationId, user.Id, allowAnyOwner: true, ip, cancellationToken);
-        TempData["StatusMessage"] = "Device removed.";
+        TempData["StatusMessage"] = localizer["Device removed."].Value;
         return RedirectToAction(nameof(Details), new { id });
     }
 

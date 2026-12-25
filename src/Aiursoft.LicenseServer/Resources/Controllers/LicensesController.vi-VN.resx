@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Giấy phép đã phát hành không thể được trả lại kho. Hãy sử dụng Đã thu hồi hoặc Đã hoàn tiền thay thế.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Không thể liên kết giấy phép kho chưa phát hành. Hãy phát hành giấy phép trước.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Không thể thu hồi và thay thế giấy phép này.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Giấy phép này không được liên kết với bất kỳ tài khoản nào.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Đã cấp mã kích hoạt thành công.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Đã cập nhật trạng thái và giới hạn giấy phép.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Đã đặt lại {0} thiết bị đang liên kết.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Đã gỡ thiết bị.</value>
+  </data>
 </root>

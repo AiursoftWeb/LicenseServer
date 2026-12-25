@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Zaten verilmiş bir lisans stokta geri dönememektedir. Bunun yerine İptal Edilen veya İade Edilen durumunu kullanın.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Henüz düzenlenmemiş stok lisansı bağlanamaz. Önce lisansı düzenleyin.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Bu lisans iptal edilemedi ve değiştirilemedi.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Bu lisans herhangi bir hesaba bağlı değil.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Etkinleştirme kodu başarıyla oluşturuldu.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Lisans durumu ve limitleri güncellendi.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} etkin bağlı cihaz sıfırlandı.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Cihaz kaldırıldı.</value>
+  </data>
 </root>

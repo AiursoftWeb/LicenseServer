@@ -21,9 +21,6 @@
       <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Jo aiemmin myönnettyä lisenssiä ei voi palauttaa varastoon. Käytä sen sijaan kumottu tai palautettu.</value>
   </data>
-  <data name="Cannot bind an unissued stock license. Issue the license first." xml:space="preserve">
-    <value>Välilehtöön ei voi liittää myönnättyä varastolupaa. Myönnä lupa ensin.</value>
-  </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
     <value>Tätä lisenssiä ei voitu kumota ja korvata.</value>
   </data>
@@ -64,4 +61,16 @@
     <value>Tämä lisenssi ei ole sidottu mihinkään tiliihin.</value>
   </data>
 
+  <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Aktivointikoodi myönnetty onnistuneesti.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Lisenssin tila ja rajoitukset päivitetty.</value>
+  </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Nollattiin {0} aktiivista liitettyä laitetta.</value>
+  </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Laite poistettu.</value>
+  </data>
 </root>
