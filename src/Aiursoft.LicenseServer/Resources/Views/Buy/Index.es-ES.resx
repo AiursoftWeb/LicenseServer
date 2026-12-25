@@ -51,8 +51,8 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centro de licencias de AnduinOS</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Código de respaldo enviado por correo a tu dirección de pago</value>
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
+    <value>Código de respaldo enviado a tu correo electrónico de compra</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Antes de comprar</value>
@@ -217,7 +217,7 @@
     <value>Pago recibido (__TX__). Emitiendo tu código de activación y enviando una copia por correo a __EMAIL__. Actualizar o cerrar esta página no hará que pierdas tu código.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Pago recibido (__TX__). Emitiendo tu código de activación y enviando una copia a tu correo de pago. Actualizar o cerrar esta página no hará que pierdas tu código.</value>
+    <value>Pago recibido (__TX__). Emitiendo tu código de activación y enviando una copia al correo electrónico de tu compra. Actualizar o cerrar esta página no hará que pierdas tu código.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Por favor, copia y guarda tu código de activación que aparece arriba.</value>
@@ -297,7 +297,7 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>¡Su código de activación de AnduinOS 2 Pro ha sido emitido!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Tu código de activación aparecerá en esta misma página unos segundos después del pago, y se enviará una copia de respaldo al correo electrónico de tu compra — actualizar o cerrar la página no hará que lo pierdas. Si has iniciado sesión, también se guardará automáticamente en Mis dispositivos.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">

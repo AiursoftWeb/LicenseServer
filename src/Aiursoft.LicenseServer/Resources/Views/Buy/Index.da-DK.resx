@@ -51,8 +51,8 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS licenscenter</value>
   </data>
-  <data name="Backup code emailed to your checkout address" xml:space="preserve">
-    <value>Reservekode sendt pr. e-mail til din checkout-adresse</value>
+  <data name="Backup code emailed to your checkout email" xml:space="preserve">
+    <value>Reservekode sendt til den e-mailadresse, du angiver ved betaling</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Før du køber</value>
@@ -217,7 +217,7 @@
     <value>Betaling modtaget (__TX__). Din aktiveringskode udstedes, og en kopi sendes pr. e-mail til __EMAIL__. Hvis du opdaterer eller lukker denne side, mister du ikke din kode.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Betaling modtaget (__TX__). Din aktiveringskode udstedes, og en kopi sendes til din kasse-e-mail. Opdatering eller lukning af denne side vil ikke få dig til at miste koden.</value>
+    <value>Betaling modtaget (__TX__). Din aktiveringskode udstedes, og en kopi sendes til den e-mailadresse, du angav ved betaling. Opdatering eller lukning af denne side vil ikke få dig til at miste koden.</value>
   </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Kopiér og gem din aktiveringskode ovenfor.</value>
@@ -297,8 +297,8 @@
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
     <value>Din AnduinOS 2 Pro-aktiveringskode er blevet udstedt!</value>
   </data>
-  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout address — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Din aktiveringskode vises på denne side få sekunder efter betaling, og en sikkerhedskopi sendes pr. e-mail til din betalingsadresse — det at opdatere eller lukke siden betyder ikke, at du mister den. Hvis du er logget ind, gemmes den også automatisk under Mine enheder.</value>
+  <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
+    <value>Din aktiveringskode vises på denne side få sekunder efter betaling, og en sikkerhedskopi sendes til den e-mailadresse, du angav ved betaling — det at opdatere eller lukke siden betyder ikke, at du mister den. Hvis du er logget ind, gemmes den også automatisk under Mine enheder.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
