@@ -1,4 +1,5 @@
 @using System.Globalization
+@using System.Text.Json
 @using Aiursoft.LicenseServer.Services.Commerce
 @using Aiursoft.WebTools.OfficialPlugins
 @model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
@@ -7,6 +8,7 @@
     @{
         var currentCulture = OrderEmailService.NormalizeLocale(CultureInfo.CurrentUICulture.Name) ?? "en-US";
         var ogLocale = currentCulture.Replace('-', '_');
+        var productDescription = Localizer["One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support."].Value;
     }
     <meta name="description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/Buy" />
@@ -43,7 +45,7 @@
       "@@context": "https://schema.org",
       "@@type": "Product",
       "name": "AnduinOS 2 Pro",
-      "description": "One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support.",
+      "description": @Html.Raw(JsonSerializer.Serialize(productDescription)),
       "image": "https://licenses.anduinos.com/images/og-buy.png",
       "url": "https://licenses.anduinos.com/Buy",
       "inLanguage": "@currentCulture",
@@ -166,7 +168,7 @@
                         <i class="align-middle me-1" data-lucide="laptop"></i>
                         @Localizer["Manage Devices / Redeem (Optional)"]
                     </a>
-                    <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary rounded-3">
+                    <a href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary rounded-3">
                         @Localizer["Installation Guide"]
                     </a>
                 </div>
