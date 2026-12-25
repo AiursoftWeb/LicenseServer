@@ -72,6 +72,8 @@ public class HomeControllerTests : TestBase
         Assert.Contains("\"@type\": \"Product\"", html, StringComparison.Ordinal);
         Assert.Contains("\"price\": \"29.00\"", html, StringComparison.Ordinal);
         Assert.Contains("\"priceCurrency\": \"USD\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"@type\": \"UnitPriceSpecification\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"valueAddedTaxIncluded\": false", html, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");
         ogImageResp.EnsureSuccessStatusCode();
