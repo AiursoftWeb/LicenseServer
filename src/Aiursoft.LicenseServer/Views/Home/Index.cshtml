@@ -1,24 +1,55 @@
 @using System.Globalization
+@using System.Text.Json
+@using Aiursoft.LicenseServer.Services.Commerce
+@using Aiursoft.WebTools.OfficialPlugins
 @model Aiursoft.LicenseServer.Models.HomeViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
+    @{
+        var currentCulture = OrderEmailService.NormalizeLocale(CultureInfo.CurrentUICulture.Name) ?? "en-US";
+        var ogLocale = currentCulture.Replace('-', '_');
+        var siteName = Localizer["AnduinOS License Center"].Value;
+    }
     <meta name="description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="@CultureInfo.CurrentUICulture.Name.Replace('-', '_')" />
-    <meta property="og:site_name" content="@Localizer["AnduinOS License Center"]" />
+    <meta property="og:locale" content="@ogLocale" />
+    @foreach (var supportedCulture in LocalizationPlugin.SupportedCultures.Keys)
+    {
+        if (!string.Equals(supportedCulture, currentCulture, StringComparison.OrdinalIgnoreCase))
+        {
+            <meta property="og:locale:alternate" content="@supportedCulture.Replace('-', '_')" />
+        }
+    }
+    <meta property="og:site_name" content="@siteName" />
     <meta property="og:url" content="https://licenses.anduinos.com/" />
-    <meta property="og:title" content="@Localizer["AnduinOS License Center"]" />
+    <meta property="og:title" content="@siteName" />
     <meta property="og:description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <meta property="og:image" content="https://licenses.anduinos.com/images/og-buy.png" />
     <meta property="og:image:secure_url" content="https://licenses.anduinos.com/images/og-buy.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="@Localizer["AnduinOS 2 Pro desktop preview"]" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="@Localizer["AnduinOS License Center"]" />
+    <meta name="twitter:title" content="@siteName" />
     <meta name="twitter:description" content="@Localizer["Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account."]" />
     <meta name="twitter:image" content="https://licenses.anduinos.com/images/og-buy.png" />
+    <meta name="twitter:image:alt" content="@Localizer["AnduinOS 2 Pro desktop preview"]" />
+    <!script type="application/ld+json">
+    {
+      "@@context": "https://schema.org",
+      "@@type": "WebSite",
+      "name": @Html.Raw(JsonSerializer.Serialize(siteName)),
+      "url": "https://licenses.anduinos.com/",
+      "inLanguage": "@currentCulture",
+      "publisher": {
+        "@@type": "Organization",
+        "name": "AIURSOFT LIMITED",
+        "url": "https://www.aiursoft.com"
+      }
+    }
+    </!script>
     <link rel="stylesheet" href="~/styles/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/styles/marketing.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />

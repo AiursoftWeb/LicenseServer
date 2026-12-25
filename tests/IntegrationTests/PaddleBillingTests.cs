@@ -1727,7 +1727,7 @@ public class PaddleLiveCheckoutTests : TestBase
             Username: "noreply@example.test",
             Password: "secret",
             FromAddress: "noreply@example.test",
-            FromDisplayName: "AnduinOS Licensing Center"));
+            FromDisplayName: "AnduinOS License Center"));
     }
 
     private sealed class CapturingSmtpEmailTransport : ISmtpEmailTransport

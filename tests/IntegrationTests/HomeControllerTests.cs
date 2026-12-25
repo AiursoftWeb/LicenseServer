@@ -1,3 +1,5 @@
+using System.Net;
+
 namespace Aiursoft.LicenseServer.Tests.IntegrationTests;
 
 [TestClass]
@@ -14,8 +16,14 @@ public class HomeControllerTests : TestBase
         var url = "/";
         var response = await Http.GetAsync(url);
         response.EnsureSuccessStatusCode();
+        Assert.IsTrue(
+            response.Headers.Vary.Any(v => string.Equals(v, "Accept-Language", StringComparison.OrdinalIgnoreCase)),
+            "Expected Vary: Accept-Language header on localized /.");
 
         var html = await response.Content.ReadAsStringAsync();
+        var decoded = WebUtility.HtmlDecode(html);
+        Assert.Contains("<title>AnduinOS License Center | AnduinOS</title>", decoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("Licensing Center", decoded, StringComparison.Ordinal);
         Assert.Contains("License Center", html);
         Assert.Contains("My Devices", html);
         Assert.Contains("https://www.anduinos.com/terms.html", html);
@@ -27,8 +35,20 @@ public class HomeControllerTests : TestBase
         Assert.Contains("https://reddit.com/r/AnduinOS/", html);
         Assert.Contains("Reddit (Community-run)", html);
         Assert.Contains("<link rel=\"canonical\" href=\"https://licenses.anduinos.com/\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:type\" content=\"website\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale\" content=\"en_US\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale:alternate\" content=\"zh_CN\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale:alternate\" content=\"ar_SA\" />", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("<meta property=\"og:locale:alternate\" content=\"en_US\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS License Center\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:title\" content=\"AnduinOS License Center\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image:alt\" content=\"AnduinOS 2 Pro desktop preview\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:title\" content=\"AnduinOS License Center\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:image:alt\" content=\"AnduinOS 2 Pro desktop preview\" />", html, StringComparison.Ordinal);
+        Assert.Contains("\"@type\": \"WebSite\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"inLanguage\": \"en-US\"", html, StringComparison.Ordinal);
 
         // Consumer landing page must stay jargon-free
         Assert.DoesNotContain("Ed25519", html);
@@ -40,6 +60,40 @@ public class HomeControllerTests : TestBase
         Assert.DoesNotContain("Stop Coding Boilerplate", html);
         Assert.DoesNotContain("template-docs.aiursoft.com", html);
         Assert.DoesNotContain("aosver", html, StringComparison.OrdinalIgnoreCase);
+
+        // Verify HEAD / works for social link-unfurler pre-flight checks.
+        using var headReq = new HttpRequestMessage(HttpMethod.Head, "/");
+        using var headResp = await Http.SendAsync(headReq);
+        Assert.AreEqual(HttpStatusCode.OK, headResp.StatusCode);
+
+        // Verify zh-CN / renders localized title, OG/Twitter tags, og:locale, and zero Licensing Center leak.
+        using var zhReq = new HttpRequestMessage(HttpMethod.Get, "/");
+        zhReq.Headers.AcceptLanguage.ParseAdd("zh-CN");
+        using var zhResp = await Http.SendAsync(zhReq);
+        zhResp.EnsureSuccessStatusCode();
+        var zhDecoded = WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        Assert.Contains("<title>AnduinOS 许可中心 | AnduinOS</title>", zhDecoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("Licensing Center", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale:alternate\" content=\"en_US\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("<meta property=\"og:locale:alternate\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS 许可中心\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:title\" content=\"AnduinOS 许可中心\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:title\" content=\"AnduinOS 许可中心\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image:alt\" content=\"AnduinOS 2 Pro 桌面预览\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:image:alt\" content=\"AnduinOS 2 Pro 桌面预览\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("\"inLanguage\": \"zh-CN\"", zhDecoded, StringComparison.Ordinal);
+
+        // Verify ar-SA / renders localized RTL metadata.
+        using var arReq = new HttpRequestMessage(HttpMethod.Get, "/");
+        arReq.Headers.AcceptLanguage.ParseAdd("ar-SA");
+        using var arResp = await Http.SendAsync(arReq);
+        arResp.EnsureSuccessStatusCode();
+        var arDecoded = WebUtility.HtmlDecode(await arResp.Content.ReadAsStringAsync());
+        Assert.Contains("<meta property=\"og:locale\" content=\"ar_SA\" />", arDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:site_name\" content=\"مركز تراخيص AnduinOS\" />", arDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:title\" content=\"مركز تراخيص AnduinOS\" />", arDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:title\" content=\"مركز تراخيص AnduinOS\" />", arDecoded, StringComparison.Ordinal);
     }
 
     [TestMethod]
@@ -47,9 +101,14 @@ public class HomeControllerTests : TestBase
     {
         var response = await Http.GetAsync("/Buy");
         response.EnsureSuccessStatusCode();
+        Assert.IsTrue(
+            response.Headers.Vary.Any(v => string.Equals(v, "Accept-Language", StringComparison.OrdinalIgnoreCase)),
+            "Expected Vary: Accept-Language header on localized /Buy.");
 
         var html = await response.Content.ReadAsStringAsync();
-        var decoded = System.Net.WebUtility.HtmlDecode(html);
+        var decoded = WebUtility.HtmlDecode(html);
+        Assert.Contains("<title>Buy AnduinOS 2 Pro | AnduinOS License Center</title>", decoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("Licensing Center", decoded, StringComparison.Ordinal);
         Assert.Contains("href=\"https://www.anduinos.com/terms.html\"", html, StringComparison.Ordinal);
         Assert.Contains("href=\"https://www.anduinos.com/privacy.html\"", html, StringComparison.Ordinal);
         Assert.Contains("href=\"https://www.anduinos.com/refund.html\"", html, StringComparison.Ordinal);
@@ -67,27 +126,48 @@ public class HomeControllerTests : TestBase
         Assert.Contains("25-minute initial response target", decoded, StringComparison.Ordinal);
         Assert.Contains("<link rel=\"canonical\" href=\"https://licenses.anduinos.com/Buy\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:type\" content=\"product\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"product:brand\" content=\"AnduinOS\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"product:availability\" content=\"in stock\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"product:price:amount\" content=\"29.00\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"product:price:currency\" content=\"USD\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:locale\" content=\"en_US\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale:alternate\" content=\"zh_CN\" />", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("<meta property=\"og:locale:alternate\" content=\"en_US\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS License Center\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:title\" content=\"Buy AnduinOS 2 Pro\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image:type\" content=\"image/png\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image:width\" content=\"1200\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:image:height\" content=\"630\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:title\" content=\"Buy AnduinOS 2 Pro\" />", html, StringComparison.Ordinal);
         Assert.Contains("<meta name=\"twitter:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
         Assert.Contains("<script type=\"application/ld+json\">", html, StringComparison.Ordinal);
         Assert.Contains("\"@type\": \"Product\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"inLanguage\": \"en-US\"", html, StringComparison.Ordinal);
         Assert.Contains("\"price\": \"29.00\"", html, StringComparison.Ordinal);
         Assert.Contains("\"priceCurrency\": \"USD\"", html, StringComparison.Ordinal);
 
-        // Verify Simplified Chinese /Buy renders localized og:locale, og:site_name, and og:description (no English fallback).
+        // Verify HEAD /Buy returns 200 OK (not 405 Method Not Allowed) for social link unfurlers.
+        using var headReq = new HttpRequestMessage(HttpMethod.Head, "/Buy");
+        using var headResp = await Http.SendAsync(headReq);
+        Assert.AreEqual(HttpStatusCode.OK, headResp.StatusCode);
+
+        // Verify Simplified Chinese /Buy renders localized title, og:locale, og:locale:alternate, og:site_name, og:title, and og:description.
         using var zhReq = new HttpRequestMessage(HttpMethod.Get, "/Buy");
         zhReq.Headers.AcceptLanguage.ParseAdd("zh-CN");
         using var zhResp = await Http.SendAsync(zhReq);
         zhResp.EnsureSuccessStatusCode();
-        var zhDecoded = System.Net.WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        var zhDecoded = WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        Assert.Contains("<title>购买 AnduinOS 2 Pro | AnduinOS 许可中心</title>", zhDecoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("Licensing Center", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:locale\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:locale:alternate\" content=\"en_US\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("<meta property=\"og:locale:alternate\" content=\"zh_CN\" />", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("<meta property=\"og:site_name\" content=\"AnduinOS 许可中心\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:title\" content=\"购买 AnduinOS 2 Pro\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:title\" content=\"购买 AnduinOS 2 Pro\" />", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("\"inLanguage\": \"zh-CN\"", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("更多可能，同样自由", zhDecoded, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");

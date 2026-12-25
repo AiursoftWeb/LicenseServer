@@ -437,6 +437,9 @@ public partial class LocalizationQualityTests
         var orderEmailSvc = Path.Combine(SourceRoot, "Services", "Commerce", "OrderEmailService.cs");
         sourceTargets.Add((orderEmailSvc, "Services/Commerce/OrderEmailService"));
 
+        var viewModelArgsInjector = Path.Combine(SourceRoot, "Services", "ViewModelArgsInjector.cs");
+        sourceTargets.Add((viewModelArgsInjector, "Services/ViewModelArgsInjector"));
+
         var missing = new List<string>();
         foreach (var (sourcePath, resBaseRel) in sourceTargets)
         {
@@ -525,6 +528,47 @@ public partial class LocalizationQualityTests
             0,
             orphans.Count,
             "Orphan .resx files with no matching source file:\n" + string.Join("\n", orphans.Take(30)));
+    }
+
+    [TestMethod]
+    public void SiteBrandNameIsConsistentAcrossAll28Locales()
+    {
+        const string brandKey = "AnduinOS License Center";
+        string[] brandResourceBases =
+        [
+            "Views/Home/Index",
+            "Views/Buy/Index",
+            "Views/Dashboard/Index",
+            "Views/Shared/Components/MarketingFooter/Default",
+            "Services/ViewModelArgsInjector"
+        ];
+
+        var mismatches = new List<string>();
+        foreach (var locale in Expected28Locales)
+        {
+            var values = new Dictionary<string, string>(StringComparer.Ordinal);
+            foreach (var baseRel in brandResourceBases)
+            {
+                var path = Path.Combine(ResourcesRoot, $"{baseRel}.{locale}.resx");
+                var doc = XDocument.Load(path);
+                var val = doc.Root!.Elements("data")
+                    .FirstOrDefault(e => e.Attribute("name")?.Value == brandKey)
+                    ?.Element("value")?.Value ?? "<MISSING>";
+                values[baseRel] = val;
+            }
+
+            if (values.Values.Distinct(StringComparer.Ordinal).Count() > 1)
+            {
+                var summary = string.Join(", ", values.Select(kv => $"{kv.Key}='{kv.Value}'"));
+                mismatches.Add($"[{locale}] {summary}");
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            mismatches.Count,
+            "Inconsistent localized 'AnduinOS License Center' brand name across views/services:\n" +
+            string.Join("\n", mismatches));
     }
 
     [GeneratedRegex(@"\.([a-z]{2}-[A-Z]{2})\.resx$")]

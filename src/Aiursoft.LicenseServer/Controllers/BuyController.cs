@@ -14,6 +14,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
+using Microsoft.Net.Http.Headers;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
@@ -44,8 +45,10 @@ public class BuyController(
     IOptions<LicensePoolOptions> poolOptions) : Controller
 {
     [HttpGet]
+    [HttpHead]
     public async Task<IActionResult> Index(bool autoOpen = false)
     {
+        Response.Headers.AppendCommaSeparatedValues(HeaderNames.Vary, HeaderNames.AcceptLanguage);
         var paddle = await paddleSettingsProvider.GetAsync();
         User? currentUser = null;
         if (User.Identity?.IsAuthenticated == true)

@@ -1,14 +1,31 @@
 @using System.Globalization
+@using Aiursoft.LicenseServer.Services.Commerce
+@using Aiursoft.WebTools.OfficialPlugins
 @model Aiursoft.LicenseServer.Models.BuyViewModels.IndexViewModel
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
+    @{
+        var currentCulture = OrderEmailService.NormalizeLocale(CultureInfo.CurrentUICulture.Name) ?? "en-US";
+        var ogLocale = currentCulture.Replace('-', '_');
+    }
     <meta name="description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <link rel="canonical" href="https://licenses.anduinos.com/Buy" />
     <meta property="og:type" content="product" />
-    <meta property="og:locale" content="@CultureInfo.CurrentUICulture.Name.Replace('-', '_')" />
+    <meta property="product:brand" content="AnduinOS" />
+    <meta property="product:availability" content="in stock" />
+    <meta property="product:price:amount" content="29.00" />
+    <meta property="product:price:currency" content="USD" />
+    <meta property="og:locale" content="@ogLocale" />
+    @foreach (var supportedCulture in LocalizationPlugin.SupportedCultures.Keys)
+    {
+        if (!string.Equals(supportedCulture, currentCulture, StringComparison.OrdinalIgnoreCase))
+        {
+            <meta property="og:locale:alternate" content="@supportedCulture.Replace('-', '_')" />
+        }
+    }
     <meta property="og:site_name" content="@Localizer["AnduinOS License Center"]" />
     <meta property="og:url" content="https://licenses.anduinos.com/Buy" />
-    <meta property="og:title" content="@Localizer["Buy AnduinOS 2 Pro"].Value" />
+    <meta property="og:title" content="@Localizer["Buy AnduinOS 2 Pro"]" />
     <meta property="og:description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <meta property="og:image" content="https://licenses.anduinos.com/images/og-buy.png" />
     <meta property="og:image:secure_url" content="https://licenses.anduinos.com/images/og-buy.png" />
@@ -17,7 +34,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="@Localizer["AnduinOS 2 Pro desktop preview"]" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="@Localizer["Buy AnduinOS 2 Pro"].Value" />
+    <meta name="twitter:title" content="@Localizer["Buy AnduinOS 2 Pro"]" />
     <meta name="twitter:description" content="@Localizer["More possibilities. Same freedom. Extra protection and official support for your everyday desktop."]" />
     <meta name="twitter:image" content="https://licenses.anduinos.com/images/og-buy.png" />
     <meta name="twitter:image:alt" content="@Localizer["AnduinOS 2 Pro desktop preview"]" />
@@ -29,6 +46,7 @@
       "description": "One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support.",
       "image": "https://licenses.anduinos.com/images/og-buy.png",
       "url": "https://licenses.anduinos.com/Buy",
+      "inLanguage": "@currentCulture",
       "brand": {
         "@@type": "Brand",
         "name": "AnduinOS"

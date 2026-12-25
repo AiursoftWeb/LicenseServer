@@ -101,14 +101,31 @@ public class ViewModelArgsInjector(
         _ = localizer["Preview Activations"];
     }
 
+    public static string ResolveLocalizedProjectName(string? projectName, IStringLocalizer localizer)
+    {
+        var trimmed = projectName?.Trim();
+        if (string.IsNullOrEmpty(trimmed) ||
+            string.Equals(trimmed, "Licensing Center", StringComparison.OrdinalIgnoreCase) ||
+            string.Equals(trimmed, "AnduinOS License Center", StringComparison.OrdinalIgnoreCase))
+        {
+            return localizer["AnduinOS License Center"].Value;
+        }
+
+        return trimmed;
+    }
+
     public void InjectSimple(
         HttpContext context,
         UiStackLayoutViewModel toInject)
     {
+        var projectName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
+        var localizedAppName = ResolveLocalizedProjectName(projectName, localizer);
 #pragma warning disable DL0001
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
 #pragma warning restore DL0001
-        toInject.AppName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
+        toInject.AppName = string.Equals(toInject.PageTitle, localizedAppName, StringComparison.OrdinalIgnoreCase)
+            ? "AnduinOS"
+            : localizedAppName;
         toInject.Theme = UiTheme.Light;
         toInject.SidebarTheme = UiSidebarTheme.Default;
         toInject.Layout = UiLayout.Fluid;
@@ -121,12 +138,15 @@ public class ViewModelArgsInjector(
     {
         var preferDarkTheme = context.Request.Cookies[ThemeController.ThemeCookieKey] == true.ToString();
         var projectName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
+        var localizedAppName = ResolveLocalizedProjectName(projectName, localizer);
         var brandName = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandName).GetAwaiter().GetResult();
         var brandHomeUrl = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandHomeUrl).GetAwaiter().GetResult();
 #pragma warning disable DL0001
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
 #pragma warning restore DL0001
-        toInject.AppName = projectName;
+        toInject.AppName = string.Equals(toInject.PageTitle, localizedAppName, StringComparison.OrdinalIgnoreCase)
+            ? "AnduinOS"
+            : localizedAppName;
         toInject.Theme = preferDarkTheme ? UiTheme.Dark : UiTheme.Light;
         toInject.SidebarTheme = preferDarkTheme ? UiSidebarTheme.Dark : UiSidebarTheme.Default;
         toInject.Layout = UiLayout.Fluid;
@@ -219,7 +239,7 @@ public class ViewModelArgsInjector(
         {
             SideLogo = new SideLogoViewModel
             {
-                AppName = projectName,
+                AppName = localizedAppName,
                 LogoUrl = GetLogoUrl(context).GetAwaiter().GetResult(),
                 Href = "/"
             },
