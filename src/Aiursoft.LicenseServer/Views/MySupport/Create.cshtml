@@ -3,10 +3,6 @@
 @using Aiursoft.LicenseServer.Services.Licensing
 @using Aiursoft.LicenseServer.Services.Support
 @model Aiursoft.LicenseServer.Models.MySupportViewModels.CreateViewModel
-@* ReSharper disable once Razor.SectionNotResolved *@
-@section styles {
-    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
-}
 
 <div class="row mb-4 align-items-center g-3">
     <div class="col">
@@ -154,6 +150,7 @@ else
 
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/node_modules/dropify/dist/css/dropify.min.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/styles/uploader.css" asp-append-version="true" />
 }

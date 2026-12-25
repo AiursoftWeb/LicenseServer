@@ -10,10 +10,11 @@ namespace Aiursoft.LicenseServer.Tests;
 [TestClass]
 public class CommerceAlertServiceTests
 {
-    private sealed class CapturingAlertCenterClient(bool configured = true, bool throwOnCreate = false)
+    private sealed class CapturingAlertCenterClient(bool configured = true)
         : ISupportAlertCenterClient
     {
         public List<CreateIncidentRequest> CreatedRequests { get; } = [];
+        public Exception? CreateFailure { get; init; }
 
         public Task<bool> IsConfiguredAsync() => Task.FromResult(configured);
 
@@ -25,9 +26,9 @@ public class CommerceAlertServiceTests
 
         public Task<CreateIncidentResponse> CreateIncidentAsync(CreateIncidentRequest request)
         {
-            if (throwOnCreate)
+            if (CreateFailure is not null)
             {
-                throw new InvalidOperationException("Simulated AlertCenter outage.");
+                throw CreateFailure;
             }
 
             CreatedRequests.Add(request);
@@ -159,13 +160,28 @@ public class CommerceAlertServiceTests
     [TestMethod]
     public async Task AlertCenterOutage_IsSwallowedWithoutThrowing()
     {
-        var client = new CapturingAlertCenterClient(configured: true, throwOnCreate: true);
+        var client = new CapturingAlertCenterClient
+        {
+            CreateFailure = new InvalidOperationException("Simulated AlertCenter outage.")
+        };
         var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
         var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 301, txId: "txn_live_err");
 
         await service.TryNotifyFulfillmentFailedAsync(snapshot, "Database timeout");
         await service.TryNotifyEmailDeliveryFailedAsync(snapshot, "SMTP refused");
         await service.TryNotifyChargebackApprovedAsync(snapshot, "adj_1", 2900, 1);
+
+        Assert.IsEmpty(client.CreatedRequests);
+    }
+
+    [TestMethod]
+    public async Task AlertCenterNotConfigured_SkipsIncidentCreation()
+    {
+        var client = new CapturingAlertCenterClient(configured: false);
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 302, txId: "txn_live_nocfg");
+
+        await service.TryNotifyFulfillmentFailedAsync(snapshot, "Database timeout");
 
         Assert.IsEmpty(client.CreatedRequests);
     }
