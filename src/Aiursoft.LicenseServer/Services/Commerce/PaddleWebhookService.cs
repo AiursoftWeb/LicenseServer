@@ -539,7 +539,9 @@ public class PaddleWebhookService(
         var billingCountry = (GetString(address, "country_code")
                               ?? GetString(billingDetails, "country_code"))?.ToUpperInvariant();
         var customerLocale = OrderEmailService.NormalizeLocale(
-            GetString(customData, "ui_locale") ?? GetString(customData, "locale"));
+            GetString(customData, "ui_locale")
+            ?? GetString(customData, "locale")
+            ?? GetString(customer, "locale"));
         var claimTokenHash = ComputeClaimTokenHash(GetString(customData, "claim_token"));
 
         var subtotalMinor = ParseMinorUnits(totals?["subtotal"]);

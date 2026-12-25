@@ -199,6 +199,10 @@
                                 {
                                     <span class="badge bg-light text-dark border">@order.BillingCountry</span>
                                 }
+                                @if (!string.IsNullOrWhiteSpace(order.CustomerLocale))
+                                {
+                                    <span class="badge bg-light text-secondary border font-monospace">@order.CustomerLocale</span>
+                                }
                             </td>
                             <td class="small">
                                 <div class="fw-semibold">@CurrencyFormatter.FormatMinorAmount(order.TotalMinor, order.CurrencyCode) &times; @order.Quantity</div>

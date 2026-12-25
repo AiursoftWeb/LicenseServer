@@ -213,32 +213,41 @@ public class OrderEmailServiceTests
             OurLegalEntity = "AIURSOFT LIMITED"
         };
 
-        // 1. Simplified Chinese (zh-CN)
-        var zhEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("zh-CN"), codes, "https://licenses.anduinos.com", localizer);
+        // 1. Simplified Chinese (zh-CN) with bound account (no mixed ASCII trailing period on CJK text)
+        var zhOrder = MakeOrder("zh-CN");
+        zhOrder.UserId = "user-zh-1";
+        var zhEmail = OrderEmailService.BuildFulfillmentEmail(zhOrder, codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("zh-CN", zhEmail.CultureName);
         Assert.AreEqual("您的 AnduinOS 2 Pro 激活码", zhEmail.Subject);
         Assert.Contains("lang=\"zh-CN\" dir=\"ltr\"", zhEmail.HtmlBody);
         Assert.Contains("订单摘要", zhEmail.HtmlBody);
         Assert.Contains("安装指南", zhEmail.TextBody);
+        Assert.Contains("账户: 已关联至您的 Aiursoft 账户", zhEmail.TextBody);
+        Assert.DoesNotContain("账户: 已关联至您的 Aiursoft 账户.", zhEmail.TextBody);
         Assert.Contains("ABCDE-12345-FGHIJ-67890", zhEmail.HtmlBody);
 
         // 2. Japanese (ja-JP) with Sandbox prefix
         var jaEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("ja-JP", CommerceEnvironment.Sandbox), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("ja-JP", jaEmail.CultureName);
         Assert.AreEqual("[サンドボックステスト] AnduinOS 2 Pro アクティベーションコードのご案内", jaEmail.Subject);
         Assert.Contains("lang=\"ja-JP\" dir=\"ltr\"", jaEmail.HtmlBody);
         Assert.Contains("注文概要", jaEmail.HtmlBody);
         Assert.Contains("インストールガイド", jaEmail.TextBody);
 
-        // 3. Arabic (ar-SA) with full RTL layout and LTR code isolation
+        // 3. Arabic (ar-SA) with full RTL layout and right-anchored LTR code isolation
         var arEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder("ar-SA"), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("ar-SA", arEmail.CultureName);
         Assert.AreEqual("رمز تفعيل AnduinOS 2 Pro الخاص بك", arEmail.Subject);
         Assert.Contains("lang=\"ar-SA\" dir=\"rtl\"", arEmail.HtmlBody);
         Assert.Contains("border-right:4px solid #175cd3", arEmail.HtmlBody);
+        Assert.Contains("text-align:right;unicode-bidi:isolate;", arEmail.HtmlBody);
         Assert.Contains("dir=\"ltr\"", arEmail.HtmlBody);
         Assert.Contains("ملخص الطلب", arEmail.HtmlBody);
         Assert.Contains("ABCDE-12345-FGHIJ-67890", arEmail.HtmlBody);
 
         // 4. Null / unknown locale cleanly falls back to English
         var enEmail = OrderEmailService.BuildFulfillmentEmail(MakeOrder(null), codes, "https://licenses.anduinos.com", localizer);
+        Assert.AreEqual("en-US", enEmail.CultureName);
         Assert.AreEqual("Your AnduinOS 2 Pro Activation Code", enEmail.Subject);
         Assert.Contains("lang=\"en-US\" dir=\"ltr\"", enEmail.HtmlBody);
         Assert.Contains("Order Summary", enEmail.HtmlBody);

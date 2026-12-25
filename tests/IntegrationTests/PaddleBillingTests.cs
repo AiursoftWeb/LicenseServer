@@ -1649,10 +1649,72 @@ public class PaddleLiveCheckoutTests : TestBase
 
         var sent = capturingTransport.SentMessages[0];
         Assert.AreEqual(buyerEmail, sent.ToAddress);
+        Assert.AreEqual("ja-JP", sent.CultureName);
         Assert.Contains("アクティベーションコードのご案内", sent.Subject);
         Assert.Contains("lang=\"ja-JP\"", sent.HtmlBody);
         Assert.Contains("注文概要", sent.HtmlBody);
         Assert.Contains("インストールガイド", sent.TextBody);
+
+        // Verify fallback to Paddle's customer.locale when custom_data.ui_locale is omitted (e.g., Payment Link).
+        var deTxId = $"txn_locfb_{Guid.NewGuid():N}";
+        var deResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_locfb_{Guid.NewGuid():N}",
+            event_type = "transaction.completed",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_locfb_1",
+            data = new
+            {
+                id = deTxId,
+                status = "completed",
+                customer_id = "ctm_01locfb1",
+                currency_code = "EUR",
+                customer = new
+                {
+                    email = "berlin-buyer@example.com",
+                    locale = "de"
+                },
+                custom_data = new
+                {
+                    environment = "Live"
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "EUR",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new
+                        {
+                            id = LiveProPriceId,
+                            product_id = "pro_01live"
+                        }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, deResp.StatusCode);
+
+        var deOrder = await db.CommerceOrders.SingleAsync(o => o.ProviderTransactionId == deTxId);
+        Assert.AreEqual("de-DE", deOrder.CustomerLocale);
+
+        // Verify CommerceAdmin renders the persisted CustomerLocale badges.
+        await LoginAsAdmin();
+        var adminResp = await Http.GetAsync("/CommerceAdmin");
+        Assert.AreEqual(HttpStatusCode.OK, adminResp.StatusCode);
+        var adminHtml = await adminResp.Content.ReadAsStringAsync();
+        Assert.Contains(">ja-JP<", adminHtml);
+        Assert.Contains(">de-DE<", adminHtml);
     }
 
     private sealed class FakeConfiguredSmtpSettingsProvider : ISmtpSettingsProvider

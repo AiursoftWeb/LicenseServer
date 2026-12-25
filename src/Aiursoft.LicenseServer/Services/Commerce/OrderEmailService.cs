@@ -17,7 +17,8 @@ public sealed record EmailMessagePayload(
     string ToAddress,
     string Subject,
     string TextBody,
-    string HtmlBody);
+    string HtmlBody,
+    string CultureName = "en-US");
 
 public interface ISmtpEmailTransport
 {
@@ -36,6 +37,10 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
         message.Body = payload.TextBody;
         message.BodyEncoding = Encoding.UTF8;
         message.IsBodyHtml = false;
+        if (!string.IsNullOrWhiteSpace(payload.CultureName))
+        {
+            message.Headers.Add("Content-Language", payload.CultureName);
+        }
 
         var htmlView = AlternateView.CreateAlternateViewFromString(
             payload.HtmlBody,
@@ -261,7 +266,7 @@ public partial class OrderEmailService(
         var dir = isRtl ? "rtl" : "ltr";
         var textAlign = isRtl ? "right" : "left";
         var borderStartSide = isRtl ? "border-right" : "border-left";
-        var buttonGapSide = isRtl ? "padding-right" : "padding-left";
+        var primaryButtonMargin = isRtl ? "0 0 8px 10px" : "0 10px 8px 0";
 
         var formattedCodes = activeCodes
             .Select(c => LicenseCodeFormatter.FormatDisplay(c.Code))
@@ -332,12 +337,12 @@ public partial class OrderEmailService(
         text.AppendLine($"{printableCoaLabel}: {certificatePortalUrl}");
         if (isBound)
         {
-            text.AppendLine($"{accountLabel}: {linkedAccountText}.");
+            text.AppendLine($"{accountLabel}: {linkedAccountText}");
         }
 
         text.AppendLine();
         text.AppendLine($"{orderSummaryTitle}:");
-        text.AppendLine($"  {productLabel}: AnduinOS 2 Pro x{order.Quantity}");
+        text.AppendLine($"  {productLabel}: AnduinOS 2 Pro × {order.Quantity}");
         text.AppendLine($"  {amountPaidLabel}: {amountFormatted}");
         text.AppendLine($"  {transactionIdLabel}: {order.ProviderTransactionId}");
         if (!string.IsNullOrWhiteSpace(order.ProviderInvoiceNumber))
@@ -367,7 +372,7 @@ public partial class OrderEmailService(
         {
             var topPadding = i == 0 ? "0" : "10px";
             codeRows.AppendLine(
-                $"<div dir=\"ltr\" style=\"padding-top:{topPadding};font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:2px;color:#0f172a;text-align:left;unicode-bidi:isolate;overflow-wrap:anywhere;word-break:break-word;\">{Encode(formattedCodes[i])}</div>");
+                $"<div dir=\"ltr\" style=\"padding-top:{topPadding};font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:22px;font-weight:700;letter-spacing:2px;color:#0f172a;text-align:{textAlign};unicode-bidi:isolate;overflow-wrap:anywhere;word-break:break-word;\">{Encode(formattedCodes[i])}</div>");
         }
 
         var sandboxNoticeHtml = isSandbox
@@ -399,7 +404,7 @@ public partial class OrderEmailService(
             <!doctype html>
             <html lang="{{Encode(culture.Name)}}" dir="{{dir}}">
             <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
-            <body dir="{{dir}}" style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;text-align:{{textAlign}};font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,Helvetica,sans-serif;">
+            <body dir="{{dir}}" style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;text-align:{{textAlign}};font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Kaku Gothic ProN','Yu Gothic','Malgun Gothic','Noto Sans Arabic',Arial,Helvetica,sans-serif;">
             <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f1f5f9;">
             <tr><td align="center" style="padding:24px 12px;">
             <table role="presentation" width="600" bgcolor="#ffffff" cellspacing="0" cellpadding="0" dir="{{dir}}" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;text-align:{{textAlign}};">
@@ -420,16 +425,10 @@ public partial class OrderEmailService(
                       </td>
                     </tr>
                   </table>
-                  <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 0 26px;">
-                    <tr>
-                      <td bgcolor="#175cd3" style="border-radius:6px;">
-                        <a href="{{Encode(docsUrl)}}" style="display:inline-block;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
-                      </td>
-                      <td style="{{buttonGapSide}}:12px;">
-                        <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;border-radius:6px;">{{Encode(manageLabel)}}</a>
-                      </td>
-                    </tr>
-                  </table>
+                  <div style="margin:0 0 18px;font-size:0;">
+                    <a href="{{Encode(docsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};background-color:#175cd3;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
+                    <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;margin:0 0 8px 0;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(manageLabel)}}</a>
+                  </div>
                   <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
                     {{Encode(coaQuestion)}} <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(coaLinkText)}}</a>
                   </p>
@@ -455,7 +454,8 @@ public partial class OrderEmailService(
             ToAddress: order.CustomerEmail!.Trim(),
             Subject: subject,
             TextBody: text.ToString(),
-            HtmlBody: html);
+            HtmlBody: html,
+            CultureName: culture.Name);
     }
 
     private static void AppendSummaryRow(
