@@ -21,6 +21,9 @@ public class HomeControllerTests : TestBase
         Assert.Contains("https://www.linkedin.com/company/aiursoft-limited/", html);
         Assert.Contains("https://reddit.com/r/AnduinOS/", html);
         Assert.Contains("Reddit (Community-run)", html);
+        Assert.Contains("<link rel=\"canonical\" href=\"https://licenses.anduinos.com/\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\" />", html, StringComparison.Ordinal);
 
         // Consumer landing page must stay jargon-free
         Assert.DoesNotContain("Ed25519", html);
@@ -57,5 +60,21 @@ public class HomeControllerTests : TestBase
         Assert.Contains("href=\"/MySupport\"", html, StringComparison.Ordinal);
         Assert.Contains("href=\"https://www.anduinos.com/terms.html#11-anduinos-pro-purchases-and-official-support\"", html, StringComparison.Ordinal);
         Assert.Contains("25-minute initial response target", decoded, StringComparison.Ordinal);
+        Assert.Contains("<link rel=\"canonical\" href=\"https://licenses.anduinos.com/Buy\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:type\" content=\"product\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image:type\" content=\"image/png\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image:width\" content=\"1200\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta property=\"og:image:height\" content=\"630\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<meta name=\"twitter:image\" content=\"https://licenses.anduinos.com/images/og-buy.png\" />", html, StringComparison.Ordinal);
+        Assert.Contains("<script type=\"application/ld+json\">", html, StringComparison.Ordinal);
+        Assert.Contains("\"@type\": \"Product\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"price\": \"29.00\"", html, StringComparison.Ordinal);
+        Assert.Contains("\"priceCurrency\": \"USD\"", html, StringComparison.Ordinal);
+
+        using var ogImageResp = await Http.GetAsync("/images/og-buy.png");
+        ogImageResp.EnsureSuccessStatusCode();
+        Assert.AreEqual("image/png", ogImageResp.Content.Headers.ContentType?.MediaType);
     }
 }
