@@ -34,7 +34,7 @@
     <value>Ordenadores activados</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>activo</value>
+    <value>Activo</value>
   </data>
   <data name="Active Pro Licenses" xml:space="preserve">
     <value>Licencias Pro activas</value>
@@ -94,13 +94,13 @@
     <value>Uso de dispositivos</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
-    <value>Introduzca un código de activación durante la configuración de AnduinOS 2 Pro o en Acerca de AnduinOS. Cada ordenador activado en sus licencias aparecerá aquí.</value>
+    <value>Introduce un código de activación durante la instalación de AnduinOS 2 Pro o en Acerca de AnduinOS. Todos los ordenadores activados con tus licencias aparecerán aquí.</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Introduzca un código de activación durante la configuración de AnduinOS 2 Pro o en la configuración del sistema. Todos los ordenadores activados de sus licencias aparecerán aquí.</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically." xml:space="preserve">
-    <value>Introduzca este código de activación durante la instalación de AnduinOS 2 Pro o en Acerca de AnduinOS. Su equipo aparecerá aquí automáticamente.</value>
+    <value>Introduce este código de activación durante la instalación de AnduinOS 2 Pro o en Acerca de AnduinOS. Tu equipo aparecerá aquí automáticamente.</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
     <value>Introduzca este código de activación durante la instalación de AnduinOS 2 Pro o en la configuración del sistema. Su equipo aparecerá aquí automáticamente.</value>
@@ -124,7 +124,7 @@
     <value>Hardware</value>
   </data>
   <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>¿Tiene un código de activación de AnduinOS 2 Pro? Añádalo aquí para mantener el registro de todos sus ordenadores activados y de los beneficios del soporte oficial.</value>
+    <value>¿Tienes un código de activación de AnduinOS 2 Pro? Añádelo aquí para llevar el control de todos tus ordenadores activados y de las ventajas del soporte oficial.</value>
   </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactivo</value>
@@ -205,16 +205,16 @@
     <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo esperado. Una vez emitido, tu código también se enviará por correo electrónico a __EMAIL__, y actualizar la página no lo perderá. Puedes reintentar la comprobación ahora o contactar con el soporte técnico indicando este ID de transacción.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
-    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo esperado. Compruebe su bandeja de entrada de correo electrónico en breve, vuelva a intentarlo ahora o póngase en contacto con el soporte técnico indicando este ID de transacción.</value>
+    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo previsto. Comprueba tu bandeja de entrada en breve, vuelve a intentarlo ahora o ponte en contacto con el soporte indicando este ID de transacción.</value>
   </data>
   <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
-    <value>El pago (__TX__) se registró, pero la emisión automática de la licencia requiere revisión. Inténtelo de nuevo en unos momentos o póngase en contacto con el servicio de atención al cliente indicando este ID de transacción.</value>
+    <value>El pago (__TX__) se ha registrado, pero la emisión automática de la licencia requiere revisión. Inténtalo de nuevo en unos momentos o ponte en contacto con el soporte indicando este ID de transacción.</value>
   </data>
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
     <value>Pago completado. Esperando confirmación...</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Pago recibido (__TX__). Emitiendo su código de activación y enviando una copia por correo electrónico a __EMAIL__. Actualizar o cerrar esta página no hará perder su código.</value>
+    <value>Pago recibido (__TX__). Emitiendo tu código de activación y enviando una copia por correo electrónico a __EMAIL__. Actualizar o cerrar esta página no hará que pierdas tu código.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Pago recibido (__TX__). Emitiendo tu código de activación y enviando una copia al correo electrónico de tu compra. Actualizar o cerrar esta página no hará que pierdas tu código.</value>
@@ -250,7 +250,7 @@
     <value>Eliminar dispositivo</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Al eliminar un dispositivo se libera inmediatamente 1 hueco de dispositivo para otro ordenador. Tus archivos y el sistema operativo del PC eliminado nunca se bloquearán ni se borrarán.</value>
+    <value>Al eliminar un dispositivo se libera inmediatamente 1 espacio de dispositivo para otro ordenador. Tus archivos y el sistema operativo del PC eliminado nunca se bloquearán ni se borrarán.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Renombrar</value>
@@ -289,10 +289,10 @@
     <value>Vista de tabla</value>
   </data>
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
-    <value>Este código de activación ya no está activo para nuevas activaciones. Si fue reemplazado por el equipo de soporte, utilice su código activo que aparece arriba.</value>
+    <value>Este código de activación ya no está activo para nuevas activaciones. Si el equipo de soporte te lo reemplazó, utiliza tu código activo de arriba.</value>
   </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
-    <value>Esta licencia ha sido reembolsada y ya no puede utilizarse para nuevas activaciones. Sus archivos locales existentes no se ven afectados.</value>
+    <value>Esta licencia ha sido reembolsada y ya no puede utilizarse para nuevas activaciones. Tus archivos locales existentes nunca se ven afectados.</value>
   </data>
   <data name="Through" xml:space="preserve">
     <value>Hasta</value>
@@ -316,7 +316,7 @@
     <value>Máquina virtual</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
-    <value>¡Su código de activación de AnduinOS 2 Pro ha sido emitido y enviado por correo a __EMAIL__! Recargando...</value>
+    <value>¡Tu código de activación de AnduinOS 2 Pro ha sido emitido y enviado por correo electrónico a __EMAIL__! Recargando...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>¡Tu código de activación de AnduinOS 2 Pro ha sido emitido! Recargando...</value>
@@ -334,7 +334,7 @@
     <value>p. ej., Estación de trabajo, Portátil de trabajo</value>
   </data>
   <data name="incl. tax" xml:space="preserve">
-    <value>imp. incl.</value>
+    <value>incl. imp.:</value>
   </data>
   <data name="of" xml:space="preserve">
     <value>de</value>
@@ -346,7 +346,7 @@
     <value>{0} / {1} activos</value>
   </data>
   <data name="{0} slots available" xml:space="preserve">
-    <value>{0} huecos disponibles</value>
+    <value>{0} espacios disponibles</value>
   </data>
 
 </root>

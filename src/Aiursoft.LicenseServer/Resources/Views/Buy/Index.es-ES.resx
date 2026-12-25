@@ -31,7 +31,7 @@
     <value>1 año de soporte oficial del equipo</value>
   </data>
   <data name="1 year of ticketed support (25-min urgent · 24h standard)" xml:space="preserve">
-    <value>1 año de soporte por tickets (urgente: 25 min · estándar: 24 h)</value>
+    <value>1 año de soporte por tickets (urgente: 25 min · estándar: 24 h)</value>
   </data>
   <data name="1-year support" xml:space="preserve">
     <value>Soporte de 1 año</value>
@@ -88,7 +88,7 @@
     <value>¿La activación requiere internet? ¿Qué pasa si reinstalo o cambio de ordenador?</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
-    <value>Cada año activo de soporte incluye hasta 4 tickets Urgentes (cobertura 24/7, objetivo de respuesta inicial de 25 minutos) y hasta 25 tickets Estándar (objetivo de respuesta inicial de 24 horas) para la instalación, activación, actualización y uso del AnduinOS oficial en hasta 7 ordenadores activos. Consulte los {0} para los detalles completos del alcance.</value>
+    <value>Cada año activo de soporte incluye hasta 4 tickets Urgentes (cobertura 24/7, objetivo de respuesta inicial de 25 minutos) y hasta 25 tickets Estándar (objetivo de respuesta inicial de 24 horas) para la instalación, activación, actualización y uso del AnduinOS oficial en hasta 7 ordenadores activos. Consulta los {0} para ver todos los detalles del alcance.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Introduce este código durante la configuración de AnduinOS 2 Pro o en Acerca de AnduinOS — no se requiere cuenta de Aiursoft.</value>
@@ -100,7 +100,7 @@
     <value>Introduce este código durante la configuración de AnduinOS 2 Pro o dentro de aosver — no se requiere una cuenta de Aiursoft.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Introduce tu código durante la instalación de AnduinOS 2 Pro o en Acerca de AnduinOS para una única activación en línea; después, tu sistema permanecerá activado sin conexión y sin telemetría en segundo plano. Si reinstalas en el mismo equipo, se reutilizará su hueco existente, y si cambias de ordenador, puedes eliminar los dispositivos antiguos en Mis dispositivos.</value>
+    <value>Introduce tu código durante la instalación de AnduinOS 2 Pro o en Acerca de AnduinOS para una única activación en línea; después, tu sistema permanecerá activado sin conexión y sin telemetría en segundo plano. Si reinstalas en el mismo equipo, se reutilizará su espacio existente, y si cambias de ordenador, puedes eliminar los dispositivos antiguos en Mis dispositivos.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduzca su código durante la configuración de AnduinOS 2 Pro o dentro de la herramienta de activación integrada de AnduinOS para una activación en línea única; después de eso, su sistema permanece activado sin conexión con cero telemetría de fondo. Si reinstala en el mismo equipo, reutiliza su slot existente, y si cambia de ordenador, puede eliminar los dispositivos retirados en Mis dispositivos.</value>
@@ -109,7 +109,7 @@
     <value>Introduce su código durante la configuración de AnduinOS 2 Pro o dentro de aosver para una activación online de una sola vez; después, su sistema permanece activado sin conexión con cero telemetría en segundo plano. Volver a instalar en el mismo equipo reutiliza su slot existente, y si cambia de ordenador puede eliminar los dispositivos retirados en Mis dispositivos.</value>
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
-    <value>Toda licencia Pro de pago incluye soporte formal basado en tickets de AIURSOFT LIMITED a través del {0} (separado de las discusiones públicas de Reddit o GitHub), con carga privada de registros de diagnóstico y capturas de pantalla.</value>
+    <value>Toda licencia Pro de pago incluye soporte formal basado en tickets de AIURSOFT LIMITED a través del {0} (separado de las discusiones públicas de Reddit o GitHub), con subida privada de registros de diagnóstico y capturas de pantalla.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Cifrado de disco completo y recuperación</value>
@@ -202,13 +202,13 @@
     <value>El script de pago de Paddle sigue cargando. Por favor, inténtalo de nuevo en un momento.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
-    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo previsto. Una vez emitido, su código también se enviará por correo electrónico a __EMAIL__, y la actualización de la página no lo perderá. Puede reintentar la verificación ahora o contactar con el soporte técnico indicando este ID de transacción.</value>
+    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo previsto. Una vez emitido, tu código también se enviará por correo electrónico a __EMAIL__, y actualizar la página no hará que lo pierdas. Puedes volver a comprobarlo ahora o ponerte en contacto con el soporte indicando este ID de transacción.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
-    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo esperado. Compruebe su bandeja de entrada de correo electrónico en breve, reintente la comprobación ahora o contacte con el servicio de atención al cliente indicando este ID de transacción.</value>
+    <value>Pago (__TX__) completado, pero la confirmación está tardando más de lo previsto. Comprueba tu bandeja de entrada en breve, vuelve a intentarlo ahora o ponte en contacto con el soporte indicando este ID de transacción.</value>
   </data>
   <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
-    <value>El pago (__TX__) se ha registrado, pero la emisión automática de la licencia requiere revisión. Inténtelo de nuevo en unos momentos o póngase en contacto con el soporte técnico indicando este ID de transacción.</value>
+    <value>El pago (__TX__) se ha registrado, pero la emisión automática de la licencia requiere revisión. Inténtalo de nuevo en unos momentos o ponte en contacto con el soporte indicando este ID de transacción.</value>
   </data>
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
     <value>Pago completado. Esperando confirmación...</value>
@@ -295,13 +295,13 @@
     <value>Tu código de activación de AnduinOS 2 Pro está listo</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued!" xml:space="preserve">
-    <value>¡Su código de activación de AnduinOS 2 Pro ha sido emitido!</value>
+    <value>¡Tu código de activación de AnduinOS 2 Pro ha sido emitido!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
     <value>Tu código de activación aparecerá en esta misma página unos segundos después del pago, y se enviará una copia de respaldo al correo electrónico de tu compra — actualizar o cerrar la página no hará que lo pierdas. Si has iniciado sesión, también se guardará automáticamente en Mis dispositivos.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Se ha registrado su correo electrónico de pedido (__EMAIL__). El envío del correo puede tardar un momento: copie y guarde su código de arriba.</value>
+    <value>Se ha registrado tu correo electrónico de pedido (__EMAIL__). El envío del correo puede tardar un momento — copia y guarda el código que aparece arriba.</value>
   </data>
 
 </root>
