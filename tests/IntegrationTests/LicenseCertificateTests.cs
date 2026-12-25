@@ -375,6 +375,18 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains("<html lang=\"ar-SA\" dir=\"rtl\">", html, StringComparison.Ordinal);
         Assert.Contains("<div class=\"coa-key-display\" dir=\"ltr\">", html, StringComparison.Ordinal);
         Assert.Contains("<div class=\"coa-sticker\" dir=\"ltr\">", html, StringComparison.Ordinal);
+        Assert.Contains("<bdi>Arabic RTL Holder</bdi>", html, StringComparison.Ordinal);
+        Assert.Contains("<bdi>Anduin Xue</bdi>", html, StringComparison.Ordinal);
         Assert.Contains("شهادة الأصالة", html, StringComparison.Ordinal);
+        Assert.Contains("شهادة أصالة AnduinOS 2 Pro", html, StringComparison.Ordinal);
+
+        // Verify Hindi (hi-IN) renders lang="hi-IN" so CSS disables letter-spacing on Devanagari headings.
+        using var hiReq = new HttpRequestMessage(HttpMethod.Get, $"/Licenses/Certificate/{giftLicense.Id}");
+        hiReq.Headers.AcceptLanguage.ParseAdd("hi-IN");
+        using var hiResp = await Http.SendAsync(hiReq);
+        Assert.AreEqual(HttpStatusCode.OK, hiResp.StatusCode);
+        var hiHtml = await hiResp.Content.ReadAsStringAsync();
+        Assert.Contains("<html lang=\"hi-IN\" dir=\"ltr\">", hiHtml, StringComparison.Ordinal);
+        Assert.Contains("प्रामाणिकता प्रमाण पत्र", hiHtml, StringComparison.Ordinal);
     }
 }

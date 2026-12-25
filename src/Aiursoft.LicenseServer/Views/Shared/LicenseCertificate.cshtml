@@ -5,6 +5,9 @@
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
     var issuedDateText = Model.IssuedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
     var supportExpiryText = Model.SupportExpiresAtUtc?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    var displaySupportExpiryText = isRtl && !string.IsNullOrWhiteSpace(supportExpiryText)
+        ? $"\u2066{supportExpiryText}\u2069"
+        : supportExpiryText;
 }
 <!DOCTYPE html>
 <html lang="@CultureInfo.CurrentUICulture.Name" dir="@(isRtl ? "rtl" : "ltr")">
@@ -137,7 +140,14 @@
                         <div class="coa-spec-cell">
                             <div class="coa-spec-label">@Localizer["Licensed To"]</div>
                             <div class="coa-spec-value">
-                                @(!string.IsNullOrWhiteSpace(Model.HolderName) ? Model.HolderName : Localizer["Authorized Holder"].Value)
+                                @if (!string.IsNullOrWhiteSpace(Model.HolderName))
+                                {
+                                    <bdi>@Model.HolderName</bdi>
+                                }
+                                else
+                                {
+                                    @Localizer["Authorized Holder"]
+                                }
                             </div>
                         </div>
 
@@ -151,9 +161,9 @@
                         <div class="coa-spec-cell">
                             <div class="coa-spec-label">@Localizer["Official Support"]</div>
                             <div class="coa-spec-value">
-                                @if (!string.IsNullOrWhiteSpace(supportExpiryText))
+                                @if (!string.IsNullOrWhiteSpace(displaySupportExpiryText))
                                 {
-                                    @Localizer["Through {0}", supportExpiryText]
+                                    @Localizer["Through {0}", displaySupportExpiryText]
                                 }
                                 else
                                 {
@@ -198,7 +208,7 @@
                                     <path d="M12 22 C24 20, 35 20, 44 21" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
                                 </svg>
                                 <div class="coa-issuer-name" dir="ltr">AIURSOFT LIMITED</div>
-                                <div class="coa-issuer-meta">Anduin Xue &middot; @Localizer["Founder, AnduinOS"]</div>
+                                <div class="coa-issuer-meta"><bdi>Anduin Xue</bdi> &middot; @Localizer["Founder, AnduinOS"]</div>
                             </div>
                         </div>
 
@@ -238,7 +248,7 @@
             @* Cut-out 70mm x 21mm Case Sticker + Minimal Notes *@
             <section class="coa-cutout-section" aria-label="@Localizer["Cut-out Case Label"]">
                 <div class="coa-cut-line">
-                    <span>&#9986; @Localizer["Case Label · 70mm × 21mm"]</span>
+                    <span><span aria-hidden="true">&#9986;</span> @Localizer["Case Label · 70mm × 21mm"]</span>
                 </div>
 
                 <div class="coa-cutout-row">
