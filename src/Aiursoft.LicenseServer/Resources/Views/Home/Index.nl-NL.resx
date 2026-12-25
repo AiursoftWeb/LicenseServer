@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>"Fire-and-forget"-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>&quot;Fire-and-forget&quot;-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgent · 25 Standaard / jr</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro bureaubladvoorschouwing</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS Licentiecentrum</value>
@@ -766,7 +769,7 @@
     <value>Log in en voeg uw activeringscode van 20 tekens toe om deze veilig aan uw account te koppelen.</value>
   </data>
   <data name="Sign in anytime to redeem your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
-    <value>Log in wanneer u maar wilt om uw code in te wisselen, pc's te labelen, plekken vrij te geven bij het wisselen van hardware en officiële ondersteuningsmeldingen te openen.</value>
+    <value>Log in wanneer u maar wilt om uw code in te wisselen, pc&apos;s te labelen, plekken vrij te geven bij het wisselen van hardware en officiële ondersteuningsmeldingen te openen.</value>
   </data>
   <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
     <value>Meld u aan om uw computers te bekijken, een nieuwe code in te wisselen en uw officiële ondersteuningsstatus te controleren.</value>
@@ -802,7 +805,7 @@
     <value>Start een nieuw project</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Begin met een enkele 'docker run' opdracht.</value>
+    <value>Begin met een enkele &apos;docker run&apos; opdracht.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Start zonder configuratie</value>
@@ -901,7 +904,7 @@
     <value>Gebruik het als basis voor je SaaS, als backend voor je mobiele app, als bedrijfswebsite of als persoonlijke blog. De mogelijkheden zijn eindeloos.</value>
   </data>
   <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
-    <value>Gebruik één persoonlijke activeringscode op uw desktop, laptop en reserve-PC's met AnduinOS 2.x. Een computer upgraden of afvoeren? Verwijder deze hier met één klik om de plek vrij te maken.</value>
+    <value>Gebruik één persoonlijke activeringscode op uw desktop, laptop en reserve-PC&apos;s met AnduinOS 2.x. Een computer upgraden of afvoeren? Verwijder deze hier met één klik om de plek vrij te maken.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
     <value>Bekijk op GitHub</value>
@@ -979,7 +982,4 @@
     <value>java.time API beschikbaar</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>AnduinOS 2 Pro bureaubladvoorschouwing</value>
-  </data>
 </root>

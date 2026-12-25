@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Код активації успішно видано.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Вже видану ліцензію неможливо повернути на склад. Замість цього використовуйте статуси «Відкликано» або «Повернуто».</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Не вдалося оновити власність ліцензії.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Пристрій видалено.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Ліцензію #{0} було анульовано та замінено на цей новий код активації ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Пул ліцензій ще не ініціалізовано.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Статус і ліміти ліцензії оновлено.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Ліцензію від’єднано від {0}. Тепер її можна використати або прив’язати до іншого облікового запису.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Тільки активну видану ліцензію можна анулювати та замінити.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Скинуто активних прив&apos;язаних пристроїв: {0}.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Цей ліцензійний ключ уже прив&apos;язаний до {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Цей ліцензійний ключ не прив&apos;язаний до жодного облікового запису.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Код активації успішно видано.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Статус і ліміти ліцензії оновлено.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Скинуто активних прив'язаних пристроїв: {0}.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Пристрій видалено.</value>
-  </data>
 </root>

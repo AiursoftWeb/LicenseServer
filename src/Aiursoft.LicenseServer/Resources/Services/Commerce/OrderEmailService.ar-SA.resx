@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+      <data name="1 year from purchase" xml:space="preserve">
     <value>سنة واحدة من تاريخ الشراء</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -29,6 +29,9 @@
   </data>
   <data name="AnduinOS 2 Pro · Sandbox Test" xml:space="preserve">
     <value>AnduinOS 2 Pro · اختبار تجريبي</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>مركز تراخيص AnduinOS</value>
   </data>
   <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء الإعداد أو في أداة التفعيل المدمجة في AnduinOS. يغطي ما يصل إلى 7 أجهزة حاسوب نشطة لمستخدم فردي واحد على سلسلة إصدارات AnduinOS 2.x.</value>
@@ -91,7 +94,7 @@
     <value>معرّف المعاملة</value>
   </data>
   <data name="Want to print your official Certificate of Authenticity &amp; 70×21mm case label?" xml:space="preserve">
-    <value>هل تريد طباعة شهادة الأصالة الرسمية وملصق الهيكل بمقاس &#x2066;70×21mm&#x2069;؟</value>
+    <value>هل تريد طباعة شهادة الأصالة الرسمية وملصق الهيكل بمقاس ⁦70×21mm⁩؟</value>
   </data>
   <data name="Your AnduinOS 2 Pro Activation Code" xml:space="preserve">
     <value>رمز تفعيل AnduinOS 2 Pro الخاص بك</value>
@@ -118,7 +121,4 @@
     <value>[اختبار تجريبي] {0}</value>
   </data>
 
-  <data name="AnduinOS License Center" xml:space="preserve">
-    <value>مركز تراخيص AnduinOS</value>
-  </data>
 </root>

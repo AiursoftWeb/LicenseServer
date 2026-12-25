@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+      <data name="1 year from purchase" xml:space="preserve">
     <value>1 рік із дати покупки</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -29,6 +29,9 @@
   </data>
   <data name="AnduinOS 2 Pro · Sandbox Test" xml:space="preserve">
     <value>AnduinOS 2 Pro · Тест пісочниці</value>
+  </data>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>Центр ліцензування AnduinOS</value>
   </data>
   <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>Введіть цей код під час налаштування або у вбудованому інструменті активації AnduinOS. Охоплює до 7 активних ПК для одного індивідуального користувача у серії AnduinOS 2.x.</value>
@@ -46,7 +49,7 @@
     <value>Збережіть цей лист для власного обліку.</value>
   </data>
   <data name="Linked to your Aiursoft account" xml:space="preserve">
-    <value>Прив'язано до вашого облікового запису Aiursoft</value>
+    <value>Прив&apos;язано до вашого облікового запису Aiursoft</value>
   </data>
   <data name="Manage Devices &amp; Support" xml:space="preserve">
     <value>Керування пристроями та підтримка</value>
@@ -118,7 +121,4 @@
     <value>[Тест пісочниці] {0}</value>
   </data>
 
-  <data name="AnduinOS License Center" xml:space="preserve">
-    <value>Центр ліцензування AnduinOS</value>
-  </data>
 </root>

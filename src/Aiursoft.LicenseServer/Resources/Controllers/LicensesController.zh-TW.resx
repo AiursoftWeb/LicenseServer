@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>啟用碼已成功簽發。</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>已發出的授權碼無法退回庫存。請改用「已撤銷」或「已退款」。</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>無法更新授權擁有權。</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>裝置已移除。</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>授權 {0} 已被撤銷，並以此新啟用碼（{1}）取代。</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>授權池尚未初始化。</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>授權狀態與裝置上限已更新。</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>授權已從 {0} 解除綁定。現在可由其他帳戶兌換或綁定。</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>只有處於有效狀態的已簽發授權才能被撤銷並更換。</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>已重設 {0} 台已綁定的活躍裝置。</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>此授權已綁定至 {0}。</value>
   </data>
@@ -61,16 +73,4 @@
     <value>此授權未綁定至任何帳戶。</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>啟用碼已成功簽發。</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>授權狀態與裝置上限已更新。</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>已重設 {0} 台已綁定的活躍裝置。</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>裝置已移除。</value>
-  </data>
 </root>

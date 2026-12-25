@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>"Fire-and-forget"-Unterstützung für langlaufende Aufgaben (z. B. E-Mails oder KI), mit einer GUI für die Warteschlangenverwaltung, paralleler Verarbeitung und Abbruchfunktion.</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>&quot;Fire-and-forget&quot;-Unterstützung für langlaufende Aufgaben (z. B. E-Mails oder KI), mit einer GUI für die Warteschlangenverwaltung, paralleler Verarbeitung und Abbruchfunktion.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Dringend · 25 Standard / J.</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro Desktop-Vorschau</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS Lizenz-Center</value>
@@ -436,7 +439,7 @@
     <value>Generische Konfiguration</value>
   </data>
   <data name="Get Started in Three Easy Steps" xml:space="preserve">
-    <value>Los geht's in drei einfachen Schritten</value>
+    <value>Los geht&apos;s in drei einfachen Schritten</value>
   </data>
   <data name="GitLab CI" xml:space="preserve">
     <value>GitLab CI</value>
@@ -802,7 +805,7 @@
     <value>Ein neues Projekt starten</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Starten Sie mit einem einzigen 'docker run'-Befehl.</value>
+    <value>Starten Sie mit einem einzigen &apos;docker run&apos;-Befehl.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Startet ohne Konfiguration</value>
@@ -979,7 +982,4 @@
     <value>java.time-API verfügbar</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>AnduinOS 2 Pro Desktop-Vorschau</value>
-  </data>
 </root>

@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>लंबे समय तक चलने वाले कार्यों (जैसे ईमेल या AI) के लिए "Fire-and-forget" समर्थन, जिसमें कतार प्रबंधन, समानांतर प्रसंस्करण और रद्द करने के लिए GUI शामिल है।</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>लंबे समय तक चलने वाले कार्यों (जैसे ईमेल या AI) के लिए &quot;Fire-and-forget&quot; समर्थन, जिसमें कतार प्रबंधन, समानांतर प्रसंस्करण और रद्द करने के लिए GUI शामिल है।</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 अर्जेंट · 25 स्टैंडर्ड / वर्ष</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro डेस्कटॉप प्रीव्यू</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS लाइसेंस सेंटर</value>
@@ -340,7 +343,7 @@
     <value>लगाया गया गुणवत्ता गेट</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
-    <value>AnduinOS 2 Pro सेटअप के दौरान या 'About AnduinOS' में अपना कोड दर्ज करें—एक्टिवेट करने या हमेशा ऑफ़लाइन रहने के लिए किसी Aiursoft खाते की आवश्यकता नहीं है।</value>
+    <value>AnduinOS 2 Pro सेटअप के दौरान या &apos;About AnduinOS&apos; में अपना कोड दर्ज करें—एक्टिवेट करने या हमेशा ऑफ़लाइन रहने के लिए किसी Aiursoft खाते की आवश्यकता नहीं है।</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>AnduinOS 2 Pro की सेटअप के दौरान या AnduinOS के बिल्ट-इन एक्टिवेशन टूल में अपना कोड दर्ज करें—एक्टिवेट करने या हमेशा ऑफलाइन रहने के लिए Aiursoft खाता आवश्यक नहीं है।</value>
@@ -802,7 +805,7 @@
     <value>एक नया प्रोजेक्ट शुरू करें</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>एकल 'docker run' कमांड के साथ शुरुआत करें।</value>
+    <value>एकल &apos;docker run&apos; कमांड के साथ शुरुआत करें।</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>बिना किसी कॉन्फ़िगरेशन के शुरू होता है</value>
@@ -979,7 +982,4 @@
     <value>java.time API उपलब्ध है</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>AnduinOS 2 Pro डेस्कटॉप प्रीव्यू</value>
-  </data>
 </root>

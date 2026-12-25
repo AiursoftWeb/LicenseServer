@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Uzun süreli görevler (örneğin e-postalar veya AI) için "Fire-and-forget" desteği, kuyruk yönetimi, paralel işlem ve iptal için bir GUI ile birlikte.</value>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Uzun süreli görevler (örneğin e-postalar veya AI) için &quot;Fire-and-forget&quot; desteği, kuyruk yönetimi, paralel işlem ve iptal için bir GUI ile birlikte.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Acil · 25 Standart / yıl</value>
@@ -92,6 +92,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
+    <value>AnduinOS 2 Pro masaüstü önizlemesi</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS Lisans Merkezi</value>
@@ -208,10 +211,10 @@
     <value>AnduinOS 2 Pro Satın Al</value>
   </data>
   <data name="Buy AnduinOS 2 Pro directly on /Buy to receive your 20-character activation code on-screen and by email immediately." xml:space="preserve">
-    <value>AnduinOS 2 Pro'yu /Buy üzerinden doğrudan satın alarak 20 karakterli aktivasyon kodunuzu anında ekranda ve e-posta ile alın.</value>
+    <value>AnduinOS 2 Pro&apos;yu /Buy üzerinden doğrudan satın alarak 20 karakterli aktivasyon kodunuzu anında ekranda ve e-posta ile alın.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro instantly with or without an account, or redeem your activation code to manage every computer linked to your account." xml:space="preserve">
-    <value>AnduinOS 2 Pro'yu hesapla veya hesapsız anında satın alın ya da hesabınıza bağlı tüm bilgisayarları yönetmek için etkinleştirme kodunuzu kullanın.</value>
+    <value>AnduinOS 2 Pro&apos;yu hesapla veya hesapsız anında satın alın ya da hesabınıza bağlı tüm bilgisayarları yönetmek için etkinleştirme kodunuzu kullanın.</value>
   </data>
   <data name="Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan." xml:space="preserve">
     <value>Misafir olarak saniyeler içinde doğrudan satın alın veya mevcut cihazlarınızı ve resmi destek planınızı yönetmek için oturum açın.</value>
@@ -232,7 +235,7 @@
     <value>Kapsamlı Dokümantasyon</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>Kapsamlı kullanım kılavuzları hem İngilizce hem de Çince'de.</value>
+    <value>Kapsamlı kullanım kılavuzları hem İngilizce hem de Çince&apos;de.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
     <value>Kısa Belgeler</value>
@@ -289,7 +292,7 @@
     <value>Herkes için tasarlandı, başlangıç seviyesinden uzmanlara kadar.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Konteyner çağı için tasarlandı. GitLab için önceden yapılandırılmış CI/CD pipeline'ları içerir. Kodu gönderin, sıkı şekilde kod denetimi geçin, otomatik test yapın ve Docker Swarm veya Kubernetes'e otomatik olarak dağıtın.</value>
+    <value>Konteyner çağı için tasarlandı. GitLab için önceden yapılandırılmış CI/CD pipeline&apos;ları içerir. Kodu gönderin, sıkı şekilde kod denetimi geçin, otomatik test yapın ve Docker Swarm veya Kubernetes&apos;e otomatik olarak dağıtın.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Geliştirme &amp; Üretim</value>
@@ -301,7 +304,7 @@
     <value>DevOps Uyumlu</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTC'de özel olarak geliştirin, sistem tarihleri otomatik olarak kullanıcıya özel saat diliminde dönüştürür ve görüntüler.</value>
+    <value>UTC&apos;de özel olarak geliştirin, sistem tarihleri otomatik olarak kullanıcıya özel saat diliminde dönüştürür ve görüntüler.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Geliştirici Deneyimi</value>
@@ -343,7 +346,7 @@
     <value>Kodunuzu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — etkinleştirmek veya sonsuza kadar çevrimdışı kalmak için Aiursoft hesabı gerekmez.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
-    <value>AnduinOS 2 Pro kurulumu sırasında veya AnduinOS'un yerleşik etkinleştirme aracında kodunuzu girin—etkinleştirmek veya sonsuza kadar çevrimdışı kalmak için Aiursoft hesabı gerekmez.</value>
+    <value>AnduinOS 2 Pro kurulumu sırasında veya AnduinOS&apos;un yerleşik etkinleştirme aracında kodunuzu girin—etkinleştirmek veya sonsuza kadar çevrimdışı kalmak için Aiursoft hesabı gerekmez.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>AnduinOS 2 Pro kurulumu sırasında veya aosver içinde kodunuzu girin—aktifleştirmek veya sonsuza kadar çevrimdışı kalmak için Aiursoft hesabı gerekmez.</value>
@@ -367,7 +370,7 @@
     <value>Entity Framework Core dahil</value>
   </data>
   <data name="Explore Pro" xml:space="preserve">
-    <value>Pro'yu Keşfet</value>
+    <value>Pro&apos;yu Keşfet</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>SSS</value>
@@ -502,7 +505,7 @@
     <value>Uygulamamı nasıl dağıtırım?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Aiursoft Template'ı her yeni girişim projesi için aynı Auth, Log ve CI/CD borularını ayarlamaktan bıktığımdan oluşturdum. Bu sadece bir şablon değil; yüksek yoğunluklu üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Takımımın sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
+    <value>Aiursoft Template&apos;ı her yeni girişim projesi için aynı Auth, Log ve CI/CD borularını ayarlamaktan bıktığımdan oluşturdum. Bu sadece bir şablon değil; yüksek yoğunluklu üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Takımımın sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Desteği</value>
@@ -532,7 +535,7 @@
     <value>Uyumluluk</value>
   </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
-    <value>Aiursoft Template'ı kullanmak ücretsiz mi?</value>
+    <value>Aiursoft Template&apos;ı kullanmak ücretsiz mi?</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>İş Kuyruğu ve Zamanlama Arayüzü</value>
@@ -571,7 +574,7 @@
     <value>Yönetim Paneli</value>
   </data>
   <data name="Markdown To HTML" xml:space="preserve">
-    <value>Markdown'dan HTML'e</value>
+    <value>Markdown&apos;dan HTML&apos;e</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modeller, veri eklemelerine dayalı olarak hem istemci hem de sunucu tarafında doğrulanır.</value>
@@ -724,13 +727,13 @@
     <value>Belgeyi okuyun</value>
   </data>
   <data name="Ready for AnduinOS 2 Pro?" xml:space="preserve">
-    <value>AnduinOS 2 Pro'ya Hazır mısınız?</value>
+    <value>AnduinOS 2 Pro&apos;ya Hazır mısınız?</value>
   </data>
   <data name="Redeem Your Activation Code" xml:space="preserve">
     <value>Aktivasyon Kodunuzu Kullanın</value>
   </data>
   <data name="Redeem your AnduinOS 2 Pro activation code, see every computer linked to your account at a glance, give each PC a friendly name, or remove an old machine anytime." xml:space="preserve">
-    <value>AnduinOS 2 Pro etkinleştirme kodunuzu kullanın, hesabınıza bağlı tüm bilgisayarları tek bakışta görüntüleyin, her PC'ye tanıdık bir ad verin veya eski bir cihazı istediğiniz zaman kaldırın.</value>
+    <value>AnduinOS 2 Pro etkinleştirme kodunuzu kullanın, hesabınıza bağlı tüm bilgisayarları tek bakışta görüntüleyin, her PC&apos;ye tanıdık bir ad verin veya eski bir cihazı istediğiniz zaman kaldırın.</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>İade Politikası</value>
@@ -802,7 +805,7 @@
     <value>Yeni bir proje başlat</value>
   </data>
   <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Tek bir 'docker run' komutuyla başlayın.</value>
+    <value>Tek bir &apos;docker run&apos; komutuyla başlayın.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Hiç yapılandırma gerektirmeden başlar</value>
@@ -898,16 +901,16 @@
     <value>Kullanım</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>Onu SaaS'ınız için bir temel, mobil uygulamanız için bir arka uç, bir kurumsal web sitesi veya kişisel bir blog olarak kullanın. Olanaklar sonsuzdur.</value>
+    <value>Onu SaaS&apos;ınız için bir temel, mobil uygulamanız için bir arka uç, bir kurumsal web sitesi veya kişisel bir blog olarak kullanın. Olanaklar sonsuzdur.</value>
   </data>
   <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
-    <value>AnduinOS 2.x'te masaüstü, dizüstü ve yedek bilgisayarlarınızda tek bir kişisel aktivasyon kodu kullanın. Bir bilgisayarı yükseltiyor veya emekliye mi ayırıyorsunuz? Buradan tek bir tıklamayla kaldırın ve yerini serbest bırakın.</value>
+    <value>AnduinOS 2.x&apos;te masaüstü, dizüstü ve yedek bilgisayarlarınızda tek bir kişisel aktivasyon kodu kullanın. Bir bilgisayarı yükseltiyor veya emekliye mi ayırıyorsunuz? Buradan tek bir tıklamayla kaldırın ve yerini serbest bırakın.</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
-    <value>GitHub'da Görüntüle</value>
+    <value>GitHub&apos;da Görüntüle</value>
   </data>
   <data name="We never lock your files, encrypted disks, or standard Linux tools. Reinstalling AnduinOS on the same PC never uses an extra device slot, and your privacy is always respected." xml:space="preserve">
-    <value>Dosyalarınızı, şifreli disklerinizi veya standart Linux araçlarınızı asla kilitlemeyiz. Aynı bilgisayara AnduinOS'u yeniden yüklemek asla ek bir cihaz yuvası kullanmaz ve gizliliğiniz her zaman korunur.</value>
+    <value>Dosyalarınızı, şifreli disklerinizi veya standart Linux araçlarınızı asla kilitlemeyiz. Aynı bilgisayara AnduinOS&apos;u yeniden yüklemek asla ek bir cihaz yuvası kullanmaz ve gizliliğiniz her zaman korunur.</value>
   </data>
   <data name="WebApplicationFactory available" xml:space="preserve">
     <value>WebApplicationFactory mevcut</value>
@@ -943,7 +946,7 @@
     <value>GitHub Tartışmaları aracılığıyla topluluk desteği alabilirsiniz. Lütfen bizim</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>.NET 10 SDK'ye, npm'ye ve Visual Studio veya JetBrains Rider gibi favori IDE'nize ihtiyacınız olacak. Tüm kurulum kılavuzunu belgelerimizde bulabilirsiniz.</value>
+    <value>.NET 10 SDK&apos;ye, npm&apos;ye ve Visual Studio veya JetBrains Rider gibi favori IDE&apos;nize ihtiyacınız olacak. Tüm kurulum kılavuzunu belgelerimizde bulabilirsiniz.</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>AnduinOS Cihazlarınız,</value>
@@ -979,7 +982,4 @@
     <value>java.time API mevcut</value>
   </data>
 
-  <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
-    <value>AnduinOS 2 Pro masaüstü önizlemesi</value>
-  </data>
 </root>

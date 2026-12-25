@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Etkinleştirme kodu başarıyla oluşturuldu.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Zaten verilmiş bir lisans stokta geri dönememektedir. Bunun yerine İptal Edilen veya İade Edilen durumunu kullanın.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Lisans sahipliği güncellenemedi.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Cihaz kaldırıldı.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>#{0} numaralı lisans iptal edilmiş ve bu yeni aktivasyon kodu ({1}) ile değiştirilmiştir.</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Lisans havuzu henüz başlatılmadı.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Lisans durumu ve limitleri güncellendi.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Lisans, {0} hesabından ayrıldı. Artık başka bir hesap tarafından kullanılabilecek veya başka bir hesaba bağlanabilir.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Sadece aktif ve verilmiş bir lisans iptal edilip değiştirilebilir.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>{0} etkin bağlı cihaz sıfırlandı.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Bu lisans zaten {0} ile ilişkilendirildi.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Bu lisans herhangi bir hesaba bağlı değil.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Etkinleştirme kodu başarıyla oluşturuldu.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Lisans durumu ve limitleri güncellendi.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>{0} etkin bağlı cihaz sıfırlandı.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Cihaz kaldırıldı.</value>
-  </data>
 </root>

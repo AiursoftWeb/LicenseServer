@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Aktiveringskoden blev udstedt.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>En allerede udstedt licens kan ikke returneres til lageret. Brug i stedet Ophævet eller Refunderet.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Kunne ikke opdatere licensens ejerskab.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Enheden blev fjernet.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Licens #{0} er blevet inddraget og erstattet med denne nye aktiveringskode ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Licenspoolen er ikke initialiseret endnu.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Licensstatus og grænser er opdateret.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Licensen er frigjort fra {0}. Den kan nu indløses af eller bindes til en anden konto.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Kun en aktiv udstedt licens kan ophæves og erstattes.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Nulstillede {0} aktiv(e) tilknyttede enhed(er).</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Denne licens er allerede bundet til {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Denne licens er ikke bundet til nogen konto.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Aktiveringskoden blev udstedt.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Licensstatus og grænser er opdateret.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Nulstillede {0} aktiv(e) tilknyttede enhed(er).</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Enheden blev fjernet.</value>
-  </data>
 </root>

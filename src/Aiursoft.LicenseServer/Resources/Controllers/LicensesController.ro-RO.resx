@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Codul de activare a fost emis cu succes.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>O licență deja emisă nu poate fi returnată în stoc. Folosiți în schimb Revocată sau Rambursată.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Nu s-a putut actualiza deținerea licenței.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Dispozitiv eliminat.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Licența #{0} a fost revocată și înlocuită cu acest nou cod de activare ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Pula de licențe nu a fost inițializată încă.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Starea și limitele licenței au fost actualizate.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Licența a fost deblocată de la {0}. Acum poate fi răscumpărată sau asociată cu alt cont.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Doar o licență emisă și activă poate fi revocată și înlocuită.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Au fost resetate {0} dispozitive active asociate.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Această licență este deja asociată cu {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Această licență nu este asociată cu niciun cont.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Codul de activare a fost emis cu succes.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Starea și limitele licenței au fost actualizate.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Au fost resetate {0} dispozitive active asociate.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Dispozitiv eliminat.</value>
-  </data>
 </root>

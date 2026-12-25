@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Активуйте один раз. Працює офлайн назавжди. Нуль телеметрії, нуль водяних знаків.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -85,10 +85,10 @@
     <value>Безпосередньо фінансує розробку AnduinOS з відкритим вихідним кодом.</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
-    <value>Чи потрібен інтернет для активації? Що буде, якщо я перевстановлю систему або зміню комп'ютер?</value>
+    <value>Чи потрібен інтернет для активації? Що буде, якщо я перевстановлю систему або зміню комп&apos;ютер?</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
-    <value>Кожний активний рік підтримки включає до 4 термінових тикетів (обслуговування 24/7, цільовий час початкової відповіді — 25 хвилин) та до 25 стандартних тикетів (цільовий час початкової відповіді — 24 години) для встановлення, активації, оновлення та використання офіційної AnduinOS на до 7 активних комп'ютерах. Дивіться {0} для повних деталей щодо обсягу послуг.</value>
+    <value>Кожний активний рік підтримки включає до 4 термінових тикетів (обслуговування 24/7, цільовий час початкової відповіді — 25 хвилин) та до 25 стандартних тикетів (цільовий час початкової відповіді — 24 години) для встановлення, активації, оновлення та використання офіційної AnduinOS на до 7 активних комп&apos;ютерах. Дивіться {0} для повних деталей щодо обсягу послуг.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Введіть цей код під час встановлення AnduinOS 2 Pro або в розділі «Про AnduinOS» — акаунт Aiursoft не потрібен.</value>
@@ -100,13 +100,13 @@
     <value>Введіть цей код під час налаштування AnduinOS 2 Pro або всередині aosver — акаунт Aiursoft не потрібен.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Введіть ваш код під час налаштування AnduinOS 2 Pro або в розділі «Про AnduinOS» для одноразової онлайн-активації; після цього ваша система залишатиметься активованою в автономному режимі без фонової телеметрії. Повторне встановлення на тому самому комп'ютері повторно використовує наявний слот, а якщо ви переходите на інший комп'ютер, ви можете видалити застарілі пристрої в розділі «Мої пристрої».</value>
+    <value>Введіть ваш код під час налаштування AnduinOS 2 Pro або в розділі «Про AnduinOS» для одноразової онлайн-активації; після цього ваша система залишатиметься активованою в автономному режимі без фонової телеметрії. Повторне встановлення на тому самому комп&apos;ютері повторно використовує наявний слот, а якщо ви переходите на інший комп&apos;ютер, ви можете видалити застарілі пристрої в розділі «Мої пристрої».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Введіть свій код під час встановлення AnduinOS 2 Pro або в вбудованому інструменті активації AnduinOS для одноразової онлайн-активації; після цього ваша система залишається активованою офлайн без фонового телеметрії. Повторне встановлення на тому самому комп’ютері використовує наявний слот, а якщо ви переходите на інший комп’ютер, ви можете видалити невикористовувані пристрої в розділі «Мої пристрої».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Введіть свій код під час налаштування AnduinOS 2 Pro або в aosver для одноразової онлайн-активації; після цього ваша система залишатиметься активованою офлайн без фонових телеметричних даних. Повторна встановлення на тому ж самому комп'ютері повторно використовує наявний слот, а якщо ви переходите на інший комп'ютер, ви можете видалити застарілі пристрої в розділі «Мої пристрої».</value>
+    <value>Введіть свій код під час налаштування AnduinOS 2 Pro або в aosver для одноразової онлайн-активації; після цього ваша система залишатиметься активованою офлайн без фонових телеметричних даних. Повторна встановлення на тому ж самому комп&apos;ютері повторно використовує наявний слот, а якщо ви переходите на інший комп&apos;ютер, ви можете видалити застарілі пристрої в розділі «Мої пристрої».</value>
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>Кожна платна Pro-ліцензія включає офіційну технічну підтримку на основі тикетів від AIURSOFT LIMITED через {0} (окремо від публічних обговорень на Reddit або GitHub), з приватним завантаженням діагностичних журналів та знімків екрана.</value>
@@ -139,22 +139,22 @@
     <value>Миттєвий код та email</value>
   </data>
   <data name="Is this a subscription? How many computers does one code cover?" xml:space="preserve">
-    <value>Чи це підписка? Скільки комп'ютерів покриває один код?</value>
+    <value>Чи це підписка? Скільки комп&apos;ютерів покриває один код?</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
     <value>Це разова покупка, що покриває серію випусків AnduinOS 2.x із постійною офлайн-локальною активацією та без повторних платежів (майбутні великі випуски, такі як AnduinOS 3 Pro, можуть пропонуватися окремо). Кожен код призначений для одного індивідуального користувача на не більше ніж 7 активних комп’ютерах одночасно та включає 1 рік офіційної командної підтримки через тикети, що починається після оплати та видачі коду.</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
-    <value>Це разова покупка з постійною діючою ліцензією та без регулярних платежів. Кожний код підтримує до 7 активних комп'ютерів одночасно та включає 1 рік офіційної командної підтримки через тикети.</value>
+    <value>Це разова покупка з постійною діючою ліцензією та без регулярних платежів. Кожний код підтримує до 7 активних комп&apos;ютерів одночасно та включає 1 рік офіційної командної підтримки через тикети.</value>
   </data>
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Зберігайте свої особисті файли в таємниці, навіть якщо ваш ноутбук загубиться.</value>
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Пов'язано з вашим обліковим записом Aiursoft.</value>
+    <value>Пов&apos;язано з вашим обліковим записом Aiursoft.</value>
   </data>
   <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>Керування пристроями / Активація (необов'язково)</value>
+    <value>Керування пристроями / Активація (необов&apos;язково)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Більше можливостей. Така ж свобода. Додатковий захист і офіційна підтримка для вашого щоденного робочого столу.</value>
@@ -181,7 +181,7 @@
     <value>Офлайн-оновлення та додаткові шпалери.</value>
   </data>
   <data name="One personal code covers your desktop, laptop, and spare machines." xml:space="preserve">
-    <value>Один особистий код покриває ваш настільний комп'ютер, ноутбук та запасні пристрої.</value>
+    <value>Один особистий код покриває ваш настільний комп&apos;ютер, ноутбук та запасні пристрої.</value>
   </data>
   <data name="One-time payment" xml:space="preserve">
     <value>Одноразовий платіж</value>
@@ -274,13 +274,13 @@
     <value>Умови надання послуг</value>
   </data>
   <data name="Test Guest Checkout (Unbound)" xml:space="preserve">
-    <value>Тест гостьового оформлення (без прив'язки)</value>
+    <value>Тест гостьового оформлення (без прив&apos;язки)</value>
   </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
     <value>До 7 активних ПК.</value>
   </data>
   <data name="Up to 7 active computers" xml:space="preserve">
-    <value>До 7 активних комп'ютерів</value>
+    <value>До 7 активних комп&apos;ютерів</value>
   </data>
   <data name="View Certificate" xml:space="preserve">
     <value>Переглянути сертифікат</value>

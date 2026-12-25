@@ -18,17 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="Error from external provider: {0}" xml:space="preserve">
+      <data name="Error from external provider: {0}" xml:space="preserve">
     <value>Помилка від зовнішнього постачальника: {0}</value>
   </data>
   <data name="Failed to associate external login. The user may not exist locally." xml:space="preserve">
-    <value>Не вдалося пов'язати зовнішній вхід. Можливо, користувач не існує локально.</value>
+    <value>Не вдалося пов&apos;язати зовнішній вхід. Можливо, користувач не існує локально.</value>
   </data>
   <data name="Invalid login attempt. Please check username and password." xml:space="preserve">
-    <value>Невдала спроба входу. Будь ласка, перевірте ім'я користувача та пароль.</value>
+    <value>Невдала спроба входу. Будь ласка, перевірте ім&apos;я користувача та пароль.</value>
   </data>
   <data name="The username already exists. Please try another username." xml:space="preserve">
-    <value>Це ім'я користувача вже існує. Будь ласка, спробуйте інше.</value>
+    <value>Це ім&apos;я користувача вже існує. Будь ласка, спробуйте інше.</value>
   </data>
   <data name="This account has been locked out, please try again later." xml:space="preserve">
     <value>Цей обліковий запис заблоковано, будь ласка, спробуйте пізніше.</value>

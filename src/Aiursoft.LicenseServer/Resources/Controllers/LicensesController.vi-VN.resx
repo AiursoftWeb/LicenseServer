@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Đã cấp mã kích hoạt thành công.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Giấy phép đã phát hành không thể được trả lại kho. Hãy sử dụng Đã thu hồi hoặc Đã hoàn tiền thay thế.</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Không thể cập nhật quyền sở hữu giấy phép.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Đã gỡ thiết bị.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Giấy phép #{0} đã bị thu hồi và thay thế bằng mã kích hoạt mới này ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Hàng đợi giấy phép chưa được khởi tạo.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Đã cập nhật trạng thái và giới hạn giấy phép.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Giấy phép đã được gỡ liên kết khỏi {0}. Giấy phép này giờ có thể được đổi hoặc liên kết với một tài khoản khác.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Chỉ có giấy phép đã phát hành và đang hoạt động mới có thể bị thu hồi và thay thế.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Đã đặt lại {0} thiết bị đang liên kết.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Giấy phép này đã được liên kết với {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Giấy phép này không được liên kết với bất kỳ tài khoản nào.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Đã cấp mã kích hoạt thành công.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Đã cập nhật trạng thái và giới hạn giấy phép.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Đã đặt lại {0} thiết bị đang liên kết.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Đã gỡ thiết bị.</value>
-  </data>
 </root>

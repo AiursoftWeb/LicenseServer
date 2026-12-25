@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
+      <data name="Activation code issued successfully." xml:space="preserve">
+    <value>Ο κωδικός ενεργοποίησης εκδόθηκε με επιτυχία.</value>
+  </data>
+  <data name="An already issued license cannot be returned to stock. Use Revoked or Refunded instead." xml:space="preserve">
     <value>Μια άδεια που έχει ήδη εκδοθεί δεν μπορεί να επιστραφεί στο απόθεμα. Χρησιμοποιήστε αντί γι&apos; αυτό την κατάσταση «Ακυρωμένη» ή «Επιστρεφόμενη».</value>
   </data>
   <data name="Could not revoke and replace this license." xml:space="preserve">
@@ -30,6 +33,9 @@
   <data name="Could not update license ownership." xml:space="preserve">
     <value>Δεν ήταν δυνατή η ενημέρωση της ιδιοκτησίας της άδειας.</value>
   </data>
+  <data name="Device removed." xml:space="preserve">
+    <value>Η συσκευή αφαιρέθηκε.</value>
+  </data>
   <data name="License #{0} has been revoked and replaced with this new activation code ({1})." xml:space="preserve">
     <value>Η άδεια #{0} έχει ανακληθεί και αντικατασταθεί με αυτόν τον νέο κωδικό ενεργοποίησης ({1}).</value>
   </data>
@@ -38,6 +44,9 @@
   </data>
   <data name="License pool is not initiated yet." xml:space="preserve">
     <value>Το απόθεμα αδειών δεν έχει αρχικοποιηθεί ακόμη.</value>
+  </data>
+  <data name="License status and limits updated." xml:space="preserve">
+    <value>Η κατάσταση και τα όρια της άδειας ενημερώθηκαν.</value>
   </data>
   <data name="License unbound from {0}. It can now be redeemed by or bound to another account." xml:space="preserve">
     <value>Η άδεια αποσυνδέθηκε από τον λογαριασμό {0}. Μπορεί πλέον να εξαργυρωθεί ή να συνδεθεί με άλλον λογαριασμό.</value>
@@ -54,6 +63,9 @@
   <data name="Only an active issued license can be revoked and replaced." xml:space="preserve">
     <value>Μόνο μια ενεργή εκδοθείσα άδεια μπορεί να ακυρωθεί και να αντικατασταθεί.</value>
   </data>
+  <data name="Reset {0} active bound device(s)." xml:space="preserve">
+    <value>Επαναφορά {0} ενεργών συνδεδεμένων συσκευών.</value>
+  </data>
   <data name="This license is already bound to {0}." xml:space="preserve">
     <value>Αυτή η άδεια είναι ήδη συνδεδεμένη με {0}.</value>
   </data>
@@ -61,16 +73,4 @@
     <value>Αυτή η άδεια δεν είναι συνδεδεμένη με κανένα λογαριασμό.</value>
   </data>
 
-  <data name="Activation code issued successfully." xml:space="preserve">
-    <value>Ο κωδικός ενεργοποίησης εκδόθηκε με επιτυχία.</value>
-  </data>
-  <data name="License status and limits updated." xml:space="preserve">
-    <value>Η κατάσταση και τα όρια της άδειας ενημερώθηκαν.</value>
-  </data>
-  <data name="Reset {0} active bound device(s)." xml:space="preserve">
-    <value>Επαναφορά {0} ενεργών συνδεδεμένων συσκευών.</value>
-  </data>
-  <data name="Device removed." xml:space="preserve">
-    <value>Η συσκευή αφαιρέθηκε.</value>
-  </data>
 </root>
