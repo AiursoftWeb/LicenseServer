@@ -171,10 +171,19 @@ public class HomeControllerTests : TestBase
         Assert.Contains("<meta name=\"twitter:title\" content=\"购买 AnduinOS 2 Pro\" />", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("\"inLanguage\": \"zh-CN\"", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("更多可能，同样自由", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("一次性买断，覆盖整个 AnduinOS 2.x 系列版本", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("href=\"https://docs.anduinos.com\"", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("pro-buy-price-row\" dir=\"ltr\"", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("lp-rtl-flip", zhDecoded, StringComparison.Ordinal);
+        Assert.Contains("lp-navbar-actions", zhDecoded, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");
         ogImageResp.EnsureSuccessStatusCode();
         Assert.AreEqual("image/png", ogImageResp.Content.Headers.ContentType?.MediaType);
+
+        using var faviconResp = await Http.GetAsync("/favicon.ico");
+        faviconResp.EnsureSuccessStatusCode();
+        Assert.IsTrue((await faviconResp.Content.ReadAsByteArrayAsync()).Length > 100);
     }
 
     [TestMethod]
