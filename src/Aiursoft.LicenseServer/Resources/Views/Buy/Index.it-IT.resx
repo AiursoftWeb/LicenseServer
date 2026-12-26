@@ -52,7 +52,7 @@
     <value>Centro licenze AnduinOS</value>
   </data>
   <data name="Backup code emailed to your checkout email" xml:space="preserve">
-    <value>Codice di backup inviato all'indirizzo e-mail utilizzato al checkout</value>
+    <value>Codice di backup inviato all&apos;indirizzo e-mail utilizzato al checkout</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Prima di acquistare</value>
@@ -186,6 +186,9 @@
   <data name="One-time payment" xml:space="preserve">
     <value>Pagamento unico</value>
   </data>
+  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
+    <value>Acquisto una tantum che copre la serie AnduinOS 2.x con crittografia completa del disco, ambiente di ripristino indipendente, aggiornamenti offline, fino a 7 computer attivi e 1 anno di supporto ufficiale tramite ticket.</value>
+  </data>
   <data name="Online checkout is temporarily unavailable." xml:space="preserve">
     <value>Il checkout online è temporaneamente non disponibile.</value>
   </data>
@@ -304,7 +307,4 @@
     <value>La tua email dell&apos;ordine (__EMAIL__) è stata registrata. La consegna dell&apos;email potrebbe richiedere un momento: copia e salva il tuo codice qui sopra.</value>
   </data>
 
-  <data name="One-time purchase covering the AnduinOS 2.x release series with full-disk encryption, independent Recovery Environment, offline updates, up to 7 active computers, and 1 year of official ticketed support." xml:space="preserve">
-    <value>Acquisto una tantum che copre la serie AnduinOS 2.x con crittografia completa del disco, ambiente di ripristino indipendente, aggiornamenti offline, fino a 7 computer attivi e 1 anno di supporto ufficiale tramite ticket.</value>
-  </data>
 </root>
