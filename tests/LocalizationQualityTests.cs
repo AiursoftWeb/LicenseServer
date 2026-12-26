@@ -787,6 +787,33 @@ public partial class LocalizationQualityTests
             string.Join("\n", mismatches));
     }
 
+    [TestMethod]
+    public void ViewsDoNotShadowViewImportsLocalizer()
+    {
+        var violations = new List<string>();
+        foreach (var file in Directory.GetFiles(ViewsRoot, "*.cshtml", SearchOption.AllDirectories)
+                     .OrderBy(p => p, StringComparer.Ordinal))
+        {
+            if (Path.GetFileName(file).Equals("_ViewImports.cshtml", StringComparison.OrdinalIgnoreCase))
+            {
+                continue;
+            }
+
+            if (ShadowedViewLocalizerRegex().IsMatch(File.ReadAllText(file)))
+            {
+                violations.Add(Path.GetRelativePath(ViewsRoot, file).Replace('\\', '/'));
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            violations.Count,
+            "Views shadowing @inject IViewLocalizer Localizer:\n" + string.Join("\n", violations));
+    }
+
+    [GeneratedRegex(@"@inject\s+IViewLocalizer\s+Localizer\b")]
+    private static partial Regex ShadowedViewLocalizerRegex();
+
     [GeneratedRegex(@"\.([a-z]{2}-[A-Z]{2})\.resx$")]
     private static partial Regex LocaleSuffixRegex();
 

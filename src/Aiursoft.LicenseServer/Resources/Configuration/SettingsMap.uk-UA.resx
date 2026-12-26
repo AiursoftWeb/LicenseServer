@@ -1,31 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Посилання на головну сторінку бренду.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Прикладний вибір для тестування.</value>
+    <value>Фіктивний варіант вибору для тестування.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Псевдонімне число для тестування.</value>
+    <value>Фіктивне число для тестування.</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>Ключ API AlertCenter</value>
@@ -37,10 +36,10 @@
     <value>Увімкнено інтеграцію з AlertCenter</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Дозволити користувачеві змінювати прізвисько</value>
+    <value>Дозволити користувачеві змінювати нікнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Дозволити користувачам змінювати свій прізвисько на сторінці керування профілем.</value>
+    <value>Дозволити користувачам змінювати свій нікнейм на сторінці керування профілем.</value>
   </data>
   <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
     <value>Ключ API додатку, виданий AlertCenter для цієї служби.</value>
@@ -58,19 +57,19 @@
     <value>Назва бренду</value>
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
-    <value>Відображуване ім&apos;я, що показується поруч із адресою електронної пошти відправника.</value>
+    <value>Відображуване ім'я, що показується поруч із адресою електронної пошти відправника.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Спростована вибірка</value>
+    <value>Фіктивний вибір</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Псевдонім</value>
+    <value>Фіктивне число</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>Увімкнути оплату Paddle Billing (Merchant of Record), обробку чекауту та виконання вебхуків для AnduinOS 2 Pro.</value>
   </data>
   <data name="Hostname of the outbound SMTP server (e.g., mail.aiursoft.com)." xml:space="preserve">
-    <value>Ім&apos;я вузла вихідного SMTP-сервера (наприклад, mail.aiursoft.com).</value>
+    <value>Ім'я вузла вихідного SMTP-сервера (наприклад, mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
     <value>Години, протягом яких тикет підтримки може залишатися без відповіді перед автоматичним підвищенням рівня критичності (Стандартний: sev3 -&gt; sev2, Терміновий: sev2 -&gt; sev1). Типове значення — 8.</value>
@@ -139,7 +138,7 @@
     <value>Порт SMTP-сервера</value>
   </data>
   <data name="SMTP Username" xml:space="preserve">
-    <value>Ім&apos;я користувача SMTP</value>
+    <value>Ім'я користувача SMTP</value>
   </data>
   <data name="Secret password for SMTP authentication." xml:space="preserve">
     <value>Таємний пароль для аутентифікації SMTP.</value>
@@ -175,10 +174,9 @@
     <value>Назва проекту, що відображається на фронтенді.</value>
   </data>
   <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
-    <value>Використовуйте шифрування STARTTLS / SSL при з&apos;єднанні з SMTP-сервером.</value>
+    <value>Використовуйте шифрування STARTTLS / SSL при з'єднанні з SMTP-сервером.</value>
   </data>
   <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
-    <value>Ім&apos;я користувача для аутентифікації SMTP (напр., service@aiursoft.com).</value>
+    <value>Ім'я користувача для аутентифікації SMTP (напр., service@aiursoft.com).</value>
   </data>
-
 </root>

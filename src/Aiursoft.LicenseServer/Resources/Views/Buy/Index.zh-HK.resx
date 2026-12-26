@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>啟用一次，離線永久可用。零遙測，零浮水印。</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -40,7 +39,7 @@
     <value>亦已將副本電郵至 __EMAIL__。</value>
   </data>
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
-    <value>一次激活，永久離線使用。零遙測，零浮水印。</value>
+    <value>一次啟用，永久離線使用。零遙測，零浮水印。</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>已有兌換碼？登入並兌換</value>
@@ -93,7 +92,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 設定期間或「關於 AnduinOS」中輸入此代碼 — 無需 Aiursoft 帳戶。</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>請於 AnduinOS 2 Pro 安裝期間或內置啟用工具中輸入此啟用碼——無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -102,7 +101,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>請在 AnduinOS 2 Pro 安裝過程中或於「關於 AnduinOS」輸入您的代碼以進行一次性線上啟用；此後，您的系統將保持離線啟用狀態，且完全沒有背景遙測。在同一部電腦上重新安裝會重用其現有配額，而如果您更換電腦，則可以在「我的裝置」中移除已退役的裝置。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>請於 AnduinOS 2 Pro 安裝期間或內置啟用工具中輸入啟用碼完成一次性線上啟用；完成後系統將永久保持離線啟用狀態，絕無背景遙測。在同一部電腦重新安裝會自動沿用原有裝置名額；更換電腦時，您可於「我的裝置」移除舊裝置以釋放名額。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -142,7 +141,7 @@
     <value>這是訂閱制嗎？一個啟用碼支援多少部電腦？</value>
   </data>
   <data name="It is a one-time purchase covering the AnduinOS 2.x release series with permanent offline local activation and no recurring fees (future major releases such as AnduinOS 3 Pro may be offered separately). Each code is for one individual user on up to 7 active computers simultaneously and includes 1 year of official team ticket support starting upon payment and code issuance." xml:space="preserve">
-    <value>此為一次性購買，涵蓋 AnduinOS 2.x 版本系列，提供永久離線本地激活，無任何持續費用（未來主要版本如 AnduinOS 3 Pro 可能會另行提供）。每個代碼限一位個人用戶同時在最多 7 部電腦上使用，並包含自付款及代碼發出起計 1 年的官方團隊工單支援。</value>
+    <value>此為一次性購買，涵蓋 AnduinOS 2.x 版本系列，提供永久離線本地啟用，無任何持續費用（未來主要版本如 AnduinOS 3 Pro 可能會另行提供）。每個代碼限一位個人用戶同時在最多 7 部電腦上使用，並包含自付款及代碼發出起計 1 年的官方團隊工單支援。</value>
   </data>
   <data name="It is a one-time purchase with permanent validity and no recurring fees. Each code supports up to 7 active computers simultaneously and includes 1 year of official team ticket support." xml:space="preserve">
     <value>這是一次性購買，永久有效，無需支付任何定期費用。每個授權碼最多可同時支援 7 台活躍電腦，並包含 1 年官方團隊工單支援。</value>
@@ -249,7 +248,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>沙盒</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>查看 Pro 包含的內容</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -306,5 +305,4 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>您的訂單電郵（__EMAIL__）已記錄。電郵送達可能需要少許時間——請先複製並妥善保存上方的啟用碼。</value>
   </data>
-
 </root>

@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
-    <value>&quot;Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d&apos;água.&quot;</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+    <value>"Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d'água."</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ impostos aplicáveis</value>
@@ -40,7 +39,7 @@
     <value>Uma cópia também foi enviada por e-mail para __EMAIL__.</value>
   </data>
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
-    <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d&apos;água.</value>
+    <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d'água.</value>
   </data>
   <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
     <value>Já tem um código? Faça login e resgate</value>
@@ -93,7 +92,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Insira este código durante a configuração do AnduinOS 2 Pro ou em Sobre o AnduinOS — nenhuma conta Aiursoft é necessária.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Insira este código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS — não é necessária uma conta da Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -102,7 +101,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Digite seu código durante a instalação do AnduinOS 2 Pro ou em Sobre o AnduinOS para uma ativação única online; depois disso, seu sistema permanece ativado offline, sem telemetria em segundo plano. Reinstalar na mesma máquina reutiliza o espaço existente e, se você trocar de computador, poderá remover dispositivos antigos em Meus Dispositivos.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Insira seu código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS para uma ativação online única; depois disso, seu sistema permanece ativado offline, sem nenhuma telemetria em segundo plano. Reinstalar no mesmo computador reutiliza seu slot existente, e se você trocar de computador, pode remover dispositivos desativados em Meus Dispositivos.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -249,7 +248,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Veja o que está incluído no Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -301,10 +300,9 @@
     <value>Seu código de ativação do AnduinOS 2 Pro foi emitido!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>Seu código de ativação aparece nesta página segundos após o pagamento, e uma cópia de backup é enviada para o e-mail informado na compra — atualizar ou fechar a página não o fará perder. Se você estiver conectado, ele também é salvo automaticamente em Meus Dispositivos.</value>
+    <value>Seu código de ativação aparece nesta página segundos após o pagamento, e uma cópia de backup é enviada para o e-mail informado na compra — atualizar ou fechar a página não fará você perdê-lo. Se você estiver conectado, ele também é salvo automaticamente em Meus Dispositivos.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Seu e-mail de pedido (__EMAIL__) foi registrado. A entrega do e-mail pode levar um momento — por favor, copie e salve seu código acima.</value>
   </data>
-
 </root>

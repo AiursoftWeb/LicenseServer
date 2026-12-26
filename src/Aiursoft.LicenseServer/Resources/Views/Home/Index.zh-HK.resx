@@ -1,43 +1,42 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「Fire-and-forget」支援長時間執行的任務（例如電郵或AI），並配備用於佇列管理、平行處理及取消的GUI。</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 項緊急 · 25 項標準 / 年</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內置基於角色的存取控制（RBAC）系統，提供精細化權限管理。</value>
+    <value>內置基於角色的存取控制（RBAC）系統，用於精細的權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>開箱即用的完整使用者驗證及個人檔案管理方案。</value>
+    <value>一套完整的用戶驗證及個人檔案管理解決方案，開箱即用。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>一個完整的用戶身分驗證和個人資料管理解決方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>全面響應式版面設計，無論桌面或流動裝置皆呈現出眾視覺體驗。</value>
+    <value>完全響應式佈局，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>現代化、功能豐富且高度可擴展的基礎架構，為您的下一個網頁應用程式提供強大支援。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
     <value>AI 驅動翻譯</value>
@@ -72,8 +71,8 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template 是我們企業項目的首選！專為開發者打造，輕量而強大，讓我們免去重覆編寫驗證與使用者管理的樣板程式碼。</value>
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+    <value>Aiursoft Template 是我們企業項目的不二之選！它專為開發者打造，輕量而功能強大。我們可以跳過所有身份驗證及用戶管理的樣板程式碼。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
@@ -133,7 +132,7 @@
     <value>自動 UTC/本地時間轉換</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化 AI 翻譯支援 28 種語言，助您拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動，AI驅動的28種語言翻譯。</value>
@@ -142,12 +141,12 @@
     <value>自動部署至 Docker Swarm 或 Kubernetes 集群。</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>自動同步 OpenID 權限。統一規則管理。</value>
+    <value>自動同步 OpenID 角色。統一規則管理。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
   </data>
-  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
     <value>裸框架提供的是錘子和釘子，而 Aiursoft Template 交付的是一套裝修完成、即入即住的住宅。我們尊重 ASP.NET、Spring Boot 或 Django 等優秀框架，但我們知道，在 {0} 年，你不應該花上一週去撰寫登入系統、配置 CI/CD，或處理 OIDC。</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
@@ -157,7 +156,7 @@
     <value>雙語教程</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建構，随处執行。完全容器化架構。</value>
+    <value>一次建構，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>打造你的下一個大項目，</value>
@@ -277,7 +276,7 @@
     <value>第一天就準備就緒</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
-    <value>深度整合測試與 Authentik。相容 Okta。</value>
+    <value>與 Authentik 進行深度整合測試。相容 Okta。</value>
   </data>
   <data name="Deep integration with DotLang AI" xml:space="preserve">
     <value>與 DotLang AI 深度整合</value>
@@ -303,8 +302,8 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps 原生</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>以 UTC 為主開發，系統會自動將日期轉換並顯示為用戶的本地時間區。</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>全程以 UTC 開發，系統會自動將日期轉換並顯示為用戶的本地時區。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>開發者體驗</value>
@@ -313,7 +312,7 @@
     <value>討論頁面</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker 原生</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>已容器化以便部署</value>
@@ -331,7 +330,7 @@
     <value>輕鬆切換至不同的資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 同記憶體數據庫，方便測試。</value>
+    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>輕鬆撰寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬及真實世界的 HTTP 請求模擬。</value>
@@ -345,7 +344,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>於 AnduinOS 2 Pro 安裝期間或「關於 AnduinOS」輸入您的啟用碼——啟用及永久離線使用均無需 Aiursoft 帳戶。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>於 AnduinOS 2 Pro 安裝期間或內置啟用工具輸入您的啟用碼——啟用及永久離線使用均無需 Aiursoft 帳戶。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
@@ -355,7 +354,7 @@
     <value>於 AnduinOS 2 Pro 安裝期間或系統設定中輸入您的啟用碼——您的電腦將自動顯示於此。</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>企業級 C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>企業功能</value>
@@ -400,7 +399,7 @@
     <value>彈性 API</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>創辦人兼建築師，Aiursoft</value>
+    <value>Aiursoft 創辦人兼架構師</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>框架與解決方案</value>
@@ -418,7 +417,7 @@
     <value>常見問題</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>來自建築師</value>
+    <value>來自架構師</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>完整 RBAC</value>
@@ -451,7 +450,7 @@
     <value>全球規模</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>全球拓展，無需額外努力</value>
+    <value>全球拓展，無需額外努力。</value>
   </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>前往我的裝置</value>
@@ -463,7 +462,7 @@
     <value>處理重複執行的工作，例如清理和同步，並提供全面的GUI以監控執行歷史和記錄。</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>實用教程，適合電腦科學實習生</value>
+    <value>實用教程，適合電腦科學實習生。</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>基於策略手寫</value>
@@ -481,10 +480,10 @@
     <value>你好世界！</value>
   </data>
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
-    <value>以下是您可能需要查閱的常見問題解答。</value>
+    <value>以下是一些您可能正在尋找的答案。</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>看看社群開發者對我們的評價。</value>
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
+    <value>以下是我們社群開發者的評價。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>高質素</value>
@@ -504,7 +503,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>我如何部署我的應用程式？</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>我開發 Aiursoft Template 是因為厭倦了為每一個新的企業項目重複設置相同的 Auth、Log 和 CI/CD 管道。這不僅僅是一個模板；它是多年高併發生產環境中總結的最佳實踐的結晶。它讓我的團隊可以跳過枯燥的設置，直接進入業務邏輯的開發。</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -520,7 +519,7 @@
     <value>包含教學指南</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>附設詳盡說明文件與實用範例，助您快速上手。</value>
+    <value>包含豐富的說明文件及實用範例，助您快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
@@ -535,7 +534,7 @@
     <value>互操作性</value>
   </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
-    <value>使用 Aiursoft Template 是免費的嗎？</value>
+    <value>使用 Aiursoft Template 是否免費？</value>
   </data>
   <data name="Job Queue &amp; Scheduling GUI" xml:space="preserve">
     <value>工作佇列與排程 GUI</value>
@@ -544,7 +543,7 @@
     <value>參與討論</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>立即加入我們的社群，展開開發之旅！</value>
+    <value>加入我們的社群，立即開始建構！</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
     <value>加入我們不斷壯大的開發者社區，共同打造下一代網絡應用程式。</value>
@@ -786,11 +785,11 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能設定覆蓋</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>智能深色模式會根據用戶的系統設定自動調整。</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，自動配合使用者的系統設定切換。</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>標準 OpenID</value>
@@ -799,13 +798,13 @@
     <value>標準實作。無需重新編譯即可切換提供者。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>開始交付價值</value>
+    <value>開始交付價值。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>由一條 &apos;docker run&apos; 命令開始。</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>由一條 'docker run' 命令開始。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>無需任何配置即可啟動</value>
@@ -820,7 +819,7 @@
     <value>嚴格單元測試</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>嚴格的程式碼檢查規則及預設零警告</value>
+    <value>嚴格的程式碼檢查規則及預設零警告。</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>嚴格的程式碼檢查規則，預設專案中無警告。</value>
@@ -861,11 +860,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>理念</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>最穩健、經過實戰考驗的 .NET 企業級基礎架構。從身份認證到人工智能，我們已解決所有難題，讓你無需再煩惱。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>導覽列會根據用戶角色同權限自動調整。</value>
+    <value>導覽列會根據用戶角色及權限自動調整。</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>此模板專為簡易部署而設計。它包含完整的 Docker 支援，因此您可以將應用程式容器化並在任何地方運行。您亦可直接將其部署到 IIS、Azure App Service 或任何支援 ASP.NET Core 的伺服器上。</value>
@@ -882,7 +881,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>時區感知欄位</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>由包括 AnduinOS、StatHub 和 Warp 在內的生產級應用程式信賴。我們不僅分享這段程式碼；我們更將整個業務運作於其上。</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -901,7 +900,7 @@
     <value>用法</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>可用作 SaaS 基礎架構、流動應用程式後端、企業網站或個人網誌，應用場景無限。</value>
+    <value>您可以將它作為 SaaS 應用的基礎、流動應用程式的後端、企業網站或個人網誌。可能性無窮無盡。</value>
   </data>
   <data name="Use one personal activation code across your desktop, laptop, and spare PCs on AnduinOS 2.x. Upgrade or retire a computer? Remove it here in one click to free its slot." xml:space="preserve">
     <value>一個個人啟用碼即可涵蓋您運行 AnduinOS 2.x 的桌上電腦、手提電腦及備用電腦。升級或淘汰舊電腦時，一按即可移除並釋放名額。</value>
@@ -919,16 +918,16 @@
     <value>歡迎</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
-    <value>開始使用前需要準備什麼？</value>
+    <value>我需要準備什麼才能開始？</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
-    <value>開發者評價</value>
+    <value>我們的開發者怎麼說</value>
   </data>
   <data name="Why choose Aiursoft Template?" xml:space="preserve">
     <value>為何選擇 Aiursoft Template？</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
-    <value>為何選擇 Aiursoft 模板？</value>
+    <value>為何要使用 Aiursoft 模板？</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
@@ -940,13 +939,13 @@
     <value>永久離線可用</value>
   </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>是的，Aiursoft Template 採用 MIT 授權條款，完全免費開源，可無償用於個人及商業項目。</value>
+    <value>是的，Aiursoft Template 採用 MIT 許可證，完全免費且開源。您可以免費用於個人及商業項目，無需任何費用。</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>你可以透過 GitHub Discussions 獲得社群支援。請瀏覽我們的</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>您需要安裝 .NET 10 SDK、npm 及您偏好的 IDE（如 Visual Studio 或 JetBrains Rider）。完整設定指南請參閱我們的說明文件。</value>
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+    <value>您需要安裝 .NET 10 SDK、npm 及您喜愛的 IDE，例如 Visual Studio 或 JetBrains Rider。完整的設定指南可在我們的說明文件中找到。</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
     <value>您的 AnduinOS 裝置，</value>
@@ -954,7 +953,7 @@
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>你的檔案永遠屬於你</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>您的企業用戶無需重複註冊。</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -981,5 +980,4 @@
   <data name="java.time API available" xml:space="preserve">
     <value>提供 java.time API</value>
   </data>
-
 </root>
