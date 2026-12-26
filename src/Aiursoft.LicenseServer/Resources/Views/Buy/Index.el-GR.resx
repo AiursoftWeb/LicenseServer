@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Ενεργοποιήστε μία φορά. Λειτουργεί εκτός σύνδεσης για πάντα. Μηδενική τηλεμετρία, μηδενικά σήματα νερού.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -85,7 +84,7 @@
     <value>Χρηματοδοτεί άμεσα την ανάπτυξη open-source του AnduinOS.</value>
   </data>
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
-    <value>Απαιτείται internet για την ενεργοποίηση; Τι γίνεται αν κάνω επαναφορά ή αλλάξω υπολογιστή;</value>
+    <value>Απαιτείται internet για την ενεργοποίηση; Τι γίνεται αν κάνω επανεγκατάσταση ή αλλάξω υπολογιστή;</value>
   </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>Κάθε έτος ενεργής υποστήριξης περιλαμβάνει έως 4 επείγοντα αιτήματα (κάλυψη 24/7, στόχος αρχικής απόκρισης 25 λεπτά) και έως 25 τυπικά αιτήματα (στόχος αρχικής απόκρισης 24 ώρες) για την εγκατάσταση, ενεργοποίηση, ενημέρωση και χρήση του επίσημου AnduinOS σε έως 7 ενεργούς υπολογιστές. Δείτε τη σελίδα {0} για τις πλήρεις λεπτομέρειες κάλυψης.</value>
@@ -93,7 +92,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Εισαγάγετε αυτόν τον κωδικό κατά την εγκατάσταση του AnduinOS 2 Pro ή στο «Σχετικά με το AnduinOS» — δεν απαιτείται λογαριασμός Aiursoft.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Εισαγάγετε αυτόν τον κώδικα κατά την εγκατάσταση του AnduinOS 2 Pro ή μέσα από το ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS — δεν απαιτείται λογαριασμός Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -102,14 +101,14 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Εισαγάγετε τον κωδικό σας κατά την εγκατάσταση του AnduinOS 2 Pro ή στο «Σχετικά με το AnduinOS» για εφάπαξ ηλεκτρονική ενεργοποίηση· έπειτα, το σύστημά σας παραμένει ενεργοποιημένο εκτός σύνδεσης με μηδενική τηλεμετρία στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί την υπάρχουσα θέση και, αν αλλάξετε υπολογιστή, μπορείτε να αφαιρέσετε παλιές συσκευές στις «Συσκευές μου».</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή μέσα στο ενσωματωμένο εργαλείο ενεργοποίησης του AnduinOS για μια μονοεπίπεδη ενεργοποίηση μέσω δικτύου. Μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο εκτός δικτύου, χωρίς καθόλου telemetria στο παρασκήνιο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον του χώρο, και αν αλλάξετε υπολογιστή, μπορείτε να αφαιρέσετε τα παλαιότερα συσκευές στην ενότητα «Οι Συσκευές μου».</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Εισάγετε τον κωδικό σας κατά τη ρύθμιση του AnduinOS 2 Pro ή μέσα στο aosver για μια ενιαία ενεργοποίηση σε σύνδεση με το διαδίκτυο. Μετά από αυτό, το σύστημά σας παραμένει ενεργοποιημένο χωρίς σύνδεση, με μηδενική telemetria σε δεύτερο πλάνο. Η επανεγκατάσταση στον ίδιο υπολογιστή επαναχρησιμοποιεί το υπάρχον του χώρο, και αν αλλάξετε υπολογιστές, μπορείτε να αφαιρέσετε τα παλιά συσκευές στην ενότητα «Οι Συσκευές μου».</value>
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
-    <value>Κάθε πληρωμένη άδεια Pro περιλαμβάνει επίσημη υποστήριξη βάσει αιτημάτων από την AIURSOFT LIMITED μέσω της πύλης {0} (ξεχωριστά από τις δημόσιες συζητήσεις στο Reddit ή το GitHub), με ιδιωτική αποστολή αρχείων καταγραφής διαγνωστικών και στιγμιοτύπων οθόνης.</value>
+    <value>Κάθε πληρωμένη άδεια Pro περιλαμβάνει επίσημη υποστήριξη βάσει αιτημάτων από την AIURSOFT LIMITED μέσω της σελίδας «{0}» (ξεχωριστά από τις δημόσιες συζητήσεις στο Reddit ή το GitHub), με ιδιωτική αποστολή αρχείων καταγραφής διαγνωστικών και στιγμιοτύπων οθόνης.</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Κρυπτογράφηση &amp; αποκατάσταση ολόκληρου του δίσκου</value>
@@ -249,7 +248,7 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Δείτε τι περιλαμβάνεται στο Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
@@ -306,5 +305,4 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Το email παραγγελίας σας (__EMAIL__) έχει καταχωρηθεί. Η αποστολή του email μπορεί να χρειαστεί λίγο χρόνο — παρακαλούμε αντιγράψτε και αποθηκεύστε τον κωδικό σας παραπάνω.</value>
   </data>
-
 </root>

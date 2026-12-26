@@ -1,37 +1,36 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Add New Roles" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add New Roles" xml:space="preserve">
     <value>Додати нові ролі</value>
   </data>
   <data name="Add New Users" xml:space="preserve">
     <value>Додати нових користувачів</value>
   </data>
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
-    <value>Дозволяє призначати або знімати ролі для будь-кого користувача.</value>
+    <value>Дозволяє призначати або знімати ролі для будь-якого користувача.</value>
   </data>
   <data name="Allows changing license status, adjusting active/lifetime device limits, and resetting bound devices." xml:space="preserve">
-    <value>Дозволяє змінювати статус ліцензії, налаштовувати обмеження на активні/безстрокові пристрої та скидати прив&apos;язані пристрої.</value>
+    <value>Дозволяє змінювати статус ліцензії, налаштовувати обмеження на активні/безстрокові пристрої та скидати прив'язані пристрої.</value>
   </data>
   <data name="Allows inspecting license codes, bound owners, order IDs, gift reasons, bound devices, and audit logs." xml:space="preserve">
-    <value>Дозволяє переглядати коди ліцензій, прив&apos;язаних власників, ідентифікатори замовлень, причини подарунку, прив&apos;язані пристрої та журнали аудиту.</value>
+    <value>Дозволяє переглядати коди ліцензій, прив'язаних власників, ідентифікатори замовлень, причини подарунку, прив'язані пристрої та журнали аудиту.</value>
   </data>
   <data name="Allows issuing or gifting activation codes from the license pool." xml:space="preserve">
     <value>Дозволяє видавати або дарувати коди активації з пулу ліцензій.</value>
@@ -132,5 +131,4 @@
   <data name="View System Context" xml:space="preserve">
     <value>Перегляд системного контексту</value>
   </data>
-
 </root>

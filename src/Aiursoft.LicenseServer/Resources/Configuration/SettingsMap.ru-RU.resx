@@ -1,31 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Ссылка на домашнюю страницу бренда.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Временный выбор для тестирования.</value>
+    <value>Фиктивный вариант выбора для тестирования.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Заглушка для тестирования.</value>
+    <value>Фиктивное число для тестирования.</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>Ключ API AlertCenter</value>
@@ -40,7 +39,7 @@
     <value>Разрешить пользователю изменять никнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Позволить пользователям изменять свой ник в странице управления профилем.</value>
+    <value>Позволить пользователям изменять свой никнейм на странице управления профилем.</value>
   </data>
   <data name="Application API key issued by AlertCenter for this service." xml:space="preserve">
     <value>Ключ API приложения, выданный AlertCenter для этой службы.</value>
@@ -61,10 +60,10 @@
     <value>Отображаемое имя, показываемое рядом с адресом электронной почты отправителя.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Временный выбор</value>
+    <value>Фиктивный выбор</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Временное число</value>
+    <value>Фиктивное число</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>Включите оплату через Paddle Billing (Merchant of Record) и выполнение вебхуков для AnduinOS 2 Pro.</value>
@@ -180,5 +179,4 @@
   <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
     <value>Имя пользователя для аутентификации SMTP (например, service@aiursoft.com).</value>
   </data>
-
 </root>

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name=" The link to the brand's home page." xml:space="preserve">
     <value>Markanın ana sayfasına bağlantı</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
@@ -37,7 +36,7 @@
     <value>AlertCenter Entegrasyonu Etkin</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Kullanıcı Adını Ayarlamaya İzin Ver</value>
+    <value>Kullanıcının Takma Adını Değiştirmesine İzin Ver</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Kullanıcıların profil yönetimi sayfasında takma isimlerini ayarlamasına izin ver.</value>
@@ -49,10 +48,10 @@
     <value>Müşteri destek biletleri için AlertCenter olaylarını otomatik olarak oluşturun, yükseltin ve güncelleyin.</value>
   </data>
   <data name="Base URL of the AlertCenter server (e.g., https://alert.aiursoft.com)." xml:space="preserve">
-    <value>AlertCenter sunucusunun temel URL&apos;si (ör. https://alert.aiursoft.com).</value>
+    <value>AlertCenter sunucusunun temel URL'si (ör. https://alert.aiursoft.com).</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Marka Ana Sayfa URL&apos;si</value>
+    <value>Marka Ana Sayfa URL'si</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Marka Adı</value>
@@ -61,10 +60,10 @@
     <value>Gönderen e-posta adresinin yanında görünen görünen ad.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Yanlış Seçim</value>
+    <value>Test Seçeneği</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Yanlış Numara</value>
+    <value>Test Sayısı</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro için Paddle Billing (Merchant of Record) ödeme ve webhook yerine getirmeyi etkinleştirin.</value>
@@ -73,7 +72,7 @@
     <value>Giden SMTP sunucusunun ana bilgisayar adı (ör. mail.aiursoft.com).</value>
   </data>
   <data name="Hours a support ticket may wait unanswered before automatically escalating severity (Standard: sev3 -&gt; sev2, Urgent: sev2 -&gt; sev1). Default is 8." xml:space="preserve">
-    <value>Bir destek talebinin, aciliyet seviyesinin otomatik olarak yükseltilmeden önce (Standart: sev3 -&gt; sev2, Acil: sev2 -&gt; sev1) yanıtlanmadan bekebileceği saat sayısı. Varsayılan değer 8&apos;dir.</value>
+    <value>Bir destek talebinin, aciliyet seviyesinin otomatik olarak yükseltilmeden önce (Standart: sev3 -&gt; sev2, Acil: sev2 -&gt; sev1) yanıtlanmadan bekebileceği saat sayısı. Varsayılan değer 8'dir.</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP Numarası</value>
@@ -112,10 +111,10 @@
     <value>Proje Adı</value>
   </data>
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
-    <value>Herkese açık Paddle.js istemci tarafı belirteci (Sandbox&apos;da test_ ile, Live&apos;da live_ ile başlar).</value>
+    <value>Herkese açık Paddle.js istemci tarafı belirteci (Sandbox'da test_ ile, Live'da live_ ile başlar).</value>
   </data>
   <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>Bu Lisans Sunucusunun halka açık temel URL&apos;si (örn., https://license.anduinos.com), AlertCenter olayları içinde doğrudan bilet bağlantıları oluşturmak için kullanılır.</value>
+    <value>Bu Lisans Sunucusunun halka açık temel URL'si (örn., https://license.anduinos.com), AlertCenter olayları içinde doğrudan bilet bağlantıları oluşturmak için kullanılır.</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP E-posta Teslimatı Etkin</value>
@@ -163,16 +162,16 @@
     <value>Destek SLA Eskalasyon Süresi</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Çin ana karasında kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
+    <value>Çin ana karasındaki kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Footer&apos;da gösterilen marka adı.</value>
+    <value>Footer'da gösterilen marka adı.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Projenin logosu navbar ve footer&apos;da gösterilir. jpg, png, svg desteklenir.</value>
+    <value>Projenin logosu navbar ve footer'da gösterilir. jpg, png, svg desteklenir.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontende görüntülenen proje adı.</value>
+    <value>Frontend'de görüntülenen proje adı.</value>
   </data>
   <data name="Use STARTTLS / SSL encryption when connecting to the SMTP server." xml:space="preserve">
     <value>SMTP sunucusuna bağlanırken STARTTLS / SSL şifrelemesini kullanın.</value>
@@ -180,5 +179,4 @@
   <data name="Username for SMTP authentication (e.g., service@aiursoft.com)." xml:space="preserve">
     <value>SMTP kimlik doğrulaması için kullanıcı adı (örn., service@aiursoft.com).</value>
   </data>
-
 </root>

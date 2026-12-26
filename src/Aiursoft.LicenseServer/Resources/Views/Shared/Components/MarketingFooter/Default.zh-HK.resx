@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="(Community-run)" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="(Community-run)" xml:space="preserve">
     <value>(社群營運)</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -28,7 +27,7 @@
     <value>Aiursoft</value>
   </data>
   <data name="Aiursoft Template - A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>Aiursoft Template — 現代化、功能豐富且高度可擴展的基礎架構，為您的下一個網頁應用程式奠定穩固根基。</value>
+    <value>Aiursoft Template - 一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式奠定根基。</value>
   </data>
   <data name="AnduinOS" xml:space="preserve">
     <value>AnduinOS</value>
@@ -100,7 +99,6 @@
     <value>服務條款</value>
   </data>
   <data name="Your official account portal for managing AnduinOS 2 Pro activation codes, personal computers, and support benefits, operated by AIURSOFT LIMITED." xml:space="preserve">
-    <value>AnduinOS 2 Pro 激活碼、個人電腦及支援福利之官方帳戶管理入口，由 AIURSOFT LIMITED 營運。</value>
+    <value>AnduinOS 2 Pro 啟用碼、個人電腦及支援福利之官方帳戶管理入口，由 AIURSOFT LIMITED 營運。</value>
   </data>
-
 </root>
