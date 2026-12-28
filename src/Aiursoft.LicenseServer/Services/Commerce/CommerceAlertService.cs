@@ -306,7 +306,7 @@ public class CommerceAlertService(
             $"- Customer Email: {snapshot.CustomerEmail ?? "(not provided)"}",
             $"- Revoked License Codes: {revokedCodeCount}",
             string.Empty,
-            "Action: Open Commerce Admin via Investigate URL to review the order and customer journey. If confirmed normal, acknowledge and use 'Resolve immediately' with a brief note."
+            "Action: Open Commerce Admin via Investigate URL to review the order and customer journey. If confirmed normal, acknowledge and mitigate with immediate resolution (brief note)."
         ]);
 
         var normalizedReason = string.IsNullOrWhiteSpace(reason) ? string.Empty : Truncate(reason, 300);

@@ -194,7 +194,7 @@ public class CommerceAlertServiceTests
         Assert.Contains("full refund", req.Title);
         Assert.DoesNotContain("high-risk", req.Title);
         Assert.Contains("eu_withdrawal", req.Content ?? string.Empty);
-        Assert.Contains("Resolve immediately", req.Content ?? string.Empty);
+        Assert.Contains("mitigate with immediate resolution", req.Content ?? string.Empty);
         Assert.AreEqual(false, req.Metadata?["high_risk"]?.ToObject<bool>());
         Assert.AreEqual("full", req.Metadata?["refund_scope"]?.ToString());
     }
