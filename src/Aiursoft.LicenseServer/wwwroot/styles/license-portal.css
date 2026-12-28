@@ -951,6 +951,33 @@
     color: #3b7ddd;
 }
 
+@media (max-width: 575.98px) {
+    .lp-portal-tabs {
+        gap: 0;
+        justify-content: space-between;
+    }
+
+    .lp-portal-tab {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 0.65rem 0.45rem;
+        font-size: 0.8125rem;
+        gap: 0.28rem;
+    }
+
+    .lp-portal-tab svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .lp-tab-count {
+        min-width: 1.15rem;
+        height: 1.15rem;
+        padding: 0 0.3rem;
+        font-size: 0.68rem;
+    }
+}
+
 /* Clickable license ownership badge inside All Devices list */
 .lp-license-chip {
     appearance: none;
@@ -1611,32 +1638,47 @@
    ========================================= */
 
 .lp-claim-banner {
-    border: 1px solid rgba(59, 125, 221, 0.28);
-    border-inline-start: 4px solid #175cd3;
-    border-radius: 0.9rem;
-    padding: 1.15rem 1.25rem;
-    background: linear-gradient(135deg, rgba(23, 92, 211, 0.05) 0%, rgba(255, 255, 255, 0.95) 100%);
+    border: 1px solid rgba(23, 92, 211, 0.16);
+    border-radius: 1rem;
+    padding: 1.1rem 1.25rem;
+    background: linear-gradient(180deg, rgba(239, 246, 255, 0.72) 0%, rgba(255, 255, 255, 0.98) 100%);
+    box-shadow: 0 4px 18px -8px rgba(15, 23, 42, 0.1);
+}
+
+.lp-claim-banner-hint {
+    border-color: rgba(217, 119, 6, 0.2);
+    background: linear-gradient(180deg, rgba(255, 251, 235, 0.82) 0%, rgba(255, 255, 255, 0.98) 100%);
 }
 
 [data-bs-theme="dark"] .lp-claim-banner {
-    border-color: rgba(96, 165, 250, 0.35);
-    border-inline-start-color: #60a5fa;
-    background: linear-gradient(135deg, rgba(59, 125, 221, 0.14) 0%, rgba(30, 41, 59, 0.65) 100%);
+    border-color: rgba(96, 165, 250, 0.24);
+    background: linear-gradient(180deg, rgba(30, 58, 138, 0.26) 0%, rgba(30, 41, 59, 0.78) 100%);
+    box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.45);
+}
+
+[data-bs-theme="dark"] .lp-claim-banner-hint {
+    border-color: rgba(251, 191, 36, 0.24);
+    background: linear-gradient(180deg, rgba(120, 53, 15, 0.22) 0%, rgba(30, 41, 59, 0.78) 100%);
 }
 
 .lp-claim-icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 0.65rem;
+    width: 30px;
+    height: 30px;
+    border-radius: 0.55rem;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(23, 92, 211, 0.12);
+    background-color: rgba(23, 92, 211, 0.11);
     color: #175cd3;
 }
 
+.lp-claim-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
 .lp-claim-icon-hint {
-    background-color: rgba(245, 158, 11, 0.14);
+    background-color: rgba(217, 119, 6, 0.14);
     color: #b45309;
 }
 
@@ -1656,23 +1698,373 @@
     justify-content: space-between;
     gap: 0.75rem 1rem;
     flex-wrap: wrap;
-    padding: 0.8rem 0.95rem;
-    border-radius: 0.65rem;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    background-color: rgba(255, 255, 255, 0.9);
+    padding: 0.85rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    background-color: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
 }
 
 [data-bs-theme="dark"] .lp-claim-order-row {
-    border-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.08);
+    background-color: rgba(15, 23, 42, 0.52);
+    box-shadow: none;
+}
+
+.lp-claim-ghost-btn {
+    appearance: none;
+    background: transparent;
+    border: 0;
+    border-radius: 0.5rem;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--bs-secondary-color, #64748b);
+    line-height: 1.35;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    cursor: pointer;
+}
+
+.lp-claim-ghost-btn:hover,
+.lp-claim-ghost-btn:focus-visible {
+    background-color: rgba(100, 116, 139, 0.1);
+    color: var(--bs-body-color, #1e293b);
+}
+
+[data-bs-theme="dark"] .lp-claim-ghost-btn:hover,
+[data-bs-theme="dark"] .lp-claim-ghost-btn:focus-visible {
+    background-color: rgba(148, 163, 184, 0.14);
+    color: #f8fafc;
+}
+
+.lp-claim-modal .modal-dialog {
+    max-width: 440px;
+}
+
+.lp-claim-modal .modal-content {
+    border: 0;
+    border-radius: 1.15rem;
+    box-shadow: 0 24px 64px -16px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(15, 23, 42, 0.05);
+    overflow: hidden;
+}
+
+[data-bs-theme="dark"] .lp-claim-modal .modal-content {
+    box-shadow: 0 28px 72px -18px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.lp-claim-modal .modal-header {
+    border-bottom: 0;
+    padding: 1.4rem 1.5rem 0.5rem;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.lp-claim-modal .modal-title {
+    font-size: 1.08rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.lp-claim-modal .btn-close {
+    margin: 0;
+    margin-inline-start: auto;
+    opacity: 0.55;
+    padding: 0.5rem;
+    transition: opacity 0.15s ease;
+}
+
+.lp-claim-modal .btn-close:hover {
+    opacity: 0.9;
+}
+
+.lp-claim-modal .modal-body {
+    padding: 0.85rem 1.5rem 1.5rem;
+}
+
+.lp-claim-modal-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lp-claim-modal-badge svg {
+    width: 19px;
+    height: 19px;
+}
+
+.lp-claim-modal-badge-primary {
+    background-color: rgba(23, 92, 211, 0.11);
+    color: #175cd3;
+}
+
+.lp-claim-modal-badge-success {
+    background-color: rgba(16, 185, 129, 0.13);
+    color: #059669;
+}
+
+[data-bs-theme="dark"] .lp-claim-modal-badge-primary {
+    background-color: rgba(96, 165, 250, 0.18);
+    color: #93c5fd;
+}
+
+[data-bs-theme="dark"] .lp-claim-modal-badge-success {
+    background-color: rgba(52, 211, 153, 0.18);
+    color: #6ee7b7;
+}
+
+.lp-claim-summary {
+    padding: 0.9rem 1.05rem;
+    border-radius: 0.85rem;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    background-color: #f8fafc;
+}
+
+[data-bs-theme="dark"] .lp-claim-summary {
+    border-color: rgba(255, 255, 255, 0.08);
     background-color: rgba(15, 23, 42, 0.45);
 }
 
+/* Dedicated feedback pill (avoids UiStack's `.alert { padding: 0 }` override) */
+.lp-claim-feedback {
+    display: block;
+    padding: 0.72rem 0.95rem;
+    border-radius: 0.75rem;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    border: 1px solid transparent;
+}
+
+.lp-claim-feedback-success {
+    background-color: #ecfdf5;
+    border-color: rgba(16, 185, 129, 0.24);
+    color: #047857;
+}
+
+.lp-claim-feedback-error {
+    background-color: #fef2f2;
+    border-color: rgba(239, 68, 68, 0.24);
+    color: #b91c1c;
+}
+
+[data-bs-theme="dark"] .lp-claim-feedback-success {
+    background-color: rgba(16, 185, 129, 0.15);
+    border-color: rgba(52, 211, 153, 0.3);
+    color: #6ee7b7;
+}
+
+[data-bs-theme="dark"] .lp-claim-feedback-error {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-color: rgba(248, 113, 113, 0.3);
+    color: #fca5a5;
+}
+
 .lp-otp-input {
-    font-size: 1.5rem;
-    letter-spacing: 0.35em;
-    font-weight: 700;
+    height: 3.45rem;
+    font-size: 1.65rem;
+    font-weight: 600;
+    letter-spacing: 0.42em;
+    text-indent: 0.42em;
+    border-radius: 0.8rem;
+    border: 1.5px solid rgba(15, 23, 42, 0.12);
+    background-color: #f8fafc;
+    color: var(--bs-body-color, #0f172a);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.lp-otp-input::placeholder {
+    color: rgba(100, 116, 139, 0.38);
+    font-weight: 400;
+    letter-spacing: 0.42em;
+}
+
+.lp-otp-input:focus {
+    background-color: #ffffff;
+    border-color: #175cd3;
+    box-shadow: 0 0 0 4px rgba(23, 92, 211, 0.14);
 }
 
 [dir="rtl"] .lp-otp-input {
-    letter-spacing: 0.35em;
+    letter-spacing: 0.42em;
+    text-indent: 0.42em;
+}
+
+[data-bs-theme="dark"] .lp-otp-input {
+    border-color: rgba(255, 255, 255, 0.14);
+    background-color: rgba(15, 23, 42, 0.55);
+}
+
+[data-bs-theme="dark"] .lp-otp-input:focus {
+    background-color: rgba(15, 23, 42, 0.85);
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.2);
+}
+
+.lp-claim-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 2.75rem;
+    padding: 0.55rem 1.15rem;
+    border-radius: 0.72rem;
+    border: 0;
+    background-color: #175cd3;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.92rem;
+    box-shadow: 0 2px 6px rgba(23, 92, 211, 0.22);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.lp-claim-primary-btn:hover,
+.lp-claim-primary-btn:focus-visible {
+    background-color: #144fb5;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(23, 92, 211, 0.28);
+}
+
+.lp-claim-primary-btn:disabled {
+    background-color: rgba(23, 92, 211, 0.55);
+    box-shadow: none;
+}
+
+.lp-claim-primary-btn svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.lp-claim-subtle-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 2.65rem;
+    padding: 0.5rem 1.05rem;
+    border-radius: 0.72rem;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.88rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lp-claim-subtle-btn:hover,
+.lp-claim-subtle-btn:focus-visible {
+    background-color: #e2e8f0;
+    color: #0f172a;
+}
+
+.lp-claim-subtle-btn svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+}
+
+[data-bs-theme="dark"] .lp-claim-subtle-btn {
+    border-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(148, 163, 184, 0.12);
+    color: #e2e8f0;
+}
+
+[data-bs-theme="dark"] .lp-claim-subtle-btn:hover,
+[data-bs-theme="dark"] .lp-claim-subtle-btn:focus-visible {
+    background-color: rgba(148, 163, 184, 0.22);
+    color: #ffffff;
+}
+
+.lp-claim-links-bar {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    text-align: center;
+    font-size: 0.8125rem;
+    color: var(--bs-secondary-color, #64748b);
+}
+
+.lp-public-clear-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.38rem 0.72rem;
+    border-radius: 0.55rem;
+    border: 1px solid rgba(180, 83, 9, 0.22);
+    background-color: rgba(180, 83, 9, 0.08);
+    color: #92400e;
+    font-weight: 500;
+    font-size: 0.78rem;
+    line-height: 1.25;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.lp-public-clear-btn:hover,
+.lp-public-clear-btn:focus-visible {
+    background-color: rgba(180, 83, 9, 0.14);
+    border-color: rgba(180, 83, 9, 0.32);
+    color: #78350f;
+}
+
+.lp-public-clear-btn-done,
+.lp-public-clear-btn-done:disabled {
+    border-color: rgba(16, 185, 129, 0.28);
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #047857;
+    opacity: 1;
+}
+
+[data-bs-theme="dark"] .lp-public-clear-btn {
+    border-color: rgba(251, 191, 36, 0.3);
+    background-color: rgba(251, 191, 36, 0.14);
+    color: #fde68a;
+}
+
+[data-bs-theme="dark"] .lp-public-clear-btn-done,
+[data-bs-theme="dark"] .lp-public-clear-btn-done:disabled {
+    border-color: rgba(52, 211, 153, 0.32);
+    background-color: rgba(16, 185, 129, 0.18);
+    color: #6ee7b7;
+}
+
+[dir="rtl"] .lp-claim-banner,
+[dir="rtl"] .lp-claim-modal {
+    direction: rtl;
+    text-align: right;
+}
+
+[dir="rtl"] .lp-claim-modal .btn-close {
+    margin-inline-start: auto;
+    margin-inline-end: 0;
+}
+
+@media (max-width: 575.98px) {
+    .lp-claim-banner {
+        padding: 1rem;
+    }
+
+    .lp-claim-order-row {
+        padding: 0.8rem 0.85rem;
+    }
+
+    .lp-claim-order-row .lp-claim-ghost-btn {
+        padding-inline: 0.1rem;
+    }
+
+    .lp-claim-modal .modal-header {
+        padding: 1.25rem 1.2rem 0.45rem;
+    }
+
+    .lp-claim-modal .modal-body {
+        padding: 0.75rem 1.2rem 1.25rem;
+    }
 }

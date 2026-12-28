@@ -123,11 +123,29 @@
         return response.json();
     }
 
+    function appendBdiTemplate(container, template, tokens, bdiClass) {
+        container.textContent = '';
+        const parts = String(template || '').split(/(__DATE__|__EMAIL__)/g);
+        parts.forEach(part => {
+            if (!part) return;
+            if (part === '__DATE__' || part === '__EMAIL__') {
+                const value = Object.prototype.hasOwnProperty.call(tokens, part) ? tokens[part] : '';
+                const bdi = document.createElement('bdi');
+                bdi.dir = 'ltr';
+                if (bdiClass) bdi.className = bdiClass;
+                bdi.textContent = value;
+                container.appendChild(bdi);
+            } else {
+                container.appendChild(document.createTextNode(part));
+            }
+        });
+    }
+
     function showClaimFeedback(kind, text) {
         const box = document.getElementById('claimModalFeedback');
         if (!box) return;
-        box.classList.remove('d-none', 'alert-success', 'alert-danger', 'alert-warning', 'alert-info');
-        box.classList.add(kind === 'success' ? 'alert-success' : kind === 'info' ? 'alert-info' : 'alert-danger');
+        box.classList.remove('d-none', 'lp-claim-feedback-success', 'lp-claim-feedback-error');
+        box.classList.add(kind === 'success' ? 'lp-claim-feedback-success' : 'lp-claim-feedback-error');
         box.textContent = text;
     }
 
@@ -196,20 +214,24 @@
             sandboxBadge.classList.toggle('d-none', !claim.isSandbox);
         }
         if (metaEl) {
-            const baseMeta = claim.hasEmail && claim.maskedEmail
-                ? formatTemplate(config.i18n.orderMeta, { DATE: claim.orderDate || '', EMAIL: claim.maskedEmail })
-                : formatTemplate(config.i18n.orderMetaNoEmail, { DATE: claim.orderDate || '' });
-            metaEl.textContent = claim.activeDevices > 0
-                ? `${baseMeta} · ${formatTemplate(config.i18n.devicesActive, { COUNT: String(claim.activeDevices) })}`
-                : baseMeta;
+            const baseTemplate = claim.hasEmail && claim.maskedEmail
+                ? config.i18n.orderMeta
+                : config.i18n.orderMetaNoEmail;
+            appendBdiTemplate(metaEl, baseTemplate, {
+                __DATE__: claim.orderDate || '',
+                __EMAIL__: claim.maskedEmail || ''
+            }, '');
+            if (claim.activeDevices > 0) {
+                metaEl.appendChild(document.createTextNode(' · ' + formatTemplate(config.i18n.devicesActive, { COUNT: String(claim.activeDevices) })));
+            }
         }
         if (step1Text) {
             if (!claim.hasEmail) {
                 step1Text.textContent = config.i18n.step1NoEmail;
             } else if (claim.source === 'local') {
-                step1Text.textContent = formatTemplate(config.i18n.step1LocalHint, { EMAIL: claim.maskedEmail || '' });
+                appendBdiTemplate(step1Text, config.i18n.step1LocalHint, { __EMAIL__: claim.maskedEmail || '' }, 'fw-medium text-body');
             } else {
-                step1Text.textContent = formatTemplate(config.i18n.step1EmailMatch, { EMAIL: claim.maskedEmail || '' });
+                appendBdiTemplate(step1Text, config.i18n.step1EmailMatch, { __EMAIL__: claim.maskedEmail || '' }, 'fw-medium text-body');
             }
         }
         if (sendBtn) {
@@ -371,10 +393,13 @@
 
             const meta = document.createElement('div');
             meta.className = 'small text-muted mt-1';
-            meta.dir = 'ltr';
-            meta.textContent = hint.hasCheckoutEmail && hint.maskedEmail
-                ? formatTemplate(config.i18n.orderMeta, { DATE: hint.orderDate, EMAIL: hint.maskedEmail })
-                : formatTemplate(config.i18n.orderMetaNoEmail, { DATE: hint.orderDate });
+            const metaTemplate = hint.hasCheckoutEmail && hint.maskedEmail
+                ? config.i18n.orderMeta
+                : config.i18n.orderMetaNoEmail;
+            appendBdiTemplate(meta, metaTemplate, {
+                __DATE__: hint.orderDate || '',
+                __EMAIL__: hint.maskedEmail || ''
+            }, '');
 
             info.appendChild(titleLine);
             info.appendChild(meta);
@@ -384,7 +409,7 @@
 
             const verifyBtn = document.createElement('button');
             verifyBtn.type = 'button';
-            verifyBtn.className = 'btn btn-primary btn-sm text-nowrap';
+            verifyBtn.className = 'btn btn-primary btn-sm text-nowrap rounded-3 px-3';
             verifyBtn.textContent = config.i18n.verifyLink;
             verifyBtn.addEventListener('click', () => {
                 openClaimModal(config, {
@@ -404,7 +429,7 @@
 
             const clearBtn = document.createElement('button');
             clearBtn.type = 'button';
-            clearBtn.className = 'btn btn-outline-secondary btn-sm text-nowrap';
+            clearBtn.className = 'lp-claim-ghost-btn text-nowrap';
             clearBtn.textContent = config.i18n.notMine;
             clearBtn.addEventListener('click', () => {
                 handleDismissClaim(config, hint.orderId, hint.transactionId);

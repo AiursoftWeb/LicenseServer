@@ -677,8 +677,7 @@
             clearLocalHintBtn.addEventListener('click', () => {
                 clearAllRecentGuestOrderHints();
                 clearLocalHintBtn.disabled = true;
-                clearLocalHintBtn.classList.remove('btn-outline-dark');
-                clearLocalHintBtn.classList.add('btn-outline-success');
+                clearLocalHintBtn.classList.add('lp-public-clear-btn-done');
                 clearLocalHintBtn.textContent = config.i18n.publicCleared;
             });
         }
