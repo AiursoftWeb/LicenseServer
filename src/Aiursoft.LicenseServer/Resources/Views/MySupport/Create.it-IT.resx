@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Caricamento in una cassaforte privata e cifrata (fino a 25 MB). Formati supportati: screenshot, log, PDF, archivi zip/tar.</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Riscatta una licenza</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA e Quota Annuale</value>
   </data>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>rimanenti</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Collega un codice di attivazione esistente</value>
+  </data>
 </root>

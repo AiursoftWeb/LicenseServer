@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>¿Tienes un código de activación de AnduinOS 2 Pro? Añádelo aquí para llevar el control de todos tus ordenadores activados y de las ventajas del soporte oficial.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactivo</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licencia</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Vincula un código de activación de AnduinOS 2 Pro a tu cuenta para gestionar tus dispositivos y consultar tu estado de soporte oficial.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Gestiona tus códigos de activación de AnduinOS 2 Pro, imprime certificados y organiza los ordenadores vinculados a cada licencia.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Aún no hay ordenadores activados</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Aún no hay licencias vinculadas</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Aún no hay pedidos</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>El pago en línea está actualmente conectado a Paddle Sandbox para pruebas de extremo a extremo. No se realiza ningún cargo real y los pedidos de prueba están aislados de los registros de facturación de producción.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Las compras en línea realizadas con la sesión iniciada aparecen aquí. Las licencias canjeadas manualmente o recibidas como regalo aparecen en Mis licencias.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Historial de pedidos</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Listo en la primera activación</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Canjear código de activación</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Canjear código</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Canjee un código de activación de AnduinOS 2 Pro para desbloquear hasta 7 huecos de dispositivos activos.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} espacios disponibles</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>¿Ya lo activaste en tu ordenador o compraste como invitado? Introduce tu código de activación de 20 caracteres para vincularlo a esta cuenta: no consumirá ninguna ranura de dispositivo y sincronizará al instante tus ordenadores activados y el soporte oficial.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>¿Ya compraste AnduinOS 2 Pro o lo activaste en tu PC, pero no aparece nada aquí?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>¿No encuentras tu código de activación o tu pedido?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contactar con soporte de facturación</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Encontrarás tu código de 20 caracteres en el correo de confirmación de compra.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Las compras como invitado no se vinculan automáticamente. Introduce el código de activación de 20 caracteres del correo de compra para sincronizar al instante tu licencia, tus ordenadores activados y el soporte oficial.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Vincular código de activación</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Vincular un código de activación existente</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Aún no hay licencias vinculadas a esta cuenta</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Las compras en línea realizadas con sesión iniciada aparecen aquí. Las compras como invitado vinculadas manualmente o recibidas como regalo aparecen en Mis licencias.</value>
+  </data>
 </root>

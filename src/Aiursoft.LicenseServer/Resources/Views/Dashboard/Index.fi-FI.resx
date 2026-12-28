@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Käynnistä ja unohda&quot; (Fire-and-forget) -tuki pitkäkestoisille tehtäville (kuten sähköposteille tai tekoälylle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
+    <value>"Käynnistä ja unohda" (Fire-and-forget) -tuki pitkäkestoisille tehtäville (kuten sähköposteille tai tekoälylle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 kiireellistä · 25 normaalia / vuosi</value>
@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Pöytäkone</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Kehitä yksinomaan UTC-ajassa, samalla kun järjestelmä muuntaa ja näyttää päivämäärät automaattisesti käyttäjän paikallisella aikavyöhykkeellä.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Valmiina ensimmäisestä aktivoinnista</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Lunasta aktivoimiskoodi</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Käytä koodi</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Käytä aktivointikoodia yhdistääksesi tietokoneesi.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsiivinen suunnittelu</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Kirjaudu sisään jatkaaksesi</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Kirjaudu sisään nähdäksesi AnduinOS 2 Pro -tietokoneesi, lunastaaksesi aktivointikoodit ja tarkattaaksesi virallisen tukisuunnitelmasi.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Kirjaudu sisään tililläsi yhdistääksesi aktivoimiskoodisi, nähdäksesi kaikki aktivoitujen työpöytä- tai kannettavien tietokoneesi yhdellä silmäyksellä, antaaksesi koneillesi ystävälliset nimet ja vapauttaaksesi paikkoja aina, kun päivität.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Älykäs asetusten ohittaminen</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Älykäs tumma tila, joka sopeutuu käyttäjän järjestelmäasetuksiin.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Älykäs tumma tila, joka mukautuu automaattisesti käyttäjän järjestelmäasetuksiin.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>laitepaikkaa käytettävissä</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liitä aktivointikoodi</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liitä olemassa oleva aktivointikoodi</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Liitä olemassa oleva aktivointikoodi synkronoidaksesi tietokoneesi.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Kirjaudu sisään nähdäksesi AnduinOS 2 Pro -tietokoneesi, liittääksesi olemassa olevia aktivointikoodeja ja tarkistaaksesi virallisen tukisuunnitelmasi.</value>
+  </data>
 </root>

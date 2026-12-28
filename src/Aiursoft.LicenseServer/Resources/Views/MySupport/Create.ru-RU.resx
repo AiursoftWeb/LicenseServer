@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Загрузка в приватное зашифрованное хранилище (до 25 МБ). Поддерживаются: скриншоты, логи, PDF, архивы zip/tar.</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Активировать лицензию</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA и годовая квота</value>
   </data>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>осталось</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Привязать существующий код активации</value>
+  </data>
 </root>

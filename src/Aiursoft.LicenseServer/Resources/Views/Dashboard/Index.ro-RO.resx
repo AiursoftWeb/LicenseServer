@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Dezvoltați exclusiv în UTC, în timp ce sistemul convertește și afișează automat datele în fusul orar local al utilizatorului.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pregătit la prima activare</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Revendică codul de activare</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Revendică codul</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Revendicați un cod de activare pentru a vă asocia PC-urile.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsiv</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Autentificați-vă pentru a continua</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Autenticați-vă pentru a vă vizualiza calculatoarele AnduinOS 2 Pro, a activa codurile de activare și a vă verifica planul oficial de suport.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Conectați-vă cu contul dvs. pentru a asocia codul de activare, a vedea fiecare desktop sau laptop activat într-o singură privire, a da dispozitivelor nume prietenoase și a elibera locuri oricând faceți o actualizare.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Suprascrieri inteligente de configurare</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează la setările sistemului utilizatorului.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează automat la setările de sistem ale utilizatorului.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>sloturi de dispozitive disponibile</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Asociază codul de activare</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Asociază un cod de activare existent</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Asociază un cod de activare existent pentru a sincroniza PC-urile.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Conectează-te pentru a vedea calculatoarele AnduinOS 2 Pro, a asocia coduri de activare existente și a verifica planul de suport oficial.</value>
+  </data>
 </root>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation.</value>
+    <value>"Fire-and-forget" support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgent · 25 Standard / yr</value>
@@ -108,8 +108,8 @@
   <data name="Desktop" xml:space="preserve">
     <value>Desktop</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone.</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Containerised for Deployment</value>
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Ready on First Activation</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Redeem Activation Code</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Redeem Code</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Redeem an activation code to link your PCs.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsive Design</value>
   </data>
@@ -264,20 +255,17 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Sign In to Continue</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free up slots whenever you upgrade.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Smart Configuration Overrides</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart dark mode that adapts to the user&apos;s system settings.</value>
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+    <value>Smart dark mode that adapts to the user's system settings.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart dark mode that automatically adapts to the user&apos;s system settings.</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>Smart dark mode that automatically adapts to the user's system settings.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Start a new project</value>
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>device slots available</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Link Activation Code</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Link Existing Activation Code</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Link an existing activation code to sync your PCs.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan.</value>
+  </data>
 </root>

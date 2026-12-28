@@ -129,6 +129,8 @@
          data-i18n-email-recorded="@Localizer["Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above."]"
          data-i18n-email-fallback="@Localizer["Please copy and save your activation code above."]"
          data-i18n-bound-to-account="@Localizer["Linked to your Aiursoft account."]"
+         data-i18n-manage-guest="@Localizer["Link Code & Manage Devices"]"
+         data-i18n-manage-bound="@Localizer["Manage Devices & Support"]"
          data-i18n-retry-check="@Localizer["Check Again"]">
     </div>
 }
@@ -163,14 +165,23 @@
                 <div class="alert alert-light border small mb-3">
                     <div id="paddleDeliveryEmailStatus" class="alert-message"></div>
                 </div>
+                <div id="paddleDeliveryGuestNotice" class="alert alert-warning border-warning-subtle small d-none mb-3" role="status">
+                    <div class="alert-message d-flex align-items-start gap-2 mb-0">
+                        <i data-lucide="alert-triangle" class="flex-shrink-0 mt-1" style="width: 16px; height: 16px;"></i>
+                        <span>
+                            <strong>@Localizer["Save your activation code now."]</strong>
+                            @Localizer["Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets."]
+                        </span>
+                    </div>
+                </div>
                 <div class="d-flex flex-wrap gap-2">
                     <a asp-controller="Benefits" asp-action="Index" class="btn btn-success rounded-3">
                         <i class="align-middle me-1" data-lucide="sparkles"></i>
                         @Localizer["Explore Your Pro Benefits"]
                     </a>
-                    <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary rounded-3">
+                    <a id="paddleDeliveryManageBtn" asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="@(!Model.IsSignedIn ? "true" : null)" class="btn btn-primary rounded-3">
                         <i class="align-middle me-1" data-lucide="laptop"></i>
-                        @Localizer["Manage Devices / Redeem (Optional)"]
+                        <span id="paddleDeliveryManageBtnLabel">@Localizer["Link Code & Manage Devices"]</span>
                     </a>
                     <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary rounded-3">
                         <i class="align-middle me-1" data-lucide="download"></i>
@@ -264,6 +275,13 @@
                                     </button>
                                 }
                             </div>
+                            @if (!Model.IsSignedIn)
+                            {
+                                var signInHintParts = Localizer["Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime."].Value.Split("{0}", 2);
+                                <p class="pro-buy-signin-hint mb-0 mt-2">
+                                    @signInHintParts[0]<a asp-controller="Account" asp-action="Login" asp-route-returnUrl="@Url.Action("Index", "Buy")" class="fw-medium text-decoration-none">@Localizer["Sign in first"]</a>@(signInHintParts.Length > 1 ? signInHintParts[1] : string.Empty)
+                                </p>
+                            }
                             @if (Model.ShowMobileWeChatPayHint)
                             {
                                 <p class="small text-muted mb-0 mt-2 d-flex align-items-start gap-1" data-mobile-wechat-hint>
@@ -278,7 +296,7 @@
                                 <i data-lucide="flask-conical" style="width: 16px; height: 16px;"></i>
                                 <span>
                                     @Localizer["Checkout is in internal Sandbox verification."]
-                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Sign in or Redeem"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></a>
+                                    <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="fw-semibold text-decoration-none ms-1">@Localizer["Sign in or Link Code"] <span aria-hidden="true">&rsaquo;</span></a>
                                 </span>
                             </div>
                         }
@@ -287,7 +305,7 @@
                             <div class="pro-buy-sandbox-pill mt-3">
                                 <span>
                                     @Localizer["Online checkout is temporarily unavailable."]
-                                    <a asp-controller="MyLicenses" asp-action="Index" class="fw-semibold text-decoration-none ms-1">@Localizer["Redeem a code"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></a>
+                                    <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="fw-semibold text-decoration-none ms-1">@Localizer["Link an existing code"] <span aria-hidden="true">&rsaquo;</span></a>
                                 </span>
                             </div>
                         }
@@ -299,7 +317,7 @@
                             </li>
                             <li>
                                 <i data-lucide="mail"></i>
-                                <span>@Localizer["Backup code emailed to your checkout email"]</span>
+                                <span>@Localizer["Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)"]</span>
                             </li>
                             <li>
                                 <i data-lucide="heart"></i>
@@ -310,16 +328,16 @@
                         <div class="pro-buy-panel-links">
                             <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="pro-buy-secondary-link">
                                 <span>@Localizer["See what's included in Pro"]</span>
-                                <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span>
+                                <span aria-hidden="true">&rsaquo;</span>
                             </a>
-                            <a asp-controller="MyLicenses" asp-action="Index" class="pro-buy-account-link">
+                            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="@(!Model.IsSignedIn ? "true" : null)" class="pro-buy-account-link">
                                 @if (Model.IsSignedIn)
                                 {
-                                    <span>@Localizer["Signed in as"] <bdi>@Model.CurrentUserEmail</bdi> &middot; @Localizer["My Devices"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></span>
+                                    <span>@Localizer["Signed in as"] <bdi>@Model.CurrentUserEmail</bdi> &middot; @Localizer["My Devices"] <span aria-hidden="true">&rsaquo;</span></span>
                                 }
                                 else
                                 {
-                                    <span>@Localizer["Already have a code? Sign in & Redeem"] <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span></span>
+                                    <span>@Localizer["Already have a code? Sign in & Link"] <span aria-hidden="true">&rsaquo;</span></span>
                                 }
                             </a>
                         </div>

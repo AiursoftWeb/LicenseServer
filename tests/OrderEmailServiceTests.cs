@@ -70,7 +70,8 @@ public class OrderEmailServiceTests
         Assert.Contains("https://www.anduinos.com", email.HtmlBody);
         Assert.Contains("https://licenses.anduinos.com/Benefits", email.TextBody);
         Assert.Contains("https://licenses.anduinos.com/Benefits", email.HtmlBody);
-        Assert.Contains("https://licenses.anduinos.com/MyLicenses", email.HtmlBody);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses?redeem=true", email.TextBody);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses?redeem=true", email.HtmlBody);
         Assert.DoesNotContain("Linked to your Aiursoft account", email.HtmlBody);
         Assert.Contains("Paddle", email.HtmlBody);
         Assert.Contains("AIURSOFT LIMITED", email.HtmlBody);
@@ -132,6 +133,10 @@ public class OrderEmailServiceTests
         Assert.DoesNotContain("SANDBOX", email.TextBody, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("98765-ZYXWV-43210-TSRQP", email.HtmlBody);
         Assert.Contains("Linked to your Aiursoft account", email.HtmlBody);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses", email.TextBody);
+        Assert.Contains("https://licenses.anduinos.com/MyLicenses", email.HtmlBody);
+        Assert.DoesNotContain("https://licenses.anduinos.com/MyLicenses?redeem=true", email.TextBody);
+        Assert.DoesNotContain("https://licenses.anduinos.com/MyLicenses?redeem=true", email.HtmlBody);
     }
 
     [TestMethod]

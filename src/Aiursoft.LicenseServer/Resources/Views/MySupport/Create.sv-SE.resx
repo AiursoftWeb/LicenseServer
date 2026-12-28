@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Privat uppladdning till krypterat vault (upp till 25 MB). Stödda format: skärmdumpar, loggar, pdf, zip/tar-arkiv.</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Lös in en licens</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; årlig kvot</value>
   </data>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>återstående</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Koppla befintlig aktiveringskod</value>
+  </data>
 </root>

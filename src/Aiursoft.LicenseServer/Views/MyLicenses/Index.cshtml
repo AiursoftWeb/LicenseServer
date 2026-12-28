@@ -66,7 +66,7 @@
     </div>
     <div class="col-auto d-flex align-items-center gap-2 flex-wrap">
         <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
-            <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
+            <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
         </button>
         @if (Model.PaddleCheckoutEnabled)
         {
@@ -239,20 +239,29 @@
                 <div class="lp-empty-icon mb-3">
                     <i data-lucide="key-round"></i>
                 </div>
-                <h4 class="mb-2">@Localizer["No Licenses Linked Yet"]</h4>
-                <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
-                    @Localizer["Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits."]
-                </p>
+                <h4 class="mb-3">@Localizer["No Licenses Linked to This Account Yet"]</h4>
+                <div class="lp-empty-callout mx-auto mb-4">
+                    <p class="fw-semibold mb-1">
+                        @Localizer["Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?"]
+                    </p>
+                    <p class="text-muted small mb-0">
+                        @Localizer["Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away."]
+                    </p>
+                </div>
                 <div class="d-flex justify-content-center gap-2 flex-wrap">
+                    <button type="button" class="btn btn-primary btn-lg px-4 shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
+                        <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
+                    </button>
                     @if (Model.PaddleCheckoutEnabled)
                     {
-                        <button type="button" class="btn btn-success btn-lg px-4" data-paddle-buy-btn>
+                        <button type="button" class="btn btn-outline-success btn-lg px-4" data-paddle-buy-btn>
                             <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro ($29)"]
                         </button>
                     }
-                    <button type="button" class="btn btn-primary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
-                        <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
-                    </button>
+                </div>
+                <div class="mt-3 small text-muted">
+                    @Localizer["Can't find your activation code or order?"]
+                    <a href="mailto:leadership@aiursoft.com?subject=AnduinOS%202%20Pro%20Order%20Help" class="fw-medium text-decoration-none ms-1">@Localizer["Contact billing support"]</a>
                 </div>
             </div>
         </div>
@@ -617,8 +626,11 @@
                 </div>
                 <h4 class="mb-2">@Localizer["No Orders Yet"]</h4>
                 <p class="text-muted mx-auto mb-0" style="max-width: 480px;">
-                    @Localizer["Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses."]
+                    @Localizer["Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses."]
                 </p>
+                <button type="button" class="btn btn-outline-primary btn-sm mt-3" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
+                    <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
+                </button>
             </div>
         </div>
     }
@@ -705,13 +717,13 @@
             <form asp-action="Redeem" method="post">
                 <div class="modal-header">
                     <h5 class="modal-title" id="redeemCodeModalLabel">
-                        <i class="align-middle me-1 text-primary" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                        <i class="align-middle me-1 text-primary" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                     </h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
                     <p class="text-muted small mb-3">
-                        @Localizer["Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status."]
+                        @Localizer["Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away."]
                     </p>
                     <div class="mb-2">
                         <label asp-for="RedeemCodeInput" class="form-label fw-medium"></label>
@@ -721,12 +733,13 @@
                                placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
                                data-lp-format-code
                                required />
+                        <div class="form-text">@Localizer["Find your 20-character code in your purchase confirmation email."]</div>
                     </div>
                 </div>
                 <div class="modal-footer">
                     <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
                     <button type="submit" class="btn btn-primary">
-                        <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Redeem Code"]
+                        <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Link Activation Code"]
                     </button>
                 </div>
             </form>

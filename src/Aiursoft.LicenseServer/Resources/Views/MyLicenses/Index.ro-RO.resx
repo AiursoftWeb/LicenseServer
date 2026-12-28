@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Aveți un cod de activare AnduinOS 2 Pro? Adăugați-l aici pentru a vă ține evidența tuturor calculatoarelor activate și a beneficiilor oficiale de suport.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactiv</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licență</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Asociați un cod de activare AnduinOS 2 Pro la contul dvs. pentru a vă gestiona dispozitivele și a vă vizualiza starea oficială a suportului.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Gestionați codurile de activare AnduinOS 2 Pro, tipăriți certificatele și organizați calculatoarele asociate fiecărei licențe.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Niciun computer activat încă</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Nicio licență legată încă</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Nicio comandă încă</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Checkout-ul online este conectat în prezent la Paddle Sandbox pentru testare cap-la-cap. Nu se percep sume reale de bani, iar comenzile de test sunt izolate de înregistrările de facturare din producție.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Achizițiile online finalizate în timp ce sunteți autentificat apar aici. Licențele răscumpărate manual sau primite ca cadouri apar în Licențele mele.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Istoricul comenzilor</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pregătit la prima activare</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Revendică codul de activare</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Revendică codul</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Activați un cod de activare AnduinOS 2 Pro pentru a debloca până la 7 sloturi de dispozitive active.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} sloturi disponibile</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Ai activat deja pe calculator sau ai cumpărat ca vizitator? Introdu codul tău de activare de 20 de caractere pentru a-l asocia cu acest cont — nu va consuma un slot de dispozitiv și îți va sincroniza imediat calculatoarele activate și suportul oficial.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Ai cumpărat deja AnduinOS 2 Pro sau l-ai activat pe PC, dar nu apare nimic aici?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Nu îți găsești codul de activare sau comanda?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contactează suportul pentru facturare</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Găsești codul de 20 de caractere în e-mailul de confirmare a achiziției.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Achizițiile făcute ca vizitator nu sunt asociate automat. Introdu codul de activare de 20 de caractere din e-mailul de comandă pentru a sincroniza imediat licența, calculatoarele activate și suportul oficial.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Asociază codul de activare</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Asociază un cod de activare existent</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Nicio licență asociată încă acestui cont</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Achizițiile online făcute în timp ce ești conectat apar aici. Achizițiile ca vizitator asociate manual sau primite cadou apar la Licențele mele.</value>
+  </data>
 </root>

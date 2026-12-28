@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Laitteisto</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Onko sinulla AnduinOS 2 Pro -aktivoimiskoodi? Lisää se tähän seurataksesi kaikkia aktivoituja tietokoneitasi ja virallisia tukiedut.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Ei käytössä</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Lisenssi</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Liitä AnduinOS 2 Pro -aktivointikoodi tiliisi hallitaksesi laitteitasi ja nähdäksesi virallisen tuen tilasi.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Hallitse AnduinOS 2 Pro -aktivointikoodejasi, tulosta todistukset ja järjestä lisensseihin liitetyt tietokoneet.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Ei aktivoituja tietokoneita vielä</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Lisenssejä ei ole vielä liitetty</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Ei tilauksia vielä</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Verkkokassa on tällä hetkellä yhdistetty Paddle Sandbox -ympäristöön päästä päähän -testaukseen. Todellista rahaa ei veloiteta, ja testaukset ovat erillisiä tuotannon laskutustiedoista.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Täällä näkyvät kirjautuneena tehdyt verkkokauppa-ostokset. Käsin lunastetut tai lahjoina saadut lisenssit näkyvät kohdassa Lisenssini.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Tilaushistoria</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Valmiina ensimmäisestä aktivoinnista</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Lunasta aktivoimiskoodi</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Lunasta koodi</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Lunasta AnduinOS 2 Pro -aktivoimiskoodi avataksesi enintään 7 aktiivista laitelupa-aikaa.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} paikkaa käytettävissä</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Oletko jo aktivoinut tietokoneesi tai ostanut vieraana? Syötä 20-merkkinen aktivointikoodisi liittääksesi sen tähän tiliin — tämä ei kuluta laitepaikkaa ja synkronoi aktivoidut tietokoneesi ja virallisen tuen heti.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Ostitko jo AnduinOS 2 Pron tai aktivoitko sen tietokoneellasi, mutta täällä ei näy mitään?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Etkö löydä aktivointikoodiasi tai tilaustasi?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Ota yhteyttä laskutustukeen</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Löydät 20-merkkisen koodisi ostovahvistussähköpostista.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Vieraana tehtyjä ostoksia ei liitetä automaattisesti. Syötä 20-merkkinen aktivointikoodi tilaussähköpostistasi synkronoidaksesi lisenssin, aktivoidut tietokoneet ja virallisen tuen heti.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liitä aktivointikoodi</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liitä olemassa oleva aktivointikoodi</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Tähän tiliin ei ole vielä liitetty lisenssejä</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Kirjautuneena tehdyt verkko-ostokset näkyvät täällä. Käsin liitetyt vierasostokset tai lahjat näkyvät kohdassa Omat lisenssit.</value>
+  </data>
 </root>

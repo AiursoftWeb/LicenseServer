@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Hỗ trợ &quot;Fire-and-forget&quot; cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
+    <value>Hỗ trợ "Fire-and-forget" cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Cấp bách · 25 Tiêu chuẩn / năm</value>
@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Máy để bàn</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Phát triển riêng biệt bằng múi giờ UTC, trong khi hệ thống tự động chuyển đổi và hiển thị ngày tháng theo múi giờ địa phương của người dùng.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Đổi mã kích hoạt</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Đổi mã</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Đổi mã kích hoạt để liên kết các PC của bạn.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Thiết kế đáp ứng</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Đăng nhập để tiếp tục</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Đăng nhập để xem các máy tính AnduinOS 2 Pro của bạn, đổi mã kích hoạt và kiểm tra kế hoạch hỗ trợ chính thức của bạn.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Đăng nhập bằng tài khoản của bạn để liên kết mã kích hoạt, xem tất cả máy tính để bàn hoặc laptop đã kích hoạt chỉ với một cái nhìn, đặt tên thân thiện cho các máy của bạn và giải phóng các khe khi bạn nâng cấp.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Ghi đè cấu hình thông minh</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự động điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>lượt thiết bị khả dụng</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có để đồng bộ các PC của bạn.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Đăng nhập để xem các máy tính AnduinOS 2 Pro, liên kết mã kích hoạt hiện có và kiểm tra gói hỗ trợ chính thức của bạn.</value>
+  </data>
 </root>

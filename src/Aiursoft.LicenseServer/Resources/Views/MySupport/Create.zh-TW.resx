@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>私人加密金庫上傳（最大 25 MB）。支援格式：截圖、日誌、PDF、zip/tar 壓縮檔。</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>兌換授權</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA 與年度配額</value>
   </data>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>剩餘</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>連結現有啟用碼</value>
+  </data>
 </root>

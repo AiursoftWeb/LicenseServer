@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Поддержка &quot;fire-and-forget&quot; для длительных задач (например, электронной почты или ИИ), с графическим интерфейсом для управления очередями, параллельной обработки и отмены.</value>
+    <value>Поддержка "fire-and-forget" для длительных задач (например, электронной почты или ИИ), с графическим интерфейсом для управления очередями, параллельной обработки и отмены.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 срочных · 25 стандартных / год</value>
@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Настольный компьютер</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Разрабатывайте исключительно в UTC, а система автоматически преобразует и отображает даты в часовом поясе пользователя.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово к первой активации</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Активировать код</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Активировать код</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Введите код активации, чтобы привязать свои ПК.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Адаптивный дизайн</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Войдите, чтобы продолжить</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Войдите, чтобы просмотреть свои компьютеры AnduinOS 2 Pro, активировать коды и проверить план официальной поддержки.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Войдите в свой аккаунт, чтобы привязать код активации, увидеть все активированные настольные компьютеры и ноутбуки в одном месте, задать устройствам удобные имена и освободить слоты при обновлении.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Умные переопределения конфигурации</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Умный темный режим, который адаптируется к настройкам системы пользователя.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Умный тёмный режим, который автоматически подстраивается под системные настройки пользователя.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>свободных слотов устройств</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Привязать код активации</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Привязать существующий код активации</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Привяжите существующий код активации, чтобы синхронизировать ваши ПК.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Войдите, чтобы просмотреть компьютеры AnduinOS 2 Pro, привязать существующие коды активации и проверить план официальной поддержки.</value>
+  </data>
 </root>

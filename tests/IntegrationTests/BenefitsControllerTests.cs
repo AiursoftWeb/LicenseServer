@@ -108,7 +108,7 @@ public class BenefitsControllerTests : TestBase
         var html = await response.Content.ReadAsStringAsync();
         Assert.Contains("lp-benefits-hero-guest", html);
         Assert.Contains("benefitsRedeemCodeModal", html);
-        Assert.Contains("Redeem Code to Print", html);
+        Assert.Contains("Link Code to Print", html);
         Assert.DoesNotContain("lp-benefits-hero-pro", html);
         Assert.DoesNotContain("lp-benefit-card-unlocked", html);
     }

@@ -32,7 +32,7 @@
         <div class="alert-message">
             <strong>@Localizer["Official Support Not Active"]:</strong>
             @Localizer["You need an active AnduinOS 2 Pro support plan to submit new support tickets."]
-            <a asp-controller="MyLicenses" asp-action="Index" class="alert-link ms-1">@Localizer["Redeem a License"]</a>
+            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="alert-link ms-1">@Localizer["Link Existing Activation Code"]</a>
         </div>
     </div>
 }

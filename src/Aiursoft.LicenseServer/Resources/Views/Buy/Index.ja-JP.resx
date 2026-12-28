@@ -42,17 +42,11 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>一度アクティベートすれば、オフラインでも永久に動作します。テレメトリなし、ウォーターマークなし。</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
-    <value>すでにコードをお持ちですか？ログインして登録</value>
-  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro デスクトッププレビュー</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS ライセンスセンター</value>
-  </data>
-  <data name="Backup code emailed to your checkout email" xml:space="preserve">
-    <value>バックアップコードを購入手続きのメールアドレスに送信します</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>ご購入の前に</value>
@@ -96,7 +90,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または「AnduinOS について」でこのコードを入力してください。Aiursoft アカウントは不要です。</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または AnduinOS 組み込みのアクティベーションツール内でこのコードを入力してください — Aiursoft アカウントは不要です。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -105,7 +99,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ中、または「AnduinOS について」画面でコードを入力し、一度だけオンラインでアクティベーションを行ってください。その後、システムはオフラインでもアクティベーションが維持され、バックグラウンドでのテレメトリ送信は一切ありません。同じマシンに再インストールする場合、既存のスロットが再利用され、コンピューターを切り替える場合は「マイデバイス」から不要になったデバイスを削除できます。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>AnduinOS 2 Proのセットアップ時、またはAnduinOSの組み込みアクティベーションツールでコードを入力し、一度だけオンラインでアクティベーションしてください。その後、システムはオフラインでもアクティベーションされた状態を維持し、バックグラウンドでのテレメトリ送信は一切ありません。同じマシンに再インストールしても既存のスロットが再利用され、コンピューターを変更した場合は「My Devices」で不要なデバイスを削除できます。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -158,9 +152,6 @@
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Aiursoftアカウントに紐付けられています。</value>
-  </data>
-  <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>デバイス管理・コード登録（任意）</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>さらに広がる可能性。変わらない自由。日常のデスクトップに、追加の保護と公式サポートを。</value>
@@ -243,9 +234,6 @@
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>アクティベーションコードは、画面とメールですぐにお届けします。</value>
   </data>
-  <data name="Redeem a code" xml:space="preserve">
-    <value>コードを引き換える</value>
-  </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>返金ポリシー</value>
   </data>
@@ -255,14 +243,11 @@
   <data name="Sandbox" xml:space="preserve">
     <value>サンドボックス</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Proに何が含まれているか見る</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>選択して Ctrl+C</value>
-  </data>
-  <data name="Sign in or Redeem" xml:space="preserve">
-    <value>ログインまたはコード入力</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>ログイン済み:</value>
@@ -312,5 +297,34 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
-
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>すでにコードをお持ちですか？ログインして紐づける</value>
+  </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>バックアップコードは決済画面で入力したメールアドレスに送信されます — スペルをご確認ください（PayPal のメールアドレスとは別です）</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>ゲスト注文は自動でアカウントに表示されません — いつでもログインしてこのコードを紐づけ、デバイス管理やサポートチケットの作成ができます。</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Aiursoft アカウントをお持ちですか？{0}と注文と公式サポートが自動で紐づけられます。アカウントなしで購入し、あとからいつでも紐づけることもできます。</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>コードを紐づけてデバイスを管理</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>既存のコードを紐づける</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>デバイスとサポートを管理</value>
+  </data>
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>今すぐアクティベーションコードを保存してください。</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>先にログイン</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>ログインまたはコードを紐づける</value>
+  </data>
 </root>

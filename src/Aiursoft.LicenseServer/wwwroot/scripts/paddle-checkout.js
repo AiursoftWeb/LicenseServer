@@ -30,6 +30,8 @@
         emailRecorded: 'Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above.',
         emailFallback: 'Please copy and save your activation code above.',
         boundToAccount: 'Linked to your Aiursoft account.',
+        manageGuest: 'Link Code & Manage Devices',
+        manageBound: 'Manage Devices & Support',
         retryCheck: 'Check Again'
     };
 
@@ -137,6 +139,8 @@
                 emailRecorded: d.i18nEmailRecorded || DEFAULT_I18N.emailRecorded,
                 emailFallback: d.i18nEmailFallback || DEFAULT_I18N.emailFallback,
                 boundToAccount: d.i18nBoundToAccount || DEFAULT_I18N.boundToAccount,
+                manageGuest: d.i18nManageGuest || DEFAULT_I18N.manageGuest,
+                manageBound: d.i18nManageBound || DEFAULT_I18N.manageBound,
                 retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck
             }
         };
@@ -305,6 +309,22 @@
                 parts.push(config.i18n.boundToAccount);
             }
             emailBox.textContent = parts.join(' ');
+        }
+
+        const guestNotice = document.getElementById('paddleDeliveryGuestNotice');
+        if (guestNotice) {
+            guestNotice.classList.toggle('d-none', Boolean(data.boundToAccount));
+        }
+
+        const manageBtn = document.getElementById('paddleDeliveryManageBtn');
+        const manageBtnLabel = document.getElementById('paddleDeliveryManageBtnLabel');
+        if (manageBtn) {
+            const baseUrl = config.myLicensesUrl || '/MyLicenses';
+            const sep = baseUrl.includes('?') ? '&' : '?';
+            manageBtn.setAttribute('href', data.boundToAccount ? baseUrl : `${baseUrl}${sep}redeem=true`);
+        }
+        if (manageBtnLabel) {
+            manageBtnLabel.textContent = data.boundToAccount ? config.i18n.manageBound : config.i18n.manageGuest;
         }
 
         card.classList.remove('d-none');

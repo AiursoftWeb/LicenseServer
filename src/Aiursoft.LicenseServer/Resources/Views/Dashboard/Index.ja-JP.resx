@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>デスクトップ</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>開発はUTCのみで行い、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>初回アクティベーションで開始</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>アクティベーションコードを適用</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>コードを登録</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>アクティベーションコードを入力してPCをリンクしてください。</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>続行するにはログインしてください</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>サインインして、AnduinOS 2 Pro のコンピューター、アクティベーションコードの引き換え、および公式サポートプランを確認してください。</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>アカウントにサインインして、アクティベーションコードを紐付け、すべてのアクティベーション済みのデスクトップやラップトップを一目で確認し、マシンにわかりやすい名前を付け、アップグレード時にスロットを解放できます。</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>スマート設定オーバーライド</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に合わせて自動調整されるスマートなダークモード</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に自動的に適応するスマートダークモード。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>台の空きデバイススロット</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>アクティベーションコードを紐づける</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>既存のアクティベーションコードを紐づける</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>既存のアクティベーションコードを紐づけて PC を同期します。</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>ログインして AnduinOS 2 Pro の PC を確認し、既存のアクティベーションコードの紐づけや公式サポートプランの確認ができます。</value>
+  </data>
 </root>

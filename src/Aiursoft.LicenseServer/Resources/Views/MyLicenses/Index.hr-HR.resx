@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hardver</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Imate li AnduinOS 2 Pro aktivacijski kod? Dodajte ga ovdje kako biste pratili sva svoja aktivirana računala i prednosti službene podrške.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Neaktivno</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licenca</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Povežite aktivacijski kod AnduinOS 2 Pro sa svojim računom kako biste upravljali svojim uređajima i pregledali status svoje službene podrške.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Upravljajte svojim AnduinOS 2 Pro kodovima za aktivaciju, ispisujte certifikate i organizirajte računala povezana sa svakom licencom.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Još nema aktiviranih računala</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Još nema povezanih licenci</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Još nema narudžbi</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Online plaćanje je trenutno povezano s Paddle Sandboxom za testiranje od kraja do kraja. Ne naplaćuje se stvarni novac, a testne narudžbe odvojene su od produkcijskih zapisa o naplati.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Online kupnje završene dok ste bili prijavljeni prikazuju se ovdje. Licence otkupljene ručno ili primljene kao pokloni prikazuju se pod Moje licence.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Povijest narudžbi</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Spremno pri prvoj aktivaciji</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Upotrijebite aktivacijski kod</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Iskoristi kod</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Iskoristite aktivacijski kod za AnduinOS 2 Pro kako biste otključali do 7 aktivnih mjesta za uređaje.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>Dostupno {0} mjesta</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Već ste aktivirali na računalu ili kupili kao gost? Unesite svoj 20-znamenkasti aktivacijski kod kako biste ga povezali s ovim računom — to neće potrošiti mjesto uređaja i odmah će sinkronizirati vaša aktivirana računala i službenu podršku.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Već ste kupili AnduinOS 2 Pro ili ga aktivirali na svom računalu, ali ovdje se ništa ne prikazuje?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Ne možete pronaći svoj aktivacijski kod ili narudžbu?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Kontaktirajte podršku za naplatu</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Svoj 20-znamenkasti kod pronađite u e-pošti s potvrdom kupnje.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Kupnje kao gost ne povezuju se automatski. Unesite svoj 20-znamenkasti aktivacijski kod iz e-pošte narudžbe kako biste odmah sinkronizirali licencu, aktivirana računala i službenu podršku.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Poveži aktivacijski kod</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Poveži postojeći aktivacijski kod</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Još nema licenci povezanih s ovim računom</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Online kupnje izvršene dok ste prijavljeni prikazuju se ovdje. Ručno povezane kupnje kao gost ili darovi nalaze se pod Moje licence.</value>
+  </data>
 </root>

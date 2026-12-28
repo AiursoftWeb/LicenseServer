@@ -42,17 +42,11 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas de água.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
-    <value>Já tem um código? Inicie sessão e resgate</value>
-  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Pré-visualização do ambiente de trabalho AnduinOS 2 Pro</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centro de Licenças do AnduinOS</value>
-  </data>
-  <data name="Backup code emailed to your checkout email" xml:space="preserve">
-    <value>Código de reserva enviado para o endereço de e-mail usado na compra</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Antes de comprar</value>
@@ -96,7 +90,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Introduza este código durante a configuração do AnduinOS 2 Pro ou em Acerca do AnduinOS — não é necessária uma conta Aiursoft.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Introduza este código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS — não é necessária uma conta Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -105,7 +99,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduza o seu código durante a configuração do AnduinOS 2 Pro ou em Acerca do AnduinOS para uma ativação online de utilização única; depois disso, o seu sistema permanece ativado offline, sem telemetria de fundo. A reinstalação na mesma máquina reutiliza o seu slot existente, e se mudar de computador pode remover dispositivos desativados em Os Meus Dispositivos.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Introduza o seu código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS para uma ativação online única; depois disso, o seu sistema permanece ativado offline, sem telemetria de fundo. Reinstalar no mesmo equipamento reutiliza o seu slot existente e, se mudar de computador, pode remover dispositivos desativados em Os Meus Dispositivos.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -158,9 +152,6 @@
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Ligado à sua conta Aiursoft.</value>
-  </data>
-  <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>Gerir Dispositivos / Resgatar (Opcional)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Mais possibilidades. A mesma liberdade. Proteção extra e suporte oficial para o seu desktop diário.</value>
@@ -243,9 +234,6 @@
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Receba o seu código de ativação instantaneamente no ecrã e por e-mail.</value>
   </data>
-  <data name="Redeem a code" xml:space="preserve">
-    <value>Resgatar um código</value>
-  </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Política de Reembolso</value>
   </data>
@@ -255,14 +243,11 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Ver o que está incluído no Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Selecionar &amp; Ctrl+C</value>
-  </data>
-  <data name="Sign in or Redeem" xml:space="preserve">
-    <value>Iniciar sessão ou Resgatar</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>Sessão iniciada como</value>
@@ -312,5 +297,34 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>O seu email de encomenda (__EMAIL__) foi registado. A entrega do email pode demorar um momento — por favor, copie e guarde o seu código acima.</value>
   </data>
-
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>Já tem um código? Inicie sessão e associe</value>
+  </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>Código de cópia de segurança enviado para o e-mail introduzido no pagamento — verifique a ortografia (distinto do e-mail do PayPal)</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>As encomendas como convidado não aparecem automaticamente numa conta — inicie sessão e associe este código a qualquer momento para gerir dispositivos ou abrir pedidos de apoio.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Tem uma conta Aiursoft? {0} para associar automaticamente a sua encomenda e o apoio oficial — ou compre sem conta e associe o código quando quiser.</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Associar código e gerir dispositivos</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>Associar um código existente</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Gerir dispositivos e apoio</value>
+  </data>
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>Guarde já o seu código de ativação.</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>Inicie sessão primeiro</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>Iniciar sessão ou associar código</value>
+  </data>
 </root>

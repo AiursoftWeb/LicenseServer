@@ -40,7 +40,7 @@
     <value>Beschrijf het probleem waar u tegenaan loopt en voeg optioneel logs of schermafbeeldingen toe.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Versleutelde privé-upload (tot 25 MB). Ondersteunt schermafbeeldingen, logbestanden, PDF&apos;s en ZIP/TAR-archieven.</value>
+    <value>Versleutelde privé-upload (tot 25 MB). Ondersteunt schermafbeeldingen, logbestanden, PDF's en ZIP/TAR-archieven.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Voor systeemproblemen die uw dagelijkse werk verstoren. Behandeld met top prioriteit en automatisch geëscaleerd als er na {0} uur geen antwoord is.</value>
@@ -56,9 +56,6 @@
   </data>
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Privat versleutelde kluisupload (tot 25 MB). Ondersteund: screenshots, logs, pdf, zip/tar-archieven.</value>
-  </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Los een licentie in</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA &amp; jaarlijkse quota</value>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>overig</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Bestaande activeringscode koppelen</value>
+  </data>
 </root>

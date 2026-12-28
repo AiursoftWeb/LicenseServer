@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>العتاد</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>هل لديك رمز تفعيل AnduinOS 2 Pro؟ أضفه هنا لتتبع جميع حواسيبك المفعّلة ومزايا الدعم الرسمي.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>غير نشط</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>رخصة</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>اربط رمز تفعيل AnduinOS 2 Pro بحسابك لإدارة أجهزتك وعرض حالة الدعم الرسمية الخاصة بك.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>إدارة رموز تفعيل AnduinOS 2 Pro الخاصة بك، وطباعة الشهادات، وتنظيم الحواسيب المرتبطة بكل ترخيص.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>لم يتم تفعيل أي حواسيب بعد</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>لم يتم ربط أي تراخيص بعد</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>لا توجد طلبات بعد</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>الدفع الإلكتروني متصل حاليًا ببيئة Paddle Sandbox لاختبار نهاية إلى نهاية. لن يتم خصم أي أموال حقيقية، وتُفصل طلبات الاختبار عن سجلات الفوترة الإنتاجية.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>تظهر المشتريات عبر الإنترنت التي تم إتمامها أثناء تسجيل الدخول هنا. تظهر الترخيصات المستبدلة يدويًا أو المستلمة كهدايا تحت &quot;ترخيصاتي&quot;.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>سجل الطلبات</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>جاهز عند أول تفعيل</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>استبدال رمز التفعيل</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>استبدال الرمز</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>استبدل رمز تفعيل AnduinOS 2 Pro لفتح ما يصل إلى 7 فتحات أجهزة نشطة.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} خانات متاحة</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>هل فعّلت النظام مسبقًا على حاسوبك أو اشتريت كضيف؟ أدخل رمز التفعيل المكوّن من 20 حرفًا لربطه بهذا الحساب — لن يستهلك هذا مقعد جهاز، وسيتم فورًا مزامنة حواسيبك المفعّلة والدعم الرسمي.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>هل اشتريت AnduinOS 2 Pro بالفعل أو فعّلته على حاسوبك، لكن لا يظهر شيء هنا؟</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>ألا تجد رمز التفعيل أو رقم الطلب؟</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>تواصل مع دعم الفوترة</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>ستجد الرمز المكوّن من 20 حرفًا في رسالة تأكيد الشراء عبر البريد الإلكتروني.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>لا تُربط مشتريات الضيوف تلقائيًا. أدخل رمز التفعيل المكوّن من 20 حرفًا من بريد الشراء لمزامنة ترخيصك وحواسيبك المفعّلة والدعم الرسمي فورًا.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>ربط رمز التفعيل</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>ربط رمز تفعيل حالي</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>لم يتم ربط أي تراخيص بهذا الحساب بعد</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>تظهر هنا المشتريات التي تمت أثناء تسجيل الدخول. أما مشتريات الضيوف المرتبطة يدويًا أو الهدايا فتظهر ضمن تراخيصي.</value>
+  </data>
 </root>

@@ -34,7 +34,7 @@
     <value>ยกเลิก</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>เลือก &quot;เร่งด่วน&quot; หากปัญหานี้ขัดขวางการทำงานประจำวันของคุณ ใบคำขอที่ยังไม่ได้รับการตอบกลับจะถูกยกระดับโดยอัตโนมัติหลังจาก {0} ชั่วโมง</value>
+    <value>เลือก "เร่งด่วน" หากปัญหานี้ขัดขวางการทำงานประจำวันของคุณ ใบคำขอที่ยังไม่ได้รับการตอบกลับจะถูกยกระดับโดยอัตโนมัติหลังจาก {0} ชั่วโมง</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>อธิบายปัญหาที่คุณกำลังเผชิญอยู่ และแนบไฟล์บันทึกหรือภาพหน้าจอได้ตามความเหมาะสม</value>
@@ -56,9 +56,6 @@
   </data>
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>อัปโหลดตู้เซฟส่วนตัวแบบเข้ารหัส (สูงสุด 25 MB) รองรับ: ภาพหน้าจอ, ไฟล์บันทึก, PDF, แฟ้มบีบอัด zip/tar</value>
-  </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>แลกใบอนุญาต</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA และโควตาประจำปี</value>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>คงเหลือ</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
+  </data>
 </root>

@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code redeemed and added to your account." xml:space="preserve">
-    <value>Mã kích hoạt đã được đổi và thêm vào tài khoản của bạn.</value>
-  </data>
-  <data name="Device name updated." xml:space="preserve">
+      <data name="Device name updated." xml:space="preserve">
     <value>Đã cập nhật tên thiết bị.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -32,9 +29,6 @@
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Mã bản xem trước chỉ có thể được nhập trực tiếp trong quá trình cài đặt AnduinOS hoặc trong mục Giới thiệu về AnduinOS, và không thể liên kết với tài khoản.</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
-    <value>Mã kích hoạt này đã được hoàn tiền và không thể được đổi nữa.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>Mã kích hoạt này chưa được kích hoạt để bán. Vui lòng kiểm tra lại mã của bạn hoặc liên hệ với bộ phận hỗ trợ.</value>
@@ -48,17 +42,22 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Mã kích hoạt này không còn hiệu lực.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Chúng tôi không tìm thấy mã kích hoạt đó. Vui lòng kiểm tra lỗi chính tả và thử lại.</value>
   </data>
-  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
-    <value>Chúng tôi không thể kích hoạt mã kích hoạt đó. Vui lòng thử lại.</value>
-  </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Chúng tôi không thể xóa thiết bị đó. Nó có thể đã được xóa trước đó.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Chúng tôi không thể cập nhật tên thiết bị. Vui lòng thử lại.</value>
   </data>
-
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>Mã kích hoạt đã được liên kết với tài khoản của bạn. Thiết bị và hỗ trợ chính thức đã được đồng bộ.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>Mã kích hoạt này đã được hoàn tiền và không thể liên kết được nữa.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+    <value>Không thể liên kết mã kích hoạt đó. Vui lòng thử lại.</value>
+  </data>
 </root>

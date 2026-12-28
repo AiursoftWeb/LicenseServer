@@ -35,7 +35,7 @@ public class DashboardControllerTests : TestBase
         var html = await response.Content.ReadAsStringAsync();
         Assert.Contains("Your Devices", html);
         Assert.Contains("Official Support", html);
-        Assert.Contains("Redeem Activation Code", html);
+        Assert.Contains("Link Existing Activation Code", html);
         Assert.DoesNotContain("Ed25519", html);
         Assert.DoesNotContain("BouncyCastle", html);
         Assert.DoesNotContain("SHA-256", html);

@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code redeemed and added to your account." xml:space="preserve">
-    <value>Kod aktywacyjny został wykupiony i dodany do Twojego konta.</value>
-  </data>
-  <data name="Device name updated." xml:space="preserve">
+      <data name="Device name updated." xml:space="preserve">
     <value>Nazwa urządzenia zaktualizowana.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -32,9 +29,6 @@
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Kody podglądu można wprowadzać wyłącznie bezpośrednio podczas konfiguracji AnduinOS lub w oknie „O programie AnduinOS” i nie można ich powiązać z kontem.</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be redeemed." xml:space="preserve">
-    <value>Ten kod aktywacyjny został zwrócony i nie może już zostać wymieniony.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>Ten kod aktywacyjny nie został jeszcze aktywowany do sprzedaży. Sprawdź ponownie swój kod lub skontaktuj się z pomocą techniczną.</value>
@@ -48,17 +42,22 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Ten kod aktywacyjny nie jest już ważny.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Nie mogliśmy znaleźć tego kodu aktywacji. Sprawdź, czy nie ma literówek, i spróbuj ponownie.</value>
   </data>
-  <data name="We couldn&apos;t redeem that activation code. Please try again." xml:space="preserve">
-    <value>Nie udało się aktywować tego kodu aktywacyjnego. Spróbuj ponownie.</value>
-  </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Nie udało się usunąć tego urządzenia. Być może zostało ono już usunięte.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Nie udało się zaktualizować nazwy urządzenia. Spróbuj ponownie.</value>
   </data>
-
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>Kod aktywacyjny został powiązany z Twoim kontem. Urządzenia i oficjalne wsparcie są teraz zsynchronizowane.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>Ten kod aktywacyjny został zwrócony i nie można go już powiązać.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+    <value>Nie udało się powiązać tego kodu aktywacyjnego. Spróbuj ponownie.</value>
+  </data>
 </root>

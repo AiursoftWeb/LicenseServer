@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>桌面型電腦</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>以 UTC 為唯一開發時區，系統會自動將日期轉換並顯示為使用者的本地時間。</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次啟用後自動生效</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>兌換啟用碼</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>兌換代碼</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>兌換啟用碼以連結您的電腦。</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>響應式設計</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>登入以繼續</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>登入以檢視您的 AnduinOS 2 Pro 電腦、兌換啟用碼，並查看您的官方支援方案。</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>登入您的帳戶以連結啟用碼，一覽所有已啟用的桌上型電腦或筆記型電腦，為您的裝置設定友善名稱，並隨時在升級時釋出授權額度。</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智慧型設定覆寫</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>智慧型深色模式，可根據使用者的系統設定自動調整。</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>智慧深色模式，可自動適應使用者的系統設定。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>個可用裝置名額</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>連結啟用碼</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>連結現有啟用碼</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>連結現有啟用碼以同步你的電腦。</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>登入即可檢視你的 AnduinOS 2 Pro 電腦、連結現有啟用碼並查看官方支援方案。</value>
+  </data>
 </root>

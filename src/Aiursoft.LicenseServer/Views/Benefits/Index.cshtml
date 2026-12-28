@@ -150,7 +150,7 @@
                         <p class="text-muted mb-0 lp-benefits-hero-lead-guest">
                             @if (Model.IsSignedIn)
                             {
-                                @Localizer["Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing."]
+                                @Localizer["Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing."]
                             }
                             else
                             {
@@ -162,13 +162,13 @@
                         @if (Model.IsSignedIn)
                         {
                             <button type="button" class="btn btn-primary shadow-sm rounded-3 px-3" data-bs-toggle="modal" data-bs-target="#benefitsRedeemCodeModal">
-                                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                                <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                             </button>
                         }
                         else
                         {
                             <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-primary shadow-sm rounded-3 px-3">
-                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Redeem"]
+                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Link Code"]
                             </a>
                         }
                         @if (Model.PaddleCheckoutEnabled)
@@ -536,7 +536,7 @@
                     {
                         <div class="lp-benefit-note mb-3">
                             <div class="lp-benefit-note-text">
-                                @Localizer["Sign in and redeem your code anytime to view, save as PDF, or print your certificate."]
+                                @Localizer["Sign in and link your code anytime to view, save as PDF, or print your certificate."]
                             </div>
                         </div>
                     }
@@ -553,13 +553,13 @@
                         else if (Model.IsSignedIn)
                         {
                             <button type="button" class="btn btn-outline-primary btn-sm rounded-3 px-3" data-bs-toggle="modal" data-bs-target="#benefitsRedeemCodeModal">
-                                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Redeem Code to Print"]
+                                <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Code to Print"]
                             </button>
                         }
                         else
                         {
                             <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-outline-primary btn-sm rounded-3 px-3">
-                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Redeem to Print"]
+                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Link to Print"]
                             </a>
                         }
                     </div>
@@ -577,7 +577,7 @@
                 <form asp-controller="MyLicenses" asp-action="Redeem" method="post">
                     <div class="modal-header">
                         <h5 class="modal-title" id="benefitsRedeemCodeModalLabel">
-                            <i class="align-middle me-1 text-primary" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                            <i class="align-middle me-1 text-primary" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                         </h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
@@ -601,7 +601,7 @@
                     <div class="modal-footer">
                         <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
                         <button type="submit" class="btn btn-primary">
-                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Redeem Code"]
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Link Activation Code"]
                         </button>
                     </div>
                 </form>

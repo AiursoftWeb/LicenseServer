@@ -172,16 +172,16 @@ public class MyLicensesController(
         var result = await licenseService.RedeemCodeAsync(redeemCodeInput, user.Id, ip, cancellationToken);
         var message = result.Status switch
         {
-            LicenseRedeemStatus.Redeemed => localizer["Activation code redeemed and added to your account."].Value,
+            LicenseRedeemStatus.Redeemed => localizer["Activation code linked to your account. Your devices and official support are now synced."].Value,
             LicenseRedeemStatus.AlreadyBoundToCurrentUser => localizer["This activation code is already linked to your account."].Value,
             LicenseRedeemStatus.InvalidFormat => localizer["Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)."].Value,
             LicenseRedeemStatus.PreviewCodeNotRedeemable => localizer["Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account."].Value,
             LicenseRedeemStatus.NotFound => localizer["We couldn't find that activation code. Please check for typos and try again."].Value,
             LicenseRedeemStatus.NotIssued => localizer["This activation code has not been activated for sale yet. Please double-check your code or contact support."].Value,
-            LicenseRedeemStatus.Refunded => localizer["This activation code has been refunded and can no longer be redeemed."].Value,
+            LicenseRedeemStatus.Refunded => localizer["This activation code has been refunded and can no longer be linked."].Value,
             LicenseRedeemStatus.Revoked => localizer["This activation code is no longer valid."].Value,
             LicenseRedeemStatus.AlreadyBoundToAnotherAccount => localizer["This activation code is already linked to another account."].Value,
-            _ => localizer["We couldn't redeem that activation code. Please try again."].Value
+            _ => localizer["We couldn't link that activation code. Please try again."].Value
         };
 
         if (result.Success)

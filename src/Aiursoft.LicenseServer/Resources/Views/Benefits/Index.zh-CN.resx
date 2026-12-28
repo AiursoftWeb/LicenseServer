@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>下载离线更新包</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>下载最新的 .atgz 离线包并拷贝至 U 盘，然后在 AnduinOS 内置的离线更新器中导入即可。</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>已到期</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>在下方浏览全部专业版权益。随时兑换激活码即可解锁实时设备管理、官方工单支持以及一键打印真品证书。</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>全盘加密与独立恢复环境</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次激活后自动生效</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>兑换激活码</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>立即兑换</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>兑换激活码后打印</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>救援中心指南</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>登录并兑换激活码</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>登录并兑换后打印</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>随时登录并兑换您的激活码，即可在线查看、另存为 PDF 或直接打印真品证书。</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>在您激活第一台电脑时自动开始计时。</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>个可用设备名额</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>关联激活码</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>下方展示全部 Pro 权益。随时关联已有激活码，即可解锁设备管理、官方工单支持与一键打印证书。</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>关联激活码并打印</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>登录并关联激活码</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>登录并关联以打印证书</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>随时登录并关联激活码，即可查看、保存为 PDF 或打印你的官方证书。</value>
+  </data>
 </root>

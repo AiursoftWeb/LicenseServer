@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Tải gói cập nhật ngoại tuyến</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Tải gói .atgz mới nhất, chép vào USB và nhập vào trình Offline Updater tích hợp sẵn trong AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Đã hết hạn</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Khám phá mọi quyền lợi Pro bên dưới. Đổi mã kích hoạt bất cứ lúc nào để mở khóa quản lý thiết bị trực tiếp, hỗ trợ chính thức và in chứng chỉ chỉ với một cú nhấp.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Mã hóa toàn bộ ổ đĩa &amp; Khôi phục</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Đổi mã kích hoạt</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Đổi mã</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Đổi mã để in</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Hướng dẫn Rescue Center</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Đăng nhập &amp; Đổi mã</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Đăng nhập &amp; Đổi mã để in</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Đăng nhập và đổi mã của bạn bất cứ lúc nào để xem, lưu dạng PDF hoặc in chứng chỉ.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Tự động bắt đầu khi bạn kích hoạt máy tính đầu tiên.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>vị trí thiết bị còn trống</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Khám phá mọi quyền lợi Pro bên dưới. Liên kết mã kích hoạt hiện có bất cứ lúc nào để quản lý thiết bị, gửi yêu cầu hỗ trợ chính thức và in chứng nhận.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Liên kết mã để in</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Đăng nhập &amp; Liên kết mã</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Đăng nhập &amp; Liên kết để in</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Đăng nhập và liên kết mã bất cứ lúc nào để xem, lưu dưới dạng PDF hoặc in chứng nhận của bạn.</value>
+  </data>
 </root>

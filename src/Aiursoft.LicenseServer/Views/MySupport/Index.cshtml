@@ -89,7 +89,7 @@
                 else
                 {
                     <div class="small text-muted">
-                        @Localizer["Redeem an AnduinOS 2 Pro license to activate official support."]
+                        @Localizer["Link an AnduinOS 2 Pro activation code to unlock official support."]
                     </div>
                 }
             </div>
@@ -148,9 +148,9 @@
             <i class="text-muted mb-3" data-lucide="shield-alert" style="width: 40px; height: 40px;"></i>
             <h4 class="mb-2">@Localizer["Official Support Requires an Active Pro License"]</h4>
             <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
-                @Localizer["Redeem an AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year."]
+                @Localizer["Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year."]
             </p>
-            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary">
+            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-primary">
                 <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Go to My Licenses"]
             </a>
         </div>

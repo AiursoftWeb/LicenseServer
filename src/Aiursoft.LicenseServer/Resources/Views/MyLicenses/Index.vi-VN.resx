@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Phần cứng</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Bạn có mã kích hoạt AnduinOS 2 Pro? Hãy thêm nó ở đây để theo dõi tất cả các máy tính đã kích hoạt và các lợi ích hỗ trợ chính thức của bạn.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Không hoạt động</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Giấy phép</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Liên kết mã kích hoạt AnduinOS 2 Pro với tài khoản của bạn để quản lý các thiết bị và xem trạng thái hỗ trợ chính thức.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Quản lý mã kích hoạt AnduinOS 2 Pro của bạn, in chứng chỉ và tổ chức các máy tính liên kết với mỗi giấy phép.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Chưa có máy tính nào được kích hoạt</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Chưa có giấy phép nào được liên kết</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Chưa có đơn hàng nào</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Thanh toán trực tuyến hiện đang được kết nối với Paddle Sandbox để kiểm thử toàn diện. Không có khoản tiền thật nào bị trừ và các đơn hàng kiểm thử được tách biệt hoàn toàn khỏi dữ liệu thanh toán thực tế.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Các giao dịch mua trực tuyến hoàn tất khi bạn đã đăng nhập sẽ hiển thị tại đây. Các giấy phép được đổi thủ công hoặc nhận được dưới dạng quà tặng sẽ hiển thị trong mục Giấy phép của tôi.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Lịch sử đơn hàng</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Đổi mã kích hoạt</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Đổi mã</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Đổi mã kích hoạt AnduinOS 2 Pro để mở khóa tối đa 7 ổ thiết bị hoạt động.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>Còn {0} slot khả dụng</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Bạn đã kích hoạt trên máy tính hoặc mua với tư cách khách? Hãy nhập mã kích hoạt 20 ký tự để liên kết với tài khoản này — thao tác này không tốn slot thiết bị và sẽ đồng bộ ngay các máy đã kích hoạt cùng hỗ trợ chính thức.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Bạn đã mua AnduinOS 2 Pro hoặc đã kích hoạt trên PC nhưng không thấy gì hiển thị ở đây?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Không tìm thấy mã kích hoạt hoặc đơn hàng của bạn?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Liên hệ hỗ trợ thanh toán</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Tìm mã 20 ký tự trong email xác nhận mua hàng của bạn.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Đơn hàng mua với tư cách khách không tự động liên kết. Hãy nhập mã kích hoạt 20 ký tự trong email thanh toán để đồng bộ ngay giấy phép, các máy đã kích hoạt và hỗ trợ chính thức.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Chưa có giấy phép nào được liên kết với tài khoản này</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Các đơn mua trực tuyến khi đã đăng nhập sẽ hiển thị ở đây. Đơn khách được liên kết thủ công hoặc quà tặng nằm trong Giấy phép của tôi.</value>
+  </data>
 </root>

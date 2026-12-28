@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>دعم نمط &quot;أطلق وانسَ&quot; (Fire-and-forget) للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع واجهة رسومية لإدارة الطابور والمعالجة المتوازية والإلغاء.</value>
+    <value>دعم نمط "أطلق وانسَ" (Fire-and-forget) للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع واجهة رسومية لإدارة الطابور والمعالجة المتوازية والإلغاء.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 عاجل · 25 قياسي / سنة</value>
@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>حاسوب مكتبي</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>طوّر حصريًا باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل التواريخ وعرضها بالتوقيت المحلي للمستخدم.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>جاهز عند أول تفعيل</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>استبدال رمز التفعيل</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>استبدال الرمز</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>استبدل رمز التفعيل لربط أجهزة الكمبيوتر الخاصة بك.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>سجّل الدخول للمتابعة</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>سجّل الدخول لعرض حواسيب AnduinOS 2 Pro الخاصة بك، واستبدال رموز التفعيل، والتحقق من خطة الدعم الرسمية الخاصة بك.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>سجّل الدخول بحسابك لربط رمز التفعيل، وعرض جميع أجهزة سطح المكتب أو الحاسوب المحمول المفعّلة في لمحة واحدة، ومنح أجهزتك أسماء سهلة التذكر، وتحرير المساحات المتاحة عند ترقية نظامك.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>تجاوزات الإعدادات الذكية</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>وضع داكن ذكي يتكيف مع إعدادات النظام الخاصة بالمستخدم.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>وضع الظلام الذكي الذي يتكيف تلقائيًا مع إعدادات نظام المستخدم.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>خانات أجهزة متاحة</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>ربط رمز التفعيل</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>ربط رمز تفعيل حالي</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>اربط رمز تفعيل حالي لمزامنة حواسيبك.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>سجّل الدخول لعرض حواسيب AnduinOS 2 Pro، وربط رموز التفعيل الحالية، والتحقق من خطة الدعم الرسمي.</value>
+  </data>
 </root>

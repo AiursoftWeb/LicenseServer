@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Λήψη πακέτων ενημερώσεων εκτός σύνδεσης</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Κατεβάστε το πιο πρόσφατο πακέτο .atgz, αντιγράψτε το σε μονάδα USB και εισαγάγετέ το στο ενσωματωμένο Offline Updater του AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Έληξε</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Εξερευνήστε όλα τα προνόμια Pro παρακάτω. Εξαργυρώστε έναν κωδικό ενεργοποίησης οποιαδήποτε στιγμή για διαχείριση συσκευών, επίσημη υποστήριξη και εκτύπωση πιστοποιητικού με ένα κλικ.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Πλήρης κρυπτογράφηση δίσκου και ανάκτηση</value>
@@ -109,7 +106,7 @@
     <value>Διατηρήστε ενημερωμένους τους απομονωμένους ή εκτός σύνδεσης υπολογιστές AnduinOS 2 Pro με επίσημα εβδομαδιαία πακέτα ενημερώσεων εκτός σύνδεσης — χωρίς σύνδεση στο διαδίκτυο.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
-    <value>Εφ&apos; όρου ζωής για AnduinOS 2.x</value>
+    <value>Εφ' όρου ζωής για AnduinOS 2.x</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Συνδέστε τον κωδικό ενεργοποίησής σας σε αυτή την πύλη ανά πάσα στιγμή για να υποβάλετε και να παρακολουθείτε επίσημα αιτήματα υποστήριξης.</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Έτοιμο με την πρώτη ενεργοποίηση</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Εξαργύρωση κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Εξαργύρωση κωδικού</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Εξαργύρωση κωδικού για εκτύπωση</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Οδηγός Rescue Center</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Σύνδεση και εξαργύρωση</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Σύνδεση και εξαργύρωση για εκτύπωση</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Συνδεθείτε και εξαργυρώστε τον κωδικό σας ανά πάσα στιγμή για να δείτε, να αποθηκεύσετε ως PDF ή να εκτυπώσετε το πιστοποιητικό σας.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Ξεκινά αυτόματα όταν ενεργοποιήσετε τον πρώτο σας υπολογιστή.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Σύνδεση κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Δείτε όλα τα προνόμια Pro παρακάτω. Συνδέστε έναν υπάρχοντα κωδικό ενεργοποίησης όποτε θέλετε για διαχείριση συσκευών, αιτήματα υποστήριξης και εκτύπωση πιστοποιητικού.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Σύνδεση κωδικού για εκτύπωση</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Είσοδος &amp; σύνδεση κωδικού</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Είσοδος &amp; σύνδεση για εκτύπωση</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Συνδεθείτε και αντιστοιχίστε τον κωδικό σας όποτε θέλετε για προβολή, αποθήκευση ως PDF ή εκτύπωση του πιστοποιητικού.</value>
+  </data>
 </root>
