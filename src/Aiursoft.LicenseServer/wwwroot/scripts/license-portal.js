@@ -3,6 +3,9 @@
     const RECENT_GUEST_ORDERS_KEY = 'anduinos_recent_guest_orders';
     const RECENT_GUEST_ORDERS_TTL_MS = 7 * 24 * 60 * 60 * 1000;
     const MAX_RECENT_GUEST_ORDERS = 5;
+    const RECENT_DELIVERY_STORAGE_KEY = 'anduinos_paddle_recent_delivery';
+    const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
+    const RECENT_DELIVERY_TTL_MS = 15 * 60 * 1000;
 
     let activeClaim = null;
     let resendTimer = null;
@@ -608,7 +611,211 @@
         modal.show();
     }
 
+    function loadRecentDeliverySession() {
+        const readKey = key => {
+            try {
+                const raw = window.sessionStorage.getItem(key);
+                if (!raw) return null;
+                const parsed = JSON.parse(raw);
+                if (!parsed || !parsed.transactionId || !parsed.savedAt) return null;
+                if (Date.now() - parsed.savedAt > RECENT_DELIVERY_TTL_MS) {
+                    window.sessionStorage.removeItem(key);
+                    return null;
+                }
+                return parsed;
+            } catch {
+                return null;
+            }
+        };
+        return readKey(RECENT_DELIVERY_STORAGE_KEY) || readKey(PENDING_TX_STORAGE_KEY);
+    }
+
+    function openGuestCertificate(certificateUrl, transactionId, claimToken, licenseId) {
+        if (!certificateUrl || !transactionId) return;
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = certificateUrl;
+        form.target = '_blank';
+        form.style.display = 'none';
+
+        const addField = (name, value) => {
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = name;
+            input.value = value == null ? '' : String(value);
+            form.appendChild(input);
+        };
+
+        const csrf = getAntiForgeryToken();
+        if (csrf) addField('__RequestVerificationToken', csrf);
+        addField('TransactionId', transactionId);
+        addField('ClaimToken', claimToken || '');
+        if (licenseId) addField('LicenseId', licenseId);
+
+        document.body.appendChild(form);
+        form.submit();
+        document.body.removeChild(form);
+    }
+
+    async function initBenefitsDelivery() {
+        const host = document.getElementById('benefitsDeliveryConfig');
+        const card = document.getElementById('benefitsDeliveryCard');
+        const defaultHero = document.getElementById('benefitsDefaultHero');
+        const list = document.getElementById('benefitsDeliveryCodesList');
+        if (!host || !card || !list) return;
+
+        if (new URLSearchParams(window.location.search).get('purchased') !== 'true') {
+            return;
+        }
+
+        const pending = loadRecentDeliverySession();
+        if (!pending || !pending.transactionId) {
+            return;
+        }
+
+        const d = host.dataset;
+        const config = {
+            statusUrl: d.statusUrl || '/Buy/OrderStatus',
+            certificateUrl: d.certificateUrl || '/Buy/Certificate',
+            myLicensesUrl: d.myLicensesUrl || '/MyLicenses',
+            i18n: {
+                copyCode: d.i18nCopyCode || 'Copy Code',
+                copied: d.i18nCopied || 'Copied!',
+                selectCopy: d.i18nSelectCopy || 'Select & Ctrl+C',
+                viewCertificate: d.i18nViewCertificate || 'View Certificate',
+                emailSent: d.i18nEmailSent || 'A copy has also been emailed to __EMAIL__.',
+                emailRecorded: d.i18nEmailRecorded || 'Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above.',
+                emailFallback: d.i18nEmailFallback || 'Please copy and save your activation code above.',
+                boundToAccount: d.i18nBoundToAccount || 'Linked to your Aiursoft account.',
+                manageGuest: d.i18nManageGuest || 'Link Code & Manage Devices',
+                manageBound: d.i18nManageBound || 'Manage Devices & Support'
+            }
+        };
+
+        try {
+            const data = await postJsonWithCsrf(config.statusUrl, {
+                transactionId: pending.transactionId,
+                claimToken: pending.claimToken || ''
+            });
+            if (!data || !data.fulfilled) {
+                return;
+            }
+
+            const txBadge = document.getElementById('benefitsDeliveryTxBadge');
+            if (txBadge) {
+                txBadge.textContent = pending.transactionId;
+                txBadge.classList.remove('d-none');
+            }
+
+            list.textContent = '';
+            const licenseEntries = Array.isArray(data.licenses) && data.licenses.length > 0
+                ? data.licenses
+                : (Array.isArray(data.codes) ? data.codes.map(code => ({ id: 0, code })) : []);
+
+            licenseEntries.forEach(entry => {
+                const code = entry.code || '';
+                const row = document.createElement('div');
+                row.className = 'lp-delivery-code-row';
+
+                const codeEl = document.createElement('code');
+                codeEl.className = 'lp-delivery-code user-select-all';
+                codeEl.dir = 'ltr';
+                codeEl.textContent = code;
+
+                const actions = document.createElement('div');
+                actions.className = 'lp-delivery-actions';
+
+                const copyBtn = document.createElement('button');
+                copyBtn.type = 'button';
+                copyBtn.className = 'btn lp-claim-primary-btn lp-delivery-copy-btn text-nowrap';
+                const copyIcon = document.createElement('i');
+                copyIcon.dataset.lucide = 'copy';
+                const copyLabel = document.createElement('span');
+                copyLabel.textContent = config.i18n.copyCode;
+                copyBtn.appendChild(copyIcon);
+                copyBtn.appendChild(copyLabel);
+                copyBtn.addEventListener('click', () => {
+                    const markDone = () => {
+                        copyLabel.textContent = config.i18n.copied;
+                        copyBtn.classList.add('lp-delivery-copy-done');
+                        window.setTimeout(() => {
+                            copyLabel.textContent = config.i18n.copyCode;
+                            copyBtn.classList.remove('lp-delivery-copy-done');
+                        }, 2000);
+                    };
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(code).then(markDone).catch(() => {
+                            try {
+                                fallbackCopy(code, markDone);
+                            } catch {
+                                copyLabel.textContent = config.i18n.selectCopy;
+                            }
+                        });
+                    } else {
+                        try {
+                            fallbackCopy(code, markDone);
+                        } catch {
+                            copyLabel.textContent = config.i18n.selectCopy;
+                        }
+                    }
+                });
+                actions.appendChild(copyBtn);
+
+                const certBtn = document.createElement('button');
+                certBtn.type = 'button';
+                certBtn.className = 'lp-claim-ghost-btn lp-delivery-cert-btn text-nowrap';
+                certBtn.textContent = config.i18n.viewCertificate;
+                certBtn.addEventListener('click', () => {
+                    openGuestCertificate(config.certificateUrl, pending.transactionId, pending.claimToken || '', entry.id || 0);
+                });
+                actions.appendChild(certBtn);
+
+                row.appendChild(codeEl);
+                row.appendChild(actions);
+                list.appendChild(row);
+            });
+
+            const emailEl = document.getElementById('benefitsDeliveryEmailStatus');
+            if (emailEl) {
+                const resolvedEmail = (data.customerEmail || pending.customerEmail || '').trim();
+                if (data.emailSent && resolvedEmail) {
+                    appendBdiTemplate(emailEl, config.i18n.emailSent, { __EMAIL__: resolvedEmail }, 'fw-medium text-body');
+                } else if (resolvedEmail) {
+                    appendBdiTemplate(emailEl, config.i18n.emailRecorded, { __EMAIL__: resolvedEmail }, 'fw-medium text-body');
+                } else {
+                    emailEl.textContent = config.i18n.emailFallback;
+                }
+                if (data.boundToAccount) {
+                    emailEl.appendChild(document.createTextNode(' ' + config.i18n.boundToAccount));
+                }
+            }
+
+            const manageLink = document.getElementById('benefitsDeliveryManageLink');
+            const manageLabel = document.getElementById('benefitsDeliveryManageLinkLabel');
+            if (manageLink) {
+                const baseUrl = config.myLicensesUrl || '/MyLicenses';
+                const sep = baseUrl.includes('?') ? '&' : '?';
+                manageLink.setAttribute('href', data.boundToAccount ? baseUrl : `${baseUrl}${sep}redeem=true`);
+            }
+            if (manageLabel) {
+                manageLabel.textContent = data.boundToAccount ? config.i18n.manageBound : config.i18n.manageGuest;
+            }
+
+            card.classList.remove('d-none');
+            if (defaultHero) {
+                defaultHero.classList.add('d-none');
+            }
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+        } catch {
+            // Leave default Benefits hero visible on transient failure.
+        }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
+        initBenefitsDelivery();
+
         if (document.querySelector('[data-lp-tab-pane]')) {
             const urlTab = new URLSearchParams(window.location.search).get('tab') || 'licenses';
             applyPortalTab(urlTab, false);

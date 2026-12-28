@@ -1993,49 +1993,141 @@
     color: var(--bs-secondary-color, #64748b);
 }
 
-.lp-public-clear-btn {
+/* =========================================
+   Post-Purchase Activation Delivery Hero (/Benefits?purchased=true)
+   ========================================= */
+
+.lp-delivery-hero {
+    border-radius: 1.25rem;
+    padding: 1.9rem 2.1rem;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: radial-gradient(circle at 8% 0%, rgba(16, 185, 129, 0.09) 0%, transparent 42%),
+                var(--bs-card-bg, #ffffff);
+    box-shadow: 0 18px 42px -22px rgba(15, 23, 42, 0.16);
+}
+
+[data-bs-theme="dark"] .lp-delivery-hero {
+    border-color: rgba(255, 255, 255, 0.1);
+    background: radial-gradient(circle at 8% 0%, rgba(52, 211, 153, 0.14) 0%, transparent 44%),
+                #1a2333;
+    box-shadow: 0 20px 46px -22px rgba(0, 0, 0, 0.55);
+}
+
+.lp-delivery-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.lp-delivery-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    color: var(--bs-body-color, #0f172a);
+}
+
+.lp-delivery-subtitle {
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--bs-secondary-color, #64748b);
+}
+
+.lp-delivery-tx {
+    font-size: 0.76rem;
+    color: var(--bs-secondary-color, #64748b);
+    background-color: rgba(100, 116, 139, 0.09);
+    border-radius: 0.5rem;
+    padding: 0.28rem 0.62rem;
+    white-space: nowrap;
+}
+
+[data-bs-theme="dark"] .lp-delivery-tx {
+    background-color: rgba(148, 163, 184, 0.14);
+    color: #cbd5e1;
+}
+
+.lp-delivery-code-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.25rem;
+    flex-wrap: wrap;
+    padding: 1.15rem 1.35rem;
+    border-radius: 0.95rem;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    background-color: #f8fafc;
+}
+
+[data-bs-theme="dark"] .lp-delivery-code-row {
+    border-color: rgba(255, 255, 255, 0.09);
+    background-color: rgba(15, 23, 42, 0.48);
+}
+
+.lp-delivery-code {
+    font-size: 1.42rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--bs-body-color, #0f172a);
+    word-break: break-all;
+}
+
+.lp-delivery-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+}
+
+.lp-delivery-copy-btn {
+    min-height: 2.55rem;
+    padding: 0.45rem 1.15rem;
+    font-size: 0.88rem;
+}
+
+.lp-delivery-copy-done,
+.lp-delivery-copy-done:hover,
+.lp-delivery-copy-done:focus-visible {
+    background-color: #059669;
+    box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);
+}
+
+.lp-delivery-cert-btn {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.86rem;
+}
+
+.lp-delivery-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem 1.25rem;
+    flex-wrap: wrap;
+}
+
+.lp-delivery-manage-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.38rem 0.72rem;
-    border-radius: 0.55rem;
-    border: 1px solid rgba(180, 83, 9, 0.22);
-    background-color: rgba(180, 83, 9, 0.08);
-    color: #92400e;
-    font-weight: 500;
-    font-size: 0.78rem;
-    line-height: 1.25;
-    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    gap: 0.3rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #175cd3;
+    text-decoration: none;
+    white-space: nowrap;
 }
 
-.lp-public-clear-btn:hover,
-.lp-public-clear-btn:focus-visible {
-    background-color: rgba(180, 83, 9, 0.14);
-    border-color: rgba(180, 83, 9, 0.32);
-    color: #78350f;
+.lp-delivery-manage-link:hover {
+    color: #144fb5;
+    text-decoration: underline;
 }
 
-.lp-public-clear-btn-done,
-.lp-public-clear-btn-done:disabled {
-    border-color: rgba(16, 185, 129, 0.28);
-    background-color: rgba(16, 185, 129, 0.12);
-    color: #047857;
-    opacity: 1;
+[data-bs-theme="dark"] .lp-delivery-manage-link {
+    color: #93c5fd;
 }
 
-[data-bs-theme="dark"] .lp-public-clear-btn {
-    border-color: rgba(251, 191, 36, 0.3);
-    background-color: rgba(251, 191, 36, 0.14);
-    color: #fde68a;
-}
-
-[data-bs-theme="dark"] .lp-public-clear-btn-done,
-[data-bs-theme="dark"] .lp-public-clear-btn-done:disabled {
-    border-color: rgba(52, 211, 153, 0.32);
-    background-color: rgba(16, 185, 129, 0.18);
-    color: #6ee7b7;
-}
-
+[dir="rtl"] .lp-delivery-hero,
 [dir="rtl"] .lp-claim-banner,
 [dir="rtl"] .lp-claim-modal {
     direction: rtl;
@@ -2048,6 +2140,40 @@
 }
 
 @media (max-width: 575.98px) {
+    .lp-delivery-hero {
+        padding: 1.3rem 1.15rem;
+    }
+
+    .lp-delivery-title {
+        font-size: 1.18rem;
+    }
+
+    .lp-delivery-code-row {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1rem;
+        gap: 0.9rem;
+    }
+
+    .lp-delivery-code {
+        font-size: 1.08rem;
+        letter-spacing: 0.03em;
+        text-align: center;
+    }
+
+    .lp-delivery-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .lp-delivery-copy-btn {
+        width: 100%;
+    }
+
+    .lp-delivery-cert-btn {
+        text-align: center;
+    }
+
     .lp-claim-banner {
         padding: 1rem;
     }

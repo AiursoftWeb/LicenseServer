@@ -22,7 +22,63 @@
         : "card lp-card lp-benefit-card w-100";
 }
 
+<div class="d-none">
+    @Html.AntiForgeryToken()
+</div>
+
+<div id="benefitsDeliveryConfig"
+     class="d-none"
+     data-status-url="@Url.Action("OrderStatus", "Buy")"
+     data-certificate-url="@Url.Action("Certificate", "Buy")"
+     data-my-licenses-url="@Url.Action("Index", "MyLicenses")"
+     data-i18n-copy-code="@Localizer["Copy Code"]"
+     data-i18n-copied="@Localizer["Copied!"]"
+     data-i18n-select-copy="@Localizer["Select & Ctrl+C"]"
+     data-i18n-view-certificate="@Localizer["View Certificate"]"
+     data-i18n-email-sent="@Localizer["A copy has also been emailed to __EMAIL__."]"
+     data-i18n-email-recorded="@Localizer["Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above."]"
+     data-i18n-email-fallback="@Localizer["Please copy and save your activation code above."]"
+     data-i18n-bound-to-account="@Localizer["Linked to your Aiursoft account."]"
+     data-i18n-manage-guest="@Localizer["Link Code & Manage Devices"]"
+     data-i18n-manage-bound="@Localizer["Manage Devices & Support"]">
+</div>
+
 <div class="lp-benefits-page">
+    <section id="benefitsDeliveryCard" class="lp-delivery-hero d-none mb-4" role="region" aria-live="polite">
+        <div class="lp-delivery-header">
+            <div class="d-flex align-items-center gap-3 min-w-0">
+                <span class="lp-claim-modal-badge lp-claim-modal-badge-success">
+                    <i data-lucide="check-circle"></i>
+                </span>
+                <div class="min-w-0">
+                    <h1 class="lp-delivery-title mb-1">@Localizer["Your AnduinOS 2 Pro Activation Code is Ready"]</h1>
+                    <p class="lp-delivery-subtitle mb-0">
+                        @Localizer["Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required."]
+                    </p>
+                </div>
+            </div>
+            <span id="benefitsDeliveryTxBadge" class="lp-delivery-tx font-monospace d-none" dir="ltr"></span>
+        </div>
+
+        <div id="benefitsDeliveryCodesList" class="d-flex flex-column gap-2 mt-4"></div>
+
+        <div class="lp-delivery-footer mt-3">
+            <div class="d-flex align-items-center gap-2 min-w-0 text-muted small">
+                <i data-lucide="mail" class="flex-shrink-0" style="width: 15px; height: 15px;"></i>
+                <span id="benefitsDeliveryEmailStatus" class="text-break"></span>
+            </div>
+            <a id="benefitsDeliveryManageLink"
+               asp-controller="MyLicenses"
+               asp-action="Index"
+               asp-route-redeem="true"
+               class="lp-delivery-manage-link flex-shrink-0">
+                <span id="benefitsDeliveryManageLinkLabel">@Localizer["Link Code & Manage Devices"]</span>
+                <span class="lp-rtl-flip" aria-hidden="true">&rsaquo;</span>
+            </a>
+        </div>
+    </section>
+
+    <div id="benefitsDefaultHero">
     @if (isProMember)
     {
         <section class="lp-benefits-hero lp-benefits-hero-pro mb-4">
@@ -182,12 +238,16 @@
             </div>
         </section>
     }
+    </div>
 
     <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3 px-1">
         <div>
             <h2 class="h4 fw-bold mb-1">@Localizer["Included Pro Benefits"]</h2>
             <p class="text-muted small mb-0">@Localizer["Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro."]</p>
         </div>
+        <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="small fw-medium text-decoration-none text-nowrap">
+            <i class="align-middle me-1" data-lucide="download" style="width: 14px; height: 14px;"></i>@Localizer["Download AnduinOS 2 ISO"]
+        </a>
     </div>
 
     <div class="row g-4">

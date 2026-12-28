@@ -8,6 +8,7 @@
     let buttonLoadingTimer = null;
 
     const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
+    const RECENT_DELIVERY_STORAGE_KEY = 'anduinos_paddle_recent_delivery';
     const PENDING_TX_TTL_MS = 15 * 60 * 1000;
     const RECENT_GUEST_ORDERS_KEY = 'anduinos_recent_guest_orders';
     const RECENT_GUEST_ORDERS_TTL_MS = 7 * 24 * 60 * 60 * 1000;
@@ -25,18 +26,7 @@
         timeoutWithEmail: 'Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID.',
         timeoutNoEmail: 'Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID.',
         scriptLoading: 'Paddle checkout script is still loading. Please try again in a moment.',
-        copyCode: 'Copy Code',
-        viewCertificate: 'View Certificate',
-        copied: 'Copied!',
-        selectCopy: 'Select & Ctrl+C',
-        emailSent: 'A copy has also been emailed to __EMAIL__.',
-        emailRecorded: 'Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above.',
-        emailFallback: 'Please copy and save your activation code above.',
-        boundToAccount: 'Linked to your Aiursoft account.',
-        manageGuest: 'Link Code & Manage Devices',
-        manageBound: 'Manage Devices & Support',
-        retryCheck: 'Check Again',
-        publicCleared: 'Saved purchase hint cleared from this browser.'
+        retryCheck: 'Check Again'
     };
 
     function formatTemplate(template, vars) {
@@ -157,12 +147,19 @@
         }
     }
 
-    function clearAllRecentGuestOrderHints() {
-        clearPendingGuestTx();
+    function saveRecentDelivery(transactionId, claimToken, customerEmail) {
+        if (!transactionId) {
+            return;
+        }
         try {
-            window.localStorage.removeItem(RECENT_GUEST_ORDERS_KEY);
+            window.sessionStorage.setItem(RECENT_DELIVERY_STORAGE_KEY, JSON.stringify({
+                transactionId,
+                claimToken: claimToken || '',
+                customerEmail: customerEmail || '',
+                savedAt: Date.now()
+            }));
         } catch {
-            // Ignore storage errors.
+            // sessionStorage may be unavailable in strict private browsing modes.
         }
     }
 
@@ -191,6 +188,7 @@
             statusUrl: d.paddleStatusUrl || '/MyLicenses/OrderStatus',
             certificateUrl: d.paddleCertificateUrl || '/Buy/Certificate',
             myLicensesUrl: d.paddleMyLicensesUrl || '/MyLicenses',
+            benefitsUrl: d.paddleBenefitsUrl || '/Benefits',
             autoOpen: d.paddleAutoOpen === 'true',
             i18n: {
                 pollingWithEmail: d.i18nPollingWithEmail || DEFAULT_I18N.pollingWithEmail,
@@ -203,18 +201,7 @@
                 timeoutWithEmail: d.i18nTimeoutWithEmail || DEFAULT_I18N.timeoutWithEmail,
                 timeoutNoEmail: d.i18nTimeoutNoEmail || DEFAULT_I18N.timeoutNoEmail,
                 scriptLoading: d.i18nScriptLoading || DEFAULT_I18N.scriptLoading,
-                copyCode: d.i18nCopyCode || DEFAULT_I18N.copyCode,
-                viewCertificate: d.i18nViewCertificate || DEFAULT_I18N.viewCertificate,
-                copied: d.i18nCopied || DEFAULT_I18N.copied,
-                selectCopy: d.i18nSelectCopy || DEFAULT_I18N.selectCopy,
-                emailSent: d.i18nEmailSent || DEFAULT_I18N.emailSent,
-                emailRecorded: d.i18nEmailRecorded || DEFAULT_I18N.emailRecorded,
-                emailFallback: d.i18nEmailFallback || DEFAULT_I18N.emailFallback,
-                boundToAccount: d.i18nBoundToAccount || DEFAULT_I18N.boundToAccount,
-                manageGuest: d.i18nManageGuest || DEFAULT_I18N.manageGuest,
-                manageBound: d.i18nManageBound || DEFAULT_I18N.manageBound,
-                retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck,
-                publicCleared: d.i18nPublicCleared || DEFAULT_I18N.publicCleared
+                retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck
             }
         };
     }
@@ -264,149 +251,18 @@
         activeRetryHandler = null;
     }
 
-    function openGuestCertificate(config, transactionId, claimToken, licenseId) {
-        if (!config.certificateUrl || !transactionId) {
-            return;
-        }
-        const form = document.createElement('form');
-        form.method = 'POST';
-        form.action = config.certificateUrl;
-        form.target = '_blank';
-        form.style.display = 'none';
-
-        const addField = (name, value) => {
-            const input = document.createElement('input');
-            input.type = 'hidden';
-            input.name = name;
-            input.value = value == null ? '' : String(value);
-            form.appendChild(input);
-        };
-
-        const csrf = getAntiForgeryToken();
-        if (csrf) {
-            addField('__RequestVerificationToken', csrf);
-        }
-        addField('TransactionId', transactionId);
-        addField('ClaimToken', claimToken || '');
-        if (licenseId) {
-            addField('LicenseId', licenseId);
-        }
-
-        document.body.appendChild(form);
-        form.submit();
-        document.body.removeChild(form);
-    }
-
-    function renderGuestDeliveryResult(config, transactionId, claimToken, data, fallbackEmail) {
-        const card = document.getElementById('paddleDeliveryResult');
-        const list = document.getElementById('paddleDeliveryCodesList');
-        const txBadge = document.getElementById('paddleDeliveryTransactionBadge');
-        const emailBox = document.getElementById('paddleDeliveryEmailStatus');
-        if (!card || !list) {
-            showFulfillmentBanner('success', config.i18n.issuedSimple);
-            return;
-        }
-
+    function redirectGuestToBenefits(config, transactionId, claimToken, data, fallbackEmail) {
         clearPendingGuestTx();
         if (data.boundToAccount) {
             removeRecentGuestOrderHint(transactionId);
-        } else if (config.mode === 'guest' && claimToken) {
+        } else if (claimToken) {
             saveRecentGuestOrderHint(transactionId, claimToken);
         }
-        hideFulfillmentBanner();
-        if (txBadge) {
-            txBadge.textContent = transactionId || '';
-        }
-
-        list.innerHTML = '';
-        const licenseEntries = Array.isArray(data.licenses) && data.licenses.length > 0
-            ? data.licenses
-            : (Array.isArray(data.codes) ? data.codes.map(code => ({ id: 0, code })) : []);
-
-        licenseEntries.forEach(entry => {
-            const code = entry.code || '';
-            const row = document.createElement('div');
-            row.className = 'd-flex align-items-center justify-content-between gap-3 p-3 bg-body-tertiary border rounded-3 flex-wrap';
-
-            const codeEl = document.createElement('code');
-            codeEl.className = 'fs-4 fw-bold text-body user-select-all';
-            codeEl.dir = 'ltr';
-            codeEl.textContent = code;
-
-            const actions = document.createElement('div');
-            actions.className = 'd-flex align-items-center gap-2 flex-wrap';
-
-            const copyBtn = document.createElement('button');
-            copyBtn.type = 'button';
-            copyBtn.className = 'btn btn-outline-primary btn-sm';
-            copyBtn.textContent = config.i18n.copyCode;
-            copyBtn.addEventListener('click', async () => {
-                try {
-                    await navigator.clipboard.writeText(code);
-                    copyBtn.textContent = config.i18n.copied;
-                    copyBtn.classList.remove('btn-outline-primary');
-                    copyBtn.classList.add('btn-success');
-                    window.setTimeout(() => {
-                        copyBtn.textContent = config.i18n.copyCode;
-                        copyBtn.classList.remove('btn-success');
-                        copyBtn.classList.add('btn-outline-primary');
-                    }, 2000);
-                } catch {
-                    copyBtn.textContent = config.i18n.selectCopy;
-                }
-            });
-            actions.appendChild(copyBtn);
-
-            if (transactionId) {
-                const certBtn = document.createElement('button');
-                certBtn.type = 'button';
-                certBtn.className = 'btn btn-primary btn-sm';
-                certBtn.textContent = config.i18n.viewCertificate;
-                certBtn.addEventListener('click', () => {
-                    openGuestCertificate(config, transactionId, claimToken, entry.id || 0);
-                });
-                actions.appendChild(certBtn);
-            }
-
-            row.appendChild(codeEl);
-            row.appendChild(actions);
-            list.appendChild(row);
-        });
-
-        if (emailBox) {
-            const resolvedEmail = (data.customerEmail || fallbackEmail || '').trim();
-            const parts = [];
-            if (data.emailSent && resolvedEmail) {
-                parts.push(formatTemplate(config.i18n.emailSent, { EMAIL: resolvedEmail }));
-            } else if (resolvedEmail) {
-                parts.push(formatTemplate(config.i18n.emailRecorded, { EMAIL: resolvedEmail }));
-            } else {
-                parts.push(config.i18n.emailFallback);
-            }
-            if (data.boundToAccount) {
-                parts.push(config.i18n.boundToAccount);
-            }
-            emailBox.textContent = parts.join(' ');
-        }
-
-        const guestNotice = document.getElementById('paddleDeliveryGuestNotice');
-        if (guestNotice) {
-            guestNotice.classList.toggle('d-none', Boolean(data.boundToAccount));
-        }
-
-        const manageBtn = document.getElementById('paddleDeliveryManageBtn');
-        const manageBtnLabel = document.getElementById('paddleDeliveryManageBtnLabel');
-        if (manageBtn) {
-            const baseUrl = config.myLicensesUrl || '/MyLicenses';
-            const sep = baseUrl.includes('?') ? '&' : '?';
-            manageBtn.setAttribute('href', data.boundToAccount ? baseUrl : `${baseUrl}${sep}redeem=true`);
-        }
-        if (manageBtnLabel) {
-            manageBtnLabel.textContent = data.boundToAccount ? config.i18n.manageBound : config.i18n.manageGuest;
-        }
-
-        card.classList.remove('d-none');
-        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        saveRecentDelivery(transactionId, claimToken, (data.customerEmail || fallbackEmail || '').trim());
+        showFulfillmentBanner('success', config.i18n.issuedSimple);
+        const targetBase = config.benefitsUrl || '/Benefits';
+        const sep = targetBase.includes('?') ? '&' : '?';
+        window.location.href = `${targetBase}${sep}purchased=true`;
     }
 
     function pollOrderFulfillment(config, transactionId, claimToken, buyerEmail) {
@@ -474,7 +330,7 @@
                     const data = await response.json();
                     if (data.fulfilled) {
                         if (config.mode === 'guest') {
-                            renderGuestDeliveryResult(config, transactionId, claimToken, data, effectiveEmail);
+                            redirectGuestToBenefits(config, transactionId, claimToken, data, effectiveEmail);
                             return;
                         }
                         const resolvedEmail = (data.customerEmail || effectiveEmail || '').trim();
@@ -669,16 +525,6 @@
                 if (typeof activeRetryHandler === 'function') {
                     activeRetryHandler();
                 }
-            });
-        }
-
-        const clearLocalHintBtn = document.getElementById('paddleClearLocalHintBtn');
-        if (clearLocalHintBtn) {
-            clearLocalHintBtn.addEventListener('click', () => {
-                clearAllRecentGuestOrderHints();
-                clearLocalHintBtn.disabled = true;
-                clearLocalHintBtn.classList.add('lp-public-clear-btn-done');
-                clearLocalHintBtn.textContent = config.i18n.publicCleared;
             });
         }
 

@@ -609,12 +609,22 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains("separate from PayPal email", buyHtml);
         Assert.Contains("Already have a code? Sign in & Link", buyHtml);
         Assert.Contains("/MyLicenses?redeem=true", buyHtml);
-        Assert.Contains("paddleDeliveryGuestNotice", buyHtml);
-        Assert.Contains("data-i18n-manage-guest", buyHtml);
+        Assert.Contains("data-paddle-benefits-url=\"/Benefits\"", buyHtml);
+        Assert.DoesNotContain("paddleClearLocalHintBtn", buyHtml);
+        Assert.DoesNotContain("paddleDeliveryResult", buyHtml);
         Assert.Contains("paddleFulfillmentRetryBtn", buyHtml);
         Assert.Contains("data-i18n-polling-with-email", buyHtml);
         Assert.DoesNotContain(LiveApiKey, buyHtml);
         Assert.DoesNotContain(LiveWebhookSecret, buyHtml);
+
+        var benefitsResp = await Http.GetAsync("/Benefits");
+        Assert.AreEqual(HttpStatusCode.OK, benefitsResp.StatusCode);
+        var benefitsHtml = await benefitsResp.Content.ReadAsStringAsync();
+        Assert.Contains("benefitsDeliveryConfig", benefitsHtml);
+        Assert.Contains("benefitsDeliveryCard", benefitsHtml);
+        Assert.Contains("data-i18n-manage-guest", benefitsHtml);
+        Assert.Contains("data-i18n-copy-code", benefitsHtml);
+        Assert.DoesNotContain("paddleClearLocalHintBtn", benefitsHtml);
 
         var csrfToken = await GetAntiCsrfToken("/Buy");
 
