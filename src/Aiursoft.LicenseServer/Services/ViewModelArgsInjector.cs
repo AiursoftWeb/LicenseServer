@@ -84,6 +84,8 @@ public class ViewModelArgsInjector(
         _ = localizer["AnduinOS License Center"];
         _ = localizer["Devices & Licenses"];
         _ = localizer["My Devices & Licenses"];
+        _ = localizer["Pro Benefits"];
+        _ = localizer["My Pro Benefits"];
         _ = localizer["Licensing"];
         _ = localizer["License Pool"];
         _ = localizer["Verify & Test"];

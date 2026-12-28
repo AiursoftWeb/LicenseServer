@@ -298,10 +298,12 @@ public partial class OrderEmailService(
             : emailLocalizer["1 year from purchase"].Value;
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
         var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
+        var benefitsUrl = $"{portalBaseUrl}/Benefits";
         var certificatePortalUrl = isBound ? myLicensesUrl : $"{myLicensesUrl}?redeem=true";
         const string docsUrl = "https://docs.anduinos.com";
 
         var instructions = emailLocalizer["Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series."].Value;
+        var benefitsLabel = emailLocalizer["Explore Your Pro Benefits"].Value;
         var installGuideLabel = emailLocalizer["Installation Guide"].Value;
         var manageLabel = emailLocalizer["Manage Devices & Support"].Value;
         var printableCoaLabel = emailLocalizer["Printable Certificate of Authenticity"].Value;
@@ -340,6 +342,7 @@ public partial class OrderEmailService(
         text.AppendLine();
         text.AppendLine(instructions);
         text.AppendLine();
+        text.AppendLine($"{benefitsLabel}: {benefitsUrl}");
         text.AppendLine($"{installGuideLabel}: {docsUrl}");
         text.AppendLine($"{manageLabel}: {myLicensesUrl}");
         text.AppendLine($"{printableCoaLabel}: {certificatePortalUrl}");
@@ -444,7 +447,8 @@ public partial class OrderEmailService(
                     </tr>
                   </table>
                   <div style="margin:0 0 18px;font-size:0;">
-                    <a href="{{Encode(docsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};background-color:#175cd3;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
+                    <a href="{{Encode(benefitsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};background-color:#175cd3;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(benefitsLabel)}}</a>
+                    <a href="{{Encode(docsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
                     <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;margin:0 0 8px 0;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(manageLabel)}}</a>
                   </div>
                   <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
