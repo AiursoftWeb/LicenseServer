@@ -72,14 +72,23 @@ public class BenefitsControllerTests : TestBase
         // All 6 real benefits & verified links
         Assert.Contains("https://www.anduinos.com/pro/offline-update-package", html);
         Assert.Contains("Offline Update Packages", html);
+        Assert.Contains("pro-benefit-offline-updater.webp", html);
         Assert.Contains("Exclusive Pro Wallpapers", html);
         Assert.Contains("anduinos-wallpapers-pro", html);
+        Assert.Contains("pro-wallpaper-nz-wakatipu.webp", html);
+        Assert.Contains("pro-wallpaper-nz-pukaki.webp", html);
+        Assert.Contains("pro-wallpaper-nz-milford.webp", html);
         Assert.Contains("1-Year Official Team Support", html);
+        Assert.Contains("pro-benefit-support.webp", html);
         Assert.Contains("Full-Disk Encryption & Recovery", html);
+        Assert.Contains("pro-benefit-encryption.webp", html);
+        Assert.Contains("pro-benefit-recovery.webp", html);
         Assert.Contains("https://docs.anduinos.com/Applications/System/Rescue-Center/Rescue-Center.html", html);
         Assert.Contains("https://docs.anduinos.com/AnduinOS-Pro.html", html);
         Assert.Contains("Up to 7 Active Computers", html);
+        Assert.Contains("pro-benefit-devices.webp", html);
         Assert.Contains("Certificate of Authenticity & Case Sticker", html);
+        Assert.Contains("pro-benefit-certificate.webp", html);
         Assert.Contains("70×21mm", html);
 
         // Consumer page stays free of cryptographic/backend jargon
