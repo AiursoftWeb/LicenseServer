@@ -213,12 +213,16 @@
                                 {
                                     <h2 class="mb-0 fw-semibold text-muted">@Localizer["Expired"]</h2>
                                 }
+                                else if (activeLicensesCount > 0)
+                                {
+                                    <h4 class="mb-0 fw-semibold text-primary">@Localizer["Ready on First Activation"]</h4>
+                                }
                                 else
                                 {
                                     <h2 class="mb-0 fw-semibold text-muted">@Localizer["Not Active"]</h2>
                                 }
                             </div>
-                            <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : "lp-icon-server")">
+                            <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : (activeLicensesCount > 0 && !Model.SupportSummary.SupportExpiresAtUtc.HasValue ? "lp-icon-desktop" : "lp-icon-server"))">
                                 <i data-lucide="headphones"></i>
                             </span>
                         </div>

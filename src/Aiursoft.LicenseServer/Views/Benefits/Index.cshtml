@@ -121,6 +121,18 @@
                         </div>
                     </div>
                 </div>
+
+                @if (Model.TotalActiveDevices == 0)
+                {
+                    <div class="lp-benefits-metric lp-benefits-metric-dark mt-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                        <div class="small lp-benefits-metric-sub">
+                            @Localizer["AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed."]
+                        </div>
+                        <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm lp-benefits-hero-ghost-btn rounded-3 px-3 flex-shrink-0">
+                            <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download AnduinOS 2 ISO"]
+                        </a>
+                    </div>
+                }
             </div>
         </section>
     }
