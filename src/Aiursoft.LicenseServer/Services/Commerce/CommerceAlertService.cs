@@ -39,6 +39,21 @@ public class CommerceAlertService(
     public const string FulfillmentFailedKind = "fulfillment_failed";
     public const string EmailDeliveryFailedKind = "email_delivery_failed";
     public const string ChargebackApprovedKind = "chargeback_approved";
+    public const string RefundApprovedKind = "refund_approved";
+    public const string Sev4 = "sev4";
+
+    public static bool IsHighRiskRefundReason(string? reason)
+    {
+        if (string.IsNullOrWhiteSpace(reason))
+        {
+            return false;
+        }
+
+        return reason.Contains("chargeback", StringComparison.OrdinalIgnoreCase) ||
+               reason.Contains("fraud", StringComparison.OrdinalIgnoreCase) ||
+               reason.Contains("high risk", StringComparison.OrdinalIgnoreCase) ||
+               reason.Contains("high-risk", StringComparison.OrdinalIgnoreCase);
+    }
 
     public static Guid ComputeDeterministicReportId(int orderId, string alertKind)
     {
@@ -179,7 +194,8 @@ public class CommerceAlertService(
         CommerceOrderAlertSnapshot snapshot,
         string adjustmentId,
         long adjustmentTotalMinor,
-        int revokedCodeCount)
+        int revokedCodeCount,
+        string? reason = null)
     {
         if (snapshot.Environment != CommerceEnvironment.Live)
         {
@@ -190,19 +206,28 @@ public class CommerceAlertService(
             adjustmentTotalMinor > 0 ? adjustmentTotalMinor : snapshot.TotalMinor,
             snapshot.CurrencyCode);
         var title = $"[Commerce] Live chargeback approved for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId})";
-        var content = string.Join("\n",
-        [
+        var contentLines = new List<string>
+        {
             "Paddle reported an approved chargeback on a Live order. Commercial entitlements have been automatically revoked.",
             string.Empty,
             $"- Order ID: #{snapshot.OrderId}",
             $"- Paddle Transaction: {snapshot.ProviderTransactionId}",
             $"- Adjustment ID: {adjustmentId}",
-            $"- Disputed Amount: {amountFormatted}",
+            $"- Disputed Amount: {amountFormatted}"
+        };
+        if (!string.IsNullOrWhiteSpace(reason))
+        {
+            contentLines.Add($"- Reason: {Truncate(reason, 300)}");
+        }
+
+        contentLines.AddRange(
+        [
             $"- Customer Email: {snapshot.CustomerEmail ?? "(not provided)"}",
             $"- Revoked License Codes: {revokedCodeCount}",
             string.Empty,
             "Action: Review order details in Commerce Admin and Paddle Dashboard if follow-up is needed."
         ]);
+        var content = string.Join("\n", contentLines);
 
         var metadata = new JObject
         {
@@ -222,11 +247,99 @@ public class CommerceAlertService(
             ["disputedAmount"] = amountFormatted,
             ["revokedCodeCount"] = revokedCodeCount
         };
+        if (!string.IsNullOrWhiteSpace(reason))
+        {
+            metadata["reason"] = Truncate(reason, 300);
+            context["reason"] = Truncate(reason, 300);
+        }
 
         await TryCreateIncidentAsync(
             snapshot,
             $"{ChargebackApprovedKind}:{adjustmentId}",
             SupportTicket.Sev3,
+            title,
+            content,
+            metadata,
+            context);
+    }
+
+    public async Task TryNotifyRefundApprovedAsync(
+        CommerceOrderAlertSnapshot snapshot,
+        string adjustmentId,
+        long adjustmentTotalMinor,
+        bool isFullRefund,
+        int revokedCodeCount,
+        string? reason = null)
+    {
+        if (snapshot.Environment != CommerceEnvironment.Live)
+        {
+            return;
+        }
+
+        var isHighRisk = IsHighRiskRefundReason(reason);
+        var level = isHighRisk ? SupportTicket.Sev3 : Sev4;
+        var amountFormatted = CurrencyFormatter.FormatMinorAmount(
+            adjustmentTotalMinor > 0 ? adjustmentTotalMinor : snapshot.TotalMinor,
+            snapshot.CurrencyCode);
+        var scopeLabel = isFullRefund ? "full" : "partial";
+        var title = isHighRisk
+            ? $"[Commerce] Live high-risk {scopeLabel} refund approved for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId})"
+            : $"[Commerce] Live {scopeLabel} refund approved for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId})";
+
+        var intro = isFullRefund
+            ? isHighRisk
+                ? "Paddle approved a high-risk full refund on a Live order (flagged for chargeback/fraud risk). Commercial entitlements have been automatically revoked."
+                : "Paddle approved a full refund on a Live order. Commercial entitlements have been automatically revoked."
+            : isHighRisk
+                ? "Paddle approved a high-risk partial refund on a Live order (flagged for chargeback/fraud risk). Commercial license entitlements were preserved pending manual review."
+                : "Paddle approved a partial refund on a Live order. Commercial license entitlements were preserved pending manual review.";
+
+        var content = string.Join("\n",
+        [
+            intro,
+            string.Empty,
+            $"- Order ID: #{snapshot.OrderId}",
+            $"- Paddle Transaction: {snapshot.ProviderTransactionId}",
+            $"- Adjustment ID: {adjustmentId}",
+            $"- Refund Scope: {(isFullRefund ? "Full" : "Partial")}",
+            $"- Refunded Amount: {amountFormatted}",
+            $"- Paddle Reason: {(string.IsNullOrWhiteSpace(reason) ? "(not provided)" : Truncate(reason, 300))}",
+            $"- Customer Email: {snapshot.CustomerEmail ?? "(not provided)"}",
+            $"- Revoked License Codes: {revokedCodeCount}",
+            string.Empty,
+            "Action: Open Commerce Admin via Investigate URL to review the order and customer journey."
+        ]);
+
+        var normalizedReason = string.IsNullOrWhiteSpace(reason) ? string.Empty : Truncate(reason, 300);
+        var metadata = new JObject
+        {
+            ["source"] = "licenseserver",
+            ["subsystem"] = "commerce",
+            ["alert_kind"] = RefundApprovedKind,
+            ["order_id"] = snapshot.OrderId.ToString(),
+            ["transaction_id"] = snapshot.ProviderTransactionId,
+            ["adjustment_id"] = adjustmentId,
+            ["refund_scope"] = scopeLabel,
+            ["refund_reason"] = normalizedReason,
+            ["high_risk"] = isHighRisk
+        };
+        var context = new JObject
+        {
+            ["orderId"] = snapshot.OrderId,
+            ["transactionId"] = snapshot.ProviderTransactionId,
+            ["adjustmentId"] = adjustmentId,
+            ["customerEmail"] = snapshot.CustomerEmail ?? string.Empty,
+            ["refundedAmount"] = amountFormatted,
+            ["refundScope"] = scopeLabel,
+            ["reason"] = normalizedReason,
+            ["highRisk"] = isHighRisk,
+            ["revokedCodeCount"] = revokedCodeCount
+        };
+
+        await TryCreateIncidentAsync(
+            snapshot,
+            $"{RefundApprovedKind}:{adjustmentId}",
+            level,
             title,
             content,
             metadata,

@@ -1772,6 +1772,199 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains(">de-DE<", adminHtml);
     }
 
+    [TestMethod]
+    public async Task LiveApprovedRefunds_EnqueueAlertCenterTasksOffLock_WithoutDuplicatingOnReplay()
+    {
+        // 1. Fulfill a paid Live order for high-risk full refund testing.
+        var fullTxId = $"txn_01rfnd{Guid.NewGuid():N}"[..26];
+        var fullAdjId = $"adj_01rfn{Guid.NewGuid():N}"[..24];
+        var paidFullResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_rfnd_paid_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_rfnd_paid_1",
+            data = new
+            {
+                id = fullTxId,
+                status = "paid",
+                customer_id = "ctm_01rfnd1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = $"refund-risk-{Guid.NewGuid():N}@example.com"
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "580",
+                        total = "3480"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, paidFullResp.StatusCode);
+
+        // 2. Approved full refund flagged "High Chargeback Risk" must succeed and enqueue an alert task.
+        var fullRefundResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_rfnd_full_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_rfnd_full_1",
+            data = new
+            {
+                id = fullAdjId,
+                transaction_id = fullTxId,
+                action = "refund",
+                type = "full",
+                reason = "High Chargeback Risk",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-3480" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, fullRefundResp.StatusCode);
+
+        // 3. Replaying the exact same adjustment under a new event_id must NOT enqueue a second alert.
+        var fullReplayResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_rfnd_full_replay_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_rfnd_full_2",
+            data = new
+            {
+                id = fullAdjId,
+                transaction_id = fullTxId,
+                action = "refund",
+                type = "full",
+                reason = "High Chargeback Risk",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-3480" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, fullReplayResp.StatusCode);
+
+        // 4. Fulfill a second order and issue a standard partial refund.
+        var partialTxId = $"txn_01prfn{Guid.NewGuid():N}"[..26];
+        var partialAdjId = $"adj_01prf{Guid.NewGuid():N}"[..24];
+        var paidPartialResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_prf_paid_{Guid.NewGuid():N}",
+            event_type = "transaction.paid",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_prf_paid_1",
+            data = new
+            {
+                id = partialTxId,
+                status = "paid",
+                customer_id = "ctm_01prf1",
+                currency_code = "USD",
+                custom_data = new
+                {
+                    environment = "Live",
+                    customer_email = $"refund-part-{Guid.NewGuid():N}@example.com"
+                },
+                details = new
+                {
+                    totals = new
+                    {
+                        currency_code = "USD",
+                        subtotal = "2900",
+                        discount = "0",
+                        tax = "0",
+                        total = "2900"
+                    }
+                },
+                items = new object[]
+                {
+                    new
+                    {
+                        quantity = 1,
+                        price = new { id = LiveProPriceId, product_id = "pro_01live" }
+                    }
+                }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, paidPartialResp.StatusCode);
+
+        var partialRefundResp = await PostSignedLiveWebhookAsync(new
+        {
+            event_id = $"evt_prf_part_{Guid.NewGuid():N}",
+            event_type = "adjustment.updated",
+            occurred_at = DateTime.UtcNow.ToString("O"),
+            notification_id = "ntf_prf_part_1",
+            data = new
+            {
+                id = partialAdjId,
+                transaction_id = partialTxId,
+                action = "refund",
+                type = "partial",
+                reason = "eu_withdrawal",
+                status = "approved",
+                totals = new { currency_code = "USD", total = "-1000" }
+            }
+        });
+        Assert.AreEqual(HttpStatusCode.OK, partialRefundResp.StatusCode);
+
+        var taskQueue = Server!.Services.GetRequiredService<ServiceTaskQueue>();
+        var deadline = DateTime.UtcNow.AddSeconds(5);
+        while (DateTime.UtcNow < deadline)
+        {
+            var recent = taskQueue.GetRecentCompletedTasks(TimeSpan.FromMinutes(1))
+                .Where(t => t.QueueName == PaddleWebhookService.CommerceAlertQueueName)
+                .ToList();
+            if (recent.Any(t => t.TaskName.Contains(fullTxId, StringComparison.Ordinal)) &&
+                recent.Any(t => t.TaskName.Contains(partialTxId, StringComparison.Ordinal)))
+            {
+                break;
+            }
+
+            await Task.Delay(50);
+        }
+
+        // Wait a short beat to ensure any accidental duplicate replay task would have drained too.
+        await Task.Delay(250);
+        var allRecent = taskQueue.GetRecentCompletedTasks(TimeSpan.FromMinutes(1))
+            .Where(t => t.QueueName == PaddleWebhookService.CommerceAlertQueueName)
+            .ToList();
+        var fullAlertTasks = allRecent.Where(t => t.TaskName.Contains(fullTxId, StringComparison.Ordinal)).ToList();
+        var partialAlertTasks = allRecent.Where(t => t.TaskName.Contains(partialTxId, StringComparison.Ordinal)).ToList();
+
+        Assert.HasCount(1, fullAlertTasks, "Replayed adjustment must not enqueue a duplicate high-risk refund alert.");
+        Assert.AreEqual(TaskExecutionStatus.Success, fullAlertTasks[0].Status);
+        Assert.Contains("high-risk full refund", fullAlertTasks[0].TaskName);
+        Assert.Contains(fullAdjId, fullAlertTasks[0].TaskName);
+
+        Assert.HasCount(1, partialAlertTasks, "Partial refund must enqueue one alert task.");
+        Assert.AreEqual(TaskExecutionStatus.Success, partialAlertTasks[0].Status);
+        Assert.Contains("partial refund", partialAlertTasks[0].TaskName);
+        Assert.DoesNotContain("high-risk", partialAlertTasks[0].TaskName);
+        Assert.Contains(partialAdjId, partialAlertTasks[0].TaskName);
+
+        using var scope = Server!.Services.CreateScope();
+        var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        var fullOrder = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == fullTxId);
+        var partialOrder = await db.CommerceOrders.Include(o => o.LicenseCodes).SingleAsync(o => o.ProviderTransactionId == partialTxId);
+        Assert.AreEqual(CommerceOrderStatus.Refunded, fullOrder.Status);
+        Assert.AreEqual(LicenseCodeStatus.Refunded, fullOrder.LicenseCodes.Single().Status);
+        Assert.AreEqual(CommerceOrderStatus.PartiallyRefunded, partialOrder.Status);
+        Assert.AreEqual(LicenseCodeStatus.Issued, partialOrder.LicenseCodes.Single().Status);
+    }
+
     private sealed class FakeConfiguredSmtpSettingsProvider : ISmtpSettingsProvider
     {
         public Task<SmtpSettings> GetAsync() => Task.FromResult(new SmtpSettings(

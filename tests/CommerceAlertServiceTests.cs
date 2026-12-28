@@ -144,6 +144,133 @@ public class CommerceAlertServiceTests
     }
 
     [TestMethod]
+    public async Task LiveHighRiskRefundApproved_CreatesSev3AlertWithDeterministicReportId()
+    {
+        var client = new CapturingAlertCenterClient();
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 105, txId: "txn_live_risk");
+
+        await service.TryNotifyRefundApprovedAsync(
+            snapshot,
+            adjustmentId: "adj_risk_1",
+            adjustmentTotalMinor: 3480,
+            isFullRefund: true,
+            revokedCodeCount: 1,
+            reason: "High Chargeback Risk");
+
+        Assert.AreEqual(1, client.CreatedRequests.Count);
+        var req = client.CreatedRequests[0];
+        Assert.AreEqual(SupportTicket.Sev3, req.Level);
+        Assert.AreEqual(
+            CommerceAlertService.ComputeDeterministicReportId(105, $"{CommerceAlertService.RefundApprovedKind}:adj_risk_1"),
+            req.ReportId);
+        Assert.Contains("high-risk full refund", req.Title);
+        Assert.Contains("High Chargeback Risk", req.Content ?? string.Empty);
+        Assert.Contains("Revoked License Codes: 1", req.Content ?? string.Empty);
+        Assert.Contains("$34.80 USD", req.Content ?? string.Empty);
+        Assert.AreEqual(true, req.Metadata?["high_risk"]?.ToObject<bool>());
+        Assert.AreEqual("full", req.Metadata?["refund_scope"]?.ToString());
+        Assert.AreEqual("High Chargeback Risk", req.Metadata?["refund_reason"]?.ToString());
+    }
+
+    [TestMethod]
+    public async Task LiveStandardFullRefundApproved_CreatesSev4Alert()
+    {
+        var client = new CapturingAlertCenterClient();
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 106, txId: "txn_live_eu");
+
+        await service.TryNotifyRefundApprovedAsync(
+            snapshot,
+            adjustmentId: "adj_eu_1",
+            adjustmentTotalMinor: 3567,
+            isFullRefund: true,
+            revokedCodeCount: 1,
+            reason: "eu_withdrawal");
+
+        Assert.AreEqual(1, client.CreatedRequests.Count);
+        var req = client.CreatedRequests[0];
+        Assert.AreEqual(CommerceAlertService.Sev4, req.Level);
+        Assert.Contains("full refund", req.Title);
+        Assert.DoesNotContain("high-risk", req.Title);
+        Assert.Contains("eu_withdrawal", req.Content ?? string.Empty);
+        Assert.AreEqual(false, req.Metadata?["high_risk"]?.ToObject<bool>());
+        Assert.AreEqual("full", req.Metadata?["refund_scope"]?.ToString());
+    }
+
+    [TestMethod]
+    public async Task LivePartialRefundApproved_CreatesSev4AlertWithZeroRevokedCodes()
+    {
+        var client = new CapturingAlertCenterClient();
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 107, txId: "txn_live_part");
+
+        await service.TryNotifyRefundApprovedAsync(
+            snapshot,
+            adjustmentId: "adj_part_1",
+            adjustmentTotalMinor: 1000,
+            isFullRefund: false,
+            revokedCodeCount: 0,
+            reason: "customer_request");
+        await service.TryNotifyRefundApprovedAsync(
+            snapshot,
+            adjustmentId: "adj_part_2",
+            adjustmentTotalMinor: 500,
+            isFullRefund: false,
+            revokedCodeCount: 0,
+            reason: "customer_request");
+
+        Assert.AreEqual(2, client.CreatedRequests.Count);
+        var first = client.CreatedRequests[0];
+        var second = client.CreatedRequests[1];
+        Assert.AreEqual(CommerceAlertService.Sev4, first.Level);
+        Assert.AreEqual("partial", first.Metadata?["refund_scope"]?.ToString());
+        Assert.Contains("Revoked License Codes: 0", first.Content ?? string.Empty);
+        Assert.AreNotEqual(first.ReportId, second.ReportId);
+    }
+
+    [TestMethod]
+    public async Task SandboxRefundApproved_DoesNotCreateAlert()
+    {
+        var client = new CapturingAlertCenterClient();
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Sandbox, orderId: 202, txId: "txn_sbx_refund");
+
+        await service.TryNotifyRefundApprovedAsync(snapshot, "adj_sbx_ref", 2900, true, 1, "High Chargeback Risk");
+
+        Assert.IsEmpty(client.CreatedRequests);
+    }
+
+    [TestMethod]
+    public async Task RefundApprovedAlert_SwallowsClientExceptions()
+    {
+        var client = new CapturingAlertCenterClient
+        {
+            CreateFailure = new InvalidOperationException("Simulated AlertCenter outage.")
+        };
+        var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
+        var snapshot = CreateSnapshot(CommerceEnvironment.Live, orderId: 303, txId: "txn_live_ref_err");
+
+        await service.TryNotifyRefundApprovedAsync(snapshot, "adj_err_1", 2900, true, 1, "High Chargeback Risk");
+
+        Assert.IsEmpty(client.CreatedRequests);
+    }
+
+    [TestMethod]
+    [DataRow("High Chargeback Risk", true)]
+    [DataRow("fraud", true)]
+    [DataRow("suspected_fraud", true)]
+    [DataRow("high-risk", true)]
+    [DataRow("eu_withdrawal", false)]
+    [DataRow("customer_request", false)]
+    [DataRow("", false)]
+    [DataRow(null, false)]
+    public void IsHighRiskRefundReason_DetectsExpectedKeywords(string? reason, bool expected)
+    {
+        Assert.AreEqual(expected, CommerceAlertService.IsHighRiskRefundReason(reason));
+    }
+
+    [TestMethod]
     public async Task SandboxOrders_NeverCreateAlertCenterIncidents()
     {
         var client = new CapturingAlertCenterClient();

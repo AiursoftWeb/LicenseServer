@@ -919,7 +919,8 @@ public class PaddleWebhookService(
         CommerceOrderAlertSnapshot snapshot,
         string adjustmentId,
         long adjustmentTotalMinor,
-        int revokedCodeCount)
+        int revokedCodeCount,
+        string? reason = null)
     {
         if (snapshot.Environment != CommerceEnvironment.Live)
         {
@@ -935,7 +936,8 @@ public class PaddleWebhookService(
                     snapshot,
                     adjustmentId,
                     adjustmentTotalMinor,
-                    revokedCodeCount));
+                    revokedCodeCount,
+                    reason));
         }
         catch (Exception ex)
         {
@@ -944,6 +946,45 @@ public class PaddleWebhookService(
                 "Failed to enqueue AlertCenter chargeback task for Live CommerceOrder #{OrderId} ({TransactionId}).",
                 snapshot.OrderId,
                 snapshot.ProviderTransactionId);
+        }
+    }
+
+    private void EnqueueRefundAlert(
+        CommerceOrderAlertSnapshot snapshot,
+        string adjustmentId,
+        long adjustmentTotalMinor,
+        bool isFullRefund,
+        int revokedCodeCount,
+        string? reason)
+    {
+        if (snapshot.Environment != CommerceEnvironment.Live)
+        {
+            return;
+        }
+
+        var scopeLabel = isFullRefund ? "full" : "partial";
+        var riskLabel = CommerceAlertService.IsHighRiskRefundReason(reason) ? "high-risk " : string.Empty;
+        try
+        {
+            taskQueue.QueueWithDependency<CommerceAlertService>(
+                queueName: CommerceAlertQueueName,
+                taskName: $"AlertCenter {riskLabel}{scopeLabel} refund for order #{snapshot.OrderId} ({snapshot.ProviderTransactionId}, {adjustmentId})",
+                task: service => service.TryNotifyRefundApprovedAsync(
+                    snapshot,
+                    adjustmentId,
+                    adjustmentTotalMinor,
+                    isFullRefund,
+                    revokedCodeCount,
+                    reason));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(
+                ex,
+                "Failed to enqueue AlertCenter refund task for Live CommerceOrder #{OrderId} ({TransactionId}, {AdjustmentId}).",
+                snapshot.OrderId,
+                snapshot.ProviderTransactionId,
+                adjustmentId);
         }
     }
 
@@ -1107,6 +1148,7 @@ public class PaddleWebhookService(
         var action = data["action"]?.Value<string>()?.Trim().ToLowerInvariant();
         var status = data["status"]?.Value<string>()?.Trim().ToLowerInvariant();
         var adjustmentType = data["type"]?.Value<string>()?.Trim().ToLowerInvariant();
+        var adjustmentReason = data["reason"]?.Value<string>()?.Trim();
 
         if (string.IsNullOrWhiteSpace(adjustmentId) || string.IsNullOrWhiteSpace(transactionId))
         {
@@ -1127,7 +1169,8 @@ public class PaddleWebhookService(
 
         // Serialize refund/chargeback mutations against concurrent transaction fulfillment/retry
         // so newly issued license codes can never slip past an approved refund sweep.
-        (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, int RevokedCodes)? chargebackAlert = null;
+        (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, int RevokedCodes, string? Reason)? chargebackAlert = null;
+        (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, bool IsFullRefund, int RevokedCodes, string? Reason)? refundAlert = null;
         (WebhookEventStatus Status, string Note, int? OrderId) adjustmentResult;
 
         await OrderFulfillmentLock.WaitAsync(cancellationToken);
@@ -1221,7 +1264,19 @@ public class PaddleWebhookService(
                         CommerceOrderAlertSnapshot.FromOrder(order, now),
                         adjustmentId,
                         adjustmentTotalMinor,
-                        revokedCodes);
+                        revokedCodes,
+                        adjustmentReason);
+                }
+                else if (string.Equals(action, "refund", StringComparison.OrdinalIgnoreCase) &&
+                         !isSameAdjustmentReplay)
+                {
+                    refundAlert = (
+                        CommerceOrderAlertSnapshot.FromOrder(order, now),
+                        adjustmentId,
+                        adjustmentTotalMinor,
+                        IsFullRefund: true,
+                        RevokedCodes: revokedCodes,
+                        Reason: adjustmentReason);
                 }
 
                 adjustmentResult = (WebhookEventStatus.Processed,
@@ -1252,6 +1307,19 @@ public class PaddleWebhookService(
                 }
 
                 await db.SaveChangesAsync(cancellationToken);
+
+                if (string.Equals(action, "refund", StringComparison.OrdinalIgnoreCase) &&
+                    !isSameAdjustmentReplay)
+                {
+                    refundAlert = (
+                        CommerceOrderAlertSnapshot.FromOrder(order, now),
+                        adjustmentId,
+                        adjustmentTotalMinor,
+                        IsFullRefund: false,
+                        RevokedCodes: 0,
+                        Reason: adjustmentReason);
+                }
+
                 adjustmentResult = (WebhookEventStatus.Processed,
                     $"Approved partial {action} ({adjustmentId}) recorded for order #{order.Id}; license entitlements preserved.",
                     order.Id);
@@ -1268,7 +1336,19 @@ public class PaddleWebhookService(
                 chargebackAlert.Value.Snapshot,
                 chargebackAlert.Value.AdjustmentId,
                 chargebackAlert.Value.AdjustmentTotalMinor,
-                chargebackAlert.Value.RevokedCodes);
+                chargebackAlert.Value.RevokedCodes,
+                chargebackAlert.Value.Reason);
+        }
+
+        if (refundAlert.HasValue)
+        {
+            EnqueueRefundAlert(
+                refundAlert.Value.Snapshot,
+                refundAlert.Value.AdjustmentId,
+                refundAlert.Value.AdjustmentTotalMinor,
+                refundAlert.Value.IsFullRefund,
+                refundAlert.Value.RevokedCodes,
+                refundAlert.Value.Reason);
         }
 
         return adjustmentResult;
