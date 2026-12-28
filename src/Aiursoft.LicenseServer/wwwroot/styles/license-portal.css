@@ -1136,35 +1136,94 @@
 
 /* =========================================
    Pro Benefits Center (/Benefits & Dashboard Callout)
+   Google One / Apple Account Editorial Showcase
    ========================================= */
+
+.lp-benefits-page {
+    max-width: 1180px;
+    margin: 0 auto;
+}
 
 .lp-benefits-hero {
     position: relative;
     overflow: hidden;
+    border-radius: 1.25rem;
+    border: 1px solid transparent;
+}
+
+.lp-benefits-hero-inner {
+    padding: 2rem 2.25rem;
+}
+
+@media (max-width: 767.98px) {
+    .lp-benefits-hero-inner {
+        padding: 1.5rem 1.25rem;
+    }
 }
 
 .lp-benefits-hero-pro {
-    background: linear-gradient(135deg, rgba(25, 135, 84, 0.1) 0%, rgba(59, 125, 221, 0.1) 55%, rgba(14, 165, 233, 0.06) 100%);
-    border-color: rgba(25, 135, 84, 0.32);
+    background: radial-gradient(circle at 88% 15%, rgba(16, 185, 129, 0.32) 0%, transparent 45%),
+                radial-gradient(circle at 12% 90%, rgba(56, 189, 248, 0.24) 0%, transparent 48%),
+                linear-gradient(135deg, #0f1b2e 0%, #132842 52%, #0e2438 100%);
+    border-color: rgba(52, 211, 153, 0.28);
+    box-shadow: 0 20px 44px rgba(15, 23, 42, 0.16);
+    color: #f8fafc;
 }
 
-[data-bs-theme="dark"] .lp-benefits-hero-pro {
-    background: linear-gradient(135deg, rgba(25, 135, 84, 0.2) 0%, rgba(59, 125, 221, 0.18) 55%, rgba(14, 165, 233, 0.1) 100%);
-    border-color: rgba(52, 211, 153, 0.34);
+.lp-benefits-hero-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.lp-benefits-hero-title-guest {
+    color: inherit;
+}
+
+.lp-benefits-hero-lead {
+    color: rgba(226, 232, 240, 0.85);
+    font-size: 0.96rem;
+    max-width: 680px;
+}
+
+.lp-benefits-hero-lead-guest {
+    font-size: 0.96rem;
+    max-width: 680px;
+    line-height: 1.6;
+}
+
+.lp-benefits-hero-ghost-btn {
+    color: #f1f5f9;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    font-weight: 500;
+}
+
+.lp-benefits-hero-ghost-btn:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.36);
 }
 
 .lp-benefits-hero-guest {
-    background: linear-gradient(135deg, rgba(59, 125, 221, 0.08) 0%, rgba(128, 138, 158, 0.05) 100%);
-    border-color: rgba(59, 125, 221, 0.2);
+    background: radial-gradient(circle at 92% 10%, rgba(59, 125, 221, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 8% 95%, rgba(14, 165, 233, 0.1) 0%, transparent 45%),
+                var(--bs-card-bg, #ffffff);
+    border-color: rgba(59, 125, 221, 0.22);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
 }
 
 [data-bs-theme="dark"] .lp-benefits-hero-guest {
-    background: linear-gradient(135deg, rgba(59, 125, 221, 0.16) 0%, rgba(148, 163, 184, 0.08) 100%);
+    background: radial-gradient(circle at 92% 10%, rgba(59, 125, 221, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 8% 95%, rgba(14, 165, 233, 0.14) 0%, transparent 45%),
+                #1a2333;
     border-color: rgba(147, 197, 253, 0.22);
 }
 
 .lp-benefits-pill {
-    padding: 0.32rem 0.78rem;
+    padding: 0.3rem 0.78rem;
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 600;
@@ -1172,15 +1231,9 @@
 }
 
 .lp-benefits-pill-pro {
-    background-color: rgba(25, 135, 84, 0.14);
-    color: #157347;
-    border: 1px solid rgba(25, 135, 84, 0.25);
-}
-
-[data-bs-theme="dark"] .lp-benefits-pill-pro {
-    background-color: rgba(52, 211, 153, 0.16);
+    background-color: rgba(16, 185, 129, 0.2);
     color: #6ee7b7;
-    border-color: rgba(52, 211, 153, 0.3);
+    border: 1px solid rgba(52, 211, 153, 0.36);
 }
 
 .lp-benefits-pill-guest {
@@ -1197,83 +1250,291 @@
 
 .lp-benefits-metric {
     padding: 1rem 1.15rem;
-    border-radius: 0.75rem;
-    background-color: rgba(255, 255, 255, 0.76);
-    border: 1px solid rgba(128, 138, 158, 0.16);
+    border-radius: 0.85rem;
 }
 
-[data-bs-theme="dark"] .lp-benefits-metric {
-    background-color: rgba(15, 23, 42, 0.55);
-    border-color: rgba(255, 255, 255, 0.1);
+.lp-benefits-metric-dark {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+.lp-benefits-metric-label {
+    font-size: 0.78rem;
+    color: rgba(203, 213, 225, 0.8);
+    font-weight: 500;
+}
+
+.lp-benefits-metric-sub {
+    color: rgba(203, 213, 225, 0.76);
+}
+
+.lp-benefits-progress-dark {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.lp-benefits-emerald-text {
+    color: #6ee7b7;
+}
+
+.lp-benefits-emerald-badge {
+    background-color: rgba(16, 185, 129, 0.22);
+    color: #a7f3d0;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+/* Benefit Showcase Cards */
+.lp-benefit-card {
+    border-radius: 1.05rem;
+    overflow: hidden;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.lp-benefit-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.1);
+}
+
+[data-bs-theme="dark"] .lp-benefit-card:hover {
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.42);
 }
 
 .lp-benefit-card-unlocked {
-    border-color: rgba(25, 135, 84, 0.24);
+    border-color: rgba(25, 135, 84, 0.26);
 }
 
 [data-bs-theme="dark"] .lp-benefit-card-unlocked {
-    border-color: rgba(52, 211, 153, 0.26);
+    border-color: rgba(52, 211, 153, 0.28);
 }
 
-.lp-benefit-guide-box {
-    padding: 0.75rem 0.9rem;
-    border-radius: 0.65rem;
-    background-color: rgba(128, 138, 158, 0.08);
-    border: 1px solid rgba(128, 138, 158, 0.14);
-}
-
-[data-bs-theme="dark"] .lp-benefit-guide-box {
-    background-color: rgba(255, 255, 255, 0.04);
-    border-color: rgba(255, 255, 255, 0.09);
-}
-
-.lp-benefit-media,
-.lp-benefit-media-tile {
-    border-radius: 0.65rem;
+/* Uniform Flush-Top Studio Stage — NEVER crops UI text */
+.lp-benefit-stage {
+    position: relative;
+    height: 224px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     overflow: hidden;
-    border: 1px solid rgba(128, 138, 158, 0.22);
-    background-color: #0f172a;
+    border-bottom: 1px solid rgba(128, 138, 158, 0.14);
 }
 
-.lp-benefit-media {
-    aspect-ratio: 2 / 1;
+.lp-stage-updates {
+    background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.26) 0%, transparent 55%),
+                linear-gradient(145deg, #0d1526 0%, #152238 100%);
 }
 
-.lp-benefit-media-light {
-    background-color: #f7f9fc;
+.lp-stage-wallpapers {
+    background: radial-gradient(circle at 50% 10%, rgba(129, 140, 248, 0.28) 0%, transparent 58%),
+                linear-gradient(145deg, #111827 0%, #1e293b 100%);
 }
 
-[data-bs-theme="dark"] .lp-benefit-media,
-[data-bs-theme="dark"] .lp-benefit-media-tile {
-    border-color: rgba(255, 255, 255, 0.12);
+.lp-stage-support {
+    background: radial-gradient(circle at 85% 15%, rgba(16, 185, 129, 0.14) 0%, transparent 50%),
+                linear-gradient(145deg, #eef4fb 0%, #e7f5f0 100%);
 }
 
-.lp-benefit-media-grid {
-    display: grid;
-    gap: 0.5rem;
-    aspect-ratio: 2 / 1;
+[data-bs-theme="dark"] .lp-stage-support {
+    background: radial-gradient(circle at 85% 15%, rgba(16, 185, 129, 0.22) 0%, transparent 50%),
+                linear-gradient(145deg, #162234 0%, #132a2c 100%);
 }
 
-.lp-benefit-media-grid-2 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+.lp-stage-security {
+    background: radial-gradient(circle at 80% 80%, rgba(56, 189, 248, 0.22) 0%, transparent 55%),
+                linear-gradient(145deg, #0c1322 0%, #172033 100%);
 }
 
-.lp-benefit-media-grid-3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+.lp-stage-devices {
+    background: radial-gradient(circle at 15% 15%, rgba(59, 125, 221, 0.15) 0%, transparent 52%),
+                linear-gradient(145deg, #edf3fb 0%, #f3f6fb 100%);
 }
 
-.lp-benefit-media img,
-.lp-benefit-media-tile img {
+[data-bs-theme="dark"] .lp-stage-devices {
+    background: radial-gradient(circle at 15% 15%, rgba(59, 125, 221, 0.24) 0%, transparent 52%),
+                linear-gradient(145deg, #152033 0%, #1b2840 100%);
+}
+
+.lp-stage-certificate {
+    background: radial-gradient(circle at 50% 0%, rgba(251, 191, 36, 0.18) 0%, transparent 55%),
+                linear-gradient(145deg, #0d1629 0%, #18233c 100%);
+}
+
+/* Crisp Contained Window Preview (Zero Clipping) */
+.lp-stage-window {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0.6rem;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.1);
+    transition: transform 0.28s ease;
+}
+
+.lp-stage-window-light {
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.08);
+}
+
+.lp-benefit-card:hover .lp-stage-window {
+    transform: translateY(-2px) scale(1.015);
+}
+
+/* Fanned 3-Photo New Zealand Wallpaper Showcase (All Full 16:9) */
+.lp-stage-fan {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lp-stage-fan-card {
+    position: absolute;
+    width: 54%;
+    aspect-ratio: 16 / 9;
+    border-radius: 0.55rem;
+    overflow: hidden;
+    border: 1.5px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
+    transition: transform 0.3s ease;
+}
+
+.lp-stage-fan-card img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+.lp-stage-fan-left {
+    transform: translateX(-42%) translateY(6px) rotate(-5deg) scale(0.92);
+    z-index: 1;
+}
+
+.lp-stage-fan-center {
+    transform: translateY(-4px) scale(1);
+    z-index: 3;
+}
+
+.lp-stage-fan-right {
+    transform: translateX(42%) translateY(6px) rotate(5deg) scale(0.92);
+    z-index: 2;
+}
+
+.lp-benefit-card:hover .lp-stage-fan-left {
+    transform: translateX(-47%) translateY(4px) rotate(-7deg) scale(0.94);
+}
+
+.lp-benefit-card:hover .lp-stage-fan-center {
+    transform: translateY(-7px) scale(1.03);
+}
+
+.lp-benefit-card:hover .lp-stage-fan-right {
+    transform: translateX(47%) translateY(4px) rotate(7deg) scale(0.94);
+}
+
+/* Layered 2-Window Security Showcase (Encryption + Recovery, Zero Clipping) */
+.lp-stage-duo {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.lp-stage-duo-back,
+.lp-stage-duo-front {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0.55rem;
     transition: transform 0.28s ease;
 }
 
-.lp-benefit-media:hover img,
-.lp-benefit-media-tile:hover img {
-    transform: scale(1.03);
+.lp-stage-duo-back {
+    width: 66%;
+    max-height: 88%;
+    left: 2%;
+    top: 2%;
+    z-index: 1;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+.lp-stage-duo-front {
+    width: 56%;
+    max-height: 78%;
+    right: 2%;
+    bottom: 2%;
+    z-index: 2;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.62), 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+
+.lp-benefit-card:hover .lp-stage-duo-back {
+    transform: translate(-3px, -2px);
+}
+
+.lp-benefit-card:hover .lp-stage-duo-front {
+    transform: translate(3px, 2px);
+}
+
+/* Card Typography & Body Rhythm */
+.lp-benefit-body {
+    padding: 1.35rem 1.5rem 1.45rem;
+}
+
+.lp-benefit-mini-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 0.55rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.lp-benefit-mini-icon svg {
+    width: 17px;
+    height: 17px;
+}
+
+.lp-benefit-title {
+    font-size: 1.06rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+}
+
+.lp-benefit-desc {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--bs-secondary-color, #5c6878);
+}
+
+.lp-benefit-note {
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.6rem;
+    background-color: rgba(128, 138, 158, 0.07);
+    border-inline-start: 3px solid rgba(59, 125, 221, 0.45);
+}
+
+[data-bs-theme="dark"] .lp-benefit-note {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-inline-start-color: rgba(147, 197, 253, 0.45);
+}
+
+.lp-benefit-card-unlocked .lp-benefit-note {
+    border-inline-start-color: rgba(25, 135, 84, 0.55);
+}
+
+.lp-benefit-note-title {
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+}
+
+.lp-benefit-note-text {
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--bs-secondary-color, #5c6878);
 }
 
 .lp-benefits-callout-pro {
