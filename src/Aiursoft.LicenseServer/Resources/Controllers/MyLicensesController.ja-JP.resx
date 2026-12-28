@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Device name updated." xml:space="preserve">
+      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>アクティベーションコードをアカウントに紐づけました。デバイスと公式サポートが同期されました。</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
     <value>デバイス名が更新されました。</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -29,6 +32,9 @@
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>プレビューコードは、AnduinOS のセットアップ中または「AnduinOS について」画面で直接入力するだけで、アカウントに紐付けられません。</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>このアクティベーションコードは返金済みのため、紐づけることはできません。</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>このアクティベーションコードは、まだ販売用に有効化されていません。コードを再確認するか、サポートにお問い合わせください。</value>
@@ -42,22 +48,17 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>このアクティベーションコードはもう有効ではありません。</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>そのアクティベーションコードが見つかりませんでした。タイプミスを確認して、もう一度お試しください。</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
-    <value>そのデバイスを削除できませんでした。すでに削除されている可能性があります。</value>
-  </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
-    <value>デバイス名を更新できませんでした。もう一度お試しください。</value>
-  </data>
-  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
-    <value>アクティベーションコードをアカウントに紐づけました。デバイスと公式サポートが同期されました。</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
-    <value>このアクティベーションコードは返金済みのため、紐づけることはできません。</value>
-  </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>そのアクティベーションコードを紐づけられませんでした。もう一度お試しください。</value>
   </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>そのデバイスを削除できませんでした。すでに削除されている可能性があります。</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>デバイス名を更新できませんでした。もう一度お試しください。</value>
+  </data>
+
 </root>

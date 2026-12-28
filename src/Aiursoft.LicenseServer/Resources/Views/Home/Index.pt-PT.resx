@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Suporte "Fire-and-forget" para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gestão de filas, processamento paralelo e cancelamento.</value>
+    <value>Suporte &quot;Fire-and-forget&quot; para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gestão de filas, processamento paralelo e cancelamento.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgentes · 25 Padrão / ano</value>
@@ -72,7 +72,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>O Aiursoft Template é a nossa escolha definitiva para projetos empresariais! Foi construído para programadores e é leve, mas poderoso. Podemos ignorar todo o código repetitivo para autenticação e gestão de utilizadores.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -147,7 +147,7 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Processamento de Tarefas em Segundo Plano</value>
   </data>
-  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
     <value>Os frameworks básicos fornecem o martelo e os pregos, enquanto o Aiursoft Template entrega uma casa terminada, pronta a habitar. Respeitamos grandes frameworks como ASP.NET, Spring Boot ou Django, mas sabemos que em {0}, não deve perder uma semana a escrever sistemas de início de sessão, a configurar CI/CD ou a lidar com OIDC.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
@@ -212,6 +212,9 @@
   </data>
   <data name="Buy AnduinOS 2 Pro directly online to receive your 20-character activation code on-screen and by email immediately." xml:space="preserve">
     <value>Compre o AnduinOS 2 Pro diretamente online para receber o seu código de ativação de 20 caracteres no ecrã e por e-mail de imediato.</value>
+  </data>
+  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
+    <value>Compre o AnduinOS 2 Pro de imediato com ou sem conta, ou associe o seu código de ativação existente para gerir todos os computadores ligados à sua conta.</value>
   </data>
   <data name="Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan." xml:space="preserve">
     <value>Compre diretamente como convidado em segundos ou inicie sessão para gerir os seus dispositivos existentes e o plano de suporte oficial.</value>
@@ -300,7 +303,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Nativo DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Desenvolva exclusivamente em UTC enquanto o sistema converte e exibe automaticamente as datas na zona horária local do utilizador.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -342,7 +345,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Introduza o seu código durante a configuração do AnduinOS 2 Pro ou em Acerca do AnduinOS—não é necessária uma conta Aiursoft para ativar ou para permanecer offline para sempre.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Introduza o seu código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS—não é necessária uma conta Aiursoft para ativar ou para permanecer offline para sempre.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
@@ -480,7 +483,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Aqui estão algumas das respostas que poderá estar à procura.</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>Eis o que os programadores da nossa comunidade têm a dizer.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -501,7 +504,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Como posso implementar a minha aplicação?</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Construí o Aiursoft Template porque estava cansado de configurar as mesmas pipelines de Autenticação, Registos e CI/CD para cada novo projeto empresarial. Isto não é apenas um modelo; é a cristalização das melhores práticas adquiridas ao longo de anos em ambientes de produção de alta concorrência. Permite-me que a minha equipa salte a configuração enfadonha e comece diretamente com a lógica de negócios.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -672,6 +675,9 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Configuração Docker e K8s otimizada</value>
   </data>
+  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
+    <value>Opcional: associar código e obter apoio</value>
+  </data>
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Organizar e Obter Suporte Oficial</value>
   </data>
@@ -762,6 +768,9 @@
   <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
     <value>Inicie sessão e adicione o seu código de ativação de 20 caracteres para o ligar com segurança à sua conta.</value>
   </data>
+  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
+    <value>Inicie sessão quando quiser para associar o seu código, dar nome aos PC, libertar vagas ao trocar de hardware e abrir pedidos de apoio oficial.</value>
+  </data>
   <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
     <value>Inicie sessão para ver os seus computadores, resgatar um novo código e verificar o estado do seu suporte oficial.</value>
   </data>
@@ -777,10 +786,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Substituições de Configuração Inteligente</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Modo escuro inteligente que se adapta às configurações do sistema do utilizador.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Modo escuro inteligente que se adapta automaticamente às definições do sistema do utilizador.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -795,8 +804,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Iniciar um novo projeto</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Comece com um único comando 'docker run'.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Comece com um único comando &apos;docker run&apos;.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Inicia sem qualquer configuração</value>
@@ -852,7 +861,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>A Filosofia</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>A base empresarial .NET definitiva e testada em produção. Da autenticação à IA, resolvemos as partes difíceis para que não tenha de o fazer.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -873,7 +882,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Campos com suporte a fuso horário</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Utilizado com confiança por aplicações em produção, incluindo AnduinOS, StatHub e Warp. Não partilhamos apenas este código; gerimos toda a nossa empresa com ele.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -936,7 +945,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Pode obter suporte da comunidade através do GitHub Discussions. Por favor, visite a nossa</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Precisará do .NET 10 SDK, npm e do seu IDE favorito, como o Visual Studio ou o JetBrains Rider. Pode encontrar o guia de configuração completo na nossa documentação.</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
@@ -945,7 +954,7 @@
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>Os Seus Ficheiros Continuam Sempre Seus</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Os utilizadores da sua empresa não precisam de registar-se repetidamente.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -972,13 +981,5 @@
   <data name="java.time API available" xml:space="preserve">
     <value>API java.time disponível</value>
   </data>
-  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
-    <value>Compre o AnduinOS 2 Pro de imediato com ou sem conta, ou associe o seu código de ativação existente para gerir todos os computadores ligados à sua conta.</value>
-  </data>
-  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
-    <value>Opcional: associar código e obter apoio</value>
-  </data>
-  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
-    <value>Inicie sessão quando quiser para associar o seu código, dar nome aos PC, libertar vagas ao trocar de hardware e abrir pedidos de apoio oficial.</value>
-  </data>
+
 </root>

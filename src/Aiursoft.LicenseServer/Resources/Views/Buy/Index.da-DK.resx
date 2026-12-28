@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktiver engang. Fungerer offline for evigt. Ingen telemetri, ingen vandmærker.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -41,17 +42,26 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>Aktivér én gang. Fungerer offline for evigt. Ingen telemetri, ingen vandmærker.</value>
   </data>
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>Har du allerede en kode? Log ind og tilknyt</value>
+  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>AnduinOS 2 Pro skrivebord forhåndsvisning</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS licenscenter</value>
   </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>Backupkode sendes til den e-mail, du indtaster ved betaling — tjek stavningen (adskilt fra PayPal-e-mail)</value>
+  </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Før du køber</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Køb AnduinOS 2 Pro</value>
+  </data>
+  <data name="Can&apos;t sign in or can&apos;t find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
+    <value>Kan du ikke logge ind eller finde din ordre? {0} eller skriv til {1} med dit transaktions-ID.</value>
   </data>
   <data name="Check Again" xml:space="preserve">
     <value>Tjek igen</value>
@@ -89,8 +99,8 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
-    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+    <value>Indtast denne kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj — der kræves ikke et Aiursoft-konto.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i aosver — der kræves ikke en Aiursoft-konto.</value>
@@ -98,8 +108,8 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i Om AnduinOS for en engangs online-aktivering; derefter forbliver dit system aktiveret offline uden baggrundstelemetri. Geninstallation på samme maskine genbruger dens eksisterende plads, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
-    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS' indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+    <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i AnduinOS&apos; indbyggede aktiveringsværktøj for en engangs online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udtjente enheder i Mine enheder.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Indtast din kode under opsætningen af AnduinOS 2 Pro eller i aosver for en engangso online aktivering; derefter forbliver dit system aktiveret offline med nul baggrundstelemetri. Hvis du geninstallerer på samme maskine, genbruges dens eksisterende slot, og hvis du skifter computer, kan du fjerne udmeldte enheder i Mine enheder.</value>
@@ -121,6 +131,12 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
     <value>Global fakturering, gældende lokale skatter og PDF-fakturaer håndteres af Paddle (Merchant of Record) og sendes sammen med din kvitterings-e-mail. For oplysninger om returret, lovbestemt fortrydelsesret og anmodninger (via paddle.net) henviser vi til vores {0}.</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>Gæsteordrer vises ikke automatisk på en konto — log ind og tilknyt denne kode når som helst for at administrere enheder eller oprette supportsager.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Har du en Aiursoft-konto? {0} for automatisk at knytte ordre og officiel support til kontoen — eller køb uden konto og tilknyt koden senere.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Hvordan håndteres fakturaer, skatter og refusioner?</value>
@@ -149,14 +165,26 @@
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Hold dine personlige filer private, selv hvis din laptop går tabt.</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Tilknyt kode og administrer enheder</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>Tilknyt en eksisterende kode</value>
+  </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Koblet til din Aiursoft-konto.</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Administrer enheder og support</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Flere muligheder. Samme frihed. Ekstra beskyttelse og officiel support til din daglige desktop.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>Mine enheder</value>
+  </data>
+  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
+    <value>Har du brug for hjælp til en ordre, faktura eller aktiveringskode?</value>
   </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Ingen konto kræves.</value>
@@ -190,6 +218,9 @@
   </data>
   <data name="Only" xml:space="preserve">
     <value>Kun</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Opret en billet om fakturering og konto</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox-testtilstand</value>
@@ -242,11 +273,23 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>Gem din aktiveringskode nu.</value>
+  </data>
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Se hvad der er inkluderet i Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Markér &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>Log ind først</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>Log ind eller tilknyt kode</value>
+  </data>
+  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Log ind for at oprette en billet om fakturering og konto</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>Logget ind som</value>
@@ -270,7 +313,7 @@
     <value>Test gæstecheckout (ubundet)</value>
   </data>
   <data name="Up to 7 Active PCs." xml:space="preserve">
-    <value>Op til 7 aktive PC'er.</value>
+    <value>Op til 7 aktive PC&apos;er.</value>
   </data>
   <data name="Up to 7 active computers" xml:space="preserve">
     <value>Op til 7 aktive computere</value>
@@ -296,46 +339,5 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
-    <value>Har du allerede en kode? Log ind og tilknyt</value>
-  </data>
-  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
-    <value>Backupkode sendes til den e-mail, du indtaster ved betaling — tjek stavningen (adskilt fra PayPal-e-mail)</value>
-  </data>
-  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
-    <value>Gæsteordrer vises ikke automatisk på en konto — log ind og tilknyt denne kode når som helst for at administrere enheder eller oprette supportsager.</value>
-  </data>
-  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
-    <value>Har du en Aiursoft-konto? {0} for automatisk at knytte ordre og officiel support til kontoen — eller køb uden konto og tilknyt koden senere.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Tilknyt kode og administrer enheder</value>
-  </data>
-  <data name="Link an existing code" xml:space="preserve">
-    <value>Tilknyt en eksisterende kode</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Administrer enheder og support</value>
-  </data>
-  <data name="Save your activation code now." xml:space="preserve">
-    <value>Gem din aktiveringskode nu.</value>
-  </data>
-  <data name="Sign in first" xml:space="preserve">
-    <value>Log ind først</value>
-  </data>
-  <data name="Sign in or Link Code" xml:space="preserve">
-    <value>Log ind eller tilknyt kode</value>
-  </data>
-  <data name="Can't sign in or can't find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
-    <value>Kan du ikke logge ind eller finde din ordre? {0} eller skriv til {1} med dit transaktions-ID.</value>
-  </data>
-  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
-    <value>Har du brug for hjælp til en ordre, faktura eller aktiveringskode?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Opret en billet om fakturering og konto</value>
-  </data>
-  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Log ind for at oprette en billet om fakturering og konto</value>
-  </data>
+
 </root>

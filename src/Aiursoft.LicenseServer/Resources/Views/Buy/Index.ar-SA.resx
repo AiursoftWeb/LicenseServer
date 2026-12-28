@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>فعّل مرة واحدة. يعمل دون اتصال للأبد. لا تتبع، ولا علامات مائية.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -41,17 +42,26 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>فعّل مرة واحدة. يعمل دون اتصال إلى الأبد. لا تتبع، لا علامات مائية.</value>
   </data>
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>هل لديك رمز بالفعل؟ سجّل الدخول واربطه</value>
+  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>معاينة سطح مكتب AnduinOS 2 Pro</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>مركز تراخيص AnduinOS</value>
   </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>يُرسل رمز احتياطي إلى البريد الإلكتروني الذي تدخله عند الدفع — تأكد من صحته (منفصل عن بريد PayPal)</value>
+  </data>
   <data name="Before you buy" xml:space="preserve">
     <value>قبل الشراء</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>شراء AnduinOS 2 Pro</value>
+  </data>
+  <data name="Can&apos;t sign in or can&apos;t find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
+    <value>لا يمكنك تسجيل الدخول أو العثور على طلبك؟ {0} أو راسل {1} مع معرّف المعاملة.</value>
   </data>
   <data name="Check Again" xml:space="preserve">
     <value>تحقق مرة أخرى</value>
@@ -89,7 +99,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» — لا يلزم وجود حساب Aiursoft.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS — لا يلزم وجود حساب Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -98,7 +108,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» للتفعيل عبر الإنترنت لمرة واحدة؛ وبعد ذلك يظل نظامك مفعّلًا دون اتصال بالإنترنت ودون أي قياس عن بُعد في الخلفية. إعادة التثبيت على نفس الجهاز تعيد استخدام خانته الحالية، وإذا غيّرت الحاسوب يمكنك إزالة الأجهزة القديمة من «أجهزتي».</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>أدخل رمزك أثناء إعداد AnduinOS 2 Pro أو داخل أداة التفعيل المدمجة في AnduinOS لتفعيل عبر الإنترنت مرة واحدة؛ بعد ذلك، يبقى نظامك مفعلاً دون اتصال بالإنترنت دون أي قياسات خلفية. عند إعادة التثبيت على نفس الجهاز، يُعاد استخدام الخانة الحالية له، وإذا قمت بتبديل الحواسيب يمكنك إزالة الأجهزة المتقادمة في أجهزتي.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -121,6 +131,12 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
     <value>تتولى Paddle (التاجر المسجل) الفوترة العالمية والضرائب المحلية المطبقة وفواتير PDF، وتُرسل مع بريد إيصال الدفع. للاطلاع على أهلية الاسترداد وحقوق الانسحاب القانونية وطلبات الاسترداد (عبر paddle.net)، يرجى مراجعة {0}.</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>لا تظهر طلبات الضيوف في الحساب تلقائيًا — سجّل الدخول واربط هذا الرمز في أي وقت لإدارة الأجهزة أو فتح تذاكر الدعم.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>هل لديك حساب Aiursoft؟ {0} لربط طلبك والدعم الرسمي تلقائيًا — أو اشترِ دون حساب واربط رمزك لاحقًا في أي وقت.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>كيف يتم التعامل مع الفواتير والضرائب والاسترداد؟</value>
@@ -149,14 +165,26 @@
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>حافظ على خصوصية ملفاتك الشخصية حتى إذا فقدت حاسوبك المحمول.</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>ربط الرمز وإدارة الأجهزة</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>ربط رمز حالي</value>
+  </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>مرتبط بحساب Aiursoft الخاص بك.</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>إدارة الأجهزة والدعم</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>إمكانات أكثر. نفس الحرية. حماية إضافية ودعم رسمي لسطح المكتب اليومي الخاص بك.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>أجهزتي</value>
+  </data>
+  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
+    <value>هل تحتاج مساعدة في طلب أو فاتورة أو رمز تفعيل؟</value>
   </data>
   <data name="No Account Required." xml:space="preserve">
     <value>لا يلزم إنشاء حساب.</value>
@@ -190,6 +218,9 @@
   </data>
   <data name="Only" xml:space="preserve">
     <value>فقط</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>فتح تذكرة فوترة وحساب</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>وضع اختبار Paddle Sandbox</value>
@@ -242,11 +273,23 @@
   <data name="Sandbox" xml:space="preserve">
     <value>بيئة الاختبار</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>احفظ رمز التفعيل الخاص بك الآن.</value>
+  </data>
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>تعرّف على ما يتضمنه إصدار Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>حدد &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>سجّل الدخول أولًا</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>تسجيل الدخول أو ربط رمز</value>
+  </data>
+  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>سجّل الدخول لفتح تذكرة فوترة وحساب</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>مسجّل الدخول باسم</value>
@@ -291,51 +334,10 @@
     <value>تم إصدار رمز التفعيل الخاص بك لـ AnduinOS 2 Pro!</value>
   </data>
   <data name="Your activation code appears right on this page seconds after payment, and a backup copy is emailed to your checkout email — refreshing or closing the page will not lose it. If you are signed in, it is also saved automatically under My Devices." xml:space="preserve">
-    <value>يظهر رمز التفعيل الخاص بك مباشرةً على هذه الصفحة بعد ثوانٍ من إتمام عملية الدفع، وتُرسل نسخة احتياطية إلى بريدك الإلكتروني المستخدم عند الدفع — لن يؤدي تحديث الصفحة أو إغلاقها إلى فقدانه. إذا كنت مسجلاً الدخول، فسيتم حفظه تلقائيًا أيضًا تحت "أجهزتي".</value>
+    <value>يظهر رمز التفعيل الخاص بك مباشرةً على هذه الصفحة بعد ثوانٍ من إتمام عملية الدفع، وتُرسل نسخة احتياطية إلى بريدك الإلكتروني المستخدم عند الدفع — لن يؤدي تحديث الصفحة أو إغلاقها إلى فقدانه. إذا كنت مسجلاً الدخول، فسيتم حفظه تلقائيًا أيضًا تحت &quot;أجهزتي&quot;.</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
-    <value>هل لديك رمز بالفعل؟ سجّل الدخول واربطه</value>
-  </data>
-  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
-    <value>يُرسل رمز احتياطي إلى البريد الإلكتروني الذي تدخله عند الدفع — تأكد من صحته (منفصل عن بريد PayPal)</value>
-  </data>
-  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
-    <value>لا تظهر طلبات الضيوف في الحساب تلقائيًا — سجّل الدخول واربط هذا الرمز في أي وقت لإدارة الأجهزة أو فتح تذاكر الدعم.</value>
-  </data>
-  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
-    <value>هل لديك حساب Aiursoft؟ {0} لربط طلبك والدعم الرسمي تلقائيًا — أو اشترِ دون حساب واربط رمزك لاحقًا في أي وقت.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>ربط الرمز وإدارة الأجهزة</value>
-  </data>
-  <data name="Link an existing code" xml:space="preserve">
-    <value>ربط رمز حالي</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>إدارة الأجهزة والدعم</value>
-  </data>
-  <data name="Save your activation code now." xml:space="preserve">
-    <value>احفظ رمز التفعيل الخاص بك الآن.</value>
-  </data>
-  <data name="Sign in first" xml:space="preserve">
-    <value>سجّل الدخول أولًا</value>
-  </data>
-  <data name="Sign in or Link Code" xml:space="preserve">
-    <value>تسجيل الدخول أو ربط رمز</value>
-  </data>
-  <data name="Can't sign in or can't find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
-    <value>لا يمكنك تسجيل الدخول أو العثور على طلبك؟ {0} أو راسل {1} مع معرّف المعاملة.</value>
-  </data>
-  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
-    <value>هل تحتاج مساعدة في طلب أو فاتورة أو رمز تفعيل؟</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>فتح تذكرة فوترة وحساب</value>
-  </data>
-  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>سجّل الدخول لفتح تذكرة فوترة وحساب</value>
-  </data>
+
 </root>

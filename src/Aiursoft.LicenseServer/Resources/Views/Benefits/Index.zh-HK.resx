@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>下載離線更新套件</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>下載最新的 .atgz 離線套件並複製至 USB 隨身碟，然後在 AnduinOS 內建的離線更新器中匯入即可。</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>已到期</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>下方列出所有 Pro 權益。隨時關聯現有啟用碼，即可解鎖裝置追蹤、官方支援工單與一鍵列印證書。</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>全磁碟加密與獨立復原環境</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x 系列永久有效</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>關聯啟用碼</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>關聯啟用碼並列印</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>關聯現有啟用碼</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>隨時在此入口網站綁定您的啟用碼，即可提交並追蹤官方技術支援工單。</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>救援中心指南</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>登入並關聯啟用碼</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>登入並關聯以列印</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>隨時登入並關聯啟用碼，即可檢視、儲存為 PDF 或列印你的官方證書。</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>在您啟用第一台電腦時自動開始計時。</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>個可用裝置名額</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>關聯啟用碼</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>關聯現有啟用碼</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>下方列出所有 Pro 權益。隨時關聯現有啟用碼，即可解鎖裝置追蹤、官方支援工單與一鍵列印證書。</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>關聯啟用碼並列印</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>登入並關聯啟用碼</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>登入並關聯以列印</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>隨時登入並關聯啟用碼，即可檢視、儲存為 PDF 或列印你的官方證書。</value>
-  </data>
+
 </root>

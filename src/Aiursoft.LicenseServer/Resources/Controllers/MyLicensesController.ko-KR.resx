@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Device name updated." xml:space="preserve">
+      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>활성화 코드가 계정에 연결되었습니다. 이제 기기와 공식 지원이 동기화됩니다.</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
     <value>기기 이름이 업데이트되었습니다.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -29,6 +32,9 @@
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>미리보기 코드는 AnduinOS 설치 중 또는 AnduinOS 정보에서 직접 입력할 수 있으며, 계정과 연결할 수 없습니다.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>이 활성화 코드는 환불되어 더 이상 연결할 수 없습니다.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>해당 활성화 코드는 아직 판매가 시작되지 않았습니다. 코드를 다시 확인하시거나 지원에 문의해 주세요.</value>
@@ -42,22 +48,17 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>이 활성화 코드는 더 이상 유효하지 않습니다.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>해당 활성화 코드를 찾을 수 없습니다. 오탈자가 있는지 확인한 후 다시 시도해 주세요.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
-    <value>해당 기기를 제거하지 못했습니다. 이미 제거되었을 수 있습니다.</value>
-  </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
-    <value>기기 이름을 업데이트하지 못했습니다. 다시 시도해 주세요.</value>
-  </data>
-  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
-    <value>활성화 코드가 계정에 연결되었습니다. 이제 기기와 공식 지원이 동기화됩니다.</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
-    <value>이 활성화 코드는 환불되어 더 이상 연결할 수 없습니다.</value>
-  </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>해당 활성화 코드를 연결하지 못했습니다. 다시 시도해 주세요.</value>
   </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>해당 기기를 제거하지 못했습니다. 이미 제거되었을 수 있습니다.</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>기기 이름을 업데이트하지 못했습니다. 다시 시도해 주세요.</value>
+  </data>
+
 </root>

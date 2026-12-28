@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Semua Perangkat</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Sudah diaktifkan di komputer Anda atau dibeli sebagai tamu? Masukkan kode aktivasi 20 karakter Anda untuk menautkannya ke akun ini — ini tidak memakan slot perangkat dan langsung menyinkronkan komputer aktif serta dukungan resmi Anda.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Sudah membeli AnduinOS 2 Pro atau mengaktifkannya di PC Anda, tetapi belum muncul di sini?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Beli AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>Tidak menemukan kode aktivasi atau pesanan Anda?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Batal</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>Selesai</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Hubungi dukungan penagihan</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Disalin</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Jelajahi AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Temukan kode 20 karakter Anda di email konfirmasi pembelian.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Dapatkan Bantuan</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Beri komputer ini nama yang akrab agar mudah Anda kenali.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Pembelian tamu tidak ditautkan secara otomatis. Masukkan kode aktivasi 20 karakter dari email pembelian untuk langsung menyinkronkan lisensi, komputer aktif, dan dukungan resmi Anda.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Perangkat Keras</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>Lisensi</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi yang Ada</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Kelola kode aktivasi AnduinOS 2 Pro Anda, cetak sertifikat, dan atur komputer yang terhubung ke setiap lisensi.</value>
   </data>
@@ -167,6 +191,9 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Belum Ada Komputer yang Diaktifkan</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Belum Ada Lisensi yang Ditautkan ke Akun Ini</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Belum Ada Pesanan</value>
@@ -185,6 +212,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Pembayaran online saat ini terhubung ke Paddle Sandbox untuk pengujian menyeluruh. Tidak ada uang sungguhan yang dibebankan, dan pesanan uji terisolasi dari catatan penagihan produksi.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Pembelian online saat masuk akan muncul di sini. Pembelian tamu yang ditautkan manual atau hadiah muncul di Lisensi Saya.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Riwayat Pesanan</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slot tersedia</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Sudah diaktifkan di komputer Anda atau dibeli sebagai tamu? Masukkan kode aktivasi 20 karakter Anda untuk menautkannya ke akun ini — ini tidak memakan slot perangkat dan langsung menyinkronkan komputer aktif serta dukungan resmi Anda.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Sudah membeli AnduinOS 2 Pro atau mengaktifkannya di PC Anda, tetapi belum muncul di sini?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Tidak menemukan kode aktivasi atau pesanan Anda?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Hubungi dukungan penagihan</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Temukan kode 20 karakter Anda di email konfirmasi pembelian.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Pembelian tamu tidak ditautkan secara otomatis. Masukkan kode aktivasi 20 karakter dari email pembelian untuk langsung menyinkronkan lisensi, komputer aktif, dan dukungan resmi Anda.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi yang Ada</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Belum Ada Lisensi yang Ditautkan ke Akun Ini</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Pembelian online saat masuk akan muncul di sini. Pembelian tamu yang ditautkan manual atau hadiah muncul di Lisensi Saya.</value>
-  </data>
+
 </root>

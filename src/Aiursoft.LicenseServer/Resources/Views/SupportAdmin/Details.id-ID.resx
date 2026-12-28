@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="AlertCenter Incident" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
     <value>Insiden AlertCenter</value>
   </data>
   <data name="Assign" xml:space="preserve">
@@ -32,6 +33,21 @@
   <data name="Back to Queue" xml:space="preserve">
     <value>Kembali ke Antrean</value>
   </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Tagihan &amp; Akun</value>
+  </data>
+  <data name="Billing &amp; Order Details" xml:space="preserve">
+    <value>Detail Tagihan &amp; Pesanan</value>
+  </data>
+  <data name="Billing Monthly Used" xml:space="preserve">
+    <value>Tagihan Bulan Ini Terpakai</value>
+  </data>
+  <data name="Billing Open" xml:space="preserve">
+    <value>Tiket Tagihan Terbuka</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>Email Pembayaran</value>
+  </data>
   <data name="Closed" xml:space="preserve">
     <value>Tutup</value>
   </data>
@@ -43,6 +59,9 @@
   </data>
   <data name="Customer &amp; Device" xml:space="preserve">
     <value>Pelanggan &amp; Perangkat</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>Petunjuk Perangkat / Kode</value>
   </data>
   <data name="Download Attachment" xml:space="preserve">
     <value>Unduh Lampiran</value>
@@ -59,6 +78,9 @@
   <data name="First Staff Reply" xml:space="preserve">
     <value>Balasan Staf Pertama</value>
   </data>
+  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
+    <value>Tetap sev3 (tanpa eskalasi otomatis)</value>
+  </data>
   <data name="In Progress" xml:space="preserve">
     <value>Sedang Diproses</value>
   </data>
@@ -74,8 +96,14 @@
   <data name="Last Synced" xml:space="preserve">
     <value>Sinkronisasi Terakhir</value>
   </data>
+  <data name="Look up in Commerce Admin" xml:space="preserve">
+    <value>Cari di Commerce Admin</value>
+  </data>
   <data name="Not synced" xml:space="preserve">
     <value>Tidak tersinkron</value>
+  </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>ID Pesanan / Transaksi</value>
   </data>
   <data name="Post Message" xml:space="preserve">
     <value>Kirim Pesan</value>
@@ -110,6 +138,9 @@
   <data name="System Version" xml:space="preserve">
     <value>Versi Sistem</value>
   </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Teknis</value>
+  </data>
   <data name="Unassigned" xml:space="preserve">
     <value>Tidak Ditugaskan</value>
   </data>
@@ -131,34 +162,5 @@
   <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
     <value>Tulis tanggapan Anda kepada pelanggan atau catatan internal staf...</value>
   </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Tagihan &amp; Akun</value>
-  </data>
-  <data name="Billing &amp; Order Details" xml:space="preserve">
-    <value>Detail Tagihan &amp; Pesanan</value>
-  </data>
-  <data name="Billing Monthly Used" xml:space="preserve">
-    <value>Tagihan Bulan Ini Terpakai</value>
-  </data>
-  <data name="Billing Open" xml:space="preserve">
-    <value>Tiket Tagihan Terbuka</value>
-  </data>
-  <data name="Checkout Email" xml:space="preserve">
-    <value>Email Pembayaran</value>
-  </data>
-  <data name="Device / Code Hint" xml:space="preserve">
-    <value>Petunjuk Perangkat / Kode</value>
-  </data>
-  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
-    <value>Tetap sev3 (tanpa eskalasi otomatis)</value>
-  </data>
-  <data name="Look up in Commerce Admin" xml:space="preserve">
-    <value>Cari di Commerce Admin</value>
-  </data>
-  <data name="Order / Transaction ID" xml:space="preserve">
-    <value>ID Pesanan / Transaksi</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Teknis</value>
-  </data>
+
 </root>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>L'anno inizia quando attivi il tuo primo PC.</value>
+    <value>L&apos;anno inizia quando attivi il tuo primo PC.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standard / anno</value>
@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Tutti i dispositivi</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Hai già attivato AnduinOS sul computer o acquistato come ospite? Inserisci il codice di attivazione di 20 caratteri per collegarlo a questo account: non consumerà alcuno slot dispositivo e sincronizzerà subito i computer attivati e il supporto ufficiale.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Hai già acquistato AnduinOS 2 Pro o lo hai attivato sul tuo PC, ma qui non compare nulla?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Acquista AnduinOS 2 Pro (29 $)</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>Non trovi il codice di attivazione o l&apos;ordine?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annulla</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>Completato</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contatta il supporto fatturazione</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Copiato</value>
@@ -103,16 +115,16 @@
     <value>Scarica ISO di AnduinOS 2</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
-    <value>Inserisci un codice di attivazione durante l'installazione di AnduinOS 2 Pro o nella sezione Informazioni su AnduinOS. Ogni computer attivato tra le tue licenze verrà visualizzato qui.</value>
+    <value>Inserisci un codice di attivazione durante l&apos;installazione di AnduinOS 2 Pro o nella sezione Informazioni su AnduinOS. Ogni computer attivato tra le tue licenze verrà visualizzato qui.</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in system settings. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Inserisci un codice di attivazione durante la configurazione di AnduinOS 2 Pro o nelle impostazioni di sistema. Ogni computer attivato tra le tue licenze verrà visualizzato qui.</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically." xml:space="preserve">
-    <value>Inserisci questo codice di attivazione durante l'installazione di AnduinOS 2 Pro o in Informazioni su AnduinOS. Il tuo computer verrà visualizzato qui automaticamente.</value>
+    <value>Inserisci questo codice di attivazione durante l&apos;installazione di AnduinOS 2 Pro o in Informazioni su AnduinOS. Il tuo computer verrà visualizzato qui automaticamente.</value>
   </data>
   <data name="Enter this activation code during AnduinOS 2 Pro setup or in system settings. Your computer will show up here automatically." xml:space="preserve">
-    <value>Inserisci questo codice di attivazione durante l'installazione di AnduinOS 2 Pro o nelle impostazioni di sistema. Il tuo computer verrà visualizzato qui automaticamente.</value>
+    <value>Inserisci questo codice di attivazione durante l&apos;installazione di AnduinOS 2 Pro o nelle impostazioni di sistema. Il tuo computer verrà visualizzato qui automaticamente.</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Scaduto</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Scopri AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Trovi il codice di 20 caratteri nell&apos;e-mail di conferma dell&apos;acquisto.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Ottieni assistenza</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Assegna a questo computer un nome descrittivo per poterlo riconoscere facilmente.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Gli acquisti come ospite non vengono collegati automaticamente. Inserisci il codice di attivazione di 20 caratteri ricevuto nell&apos;e-mail di acquisto per sincronizzare subito licenza, computer attivati e supporto ufficiale.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>Licenza</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Collega codice di attivazione</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Collega un codice di attivazione esistente</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Gestisci i tuoi codici di attivazione AnduinOS 2 Pro, stampa i certificati e organizza i computer collegati a ciascuna licenza.</value>
   </data>
@@ -163,10 +187,13 @@
     <value>Le mie licenze</value>
   </data>
   <data name="Need installation help?" xml:space="preserve">
-    <value>Serve aiuto per l'installazione?</value>
+    <value>Serve aiuto per l&apos;installazione?</value>
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Nessun computer attivato</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Nessuna licenza ancora collegata a questo account</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Nessun ordine al momento</value>
@@ -186,6 +213,9 @@
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Il checkout online è attualmente collegato a Paddle Sandbox per test end-to-end. Non viene addebitato denaro reale e gli ordini di test sono isolati dai record di fatturazione di produzione.</value>
   </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Gli acquisti online completati dopo l&apos;accesso compaiono qui. Gli acquisti come ospite collegati manualmente o ricevuti in regalo compaiono in Le mie licenze.</value>
+  </data>
   <data name="Order History" xml:space="preserve">
     <value>Cronologia ordini</value>
   </data>
@@ -202,22 +232,22 @@
     <value>Rimborsato parzialmente</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID." xml:space="preserve">
-    <value>Pagamento (__TX__) completato, ma la conferma sta richiedendo più tempo del previsto. Una volta emesso, il tuo codice verrà inviato anche via email a __EMAIL__ e l'aggiornamento della pagina non lo perderà. Puoi riprovare a verificare ora o contattare l'assistenza fornendo questo ID transazione.</value>
+    <value>Pagamento (__TX__) completato, ma la conferma sta richiedendo più tempo del previsto. Una volta emesso, il tuo codice verrà inviato anche via email a __EMAIL__ e l&apos;aggiornamento della pagina non lo perderà. Puoi riprovare a verificare ora o contattare l&apos;assistenza fornendo questo ID transazione.</value>
   </data>
   <data name="Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID." xml:space="preserve">
-    <value>Pagamento (__TX__) completato, ma la conferma sta richiedendo più tempo del previsto. Controlla la tua casella di posta elettronica a breve, riprova a verificare ora o contatta l'assistenza fornendo questo ID transazione.</value>
+    <value>Pagamento (__TX__) completato, ma la conferma sta richiedendo più tempo del previsto. Controlla la tua casella di posta elettronica a breve, riprova a verificare ora o contatta l&apos;assistenza fornendo questo ID transazione.</value>
   </data>
   <data name="Payment (__TX__) was recorded, but automatic license issuance requires review. Please retry shortly or contact support with this transaction ID." xml:space="preserve">
-    <value>Il pagamento (__TX__) è stato registrato, ma l'emissione automatica della licenza richiede una verifica. Riprova tra poco o contatta l'assistenza indicando questo ID transazione.</value>
+    <value>Il pagamento (__TX__) è stato registrato, ma l&apos;emissione automatica della licenza richiede una verifica. Riprova tra poco o contatta l&apos;assistenza indicando questo ID transazione.</value>
   </data>
   <data name="Payment completed. Waiting for confirmation..." xml:space="preserve">
     <value>Pagamento completato. In attesa di conferma...</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Pagamento ricevuto (__TX__). Emissione del codice di attivazione e invio di una copia via email a __EMAIL__. L'aggiornamento o la chiusura di questa pagina non comporterà la perdita del codice.</value>
+    <value>Pagamento ricevuto (__TX__). Emissione del codice di attivazione e invio di una copia via email a __EMAIL__. L&apos;aggiornamento o la chiusura di questa pagina non comporterà la perdita del codice.</value>
   </data>
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
-    <value>Pagamento ricevuto (__TX__). Stiamo emettendo il codice di attivazione e inviandone una copia via email all'indirizzo di checkout. Aggiornare o chiudere questa pagina non comporterà la perdita del codice.</value>
+    <value>Pagamento ricevuto (__TX__). Stiamo emettendo il codice di attivazione e inviandone una copia via email all&apos;indirizzo di checkout. Aggiornare o chiudere questa pagina non comporterà la perdita del codice.</value>
   </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Vantaggi Pro</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slot disponibili</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Hai già attivato AnduinOS sul computer o acquistato come ospite? Inserisci il codice di attivazione di 20 caratteri per collegarlo a questo account: non consumerà alcuno slot dispositivo e sincronizzerà subito i computer attivati e il supporto ufficiale.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Hai già acquistato AnduinOS 2 Pro o lo hai attivato sul tuo PC, ma qui non compare nulla?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Non trovi il codice di attivazione o l'ordine?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Contatta il supporto fatturazione</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Trovi il codice di 20 caratteri nell'e-mail di conferma dell'acquisto.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Gli acquisti come ospite non vengono collegati automaticamente. Inserisci il codice di attivazione di 20 caratteri ricevuto nell'e-mail di acquisto per sincronizzare subito licenza, computer attivati e supporto ufficiale.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Collega codice di attivazione</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Collega un codice di attivazione esistente</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Nessuna licenza ancora collegata a questo account</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Gli acquisti online completati dopo l'accesso compaiono qui. Gli acquisti come ospite collegati manualmente o ricevuti in regalo compaiono in Le mie licenze.</value>
-  </data>
+
 </root>

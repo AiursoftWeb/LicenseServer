@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Все устройства</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Уже активировали на компьютере или купили как гость? Введите 20-значный код активации, чтобы привязать его к этому аккаунту — слот устройства не расходуется, а ваши активированные компьютеры и официальная поддержка синхронизируются сразу.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Уже купили AnduinOS 2 Pro или активировали на ПК, но здесь ничего нет?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Купить AnduinOS 2 Pro (29 $)</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>Не удаётся найти код активации или заказ?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>Завершён</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Связаться с поддержкой по оплате</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Скопировано</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Узнать об AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Найдите 20-значный код в письме с подтверждением покупки.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Получить помощь</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Задайте этому компьютеру понятное имя, чтобы легко узнавать его в списке.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Гостевые покупки не привязываются автоматически. Введите 20-значный код активации из письма о заказе, чтобы сразу синхронизировать лицензию, активированные компьютеры и официальную поддержку.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Аппаратное обеспечение</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>Лицензия</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Привязать код активации</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Привязать существующий код активации</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Управляйте кодами активации AnduinOS 2 Pro, печатайте сертификаты и организуйте компьютеры, связанные с каждой лицензией.</value>
   </data>
@@ -167,6 +191,9 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Компьютеры ещё не активированы</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>К этому аккаунту ещё не привязано ни одной лицензии</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Заказов пока нет</value>
@@ -185,6 +212,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Онлайн-оплата в настоящее время подключена к Paddle Sandbox для сквозного тестирования. Реальные средства не списываются, а тестовые заказы изолированы от производственных записей об оплате.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Онлайн-покупки, совершённые после входа, отображаются здесь. Гостевые покупки, привязанные вручную, и подарки находятся в разделе «Мои лицензии».</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>История заказов</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>Доступно {0} слотов</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Уже активировали на компьютере или купили как гость? Введите 20-значный код активации, чтобы привязать его к этому аккаунту — слот устройства не расходуется, а ваши активированные компьютеры и официальная поддержка синхронизируются сразу.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Уже купили AnduinOS 2 Pro или активировали на ПК, но здесь ничего нет?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Не удаётся найти код активации или заказ?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Связаться с поддержкой по оплате</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Найдите 20-значный код в письме с подтверждением покупки.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Гостевые покупки не привязываются автоматически. Введите 20-значный код активации из письма о заказе, чтобы сразу синхронизировать лицензию, активированные компьютеры и официальную поддержку.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Привязать код активации</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Привязать существующий код активации</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>К этому аккаунту ещё не привязано ни одной лицензии</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Онлайн-покупки, совершённые после входа, отображаются здесь. Гостевые покупки, привязанные вручную, и подарки находятся в разделе «Мои лицензии».</value>
-  </data>
+
 </root>

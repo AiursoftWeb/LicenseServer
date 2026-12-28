@@ -72,7 +72,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Template on ratkaiseva valintamme yritysprojekteihin! Se on rakennettu kehittäjille ja on kevyt mutta tehokas. Voimme ohittaa kaiken valmiin koodin todennukseen ja käyttäjien hallintaan.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -147,7 +147,7 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Taustatehtävien käsittely</value>
   </data>
-  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
     <value>Pelkät kehykset tarjoavat vasaran ja naulat, kun taas Aiursoft Template toimittaa valmiin, heti muuttovalmiin kodin. Kunnioitamme erinomaisia kehyksiä kuten ASP.NET, Spring Boot ja Django, mutta tiedämme, että vuonna {0} sinun ei pitäisi käyttää viikkoa kirjautumisjärjestelmien kirjoittamiseen, CI/CD:n konfigurointiin tai OIDC:n kanssa painimiseen.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
@@ -212,6 +212,9 @@
   </data>
   <data name="Buy AnduinOS 2 Pro directly online to receive your 20-character activation code on-screen and by email immediately." xml:space="preserve">
     <value>Osta AnduinOS 2 Pro suoraan verkosta ja saat 20 merkin aktivointikoodin välittömästi näytölle ja sähköpostiisi.</value>
+  </data>
+  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
+    <value>Osta AnduinOS 2 Pro heti tilillä tai ilman, tai liitä olemassa oleva aktivointikoodisi hallitaksesi kaikkia tiliisi yhdistettyjä tietokoneita.</value>
   </data>
   <data name="Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan." xml:space="preserve">
     <value>Osta suoraan vieraana sekunneissa tai kirjaudu sisään hallitaksesi olemassa olevia laitteitasi ja virallista tukisuunnitelmaasi.</value>
@@ -300,7 +303,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps-ystävällinen</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Kehitä yksinomaan UTC-ajassa, samalla kun järjestelmä muuntaa ja näyttää päivämäärät automaattisesti käyttäjän paikallisella aikavyöhykkeellä.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -342,7 +345,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Syötä koodisi AnduinOS 2 Pro -asennuksen aikana tai kohdassa Tietoja AnduinOSista — aktivoimiseen ei tarvita Aiursoft-tiliä, ja aktivoinnin jälkeen laite toimii pysyvästi offline-tilassa.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Syötä koodisi AnduinOS 2 Pro -asennuksen aikana tai AnduinOS:n sisäänrakennetussa aktivointityökalussa—Aiursoft-tiliä ei tarvita aktivoimiseen tai pysymiseen poissa verkosta ikuisesti.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
@@ -480,7 +483,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Tässä on joitain vastauksia, joita saatat etsiä.</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>Tässä on mitä yhteisömme kehittäjät sanovat.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -501,7 +504,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Kuinka otan sovellukseni käyttöön?</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Loin Aiursoft Templaten, koska olin kyllästynyt määrittämään samat Auth-, Log- ja CI/CD-putket jokaiselle uudelle yritysprojektille. Tämä ei ole vain malli; se on kiteytettyjä parhaita käytäntöjä vuosien korkean samanaikaisuuden tuotantoympäristöistä. Sen ansiosta tiimini voi ohittaa tylsän asennuksen ja siirtyä suoraan liiketoimintalogiikkaan.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -672,6 +675,9 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimoitu Docker &amp; K8s-konfiguraatio</value>
   </data>
+  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
+    <value>Valinnainen: liitä koodi ja saa tukea</value>
+  </data>
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Järjestele ja hanki virallinen tuki</value>
   </data>
@@ -762,6 +768,9 @@
   <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
     <value>Kirjaudu sisään ja lisää 20 merkin aktivointikoodi yhdistääksesi sen turvallisesti tilisi kanssa.</value>
   </data>
+  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
+    <value>Kirjaudu sisään milloin tahansa liittääksesi koodisi, nimetäksesi tietokoneet, vapauttaaksesi paikkoja laitteiston vaihtuessa ja avataksesi tukipyyntöjä.</value>
+  </data>
   <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
     <value>Kirjaudu sisään nähdäksesi tietokoneesi, lunastaaksesi uuden koodin ja tarkattaaksesi virallisen tukitilasi.</value>
   </data>
@@ -777,10 +786,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Älykäs asetusten ohjaus</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Älykäs pimeä tila, joka sopeutuu käyttäjän järjestelmän asetuksiin.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Älykäs tumma tila, joka mukautuu automaattisesti käyttäjän järjestelmäasetuksiin.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -795,8 +804,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Aloita uusi projekti</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Aloita yhdellä 'docker run'-komennolla.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Aloita yhdellä &apos;docker run&apos;-komennolla.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Käynnistyy ilman minkäänlaista konfiguraatiota</value>
@@ -852,7 +861,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Filosofia</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>Kattava, tuotannossa koeteltu .NET-yritysperusta. Tunnistautumisesta tekoälyyn – olemme ratkaisseet vaikeat osat puolestasi.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -873,7 +882,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>Aikavyöhyketietoiset kentät</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Luotettu tuotantotasoisissa sovelluksissa, kuten AnduinOS, StatHub ja Warp. Emme vain jakaneet tätä koodia; käytämme sitä koko liiketoimintamme käynnistämiseen.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -936,7 +945,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Saat yhteisötukea GitHub Discussionsin kautta. Käy meidän</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Tarvitset .NET 10 SDK:n, npm:n ja suosikki-IDE:si, kuten Visual Studion tai JetBrains Riderin. Löydät täydellisen asennusoppaan dokumentaatiostamme.</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
@@ -945,7 +954,7 @@
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>Tiedostosi pysyvät aina sinun</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Yrityksen käyttäjien ei tarvitse rekisteröityä uudelleen.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -972,13 +981,5 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API käytettävissä</value>
   </data>
-  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
-    <value>Osta AnduinOS 2 Pro heti tilillä tai ilman, tai liitä olemassa oleva aktivointikoodisi hallitaksesi kaikkia tiliisi yhdistettyjä tietokoneita.</value>
-  </data>
-  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
-    <value>Valinnainen: liitä koodi ja saa tukea</value>
-  </data>
-  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
-    <value>Kirjaudu sisään milloin tahansa liittääksesi koodisi, nimetäksesi tietokoneet, vapauttaaksesi paikkoja laitteiston vaihtuessa ja avataksesi tukipyyntöjä.</value>
-  </data>
+
 </root>

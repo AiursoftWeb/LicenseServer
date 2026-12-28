@@ -1,33 +1,55 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="Action" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
     <value>Akcija</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>Aktivno</value>
+  </data>
+  <data name="Already purchased AnduinOS 2 Pro or can&apos;t find your order?" xml:space="preserve">
+    <value>Već ste kupili AnduinOS 2 Pro ili ne možete pronaći narudžbu?</value>
   </data>
   <data name="Auto-escalates if unanswered for" xml:space="preserve">
     <value>Automatski se eskalira ako ne odgovori u roku od</value>
   </data>
   <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
     <value>Automatski se eskalira na najviši prioritet ako ne odgovori u roku od</value>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Dostupno</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Naplata i račun</value>
+  </data>
+  <data name="Billing &amp; Account Support" xml:space="preserve">
+    <value>Podrška za naplatu i račun</value>
+  </data>
+  <data name="Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Zahtjev za naplatu i račun</value>
+  </data>
+  <data name="Billing &amp; Account Tickets" xml:space="preserve">
+    <value>Zahtjevi za naplatu i račun</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategorija</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Zatvoreno</value>
@@ -38,6 +60,12 @@
   <data name="Device" xml:space="preserve">
     <value>Uređaj</value>
   </data>
+  <data name="Device / Reference" xml:space="preserve">
+    <value>Uređaj / referenca</value>
+  </data>
+  <data name="Expired on" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
     <value>Za blokirajuće probleme. Automatski se prioritetizira ako ne bude odgovoreno nakon {0} sati.</value>
   </data>
@@ -47,11 +75,29 @@
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Idi na Moje licence</value>
   </data>
+  <data name="How can we help you today?" xml:space="preserve">
+    <value>Kako vam možemo pomoći danas?</value>
+  </data>
   <data name="In Progress" xml:space="preserve">
     <value>U tijeku</value>
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Zadnje ažuriranje</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Poveži postojeći aktivacijski kod</value>
+  </data>
+  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
+    <value>Povežite aktivacijski kod AnduinOS 2 Pro za otključavanje službene podrške.</value>
+  </data>
+  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
+    <value>Povežite svoj 20-znakovni aktivacijski kod kako biste otključali Pro tehničku podršku — ili otvorite zahtjev za naplatu i račun ako ste izgubili kod, pogriješili e-poštu ili trebate račun.</value>
+  </data>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Povežite svoj aktivacijski kod AnduinOS 2 Pro za otključavanje 4 hitna i 25 standardnih službenih zahtjeva podrške godišnje.</value>
+  </data>
+  <data name="Monthly allowance" xml:space="preserve">
+    <value>Mjesečna kvota</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Moje licence</value>
@@ -62,8 +108,14 @@
   <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
     <value>Trebate li pomoć s instalacijom, aktivacijom, kompatibilnošću hardvera ili rješavanjem problema s AnduinOS 2 Pro? Otvorite zahtjev bilo kada.</value>
   </data>
+  <data name="New Billing / Account Ticket" xml:space="preserve">
+    <value>Novi zahtjev za naplatu/račun</value>
+  </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Novi zahtjev za podršku</value>
+  </data>
+  <data name="New Technical Ticket" xml:space="preserve">
+    <value>Novi tehnički zahtjev</value>
   </data>
   <data name="No Support Tickets Yet" xml:space="preserve">
     <value>Još nema zahtjeva za podršku</value>
@@ -77,11 +129,23 @@
   <data name="Official Support Status" xml:space="preserve">
     <value>Status službene podrške</value>
   </data>
+  <data name="Official Technical Support" xml:space="preserve">
+    <value>Službena tehnička podrška</value>
+  </data>
   <data name="Open (Awaiting Support)" xml:space="preserve">
     <value>Otvoreno (čeka podršku)</value>
   </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Otvori zahtjev za naplatu i račun</value>
+  </data>
+  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
+    <value>Otvoreno: {0} / {1} maks. · Obnavlja se mjesečno.</value>
+  </data>
   <data name="Priority" xml:space="preserve">
     <value>Prioritet</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Obnavlja se</value>
   </data>
   <data name="Resolved" xml:space="preserve">
     <value>Riješeno</value>
@@ -91,6 +155,9 @@
   </data>
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Standardna kvota (Trenutna godina)</value>
+  </data>
+  <data name="Standard Technical Left" xml:space="preserve">
+    <value>Preostalo standardnih tehničkih</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
     <value>Preostalo standardnih zahtjeva</value>
@@ -104,6 +171,12 @@
   <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
     <value>Pošaljite službene zahtjeve za podršku za AnduinOS 2 Pro, učitajte dijagnostičke dnevnike i pratite odgovore našeg inženjerskog tima.</value>
   </data>
+  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
+    <value>Pošaljite tehničke zahtjeve za AnduinOS 2 Pro ili otvorite zahtjev za naplatu i račun za narudžbe, aktivacijske kodove i račune.</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Tehnički</value>
+  </data>
   <data name="Ticket" xml:space="preserve">
     <value>Tiket</value>
   </data>
@@ -113,11 +186,17 @@
   <data name="Ticket allowance renews" xml:space="preserve">
     <value>Dopuštenje za tikete se obnavlja</value>
   </data>
+  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Do {0} otvorenih zahtjeva istovremeno · Besplatno za narudžbe, izgubljene kodove i račune.</value>
+  </data>
   <data name="Urgent" xml:space="preserve">
     <value>Hitno</value>
   </data>
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Hitna kvota (Trenutna godina)</value>
+  </data>
+  <data name="Urgent Technical Left" xml:space="preserve">
+    <value>Preostalo hitnih tehničkih</value>
   </data>
   <data name="Urgent Tickets Left" xml:space="preserve">
     <value>Preostalo hitnih zahtjeva</value>
@@ -134,85 +213,8 @@
   <data name="left" xml:space="preserve">
     <value>preostalo</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
-    <value>Povežite aktivacijski kod AnduinOS 2 Pro za otključavanje službene podrške.</value>
-  </data>
-  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
-    <value>Povežite svoj aktivacijski kod AnduinOS 2 Pro za otključavanje 4 hitna i 25 standardnih službenih zahtjeva podrške godišnje.</value>
-  </data>
-  <data name="Already purchased AnduinOS 2 Pro or can't find your order?" xml:space="preserve">
-    <value>Već ste kupili AnduinOS 2 Pro ili ne možete pronaći narudžbu?</value>
-  </data>
-  <data name="Available" xml:space="preserve">
-    <value>Dostupno</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Naplata i račun</value>
-  </data>
-  <data name="Billing &amp; Account Support" xml:space="preserve">
-    <value>Podrška za naplatu i račun</value>
-  </data>
-  <data name="Billing &amp; Account Tickets" xml:space="preserve">
-    <value>Zahtjevi za naplatu i račun</value>
-  </data>
-  <data name="Category" xml:space="preserve">
-    <value>Kategorija</value>
-  </data>
-  <data name="Device / Reference" xml:space="preserve">
-    <value>Uređaj / referenca</value>
-  </data>
-  <data name="Expired on" xml:space="preserve">
-    <value>Isteklo</value>
-  </data>
-  <data name="How can we help you today?" xml:space="preserve">
-    <value>Kako vam možemo pomoći danas?</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Poveži postojeći aktivacijski kod</value>
-  </data>
-  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
-    <value>Povežite svoj 20-znakovni aktivacijski kod kako biste otključali Pro tehničku podršku — ili otvorite zahtjev za naplatu i račun ako ste izgubili kod, pogriješili e-poštu ili trebate račun.</value>
-  </data>
-  <data name="Monthly allowance" xml:space="preserve">
-    <value>Mjesečna kvota</value>
-  </data>
-  <data name="New Billing / Account Ticket" xml:space="preserve">
-    <value>Novi zahtjev za naplatu/račun</value>
-  </data>
-  <data name="Official Technical Support" xml:space="preserve">
-    <value>Službena tehnička podrška</value>
-  </data>
-  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Otvori zahtjev za naplatu i račun</value>
-  </data>
-  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
-    <value>Otvoreno: {0} / {1} maks. · Obnavlja se mjesečno.</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Obnavlja se</value>
-  </data>
-  <data name="Standard Technical Left" xml:space="preserve">
-    <value>Preostalo standardnih tehničkih</value>
-  </data>
-  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
-    <value>Pošaljite tehničke zahtjeve za AnduinOS 2 Pro ili otvorite zahtjev za naplatu i račun za narudžbe, aktivacijske kodove i račune.</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Tehnički</value>
-  </data>
-  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Do {0} otvorenih zahtjeva istovremeno · Besplatno za narudžbe, izgubljene kodove i račune.</value>
-  </data>
-  <data name="Urgent Technical Left" xml:space="preserve">
-    <value>Preostalo hitnih tehničkih</value>
-  </data>
   <data name="left this month" xml:space="preserve">
     <value>preostalo ovaj mjesec</value>
   </data>
-  <data name="Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Zahtjev za naplatu i račun</value>
-  </data>
-  <data name="New Technical Ticket" xml:space="preserve">
-    <value>Novi tehnički zahtjev</value>
-  </data>
+
 </root>

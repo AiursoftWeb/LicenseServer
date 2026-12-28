@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Transferir pacotes de atualização offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Transfira o pacote .atgz mais recente, copie-o para uma pen USB e importe-o no Offline Updater integrado do AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Expirado</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Explore todos os benefícios Pro abaixo. Associe um código de ativação existente a qualquer momento para desbloquear acompanhamento de dispositivos, pedidos de apoio oficial e impressão do certificado num clique.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Encriptação de disco completo e recuperação</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Vitalícia para AnduinOS 2.x</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Associar código de ativação</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Associar código para imprimir</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Associar código de ativação existente</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Associe o seu código de ativação neste portal a qualquer momento para submeter e acompanhar pedidos de suporte oficial.</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guia do Rescue Center</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Iniciar sessão e associar código</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Iniciar sessão e associar para imprimir</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Inicie sessão e associe o seu código a qualquer momento para ver, guardar em PDF ou imprimir o certificado.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Começa automaticamente quando ativa o seu primeiro PC.</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>lugares de dispositivo disponíveis</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Associar código de ativação</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Associar código de ativação existente</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Explore todos os benefícios Pro abaixo. Associe um código de ativação existente a qualquer momento para desbloquear acompanhamento de dispositivos, pedidos de apoio oficial e impressão do certificado num clique.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Associar código para imprimir</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Iniciar sessão e associar código</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Iniciar sessão e associar para imprimir</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Inicie sessão e associe o seu código a qualquer momento para ver, guardar em PDF ou imprimir o certificado.</value>
-  </data>
+
 </root>

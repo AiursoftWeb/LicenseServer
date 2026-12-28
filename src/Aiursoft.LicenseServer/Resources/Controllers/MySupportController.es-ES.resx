@@ -1,24 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
+    <value>Se necesita un plan de soporte activo de AnduinOS 2 Pro para abrir tickets técnicos. Aun así puedes enviar un ticket de Facturación y cuenta.</value>
+  </data>
+  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
+    <value>El correo electrónico de compra no puede superar los 256 caracteres.</value>
+  </data>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>La descripción no puede superar los 8000 caracteres.</value>
+  </data>
+  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
+    <value>El ID del dispositivo o pista del código no puede superar los 64 caracteres.</value>
+  </data>
+  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
+    <value>El ID de pedido o transacción no puede superar los 128 caracteres.</value>
   </data>
   <data name="Please describe the issue you are experiencing." xml:space="preserve">
     <value>Describe el problema que estás experimentando.</value>
@@ -28,6 +41,12 @@
   </data>
   <data name="Please enter a subject for your request." xml:space="preserve">
     <value>Introduce un asunto para tu solicitud.</value>
+  </data>
+  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
+    <value>Introduce una dirección de correo válida de compra o PayPal.</value>
+  </data>
+  <data name="Please select a valid ticket category." xml:space="preserve">
+    <value>Selecciona una categoría de ticket válida.</value>
   </data>
   <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
     <value>El mensaje de respuesta no puede superar los 8000 caracteres.</value>
@@ -56,8 +75,14 @@
   <data name="Ticket marked as resolved." xml:space="preserve">
     <value>Ticket marcado como resuelto.</value>
   </data>
-  <data name="We couldn't find your uploaded attachment. Please upload it again." xml:space="preserve">
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
     <value>No hemos podido encontrar el adjunto que has subido. Por favor, vuelve a subirlo.</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Ya tienes {0} tickets de facturación y cuenta abiertos. Responde en uno existente o espera a que se resuelva.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Has usado los {0} tickets de facturación y cuenta de este mes. Tu cupo se reinicia el día 1 del próximo mes.</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
     <value>Has utilizado los {0} tickets de soporte estándar de tu año de soporte actual.</value>
@@ -71,28 +96,5 @@
   <data name="Your request has been completed." xml:space="preserve">
     <value>Tu solicitud se ha completado.</value>
   </data>
-  <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
-    <value>Se necesita un plan de soporte activo de AnduinOS 2 Pro para abrir tickets técnicos. Aun así puedes enviar un ticket de Facturación y cuenta.</value>
-  </data>
-  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
-    <value>El correo electrónico de compra no puede superar los 256 caracteres.</value>
-  </data>
-  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
-    <value>El ID del dispositivo o pista del código no puede superar los 64 caracteres.</value>
-  </data>
-  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
-    <value>El ID de pedido o transacción no puede superar los 128 caracteres.</value>
-  </data>
-  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
-    <value>Introduce una dirección de correo válida de compra o PayPal.</value>
-  </data>
-  <data name="Please select a valid ticket category." xml:space="preserve">
-    <value>Selecciona una categoría de ticket válida.</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Ya tienes {0} tickets de facturación y cuenta abiertos. Responde en uno existente o espera a que se resuelva.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Has usado los {0} tickets de facturación y cuenta de este mes. Tu cupo se reinicia el día 1 del próximo mes.</value>
-  </data>
+
 </root>

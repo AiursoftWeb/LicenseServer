@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Όλες οι Συσκευές</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Έχετε ήδη κάνει ενεργοποίηση στον υπολογιστή σας ή αγοράσατε ως επισκέπτης; Εισαγάγετε τον κωδικό ενεργοποίησης 20 χαρακτήρων για να τον συνδέσετε με αυτόν τον λογαριασμό — δεν καταναλώνεται θέση συσκευής και οι υπολογιστές σας μαζί με την επίσημη υποστήριξη συγχρονίζονται αμέσως.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Αγοράσατε ήδη το AnduinOS 2 Pro ή το ενεργοποιήσατε στον υπολογιστή σας, αλλά δεν εμφανίζεται τίποτα εδώ;</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Αγορά AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>Δεν βρίσκετε τον κωδικό ενεργοποίησης ή την παραγγελία σας;</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>Ολοκληρώθηκε</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Επικοινωνήστε με την υποστήριξη χρεώσεων</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Αντιγράφηκε</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Εξερευνήστε το AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Βρείτε τον κωδικό 20 χαρακτήρων στο email επιβεβαίωσης αγοράς.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Λάβετε βοήθεια</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Δώστε σε αυτόν τον υπολογιστή ένα αναγνωρίσιμο όνομα για να τον ξεχωρίζετε εύκολα.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Οι αγορές ως επισκέπτης δεν συνδέονται αυτόματα. Εισαγάγετε τον κωδικό ενεργοποίησης 20 χαρακτήρων από το email αγοράς για να συγχρονίσετε αμέσως την άδεια, τους υπολογιστές και την επίσημη υποστήριξη.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Υλικό</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>Άδεια</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Σύνδεση κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Διαχειριστείτε τους κωδικούς ενεργοποίησης AnduinOS 2 Pro, εκτυπώστε πιστοποιητικά και οργανώστε τους υπολογιστές που συνδέονται με κάθε άδεια.</value>
   </data>
@@ -167,6 +191,9 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Δεν έχει ενεργοποιηθεί ακόμα καμία συσκευή</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Δεν έχουν συνδεθεί ακόμη άδειες σε αυτόν τον λογαριασμό</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Καμία παραγγελία ακόμα</value>
@@ -185,6 +212,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Η online πληρωμή είναι αυτή τη στιγμή συνδεδεμένη με το Paddle Sandbox για δοκιμές από άκρο σε άκρο. Δεν χρεώνεται πραγματικό χρήμα και οι δοκιμαστικές παραγγελίες είναι απομονωμένες από τα αρχεία χρεώσεων παραγωγής.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Οι ηλεκτρονικές αγορές που γίνονται όσο είστε συνδεδεμένοι εμφανίζονται εδώ. Οι αγορές επισκέπτη που συνδέθηκαν χειροκίνητα ή τα δώρα εμφανίζονται στις Άδειές μου.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Ιστορικό Παραγγελιών</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>Διαθέσιμες θέσεις: {0}</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Έχετε ήδη κάνει ενεργοποίηση στον υπολογιστή σας ή αγοράσατε ως επισκέπτης; Εισαγάγετε τον κωδικό ενεργοποίησης 20 χαρακτήρων για να τον συνδέσετε με αυτόν τον λογαριασμό — δεν καταναλώνεται θέση συσκευής και οι υπολογιστές σας μαζί με την επίσημη υποστήριξη συγχρονίζονται αμέσως.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Αγοράσατε ήδη το AnduinOS 2 Pro ή το ενεργοποιήσατε στον υπολογιστή σας, αλλά δεν εμφανίζεται τίποτα εδώ;</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Δεν βρίσκετε τον κωδικό ενεργοποίησης ή την παραγγελία σας;</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Επικοινωνήστε με την υποστήριξη χρεώσεων</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Βρείτε τον κωδικό 20 χαρακτήρων στο email επιβεβαίωσης αγοράς.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Οι αγορές ως επισκέπτης δεν συνδέονται αυτόματα. Εισαγάγετε τον κωδικό ενεργοποίησης 20 χαρακτήρων από το email αγοράς για να συγχρονίσετε αμέσως την άδεια, τους υπολογιστές και την επίσημη υποστήριξη.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Σύνδεση κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Δεν έχουν συνδεθεί ακόμη άδειες σε αυτόν τον λογαριασμό</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Οι ηλεκτρονικές αγορές που γίνονται όσο είστε συνδεδεμένοι εμφανίζονται εδώ. Οι αγορές επισκέπτη που συνδέθηκαν χειροκίνητα ή τα δώρα εμφανίζονται στις Άδειές μου.</value>
-  </data>
+
 </root>
