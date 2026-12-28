@@ -135,6 +135,12 @@
   <data name="Expired" xml:space="preserve">
     <value>期限切れ</value>
   </data>
+  <data name="Explore Pro Benefits" xml:space="preserve">
+    <value>Pro 特典を見る</value>
+  </data>
+  <data name="Explore everything included with AnduinOS 2 Pro — practical guides, downloads, official support, and more." xml:space="preserve">
+    <value>AnduinOS 2 Pro に含まれるすべての特典を確認 — 実践ガイド、ダウンロード、公式サポートなど。</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>自動アバターの圧縮とプライバシー保護機能を備えた内蔵ファイル管理システムを搭載しています。</value>
   </data>
@@ -207,8 +213,14 @@
   <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
     <value>PCでAnduinOSの「About」を開き、コードを入力してアクティベートしてください。</value>
   </data>
+  <data name="Open your Pro Benefits center for quick-start guides, downloads, official support, and your printable certificate." xml:space="preserve">
+    <value>Pro 特典センターを開くと、クイックガイド、ダウンロード、公式サポート、印刷可能な証明書へすぐにアクセスできます。</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect連携</value>
+  </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>Pro 特典</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC認可</value>
@@ -218,6 +230,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>最初のコンピューターへの準備完了</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>初回アクティベーションで開始</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>アクティベーションコードを適用</value>
@@ -291,6 +306,9 @@
   <data name="View All &amp; Manage" xml:space="preserve">
     <value>すべて表示して管理</value>
   </data>
+  <data name="View My Pro Benefits" xml:space="preserve">
+    <value>マイ Pro 特典を表示</value>
+  </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>仮想マシン</value>
   </data>
@@ -309,6 +327,9 @@
   <data name="Your Devices" xml:space="preserve">
     <value>お使いのデバイス</value>
   </data>
+  <data name="Your Pro Benefits Are Unlocked" xml:space="preserve">
+    <value>Pro 特典がすべて有効になっています</value>
+  </data>
   <data name="days left" xml:space="preserve">
     <value>日残り</value>
   </data>
@@ -316,25 +337,4 @@
     <value>台の空きデバイススロット</value>
   </data>
 
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>Pro 特典</value>
-  </data>
-  <data name="Explore Pro Benefits" xml:space="preserve">
-    <value>Pro 特典を見る</value>
-  </data>
-  <data name="Your Pro Benefits Are Unlocked" xml:space="preserve">
-    <value>Pro 特典がすべて有効になっています</value>
-  </data>
-<data name="View My Pro Benefits" xml:space="preserve">
-    <value>マイ Pro 特典を表示</value>
-  </data>
-<data name="Ready on First Activation" xml:space="preserve">
-    <value>初回アクティベーションで開始</value>
-  </data>
-  <data name="Open your Pro Benefits center for quick-start guides, downloads, official support, and your printable certificate." xml:space="preserve">
-    <value>Pro 特典センターを開くと、クイックガイド、ダウンロード、公式サポート、印刷可能な証明書へすぐにアクセスできます。</value>
-  </data>
-  <data name="Explore everything included with AnduinOS 2 Pro — practical guides, downloads, official support, and more." xml:space="preserve">
-    <value>AnduinOS 2 Pro に含まれるすべての特典を確認 — 実践ガイド、ダウンロード、公式サポートなど。</value>
-  </data>
 </root>

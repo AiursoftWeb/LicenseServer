@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Чи потрібен інтернет для активації? Що буде, якщо я перевстановлю систему або зміню комп&apos;ютер?</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Завантажити ISO AnduinOS 2</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>Кожний активний рік підтримки включає до 4 термінових тикетів (обслуговування 24/7, цільовий час початкової відповіді — 25 хвилин) та до 25 стандартних тикетів (цільовий час початкової відповіді — 24 години) для встановлення, активації, оновлення та використання офіційної AnduinOS на до 7 активних комп&apos;ютерах. Дивіться {0} для повних деталей щодо обсягу послуг.</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>Кожна платна Pro-ліцензія включає офіційну технічну підтримку на основі тикетів від AIURSOFT LIMITED через {0} (окремо від публічних обговорень на Reddit або GitHub), з приватним завантаженням діагностичних журналів та знімків екрана.</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>Ознайомтеся з вашими перевагами Pro</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Шифрування та відновлення всього диска</value>
@@ -307,10 +313,4 @@
     <value>Вашу електронну адресу замовлення (__EMAIL__) було записано. Доставка листа може зайняти деякий час — будь ласка, скопіюйте та збережіть ваш код вище.</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>Ознайомтеся з вашими перевагами Pro</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Завантажити ISO AnduinOS 2</value>
-  </data>
 </root>

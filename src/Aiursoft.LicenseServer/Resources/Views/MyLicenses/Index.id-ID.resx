@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+    <value>Masa 1 tahun dimulai saat Anda mengaktifkan PC pertama Anda.</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standar / thn</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 dan Pro menggunakan ISO yang sama. Sudah terpasang? Buka Tentang AnduinOS dan masukkan kode ini untuk upgrade dalam 30 detik tanpa instal ulang.</value>
   </data>
   <data name="Are you sure you want to remove {0}?" xml:space="preserve">
     <value>Apakah Anda yakin ingin menghapus {0}?</value>
@@ -92,6 +98,9 @@
   </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Penggunaan Perangkat</value>
+  </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Unduh ISO AnduinOS 2</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Masukkan kode aktivasi saat instalasi AnduinOS 2 Pro atau di Tentang AnduinOS. Setiap komputer yang diaktifkan di seluruh lisensi Anda akan muncul di sini.</value>
@@ -159,6 +168,9 @@
   <data name="My Licenses" xml:space="preserve">
     <value>Lisensi Saya</value>
   </data>
+  <data name="Need installation help?" xml:space="preserve">
+    <value>Butuh bantuan instalasi?</value>
+  </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Belum Ada Komputer yang Diaktifkan</value>
   </data>
@@ -219,6 +231,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Pembayaran diterima (__TX__). Kode aktivasi Anda sedang diterbitkan dan salinannya sedang dikirimkan ke email checkout Anda. Menyegarkan atau menutup halaman ini tidak akan menghilangkan kode Anda.</value>
   </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>Manfaat Pro</value>
+  </data>
   <data name="Processing" xml:space="preserve">
     <value>Diproses</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Siap untuk Komputer Pertama Anda</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>Siap saat Aktivasi Pertama</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Tukarkan Kode Aktivasi</value>
@@ -263,6 +281,9 @@
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>Simpan Nama</value>
+  </data>
+  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
+    <value>Lihat semua manfaat Pro yang dibuka oleh lisensi ini</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Lihat semua komputer yang diaktifkan dengan lisensi AnduinOS 2 Pro Anda, beri nama yang jelas untuk setiap perangkat, atau hapus mesin yang sudah tidak digunakan kapan saja.</value>
@@ -305,6 +326,9 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Berlaku hingga</value>
+  </data>
+  <data name="View Pro Benefits" xml:space="preserve">
+    <value>Lihat Manfaat Pro</value>
   </data>
   <data name="View Support" xml:space="preserve">
     <value>Lihat Dukungan</value>
@@ -349,28 +373,4 @@
     <value>{0} slot tersedia</value>
   </data>
 
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Siap saat Aktivasi Pertama</value>
-  </data>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>Masa 1 tahun dimulai saat Anda mengaktifkan PC pertama Anda.</value>
-  </data>
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>Manfaat Pro</value>
-  </data>
-<data name="View Pro Benefits" xml:space="preserve">
-    <value>Lihat Manfaat Pro</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Unduh ISO AnduinOS 2</value>
-  </data>
-  <data name="Need installation help?" xml:space="preserve">
-    <value>Butuh bantuan instalasi?</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 dan Pro menggunakan ISO yang sama. Sudah terpasang? Buka Tentang AnduinOS dan masukkan kode ini untuk upgrade dalam 30 detik tanpa instal ulang.</value>
-  </data>
-  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
-    <value>Lihat semua manfaat Pro yang dibuka oleh lisensi ini</value>
-  </data>
 </root>

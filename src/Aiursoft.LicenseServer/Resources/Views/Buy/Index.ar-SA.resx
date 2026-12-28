@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>هل يتطلب التفعيل اتصالاً بالإنترنت؟ ماذا لو أعدت التثبيت أو انتقلت إلى حاسوب آخر؟</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>تنزيل صورة ISO لنظام AnduinOS 2</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>تشمل كل سنة دعم نشطة ما يصل إلى 4 تذاكر عاجلة (تغطية على مدار الساعة طوال أيام الأسبوع، هدف استجابة أولية خلال 25 دقيقة) وما يصل إلى 25 تذكرة قياسية (هدف استجابة أولية خلال 24 ساعة) لتثبيت وتنشيط وتحديث واستخدام AnduinOS الرسمي على ما يصل إلى 7 أجهزة حاسوب نشطة. راجع {0} للحصول على تفاصيل النطاق الكامل.</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>تتضمن كل رخصة Pro مدفوعة الدعم الرسمي القائم على التذاكر من AIURSOFT LIMITED عبر {0} (بشكل منفصل عن نقاشات Reddit أو GitHub العامة)، مع إمكانية رفع سجلات التشخيص ولقطات الشاشة بشكل خاص.</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>استكشف مزايا Pro الخاصة بك</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>تشفير القرص الكامل والاسترداد</value>
@@ -307,10 +313,4 @@
     <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>استكشف مزايا Pro الخاصة بك</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>تنزيل صورة ISO لنظام AnduinOS 2</value>
-  </data>
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1年間の公式チームサポート</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
@@ -36,7 +36,10 @@
   <data name="Active Licenses" xml:space="preserve">
     <value>有効なライセンス</value>
   </data>
-<data name="Already bought a license as a guest? Every guide below works right away without an account, or sign in anytime to manage devices and print your certificate." xml:space="preserve">
+  <data name="All your Pro benefits are unlocked on your account." xml:space="preserve">
+    <value>アカウントですべての Pro 特典が有効になっています。</value>
+  </data>
+  <data name="Already bought a license as a guest? Every guide below works right away without an account, or sign in anytime to manage devices and print your certificate." xml:space="preserve">
     <value>ゲスト購入でライセンスをお持ちですか？以下のガイドはアカウント不要ですぐにご利用いただけます。デバイス管理や証明書の印刷が必要なときにいつでもサインインできます。</value>
   </data>
   <data name="AnduinOS 2 Pro exclusive desktop wallpaper preview" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · 特典ガイド</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 と Pro は同じ ISO を使用します。すでにインストール済みなら「AnduinOS について」を開いてコードを入力するだけで、再インストール不要・30秒でアップグレードできます。</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入</value>
@@ -63,10 +69,13 @@
   <data name="Direct ticketed assistance from the AnduinOS team: 4 Urgent tickets (24/7, 25-min target) and 25 Standard tickets (24-hr target) per active support year." xml:space="preserve">
     <value>AnduinOS チームによる直接チケットサポート：有効なサポート年ごとに緊急チケット4件（24時間365日・25分目標）および通常チケット25件（24時間目標）。</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>AnduinOS 2 ISO をダウンロード</value>
+  </data>
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>オフライン更新パッケージをダウンロード</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>最新の .atgz パッケージをダウンロードして USB ドライブにコピーし、AnduinOS 標準搭載のオフラインアップデータに読み込んでください。</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -81,11 +90,17 @@
   <data name="Expired" xml:space="preserve">
     <value>期限切れ</value>
   </data>
-<data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
+  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>以下ですべての Pro 特典をご確認いただけます。アクティベーションコードを登録すると、デバイス管理、公式サポート、ワンクリックでの証明書印刷が利用可能になります。</value>
+  </data>
+  <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>フルディスク暗号化と独立リカバリ</value>
   </data>
   <data name="How to use" xml:space="preserve">
     <value>使い方</value>
+  </data>
+  <data name="Included Pro Benefits" xml:space="preserve">
+    <value>含まれる Pro 特典</value>
   </data>
   <data name="Included with Pro" xml:space="preserve">
     <value>Pro に含まれます</value>
@@ -174,7 +189,10 @@
   <data name="Valid through" xml:space="preserve">
     <value>有効期限</value>
   </data>
-<data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
+  <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
+    <value>おかえりなさい、{0} さん。アカウントですべての Pro 特典が有効になっています。</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>ご利用中の AnduinOS 2 Pro 特典</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
@@ -186,22 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>台の空きスロット</value>
   </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>AnduinOS 2 ISO をダウンロード</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 と Pro は同じ ISO を使用します。すでにインストール済みなら「AnduinOS について」を開いてコードを入力するだけで、再インストール不要・30秒でアップグレードできます。</value>
-  </data>
-  <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
-    <value>おかえりなさい、{0} さん。アカウントですべての Pro 特典が有効になっています。</value>
-  </data>
-  <data name="All your Pro benefits are unlocked on your account." xml:space="preserve">
-    <value>アカウントですべての Pro 特典が有効になっています。</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>以下ですべての Pro 特典をご確認いただけます。アクティベーションコードを登録すると、デバイス管理、公式サポート、ワンクリックでの証明書印刷が利用可能になります。</value>
-  </data>
-  <data name="Included Pro Benefits" xml:space="preserve">
-    <value>含まれる Pro 特典</value>
-  </data>
+
 </root>

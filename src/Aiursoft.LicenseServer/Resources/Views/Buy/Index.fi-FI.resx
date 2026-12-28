@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Vaatiiko aktivointi internetyhteyden? Mitä tapahtuu, jos asennan uudelleen tai vaihdan tietokonetta?</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Lataa AnduinOS 2 ISO</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>Jokainen aktiivinen tukivuosi sisältää enintään 4 kiireellistä tukipyyntöä (24/7-kattavuus, 25 minuutin ensivastetavoite) ja enintään 25 normaalia tukipyyntöä (24 tunnin ensivastetavoite) virallisen AnduinOS:n asennukseen, aktivointiin, päivittämiseen ja käyttöön enintään 7 aktiivisella tietokoneella. Katso {0} saadaksesi tarkemmat tiedot kattavuudesta.</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>Jokainen maksullinen Pro-lisenssi sisältää AIURSOFT LIMITED -yhtiön virallisen tukipyyntöpohjaisen tuen palvelun {0} kautta (erillään julkisista Reddit- ja GitHub-keskusteluista), mukaan lukien diagnostiikkalokien ja kuvakaappausten yksityisen lataamisen.</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>Tutustu Pro-etuihisi</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Koko levyn salaus ja palautus</value>
@@ -307,10 +313,4 @@
     <value>Tilauksesi sähköpostiosoite (__EMAIL__) on tallennettu. Sähköpostin toimitus voi kestää hetken — kopioi ja tallenna koodisi ylhäältä.</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>Tutustu Pro-etuihisi</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Lataa AnduinOS 2 ISO</value>
-  </data>
 </root>

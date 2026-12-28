@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+    <value>ระยะเวลา 1 ปีจะเริ่มนับเมื่อคุณเปิดใช้งานพีซีเครื่องแรก</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 มาตรฐาน / ปี</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 และ Pro ใช้ไฟล์ ISO เดียวกัน หากติดตั้งไว้แล้วเพียงเปิด About AnduinOS แล้วป้อนรหัสนี้เพื่ออัปเกรดใน 30 วินาทีโดยไม่ต้องติดตั้งใหม่</value>
   </data>
   <data name="Are you sure you want to remove {0}?" xml:space="preserve">
     <value>คุณแน่ใจหรือไม่ว่าต้องการลบ {0}?</value>
@@ -92,6 +98,9 @@
   </data>
   <data name="Device Usage" xml:space="preserve">
     <value>การใช้งานอุปกรณ์</value>
+  </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>ดาวน์โหลดไฟล์ ISO ของ AnduinOS 2</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>ป้อนรหัสกระตุ้นใช้งานระหว่างตั้งค่า AnduinOS 2 Pro หรือในหน้าเกี่ยวกับ AnduinOS คอมพิวเตอร์ที่กระตุ้นใช้งานแล้วทั้งหมดภายใต้ใบอนุญาตของคุณจะแสดงที่นี่</value>
@@ -159,6 +168,9 @@
   <data name="My Licenses" xml:space="preserve">
     <value>ใบอนุญาตของฉัน</value>
   </data>
+  <data name="Need installation help?" xml:space="preserve">
+    <value>ต้องการความช่วยเหลือในการติดตั้งไหม?</value>
+  </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>ยังไม่มีคอมพิวเตอร์ที่เปิดใช้งาน</value>
   </data>
@@ -219,6 +231,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>ได้รับชำระเงินแล้ว (__TX__) กำลังออกโค้ดเปิดใช้งานและส่งสำเนาไปยังอีเมลที่ใช้ชำระเงิน การรีเฟรชหรือปิดหน้านี้จะไม่ทำให้โค้ดของคุณหายไป</value>
   </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>สิทธิประโยชน์ Pro</value>
+  </data>
   <data name="Processing" xml:space="preserve">
     <value>กำลังดำเนินการ</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>พร้อมสำหรับคอมพิวเตอร์เครื่องแรกของคุณ</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>พร้อมเมื่อเปิดใช้งานครั้งแรก</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>ใช้รหัสเปิดใช้งาน</value>
@@ -263,6 +281,9 @@
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>บันทึกชื่อ</value>
+  </data>
+  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
+    <value>ดูสิทธิประโยชน์ Pro ทั้งหมดที่สิทธิ์การใช้งานนี้ปลดล็อก</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>ดูคอมพิวเตอร์ทุกเครื่องที่ใช้งานร่วมกับใบอนุญาต AnduinOS 2 Pro ของคุณ ตั้งชื่อที่ชัดเจนให้แต่ละอุปกรณ์ หรือลบเครื่องที่ไม่ได้ใช้งานแล้วได้ทุกเมื่อ</value>
@@ -305,6 +326,9 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>ใช้ได้ถึง</value>
+  </data>
+  <data name="View Pro Benefits" xml:space="preserve">
+    <value>ดูสิทธิประโยชน์ Pro</value>
   </data>
   <data name="View Support" xml:space="preserve">
     <value>ดูการสนับสนุน</value>
@@ -349,28 +373,4 @@
     <value>มี {0} ช่องว่างพร้อมใช้งาน</value>
   </data>
 
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>พร้อมเมื่อเปิดใช้งานครั้งแรก</value>
-  </data>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>ระยะเวลา 1 ปีจะเริ่มนับเมื่อคุณเปิดใช้งานพีซีเครื่องแรก</value>
-  </data>
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>สิทธิประโยชน์ Pro</value>
-  </data>
-<data name="View Pro Benefits" xml:space="preserve">
-    <value>ดูสิทธิประโยชน์ Pro</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>ดาวน์โหลดไฟล์ ISO ของ AnduinOS 2</value>
-  </data>
-  <data name="Need installation help?" xml:space="preserve">
-    <value>ต้องการความช่วยเหลือในการติดตั้งไหม?</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 และ Pro ใช้ไฟล์ ISO เดียวกัน หากติดตั้งไว้แล้วเพียงเปิด About AnduinOS แล้วป้อนรหัสนี้เพื่ออัปเกรดใน 30 วินาทีโดยไม่ต้องติดตั้งใหม่</value>
-  </data>
-  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
-    <value>ดูสิทธิประโยชน์ Pro ทั้งหมดที่สิทธิ์การใช้งานนี้ปลดล็อก</value>
-  </data>
 </root>

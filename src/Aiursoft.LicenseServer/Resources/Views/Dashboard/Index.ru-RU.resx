@@ -135,6 +135,12 @@
   <data name="Expired" xml:space="preserve">
     <value>Истекла</value>
   </data>
+  <data name="Explore Pro Benefits" xml:space="preserve">
+    <value>Изучить преимущества Pro</value>
+  </data>
+  <data name="Explore everything included with AnduinOS 2 Pro — practical guides, downloads, official support, and more." xml:space="preserve">
+    <value>Изучите всё, что входит в AnduinOS 2 Pro — практические руководства, загрузки, официальная поддержка и многое другое.</value>
+  </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Обладает встроенной системой управления файлами с автоматическим сжатием аватаров и защитой конфиденциальности.</value>
   </data>
@@ -207,8 +213,14 @@
   <data name="Open About AnduinOS on your PC and enter your code to activate." xml:space="preserve">
     <value>Откройте «О программе AnduinOS» на вашем ПК и введите код для активации.</value>
   </data>
+  <data name="Open your Pro Benefits center for quick-start guides, downloads, official support, and your printable certificate." xml:space="preserve">
+    <value>Откройте центр преимуществ Pro для доступа к руководствам, загрузкам, официальной поддержке и печатному сертификату.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Интеграция OpenID Connect</value>
+  </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>Преимущества Pro</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Авторизация RBAC</value>
@@ -218,6 +230,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Готово к первому компьютеру</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>Готово к первой активации</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Активировать код</value>
@@ -291,6 +306,9 @@
   <data name="View All &amp; Manage" xml:space="preserve">
     <value>Показать все и управлять</value>
   </data>
+  <data name="View My Pro Benefits" xml:space="preserve">
+    <value>Посмотреть мои преимущества Pro</value>
+  </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Виртуальная машина</value>
   </data>
@@ -309,6 +327,9 @@
   <data name="Your Devices" xml:space="preserve">
     <value>Ваши устройства</value>
   </data>
+  <data name="Your Pro Benefits Are Unlocked" xml:space="preserve">
+    <value>Ваши преимущества Pro разблокированы</value>
+  </data>
   <data name="days left" xml:space="preserve">
     <value>дней осталось</value>
   </data>
@@ -316,25 +337,4 @@
     <value>свободных слотов устройств</value>
   </data>
 
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>Преимущества Pro</value>
-  </data>
-  <data name="Explore Pro Benefits" xml:space="preserve">
-    <value>Изучить преимущества Pro</value>
-  </data>
-  <data name="Your Pro Benefits Are Unlocked" xml:space="preserve">
-    <value>Ваши преимущества Pro разблокированы</value>
-  </data>
-<data name="View My Pro Benefits" xml:space="preserve">
-    <value>Посмотреть мои преимущества Pro</value>
-  </data>
-<data name="Ready on First Activation" xml:space="preserve">
-    <value>Готово к первой активации</value>
-  </data>
-  <data name="Open your Pro Benefits center for quick-start guides, downloads, official support, and your printable certificate." xml:space="preserve">
-    <value>Откройте центр преимуществ Pro для доступа к руководствам, загрузкам, официальной поддержке и печатному сертификату.</value>
-  </data>
-  <data name="Explore everything included with AnduinOS 2 Pro — practical guides, downloads, official support, and more." xml:space="preserve">
-    <value>Изучите всё, что входит в AnduinOS 2 Pro — практические руководства, загрузки, официальная поддержка и многое другое.</value>
-  </data>
 </root>

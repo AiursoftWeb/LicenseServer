@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>啟用時需要連接網絡嗎？重新安裝或更換電腦時如何處理？</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>下載 AnduinOS 2 ISO</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>每個有效支援年度包括最多 4 張緊急工單（24/7 覆蓋，25 分鐘首次回應目標）及最多 25 張標準工單（24 小時首次回應目標），適用於在最多 7 台活躍電腦上安裝、啟用、更新及使用官方 AnduinOS。詳情請參閱 {0}。</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>所有已付款的 Pro 授權均包含透過 {0} 由 AIURSOFT LIMITED 提供的正式工單制支援（獨立於公開的 Reddit 或 GitHub 討論區），並支援私人診斷日誌及截圖上傳。</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>探索您的專業版權益</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>全碟加密及還原</value>
@@ -307,10 +313,4 @@
     <value>您的訂單電郵（__EMAIL__）已記錄。電郵送達可能需要少許時間——請先複製並妥善保存上方的啟用碼。</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>探索您的專業版權益</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>下載 AnduinOS 2 ISO</value>
-  </data>
 </root>

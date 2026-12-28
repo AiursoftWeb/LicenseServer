@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>¿La activación requiere internet? ¿Qué pasa si reinstalo o cambio de ordenador?</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Descargar ISO de AnduinOS 2</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>Cada año activo de soporte incluye hasta 4 tickets Urgentes (cobertura 24/7, objetivo de respuesta inicial de 25 minutos) y hasta 25 tickets Estándar (objetivo de respuesta inicial de 24 horas) para la instalación, activación, actualización y uso del AnduinOS oficial en hasta 7 ordenadores activos. Consulta los {0} para ver todos los detalles del alcance.</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>Toda licencia Pro de pago incluye soporte formal basado en tickets de AIURSOFT LIMITED a través del {0} (separado de las discusiones públicas de Reddit o GitHub), con subida privada de registros de diagnóstico y capturas de pantalla.</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>Explora tus beneficios Pro</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Cifrado de disco completo y recuperación</value>
@@ -307,10 +313,4 @@
     <value>Se ha registrado tu correo electrónico de pedido (__EMAIL__). El envío del correo puede tardar un momento — copia y guarda el código que aparece arriba.</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>Explora tus beneficios Pro</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Descargar ISO de AnduinOS 2</value>
-  </data>
 </root>

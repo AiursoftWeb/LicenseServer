@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+    <value>最初の PC をアクティベーションした時点から1年間が開始されます。</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 標準 / 年</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 と Pro は同じ ISO を使用します。すでにインストール済みなら「AnduinOS について」を開いてコードを入力するだけで、再インストール不要・30秒でアップグレードできます。</value>
   </data>
   <data name="Are you sure you want to remove {0}?" xml:space="preserve">
     <value>{0} を削除してもよろしいですか？</value>
@@ -92,6 +98,9 @@
   </data>
   <data name="Device Usage" xml:space="preserve">
     <value>デバイスの使用状況</value>
+  </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>AnduinOS 2 ISO をダウンロード</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ中または「AnduinOS について」でアクティベーションコードを入力してください。ライセンス全体でアクティベーションされたすべてのコンピューターがここに表示されます。</value>
@@ -159,6 +168,9 @@
   <data name="My Licenses" xml:space="preserve">
     <value>マイライセンス</value>
   </data>
+  <data name="Need installation help?" xml:space="preserve">
+    <value>インストールでお困りですか？</value>
+  </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>まだアクティベーションされたコンピューターはありません</value>
   </data>
@@ -219,6 +231,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>支払いが完了しました（__TX__）。アクティベーションコードを発行し、チェックアウト時に使用したメールアドレスにコピーを送信しています。このページを更新しても閉じても、コードは失われません。</value>
   </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>Pro 特典</value>
+  </data>
   <data name="Processing" xml:space="preserve">
     <value>処理中</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>最初のコンピュータの準備ができました</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>初回アクティベーションで開始</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>アクティベーションコードを登録</value>
@@ -263,6 +281,9 @@
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>名前を保存</value>
+  </data>
+  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
+    <value>このライセンスで利用できるすべての Pro 特典を見る</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>AnduinOS 2 Proライセンスでアクティベーションされたすべてのコンピューターを確認し、各デバイスにわかりやすい名前を付けたり、不要になったマシンをいつでも削除できます。</value>
@@ -305,6 +326,9 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>有効期限</value>
+  </data>
+  <data name="View Pro Benefits" xml:space="preserve">
+    <value>Pro 特典を見る</value>
   </data>
   <data name="View Support" xml:space="preserve">
     <value>サポートを見る</value>
@@ -349,28 +373,4 @@
     <value>{0}スロット利用可能</value>
   </data>
 
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>初回アクティベーションで開始</value>
-  </data>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>最初の PC をアクティベーションした時点から1年間が開始されます。</value>
-  </data>
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>Pro 特典</value>
-  </data>
-<data name="View Pro Benefits" xml:space="preserve">
-    <value>Pro 特典を見る</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>AnduinOS 2 ISO をダウンロード</value>
-  </data>
-  <data name="Need installation help?" xml:space="preserve">
-    <value>インストールでお困りですか？</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 と Pro は同じ ISO を使用します。すでにインストール済みなら「AnduinOS について」を開いてコードを入力するだけで、再インストール不要・30秒でアップグレードできます。</value>
-  </data>
-  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
-    <value>このライセンスで利用できるすべての Pro 特典を見る</value>
-  </data>
 </root>
