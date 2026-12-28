@@ -174,7 +174,7 @@ public class CommerceAlertServiceTests
     }
 
     [TestMethod]
-    public async Task LiveStandardFullRefundApproved_CreatesSev4Alert()
+    public async Task LiveStandardFullRefundApproved_CreatesSev3Alert()
     {
         var client = new CapturingAlertCenterClient();
         var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
@@ -190,16 +190,17 @@ public class CommerceAlertServiceTests
 
         Assert.AreEqual(1, client.CreatedRequests.Count);
         var req = client.CreatedRequests[0];
-        Assert.AreEqual(CommerceAlertService.Sev4, req.Level);
+        Assert.AreEqual(SupportTicket.Sev3, req.Level);
         Assert.Contains("full refund", req.Title);
         Assert.DoesNotContain("high-risk", req.Title);
         Assert.Contains("eu_withdrawal", req.Content ?? string.Empty);
+        Assert.Contains("mitigate with immediate resolution", req.Content ?? string.Empty);
         Assert.AreEqual(false, req.Metadata?["high_risk"]?.ToObject<bool>());
         Assert.AreEqual("full", req.Metadata?["refund_scope"]?.ToString());
     }
 
     [TestMethod]
-    public async Task LivePartialRefundApproved_CreatesSev4AlertWithZeroRevokedCodes()
+    public async Task LivePartialRefundApproved_CreatesSev3AlertWithZeroRevokedCodes()
     {
         var client = new CapturingAlertCenterClient();
         var service = new CommerceAlertService(client, new StubAlertCenterSettingsProvider(), NullLogger<CommerceAlertService>.Instance);
@@ -223,7 +224,8 @@ public class CommerceAlertServiceTests
         Assert.AreEqual(2, client.CreatedRequests.Count);
         var first = client.CreatedRequests[0];
         var second = client.CreatedRequests[1];
-        Assert.AreEqual(CommerceAlertService.Sev4, first.Level);
+        Assert.AreEqual(SupportTicket.Sev3, first.Level);
+        Assert.AreEqual(SupportTicket.Sev3, second.Level);
         Assert.AreEqual("partial", first.Metadata?["refund_scope"]?.ToString());
         Assert.Contains("Revoked License Codes: 0", first.Content ?? string.Empty);
         Assert.AreNotEqual(first.ReportId, second.ReportId);

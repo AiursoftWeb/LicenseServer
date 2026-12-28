@@ -40,7 +40,6 @@ public class CommerceAlertService(
     public const string EmailDeliveryFailedKind = "email_delivery_failed";
     public const string ChargebackApprovedKind = "chargeback_approved";
     public const string RefundApprovedKind = "refund_approved";
-    public const string Sev4 = "sev4";
 
     public static bool IsHighRiskRefundReason(string? reason)
     {
@@ -277,7 +276,7 @@ public class CommerceAlertService(
         }
 
         var isHighRisk = IsHighRiskRefundReason(reason);
-        var level = isHighRisk ? SupportTicket.Sev3 : Sev4;
+        const string level = SupportTicket.Sev3;
         var amountFormatted = CurrencyFormatter.FormatMinorAmount(
             adjustmentTotalMinor > 0 ? adjustmentTotalMinor : snapshot.TotalMinor,
             snapshot.CurrencyCode);
@@ -307,7 +306,7 @@ public class CommerceAlertService(
             $"- Customer Email: {snapshot.CustomerEmail ?? "(not provided)"}",
             $"- Revoked License Codes: {revokedCodeCount}",
             string.Empty,
-            "Action: Open Commerce Admin via Investigate URL to review the order and customer journey."
+            "Action: Open Commerce Admin via Investigate URL to review the order and customer journey. If confirmed normal, acknowledge and mitigate with immediate resolution (brief note)."
         ]);
 
         var normalizedReason = string.IsNullOrWhiteSpace(reason) ? string.Empty : Truncate(reason, 300);
