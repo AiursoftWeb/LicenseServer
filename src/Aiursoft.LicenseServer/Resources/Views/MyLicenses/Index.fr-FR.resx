@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+    <value>L&apos;année commence lors de l&apos;activation de votre premier PC.</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 standard / an</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 et Pro partagent la même image ISO. Déjà installé ? Ouvrez À propos d&apos;AnduinOS et saisissez ce code pour passer en Pro en 30 secondes, sans réinstaller.</value>
   </data>
   <data name="Are you sure you want to remove {0}?" xml:space="preserve">
     <value>Voulez-vous vraiment supprimer {0} ?</value>
@@ -92,6 +98,9 @@
   </data>
   <data name="Device Usage" xml:space="preserve">
     <value>Utilisation des appareils</value>
+  </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Télécharger l&apos;ISO d&apos;AnduinOS 2</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>Saisissez un code d&apos;activation lors de la configuration d&apos;AnduinOS 2 Pro ou dans À propos d&apos;AnduinOS. Tous les ordinateurs activés dans l&apos;ensemble de vos licences apparaîtront ici.</value>
@@ -159,6 +168,9 @@
   <data name="My Licenses" xml:space="preserve">
     <value>Mes licences</value>
   </data>
+  <data name="Need installation help?" xml:space="preserve">
+    <value>Besoin d&apos;aide pour l&apos;installation ?</value>
+  </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Aucun ordinateur activé pour le moment</value>
   </data>
@@ -219,6 +231,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Paiement reçu (__TX__). Émission de votre code d&apos;activation et envoi d&apos;une copie à votre adresse e-mail de commande. Actualiser ou fermer cette page ne fera pas perdre votre code.</value>
   </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>Avantages Pro</value>
+  </data>
   <data name="Processing" xml:space="preserve">
     <value>En cours de traitement</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Prêt pour votre premier ordinateur</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>Prêt dès la première activation</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>Utiliser un code d&apos;activation</value>
@@ -263,6 +281,9 @@
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>Enregistrer le nom</value>
+  </data>
+  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
+    <value>Voir tous les avantages Pro débloqués par cette licence</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>Consultez tous les ordinateurs activés avec vos licences AnduinOS 2 Pro, attribuez un nom clair à chaque appareil ou supprimez les machines retirées à tout moment.</value>
@@ -305,6 +326,9 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Valide jusqu&apos;au</value>
+  </data>
+  <data name="View Pro Benefits" xml:space="preserve">
+    <value>Voir les avantages Pro</value>
   </data>
   <data name="View Support" xml:space="preserve">
     <value>Voir le support</value>
@@ -349,28 +373,4 @@
     <value>{0} emplacements disponibles</value>
   </data>
 
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Prêt dès la première activation</value>
-  </data>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>L'année commence lors de l'activation de votre premier PC.</value>
-  </data>
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>Avantages Pro</value>
-  </data>
-<data name="View Pro Benefits" xml:space="preserve">
-    <value>Voir les avantages Pro</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Télécharger l'ISO d'AnduinOS 2</value>
-  </data>
-  <data name="Need installation help?" xml:space="preserve">
-    <value>Besoin d'aide pour l'installation ?</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 et Pro partagent la même image ISO. Déjà installé ? Ouvrez À propos d'AnduinOS et saisissez ce code pour passer en Pro en 30 secondes, sans réinstaller.</value>
-  </data>
-  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
-    <value>Voir tous les avantages Pro débloqués par cette licence</value>
-  </data>
 </root>

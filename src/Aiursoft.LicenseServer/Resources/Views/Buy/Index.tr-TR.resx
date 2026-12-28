@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>Aktivasyon için internet gerekli mi? Yeniden yüklersem veya bilgisayarı değiştirirsem ne olur?</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>AnduinOS 2 ISO İndir</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>Her aktif destek yılı, en fazla 4 Acil talep (7/24 kapsam, 25 dakikalık ilk yanıt hedefi) ve en fazla 25 Standart talep (24 saatlik ilk yanıt hedefi) içerir; bu talepler en fazla 7 aktif bilgisayarda resmi AnduinOS&apos;un kurulumu, etkinleştirilmesi, güncellenmesi ve kullanımı için geçerlidir. Kapsam detayları için {0} bölümüne bakın.</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>Her ücretli Pro lisansı, {0} üzerinden AIURSOFT LIMITED tarafından sağlanan resmi, talep tabanlı desteği (herkese açık Reddit veya GitHub tartışmalarından ayrı olarak) ve özel tanılama günlüğü ile ekran görüntüsü yüklemelerini içerir.</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>Pro Avantajlarınızı Keşfedin</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>Tam disk şifreleme ve kurtarma</value>
@@ -307,10 +313,4 @@
     <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>Pro Avantajlarınızı Keşfedin</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>AnduinOS 2 ISO İndir</value>
-  </data>
 </root>

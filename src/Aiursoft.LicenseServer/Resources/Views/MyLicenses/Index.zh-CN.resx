@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="25 Standard / yr" xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+    <value>365 天支持期将在您激活第一台电脑时才开始计时。</value>
+  </data>
+  <data name="25 Standard / yr" xml:space="preserve">
     <value>25 标准 / 年</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 标准版与专业版共用同一 ISO 镜像。如果已安装系统，直接打开「关于 AnduinOS」输入此激活码即可 30 秒原地升级，无需重装。</value>
   </data>
   <data name="Are you sure you want to remove {0}?" xml:space="preserve">
     <value>确定要移除“{0}”吗？</value>
@@ -92,6 +98,9 @@
   </data>
   <data name="Device Usage" xml:space="preserve">
     <value>设备使用情况</value>
+  </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>下载 AnduinOS 2 ISO</value>
   </data>
   <data name="Enter an activation code during AnduinOS 2 Pro setup or in About AnduinOS. Every activated computer across your licenses will appear here." xml:space="preserve">
     <value>请在 AnduinOS 2 Pro 安装过程中或在“关于 AnduinOS”中输入激活码。您所有许可证下已激活的计算机都将显示在此处。</value>
@@ -159,6 +168,9 @@
   <data name="My Licenses" xml:space="preserve">
     <value>我的许可证</value>
   </data>
+  <data name="Need installation help?" xml:space="preserve">
+    <value>安装遇到问题？联系官方支持</value>
+  </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>暂无已激活的计算机</value>
   </data>
@@ -219,6 +231,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>已收到付款（__TX__），正在签发激活码并同步发送至您的结账邮箱。刷新或关闭页面不会丢失，请稍候…</value>
   </data>
+  <data name="Pro Benefits" xml:space="preserve">
+    <value>专业版权益</value>
+  </data>
   <data name="Processing" xml:space="preserve">
     <value>处理中</value>
   </data>
@@ -230,6 +245,9 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>等待激活您的第一台电脑</value>
+  </data>
+  <data name="Ready on First Activation" xml:space="preserve">
+    <value>首次激活后自动生效</value>
   </data>
   <data name="Redeem Activation Code" xml:space="preserve">
     <value>兑换激活码</value>
@@ -263,6 +281,9 @@
   </data>
   <data name="Save Name" xml:space="preserve">
     <value>保存名称</value>
+  </data>
+  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
+    <value>查看此许可解锁的全部专业版权益</value>
   </data>
   <data name="See every computer activated with your AnduinOS 2 Pro licenses, give each device a clear name, or remove retired machines anytime." xml:space="preserve">
     <value>查看使用 AnduinOS 2 Pro 许可证激活的所有计算机，为每台设备设置清晰的名称，或随时移除已退役的机器。</value>
@@ -305,6 +326,9 @@
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
+  </data>
+  <data name="View Pro Benefits" xml:space="preserve">
+    <value>查看专业版权益</value>
   </data>
   <data name="View Support" xml:space="preserve">
     <value>查看支持</value>
@@ -349,28 +373,4 @@
     <value>剩余 {0} 个设备名额</value>
   </data>
 
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>首次激活后自动生效</value>
-  </data>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>365 天支持期将在您激活第一台电脑时才开始计时。</value>
-  </data>
-  <data name="Pro Benefits" xml:space="preserve">
-    <value>专业版权益</value>
-  </data>
-<data name="View Pro Benefits" xml:space="preserve">
-    <value>查看专业版权益</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>下载 AnduinOS 2 ISO</value>
-  </data>
-  <data name="Need installation help?" xml:space="preserve">
-    <value>安装遇到问题？联系官方支持</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 标准版与专业版共用同一 ISO 镜像。如果已安装系统，直接打开「关于 AnduinOS」输入此激活码即可 30 秒原地升级，无需重装。</value>
-  </data>
-  <data name="See all Pro benefits unlocked by this license" xml:space="preserve">
-    <value>查看此许可解锁的全部专业版权益</value>
-  </data>
 </root>

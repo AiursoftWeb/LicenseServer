@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 ano de suporte oficial da equipe</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
@@ -36,7 +36,10 @@
   <data name="Active Licenses" xml:space="preserve">
     <value>Licenças ativas</value>
   </data>
-<data name="Already bought a license as a guest? Every guide below works right away without an account, or sign in anytime to manage devices and print your certificate." xml:space="preserve">
+  <data name="All your Pro benefits are unlocked on your account." xml:space="preserve">
+    <value>Todos os seus benefícios Pro estão desbloqueados na sua conta.</value>
+  </data>
+  <data name="Already bought a license as a guest? Every guide below works right away without an account, or sign in anytime to manage devices and print your certificate." xml:space="preserve">
     <value>Já comprou uma licença como convidado? Cada guia abaixo funciona na hora sem conta, ou entre quando quiser para gerenciar dispositivos e imprimir seu certificado.</value>
   </data>
   <data name="AnduinOS 2 Pro exclusive desktop wallpaper preview" xml:space="preserve">
@@ -47,6 +50,9 @@
   </data>
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guia de benefícios</value>
+  </data>
+  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
+    <value>AnduinOS 2 e Pro compartilham a mesma ISO. Já instalou? Abra Sobre o AnduinOS e digite este código para atualizar em 30 segundos sem reinstalar.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro</value>
@@ -63,10 +69,13 @@
   <data name="Direct ticketed assistance from the AnduinOS team: 4 Urgent tickets (24/7, 25-min target) and 25 Standard tickets (24-hr target) per active support year." xml:space="preserve">
     <value>Assistência direta por chamados da equipe AnduinOS: 4 chamados urgentes (24/7, meta de 25 min) e 25 chamados padrão (meta de 24 h) por ano de suporte ativo.</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>Baixar ISO do AnduinOS 2</value>
+  </data>
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Baixar pacotes de atualização offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Baixe o pacote .atgz mais recente, copie-o para um pen drive USB e importe-o no Offline Updater integrado do AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -81,11 +90,17 @@
   <data name="Expired" xml:space="preserve">
     <value>Expirado</value>
   </data>
-<data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
+  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Explore todos os benefícios Pro abaixo. Resgate um código de ativação a qualquer momento para desbloquear o gerenciamento de dispositivos, suporte oficial e impressão de certificado em um clique.</value>
+  </data>
+  <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Criptografia de disco completo e recuperação</value>
   </data>
   <data name="How to use" xml:space="preserve">
     <value>Como usar</value>
+  </data>
+  <data name="Included Pro Benefits" xml:space="preserve">
+    <value>Benefícios Pro incluídos</value>
   </data>
   <data name="Included with Pro" xml:space="preserve">
     <value>Incluído no Pro</value>
@@ -106,7 +121,7 @@
     <value>Gerenciar meus dispositivos</value>
   </data>
   <data name="No background daemon, no desktop watermark — once activated, your PC works offline forever." xml:space="preserve">
-    <value>Sem serviço em segundo plano, sem marca d'água na área de trabalho — uma vez ativado, seu PC funciona offline para sempre.</value>
+    <value>Sem serviço em segundo plano, sem marca d&apos;água na área de trabalho — uma vez ativado, seu PC funciona offline para sempre.</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Suporte oficial</value>
@@ -174,7 +189,10 @@
   <data name="Valid through" xml:space="preserve">
     <value>Válido até</value>
   </data>
-<data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
+  <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
+    <value>Bem-vindo de volta, {0}. Todos os seus benefícios Pro estão desbloqueados na sua conta.</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Seus benefícios do AnduinOS 2 Pro</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
@@ -186,22 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>vagas de dispositivo disponíveis</value>
   </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Baixar ISO do AnduinOS 2</value>
-  </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 e Pro compartilham a mesma ISO. Já instalou? Abra Sobre o AnduinOS e digite este código para atualizar em 30 segundos sem reinstalar.</value>
-  </data>
-  <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
-    <value>Bem-vindo de volta, {0}. Todos os seus benefícios Pro estão desbloqueados na sua conta.</value>
-  </data>
-  <data name="All your Pro benefits are unlocked on your account." xml:space="preserve">
-    <value>Todos os seus benefícios Pro estão desbloqueados na sua conta.</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Explore todos os benefícios Pro abaixo. Resgate um código de ativação a qualquer momento para desbloquear o gerenciamento de dispositivos, suporte oficial e impressão de certificado em um clique.</value>
-  </data>
-  <data name="Included Pro Benefits" xml:space="preserve">
-    <value>Benefícios Pro incluídos</value>
-  </data>
+
 </root>

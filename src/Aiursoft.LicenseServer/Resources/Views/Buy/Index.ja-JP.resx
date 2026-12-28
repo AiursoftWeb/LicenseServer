@@ -87,6 +87,9 @@
   <data name="Does activation require internet? What if I reinstall or switch computers?" xml:space="preserve">
     <value>アクティベーションにはインターネット接続が必要ですか？OSを再インストールしたり、パソコンを乗り換えたりした場合はどうなりますか？</value>
   </data>
+  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
+    <value>AnduinOS 2 ISO をダウンロード</value>
+  </data>
   <data name="Each active support year includes up to 4 Urgent tickets (24/7 coverage, 25-minute initial response target) and up to 25 Standard tickets (24-hour initial response target) for installing, activating, updating, and using official AnduinOS on up to 7 active computers. See {0} for full scope details." xml:space="preserve">
     <value>各アクティブサポート年度には、最大7台のアクティブなコンピュータでの公式AnduinOSのインストール、アクティベーション、更新、および使用に関する、最大4件の緊急チケット（24時間365日対応、初回応答目標25分）と最大25件の標準チケット（初回応答目標24時間）が含まれます。詳細な範囲については、{0}を参照してください。</value>
   </data>
@@ -110,6 +113,9 @@
   </data>
   <data name="Every paid Pro license includes formal, ticket-based support from AIURSOFT LIMITED through the {0} (separate from public Reddit or GitHub discussions), with private diagnostic log and screenshot uploads." xml:space="preserve">
     <value>すべての有料Proライセンスには、{0}（パブリックなRedditやGitHubの議論とは別に）を通じてAIURSOFT LIMITEDが提供する公式のチケットベースサポートが含まれており、診断ログやスクリーンショットの非公開アップロードが可能です。</value>
+  </data>
+  <data name="Explore Your Pro Benefits" xml:space="preserve">
+    <value>Pro 特典を確認する</value>
   </data>
   <data name="Full-disk encryption &amp; recovery" xml:space="preserve">
     <value>全ディスク暗号化と復旧</value>
@@ -307,10 +313,4 @@
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
 
-  <data name="Explore Your Pro Benefits" xml:space="preserve">
-    <value>Pro 特典を確認する</value>
-  </data>
-  <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>AnduinOS 2 ISO をダウンロード</value>
-  </data>
 </root>
