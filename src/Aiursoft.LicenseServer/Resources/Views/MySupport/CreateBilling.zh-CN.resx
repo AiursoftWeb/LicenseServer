@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
+
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>返回工单</value>
+  </data>
+  <data name="Brief summary of your request" xml:space="preserve">
+    <value>简要概括您的问题</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Get help with orders, missing activation codes, checkout emails, or invoices." xml:space="preserve">
+    <value>处理订单查询、找不到激活码、结账邮箱填错或发票问题。</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
+  </data>
+  <data name="Monthly Allowance" xml:space="preserve">
+    <value>本月额度</value>
+  </data>
+  <data name="Need technical support for AnduinOS 2 Pro?" xml:space="preserve">
+    <value>需要 AnduinOS 2 Pro 技术支持？</value>
+  </data>
+  <data name="New Billing &amp; Account Ticket" xml:space="preserve">
+    <value>新建账单与账户工单</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>当前未结工单</value>
+  </data>
+  <data name="Open a Technical Ticket" xml:space="preserve">
+    <value>提交技术工单</value>
+  </data>
+  <data name="Order Reference (Optional)" xml:space="preserve">
+    <value>订单信息（选填）</value>
+  </data>
+  <data name="Private upload (up to 25 MB). Screenshots, PDFs, or receipts." xml:space="preserve">
+    <value>私密上传（最大 25 MB），支持截图、PDF 或收据。</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>本月剩余</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>重置时间</value>
+  </data>
+  <data name="Share details about your order, billing, or account question." xml:space="preserve">
+    <value>请说明您的订单、账单或账户相关问题。</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>提交工单</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>您当前已有 {0} 张未结的账单与账户工单。请在现有工单中回复，或等待其中一张解决后再提交。</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>您本月已用完 {0} 张账单与账户工单额度，额度将于下月 1 日重置。</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>例如：激活码末 4 位 6T0E7 或设备主机名</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>例如：txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+</root>

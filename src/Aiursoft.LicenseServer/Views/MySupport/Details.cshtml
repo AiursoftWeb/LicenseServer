@@ -30,6 +30,14 @@
     <div class="col">
         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
             <span class="badge bg-dark font-monospace">@Model.Ticket.TicketNumber</span>
+            @if (Model.Ticket.Category == SupportTicketCategory.BillingAndAccount)
+            {
+                <span class="badge bg-info-subtle text-info">@Localizer["Billing & Account"]</span>
+            }
+            else
+            {
+                <span class="badge bg-secondary-subtle text-secondary">@Localizer["Technical"]</span>
+            }
             @if (Model.Ticket.Priority == SupportTicketPriority.Urgent)
             {
                 <span class="badge bg-danger">@Localizer["Urgent"]</span>
@@ -153,6 +161,12 @@
             </div>
             <div class="card-body small">
                 <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Category"]</span>
+                    <span class="fw-medium">
+                        @(Model.Ticket.Category == SupportTicketCategory.BillingAndAccount ? Localizer["Billing & Account"].Value : Localizer["Technical"].Value)
+                    </span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
                     <span class="text-muted">@Localizer["Created"]</span>
                     <span data-utc-time="@Model.Ticket.CreatedAtUtc.ToHtmlDateTime()"></span>
                 </div>
@@ -160,6 +174,27 @@
                     <span class="text-muted">@Localizer["Last Updated"]</span>
                     <span data-utc-time="@Model.Ticket.UpdatedAtUtc.ToHtmlDateTime()"></span>
                 </div>
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.OrderTransactionId))
+                {
+                    <div class="d-flex justify-content-between gap-2 mb-2">
+                        <span class="text-muted">@Localizer["Order / Transaction ID"]</span>
+                        <span class="fw-medium font-monospace text-end text-break" dir="ltr">@Model.Ticket.OrderTransactionId</span>
+                    </div>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.CheckoutEmail))
+                {
+                    <div class="d-flex justify-content-between gap-2 mb-2">
+                        <span class="text-muted">@Localizer["Checkout Email"]</span>
+                        <span class="fw-medium text-end text-break" dir="ltr">@Model.Ticket.CheckoutEmail</span>
+                    </div>
+                }
+                @if (!string.IsNullOrWhiteSpace(Model.Ticket.DeviceOrCodeHint))
+                {
+                    <div class="d-flex justify-content-between gap-2 mb-2">
+                        <span class="text-muted">@Localizer["Device / Code Hint"]</span>
+                        <span class="fw-medium font-monospace text-end text-break" dir="ltr">@Model.Ticket.DeviceOrCodeHint</span>
+                    </div>
+                }
                 @if (Model.Ticket.LicenseActivation != null)
                 {
                     <div class="d-flex justify-content-between mb-2">

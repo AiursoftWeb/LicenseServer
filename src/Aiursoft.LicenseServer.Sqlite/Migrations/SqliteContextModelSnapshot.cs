@@ -580,10 +580,21 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                     b.Property<DateTime?>("AwaitingSupportSinceUtc")
                         .HasColumnType("TEXT");
 
+                    b.Property<int>("Category")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("CheckoutEmail")
+                        .HasMaxLength(256)
+                        .HasColumnType("TEXT");
+
                     b.Property<DateTime?>("ClosedAtUtc")
                         .HasColumnType("TEXT");
 
                     b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("DeviceOrCodeHint")
+                        .HasMaxLength(64)
                         .HasColumnType("TEXT");
 
                     b.Property<DateTime?>("EscalatedAtUtc")
@@ -597,6 +608,10 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
 
                     b.Property<int?>("LicenseActivationId")
                         .HasColumnType("INTEGER");
+
+                    b.Property<string>("OrderTransactionId")
+                        .HasMaxLength(128)
+                        .HasColumnType("TEXT");
 
                     b.Property<int>("Priority")
                         .HasColumnType("INTEGER");
@@ -644,6 +659,10 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                         .IsUnique();
 
                     b.HasIndex("Status", "IsEscalated", "AwaitingSupportSinceUtc");
+
+                    b.HasIndex("UserId", "Category", "CreatedAtUtc");
+
+                    b.HasIndex("UserId", "Category", "Status");
 
                     b.HasIndex("UserId", "SupportYearStartUtc", "Priority");
 

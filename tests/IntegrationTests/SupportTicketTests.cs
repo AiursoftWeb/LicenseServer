@@ -28,6 +28,7 @@ public class SupportTicketTests : TestBase
         public Guid Version { get; set; } = Guid.NewGuid();
         public Guid ReportId { get; init; }
         public string Title { get; set; } = string.Empty;
+        public string Content { get; set; } = string.Empty;
         public string Level { get; set; } = "sev3";
         public string Status { get; set; } = "Active";
         public string? InvestigateUrl { get; set; }
@@ -49,6 +50,11 @@ public class SupportTicketTests : TestBase
 
         public Task<string?> BuildTicketInvestigateUrlAsync(int ticketId) =>
             Task.FromResult<string?>($"https://license.example.test/SupportAdmin/Details/{ticketId}");
+
+        public Task<string?> BuildCommerceSearchUrlAsync(string searchQuery) =>
+            Task.FromResult(string.IsNullOrWhiteSpace(searchQuery)
+                ? null
+                : $"https://license.example.test/CommerceAdmin/Index?searchQuery={Uri.EscapeDataString(searchQuery.Trim())}");
 
         public Task<string?> BuildIncidentUrlAsync(Guid incidentId) =>
             Task.FromResult<string?>($"https://alert.example.test/Incidents/Details/{incidentId}");
@@ -76,6 +82,7 @@ public class SupportTicketTests : TestBase
             {
                 ReportId = request.ReportId,
                 Title = request.Title,
+                Content = request.Content ?? string.Empty,
                 Level = request.Level,
                 Status = "Active",
                 InvestigateUrl = request.InvestigateUrl
@@ -720,6 +727,259 @@ public class SupportTicketTests : TestBase
             attachmentPath: staffPath,
             nowUtc: now.AddMinutes(11));
         Assert.IsTrue(staffReply.Success, staffReply.Message);
+    }
+
+    [TestMethod]
+    public async Task BillingTicket_AllowedForZeroLicenseUser_ForcedStandardSev3_NeverEscalates_AndIncludesStructuredOrderLookup()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var sp = scope.ServiceProvider;
+        var fakeAlert = new FakeSupportAlertCenterClient();
+        var service = CreateServiceWithFakeAlertCenter(sp, fakeAlert);
+        var userManager = sp.GetRequiredService<UserManager<User>>();
+        var db = sp.GetRequiredService<TemplateDbContext>();
+
+        var email = $"zero-lic-{Guid.NewGuid():N}@aiursoft.test";
+        var user = new User { UserName = email, Email = email, DisplayName = "Zero License Buyer" };
+        Assert.IsTrue((await userManager.CreateAsync(user, "Test-Password-123!")).Succeeded);
+
+        var t0 = new DateTime(2026, 12, 10, 9, 0, 0, DateTimeKind.Utc);
+
+        // 0-license user CANNOT bypass into Technical category.
+        var forgedTech = await service.CreateTicketAsync(
+            customer: user,
+            subject: "Forged technical",
+            priority: SupportTicketPriority.Urgent,
+            content: "Trying to bypass Pro check.",
+            nowUtc: t0,
+            category: SupportTicketCategory.Technical);
+        Assert.IsFalse(forgedTech.Success);
+        Assert.AreEqual(SupportOperationCode.SupportNotActive, forgedTech.Code);
+
+        // Invalid checkout email rejected.
+        var badEmail = await service.CreateTicketAsync(
+            customer: user,
+            subject: "Lost code",
+            priority: SupportTicketPriority.Standard,
+            content: "Body",
+            nowUtc: t0,
+            category: SupportTicketCategory.BillingAndAccount,
+            checkoutEmail: "not-an-email");
+        Assert.IsFalse(badEmail.Success);
+        Assert.AreEqual(SupportOperationCode.CheckoutEmailInvalid, badEmail.Code);
+
+        // Valid Billing ticket with attempted Urgent priority -> forced to Standard / sev3!
+        var created = await service.CreateTicketAsync(
+            customer: user,
+            subject: "Missing activation code after PayPal payment",
+            priority: SupportTicketPriority.Urgent,
+            content: "Paid on Dec 24 but my account shows 0 licenses.",
+            nowUtc: t0,
+            category: SupportTicketCategory.BillingAndAccount,
+            orderTransactionId: "txn_01makncf74smm4psmbh26cqncc",
+            checkoutEmail: "maluiluison@gmail.com",
+            deviceOrCodeHint: "6T0E7");
+
+        Assert.IsTrue(created.Success, created.Message);
+        var ticket = created.Ticket!;
+        Assert.AreEqual(SupportTicketCategory.BillingAndAccount, ticket.Category);
+        Assert.AreEqual(SupportTicketPriority.Standard, ticket.Priority);
+        Assert.AreEqual(SupportTicket.Sev3, ticket.AlertCenterLevel);
+        Assert.AreEqual("txn_01makncf74smm4psmbh26cqncc", ticket.OrderTransactionId);
+        Assert.AreEqual("maluiluison@gmail.com", ticket.CheckoutEmail);
+        Assert.AreEqual("6T0E7", ticket.DeviceOrCodeHint);
+        Assert.IsNotNull(ticket.AlertCenterIncidentId);
+
+        var incident = fakeAlert.Incidents[ticket.AlertCenterIncidentId.Value];
+        Assert.Contains("[Billing]", incident.Title);
+        Assert.AreEqual(SupportTicket.Sev3, incident.Level);
+        Assert.Contains("txn_01makncf74smm4psmbh26cqncc", incident.Content);
+        Assert.Contains("maluiluison@gmail.com", incident.Content);
+        Assert.Contains("6T0E7", incident.Content);
+        Assert.Contains("https://license.example.test/CommerceAdmin/Index?searchQuery=txn_01makncf74smm4psmbh26cqncc", incident.Content);
+
+        // 12 hours later: Billing ticket MUST NOT auto-escalate!
+        var sweep = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(12));
+        Assert.AreEqual(0, sweep.EscalatedCount);
+        var refreshed = await db.SupportTickets.AsNoTracking().FirstAsync(t => t.Id == ticket.Id);
+        Assert.AreEqual(SupportTicket.Sev3, refreshed.AlertCenterLevel);
+        Assert.IsFalse(refreshed.IsEscalated);
+        Assert.AreEqual(SupportTicket.Sev3, incident.Level);
+
+        // Outage self-heal still creates missing Billing incident at sev3.
+        fakeAlert.ThrowOnCreate = true;
+        var outageCreated = await service.CreateTicketAsync(
+            customer: user,
+            subject: "Invoice question",
+            priority: SupportTicketPriority.Standard,
+            content: "Need PDF invoice.",
+            nowUtc: t0.AddHours(1),
+            category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsTrue(outageCreated.Success, outageCreated.Message);
+        Assert.IsNull(outageCreated.Ticket!.AlertCenterIncidentId);
+
+        fakeAlert.ThrowOnCreate = false;
+        var healSweep = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(13));
+        Assert.AreEqual(0, healSweep.EscalatedCount);
+        Assert.AreEqual(1, healSweep.PendingIncidentCreationsSucceeded);
+        var healed = await db.SupportTickets.AsNoTracking().FirstAsync(t => t.Id == outageCreated.Ticket.Id);
+        Assert.IsNotNull(healed.AlertCenterIncidentId);
+        Assert.AreEqual(SupportTicket.Sev3, healed.AlertCenterLevel);
+        Assert.AreEqual(SupportTicket.Sev3, fakeAlert.Incidents[healed.AlertCenterIncidentId.Value].Level);
+    }
+
+    [TestMethod]
+    public async Task BillingTicket_EnforcesMax2OpenAndMax4PerMonthAndDoesNotConsumeProQuota()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var sp = scope.ServiceProvider;
+        var fakeAlert = new FakeSupportAlertCenterClient();
+        var service = CreateServiceWithFakeAlertCenter(sp, fakeAlert);
+        var userManager = sp.GetRequiredService<UserManager<User>>();
+
+        var email = $"billing-cap-{Guid.NewGuid():N}@aiursoft.test";
+        var user = new User { UserName = email, Email = email, DisplayName = "Billing Cap User" };
+        Assert.IsTrue((await userManager.CreateAsync(user, "Test-Password-123!")).Succeeded);
+
+        var t0 = new DateTime(2026, 12, 5, 10, 0, 0, DateTimeKind.Utc);
+
+        // Open #1 and #2 succeed.
+        var b1 = await service.CreateTicketAsync(user, "Billing #1", SupportTicketPriority.Standard, "Body", nowUtc: t0, category: SupportTicketCategory.BillingAndAccount);
+        var b2 = await service.CreateTicketAsync(user, "Billing #2", SupportTicketPriority.Standard, "Body", nowUtc: t0.AddMinutes(5), category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsTrue(b1.Success, b1.Message);
+        Assert.IsTrue(b2.Success, b2.Message);
+
+        // 3rd simultaneous open Billing ticket blocked by max 2 open limit.
+        var b3Blocked = await service.CreateTicketAsync(user, "Billing #3 blocked", SupportTicketPriority.Standard, "Body", nowUtc: t0.AddMinutes(10), category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsFalse(b3Blocked.Success);
+        Assert.AreEqual(SupportOperationCode.BillingOpenLimitExceeded, b3Blocked.Code);
+        Assert.AreEqual(2, b3Blocked.Limit);
+
+        // Resolve #1 and #2 -> #3 and #4 in same UTC month succeed.
+        Assert.IsTrue((await service.ResolveByCustomerAsync(b1.Ticket!.Id, user, t0.AddMinutes(15))).Success);
+        Assert.IsTrue((await service.ResolveByCustomerAsync(b2.Ticket!.Id, user, t0.AddMinutes(16))).Success);
+
+        var b3 = await service.CreateTicketAsync(user, "Billing #3", SupportTicketPriority.Standard, "Body", nowUtc: t0.AddMinutes(20), category: SupportTicketCategory.BillingAndAccount);
+        var b4 = await service.CreateTicketAsync(user, "Billing #4", SupportTicketPriority.Standard, "Body", nowUtc: t0.AddMinutes(25), category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsTrue(b3.Success, b3.Message);
+        Assert.IsTrue(b4.Success, b4.Message);
+
+        // Resolve #3 and #4 -> #5 in SAME UTC month blocked by max 4/month limit!
+        Assert.IsTrue((await service.ResolveByCustomerAsync(b3.Ticket!.Id, user, t0.AddMinutes(30))).Success);
+        Assert.IsTrue((await service.ResolveByCustomerAsync(b4.Ticket!.Id, user, t0.AddMinutes(31))).Success);
+
+        var b5Blocked = await service.CreateTicketAsync(user, "Billing #5 blocked", SupportTicketPriority.Standard, "Body", nowUtc: t0.AddMinutes(35), category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsFalse(b5Blocked.Success);
+        Assert.AreEqual(SupportOperationCode.BillingMonthlyQuotaExceeded, b5Blocked.Code);
+        Assert.AreEqual(4, b5Blocked.Limit);
+
+        // 1st of next UTC month -> resets cleanly to 4 remaining!
+        var nextMonth = new DateTime(2027, 1, 1, 0, 1, 0, DateTimeKind.Utc);
+        var nextMonthQuota = await service.CalculateSupportQuotaAsync(user.Id, nextMonth);
+        Assert.AreEqual(0, nextMonthQuota.BillingMonthlyUsed);
+        Assert.AreEqual(4, nextMonthQuota.BillingMonthlyRemaining);
+        Assert.AreEqual(0, nextMonthQuota.BillingOpenCount);
+        Assert.IsTrue(nextMonthQuota.CanSubmitBillingTicket);
+
+        var jan1 = await service.CreateTicketAsync(user, "Jan Billing #1", SupportTicketPriority.Standard, "Body", nowUtc: nextMonth, category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsTrue(jan1.Success, jan1.Message);
+
+        // Pro user creating Billing tickets does NOT consume Pro Urgent/Standard annual quota.
+        var proUser = await CreateUserWithActiveProLicenseAsync(sp, "pro-billing-iso", t0.AddDays(-2));
+        Assert.IsTrue((await service.CreateTicketAsync(proUser, "Pro Billing #1", SupportTicketPriority.Urgent, "Invoice", nowUtc: t0, category: SupportTicketCategory.BillingAndAccount)).Success);
+        Assert.IsTrue((await service.CreateTicketAsync(proUser, "Pro Billing #2", SupportTicketPriority.Standard, "Refund policy", nowUtc: t0.AddMinutes(1), category: SupportTicketCategory.BillingAndAccount)).Success);
+        var proQuota = await service.CalculateSupportQuotaAsync(proUser.Id, t0.AddMinutes(2));
+        Assert.AreEqual(0, proQuota.UrgentUsed);
+        Assert.AreEqual(0, proQuota.StandardUsed);
+        Assert.AreEqual(4, proQuota.UrgentRemaining);
+        Assert.AreEqual(25, proQuota.StandardRemaining);
+        Assert.AreEqual(2, proQuota.BillingMonthlyUsed);
+        Assert.AreEqual(2, proQuota.BillingMonthlyRemaining);
+        Assert.AreEqual(2, proQuota.BillingOpenCount);
+    }
+
+    [TestMethod]
+    public async Task BillingTicket_EndToEndHttp_ZeroLicenseFlowAndSupportAdminLookup()
+    {
+        // 1. Anonymous /Account/Login includes fallback mailto link.
+        var loginPageHtml = await (await Http.GetAsync("/Account/Login")).Content.ReadAsStringAsync();
+        Assert.Contains("mailto:leadership@aiursoft.com", loginPageHtml);
+
+        // 2. Register 0-license user.
+        await RegisterAndLoginAsync();
+
+        var indexResp = await Http.GetAsync("/MySupport");
+        Assert.AreEqual(HttpStatusCode.OK, indexResp.StatusCode);
+        var indexHtml = await indexResp.Content.ReadAsStringAsync();
+        Assert.Contains("Billing & Account Support", indexHtml);
+        Assert.Contains("4 / 4", indexHtml);
+        Assert.Contains("Open Billing & Account Ticket", indexHtml);
+
+        // Legacy query URL redirects cleanly to the dedicated CreateBilling page.
+        var legacyRedirectResp = await Http.GetAsync("/MySupport/Create?category=BillingAndAccount");
+        Assert.AreEqual(HttpStatusCode.Found, legacyRedirectResp.StatusCode);
+        Assert.AreEqual("/MySupport/CreateBilling", legacyRedirectResp.Headers.Location?.OriginalString);
+
+        var createBillingGetResp = await Http.GetAsync("/MySupport/CreateBilling");
+        Assert.AreEqual(HttpStatusCode.OK, createBillingGetResp.StatusCode);
+        var createBillingHtml = await createBillingGetResp.Content.ReadAsStringAsync();
+        Assert.Contains("New Billing & Account Ticket", createBillingHtml);
+        Assert.DoesNotContain("All Accounts", createBillingHtml);
+
+        // Technical ticket POST by 0-license user is rejected. (The gate page has no form, so obtain an anti-CSRF token from CreateBilling.)
+        var forgedResp = await PostForm("/MySupport/Create", new Dictionary<string, string>
+        {
+            ["Subject"] = "Should Be Blocked Tech Ticket",
+            ["Priority"] = ((int)SupportTicketPriority.Urgent).ToString(),
+            ["Content"] = "Attempting to bypass Pro check."
+        }, tokenUrl: "/MySupport/CreateBilling");
+        Assert.AreEqual(HttpStatusCode.OK, forgedResp.StatusCode);
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            Assert.IsFalse(await db.SupportTickets.AnyAsync(t => t.Subject == "Should Be Blocked Tech Ticket"));
+        }
+
+        // Valid Billing ticket POST on /MySupport/CreateBilling creates Standard/sev3 ticket.
+        var billingResp = await PostForm("/MySupport/CreateBilling", new Dictionary<string, string>
+        {
+            ["Subject"] = "HTTP Billing Ticket 2790",
+            ["OrderTransactionId"] = "txn_http_2790",
+            ["CheckoutEmail"] = "buyer.http@example.com",
+            ["DeviceOrCodeHint"] = "9F2K1",
+            ["Content"] = "Please help locate my guest order."
+        }, tokenUrl: "/MySupport/CreateBilling");
+        Assert.AreEqual(HttpStatusCode.Found, billingResp.StatusCode);
+        var detailsUrl = billingResp.Headers.Location?.OriginalString ?? string.Empty;
+        Assert.Contains("/MySupport/Details/", detailsUrl);
+
+        var detailsHtml = await (await Http.GetAsync(detailsUrl)).Content.ReadAsStringAsync();
+        Assert.Contains("txn_http_2790", detailsHtml);
+        Assert.Contains("buyer.http@example.com", detailsHtml);
+        Assert.Contains("9F2K1", detailsHtml);
+
+        int ticketId;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var saved = await db.SupportTickets.SingleAsync(t => t.OrderTransactionId == "txn_http_2790");
+            ticketId = saved.Id;
+            Assert.AreEqual(SupportTicketCategory.BillingAndAccount, saved.Category);
+            Assert.AreEqual(SupportTicketPriority.Standard, saved.Priority);
+            Assert.AreEqual(SupportTicket.Sev3, saved.AlertCenterLevel);
+        }
+
+        // 3. Admin filters SupportAdmin queue by Billing & Account and searches by txn ID.
+        await LoginAsAdmin();
+        var queueHtml = await (await Http.GetAsync("/SupportAdmin/Index?categoryFilter=1&searchQuery=txn_http_2790")).Content.ReadAsStringAsync();
+        Assert.Contains("HTTP Billing Ticket 2790", queueHtml);
+        Assert.Contains("txn_http_2790", queueHtml);
+        Assert.Contains("No auto-escalation", queueHtml);
+
+        var adminDetailsHtml = await (await Http.GetAsync($"/SupportAdmin/Details/{ticketId}")).Content.ReadAsStringAsync();
+        Assert.Contains("Fixed sev3 (No auto-escalation)", adminDetailsHtml);
+        Assert.Contains("txn_http_2790", adminDetailsHtml);
+        Assert.Contains("/CommerceAdmin?searchQuery=txn_http_2790", adminDetailsHtml);
     }
 
     private static async Task<string> SaveVaultTextAsync(StorageService storage, string logicalPath, string content)

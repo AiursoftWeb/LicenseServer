@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Non associato a un dispositivo specifico --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -36,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Seleziona Urgente se questo problema sta bloccando il tuo lavoro quotidiano. I ticket senza risposta vengono automaticamente escalati dopo {0} ore.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Descrivi il problema che stai riscontrando e, facoltativamente, allega log o screenshot.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Descrivi il problema tecnico e allega log diagnostici o screenshot.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Caricamento privato crittografato (fino a 25 MB). Supporta screenshot, file di log, PDF e archivi ZIP/TAR.</value>
@@ -45,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Per problemi di sistema che bloccano il tuo lavoro quotidiano. Gestiti con priorità massima e automaticamente escalati se non ricevono risposta dopo {0} ore.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Nuovo ticket di supporto</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Collega codice di attivazione esistente</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Supporto ufficiale non attivo</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Collega il tuo codice di attivazione AnduinOS 2 Pro per sbloccare 4 ticket tecnici urgenti e 25 standard all’anno.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Nuovo ticket di supporto tecnico</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Apri ticket fatturazione e account</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Apri un ticket Fatturazione e account</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Ordine, fattura o codice mancante?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Descriva cosa è successo, i passaggi per riprodurre il problema e eventuali messaggi di errore.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Caricamento in una cassaforte privata e cifrata (fino a 25 MB). Formati supportati: screenshot, log, PDF, archivi zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA e Quota Annuale</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standard</value>
@@ -69,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Ticket Standard</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Inizia con Sev2 ed escala automaticamente a Sev1 se non gestito per</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Inizia a Sev3 e viene automaticamente escalato a Sev2 se non gestito per</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Invia ticket</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Risposta del supporto e quota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Dettagli del ticket</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Il supporto tecnico richiede una licenza Pro attiva</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgente</value>
@@ -93,22 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Ticket urgente</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>I ticket urgenti vengono immediatamente prioritizzati e si auto-escalano se non vengono risolti entro</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>È necessario un piano di supporto AnduinOS 2 Pro attivo per inviare nuove richieste di supporto.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>es. AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>es. AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>rimanenti</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Collega un codice di attivazione esistente</value>
   </data>
 </root>

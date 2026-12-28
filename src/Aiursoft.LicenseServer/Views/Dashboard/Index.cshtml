@@ -240,7 +240,12 @@
                         }
                         else
                         {
-                            <div class="small text-muted">@Localizer["Starts automatically when you activate a Pro license."]</div>
+                            <div class="d-flex align-items-center justify-content-between gap-2 small">
+                                <span class="text-muted">@Localizer["Starts automatically when you activate a Pro license."]</span>
+                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium flex-shrink-0">
+                                    @Localizer["Billing & Account Help"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </div>
                         }
                     </div>
                 </div>

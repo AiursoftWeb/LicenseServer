@@ -409,6 +409,21 @@
             </div>
         </div>
 
+        <div class="pro-buy-support-fallback">
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                <span>@Localizer["Need help with an order, invoice, or activation code?"]</span>
+                <a asp-controller="MySupport" asp-action="CreateBilling" class="fw-medium text-decoration-none ms-1">@Localizer["Open a Billing & Account ticket"]</a>
+            }
+            else
+            {
+                var buyFallbackParts = Localizer["Can't sign in or can't find your order? {0} or email {1} with your transaction ID."].Value.Split(new[] { "{0}", "{1}" }, StringSplitOptions.None);
+                <span>
+                    @(buyFallbackParts.Length > 0 ? buyFallbackParts[0] : string.Empty)<a asp-controller="MySupport" asp-action="CreateBilling" class="fw-medium text-decoration-none">@Localizer["Sign in to open a Billing & Account ticket"]</a>@(buyFallbackParts.Length > 1 ? buyFallbackParts[1] : string.Empty)<a href="mailto:leadership@aiursoft.com?subject=AnduinOS%202%20Pro%20Order%20Help" class="fw-medium text-decoration-none" dir="ltr">leadership@aiursoft.com</a>@(buyFallbackParts.Length > 2 ? buyFallbackParts[2] : string.Empty)
+                </span>
+            }
+        </div>
+
         <p class="pro-buy-legal-footnote">
             @Localizer["Checkout & invoicing by"] <strong>Paddle</strong> &middot;
             @Localizer["Product by"] <strong>AIURSOFT LIMITED</strong> &middot;

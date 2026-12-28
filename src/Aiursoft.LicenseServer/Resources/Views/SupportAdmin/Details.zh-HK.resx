@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="AlertCenter Incident" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AlertCenter Incident" xml:space="preserve">
     <value>AlertCenter 事故</value>
   </data>
   <data name="Assign" xml:space="preserve">
@@ -132,5 +131,34 @@
   <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
     <value>填寫回覆客戶或內部員工備註...</value>
   </data>
-
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>帳單與帳號</value>
+  </data>
+  <data name="Billing &amp; Order Details" xml:space="preserve">
+    <value>帳單與訂單詳情</value>
+  </data>
+  <data name="Billing Monthly Used" xml:space="preserve">
+    <value>本月帳單工單已用</value>
+  </data>
+  <data name="Billing Open" xml:space="preserve">
+    <value>目前未解決帳單工單</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>結帳電郵</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>裝置 / 啟用碼提示</value>
+  </data>
+  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
+    <value>固定 sev3（不自動升級）</value>
+  </data>
+  <data name="Look up in Commerce Admin" xml:space="preserve">
+    <value>於訂單管理後台查詢</value>
+  </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>訂單編號 / 交易編號</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>技術支援</value>
+  </data>
 </root>

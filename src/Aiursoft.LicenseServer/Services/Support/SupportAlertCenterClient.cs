@@ -11,6 +11,7 @@ public interface ISupportAlertCenterClient
 {
     Task<bool> IsConfiguredAsync();
     Task<string?> BuildTicketInvestigateUrlAsync(int ticketId);
+    Task<string?> BuildCommerceSearchUrlAsync(string searchQuery);
     Task<string?> BuildIncidentUrlAsync(Guid incidentId);
     Task<CreateIncidentResponse> CreateIncidentAsync(CreateIncidentRequest request);
     Task<GetIncidentResponse> GetIncidentAsync(Guid incidentId);
@@ -63,6 +64,29 @@ public sealed class SupportAlertCenterClient(
         }
 
         return $"{trimmed}/SupportAdmin/Details/{ticketId}";
+    }
+
+    public async Task<string?> BuildCommerceSearchUrlAsync(string searchQuery)
+    {
+        if (string.IsNullOrWhiteSpace(searchQuery))
+        {
+            return null;
+        }
+
+        var settings = await settingsProvider.GetAsync();
+        if (string.IsNullOrWhiteSpace(settings.PublicBaseUrl))
+        {
+            return null;
+        }
+
+        var trimmed = settings.PublicBaseUrl.Trim().TrimEnd('/');
+        if (!Uri.TryCreate(trimmed, UriKind.Absolute, out var uri) ||
+            (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps))
+        {
+            return null;
+        }
+
+        return $"{trimmed}/CommerceAdmin/Index?searchQuery={Uri.EscapeDataString(searchQuery.Trim())}";
     }
 
     public async Task<string?> BuildIncidentUrlAsync(Guid incidentId)

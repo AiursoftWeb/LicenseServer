@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- किसी विशिष्ट डिवाइस से जुड़ा नहीं है --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -36,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो 'आपातकालीन' का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>आप जिस समस्या का सामना कर रहे हैं, उसका विवरण दें और चाहें तो लॉग या स्क्रीनशॉट संलग्न करें।</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>तकनीकी समस्या का वर्णन करें और डायग्नोस्टिक लॉग या स्क्रीनशॉट संलग्न करें।</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>एन्क्रिप्टेड निजी अपलोड (25 MB तक)। स्क्रीनशॉट, लॉग फ़ाइलें, PDF और ZIP/TAR आर्काइव का समर्थन करता है।</value>
@@ -45,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>जिन सिस्टम समस्याओं से आपका दैनिक काम रुका हुआ है। इसे सर्वोच्च प्राथमिकता के साथ संभाला जाता है और यदि {0} घंटों के बाद भी उत्तर नहीं मिला, तो स्वतः एस्केलेट किया जाता है।</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>नया सपोर्ट टिकट</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>मौजूदा एक्टिवेशन कोड लिंक करें</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>आधिकारिक समर्थन सक्रिय नहीं है</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>प्रति वर्ष 4 तत्काल और 25 सामान्य तकनीकी टिकट अनलॉक करने के लिए अपना AnduinOS 2 Pro एक्टिवेशन कोड लिंक करें।</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>नया तकनीकी सहायता टिकट</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>बिलिंग और खाता टिकट खोलें</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>बिलिंग और खाता टिकट खोलें</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>ऑर्डर, चालान या खोया हुआ कोड?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>कृपया वर्णन करें कि क्या हुआ, पुनरुत्पादन के चरण, और कोई भी त्रुटि संदेश।</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>निजी एन्क्रिप्टेड वॉल्ट अपलोड (25 MB तक)। समर्थित: स्क्रीनशॉट, लॉग, pdf, zip/tar आर्काइव।</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA व वार्षिक कोटा</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>मानक</value>
@@ -69,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>मानक टिकट</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Sev2 से शुरू होता है और यदि @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture) घंटों के भीतर संभाला नहीं जाता है तो स्वतः Sev1 तक बढ़ जाता है</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Sev3 से शुरू होता है और यदि निपटाया नहीं जाता है तो स्वतः Sev2 तक बढ़ जाता है</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>टिकट सबमिट करें</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>समर्थन प्रतिक्रिया और कोटा</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>टिकट विवरण</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>तकनीकी सहायता के लिए सक्रिय Pro लाइसेंस आवश्यक है</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>आपातकालीन</value>
@@ -93,22 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>आपातकालीन टिकट</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>आपातकालीन टिकट तुरंत प्राथमिकता प्राप्त करते हैं और यदि निर्धारित समय के भीतर उत्तर नहीं मिलता है तो स्वतः एस्केलेट हो जाते हैं</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>नए सपोर्ट टिकट सबमिट करने के लिए आपको सक्रिय AnduinOS 2 Pro सपोर्ट प्लान की आवश्यकता है।</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>उदा., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>जैसे, AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>शेष</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>मौजूदा सक्रियण कोड लिंक करें</value>
   </data>
 </root>

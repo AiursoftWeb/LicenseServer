@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Net.Mail;
 using System.Security.Cryptography;
 using Aiursoft.AlertCenter.SDK.Models;
 using Aiursoft.LicenseServer.Configuration;
@@ -19,10 +20,17 @@ public sealed record SupportQuotaSummary(
     int UrgentUsed,
     int UrgentLimit,
     int StandardUsed,
-    int StandardLimit)
+    int StandardLimit,
+    int BillingMonthlyUsed = 0,
+    int BillingMonthlyLimit = SupportTicketService.MonthlyBillingTicketQuota,
+    int BillingOpenCount = 0,
+    int BillingOpenLimit = SupportTicketService.MaxOpenBillingTickets,
+    DateTime? BillingMonthResetAtUtc = null)
 {
     public int UrgentRemaining => Math.Max(0, UrgentLimit - UrgentUsed);
     public int StandardRemaining => Math.Max(0, StandardLimit - StandardUsed);
+    public int BillingMonthlyRemaining => Math.Max(0, BillingMonthlyLimit - BillingMonthlyUsed);
+    public bool CanSubmitBillingTicket => BillingMonthlyRemaining > 0 && BillingOpenCount < BillingOpenLimit;
 }
 
 public enum SupportOperationCode
@@ -44,7 +52,14 @@ public enum SupportOperationCode
     ReplyRequired = 14,
     ReplyTooLong = 15,
     TicketNotFound = 16,
-    TicketClosed = 17
+    TicketClosed = 17,
+    BillingMonthlyQuotaExceeded = 18,
+    BillingOpenLimitExceeded = 19,
+    OrderTransactionIdTooLong = 20,
+    CheckoutEmailTooLong = 21,
+    CheckoutEmailInvalid = 22,
+    DeviceOrCodeHintTooLong = 23,
+    InvalidCategory = 24
 }
 
 public sealed record SupportOperationResult(
@@ -72,6 +87,8 @@ public class SupportTicketService(
     public const int MaxAttachmentSizeInMb = 25;
     public const int AnnualUrgentQuota = 4;
     public const int AnnualStandardQuota = 25;
+    public const int MonthlyBillingTicketQuota = 4;
+    public const int MaxOpenBillingTickets = 2;
 
     private const string TicketCodeAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
@@ -164,6 +181,25 @@ public class SupportTicketService(
         CancellationToken cancellationToken = default)
     {
         var now = nowUtc ?? DateTime.UtcNow;
+        var billingMonthStart = new DateTime(now.Year, now.Month, 1, 0, 0, 0, DateTimeKind.Utc);
+        var billingMonthEnd = billingMonthStart.AddMonths(1);
+
+        var billingMonthlyUsed = await db.SupportTickets
+            .AsNoTracking()
+            .CountAsync(t => t.UserId == userId &&
+                             t.Category == SupportTicketCategory.BillingAndAccount &&
+                             t.CreatedAtUtc >= billingMonthStart &&
+                             t.CreatedAtUtc < billingMonthEnd,
+                cancellationToken);
+
+        var billingOpenCount = await db.SupportTickets
+            .AsNoTracking()
+            .CountAsync(t => t.UserId == userId &&
+                             t.Category == SupportTicketCategory.BillingAndAccount &&
+                             t.Status != SupportTicketStatus.Resolved &&
+                             t.Status != SupportTicketStatus.Closed,
+                cancellationToken);
+
         var ownedCodes = await db.LicenseCodes
             .AsNoTracking()
             .Where(c => c.OwnerUserId == userId)
@@ -180,12 +216,18 @@ public class SupportTicketService(
                 UrgentUsed: 0,
                 UrgentLimit: AnnualUrgentQuota,
                 StandardUsed: 0,
-                StandardLimit: AnnualStandardQuota);
+                StandardLimit: AnnualStandardQuota,
+                BillingMonthlyUsed: billingMonthlyUsed,
+                BillingMonthlyLimit: MonthlyBillingTicketQuota,
+                BillingOpenCount: billingOpenCount,
+                BillingOpenLimit: MaxOpenBillingTickets,
+                BillingMonthResetAtUtc: billingMonthEnd);
         }
 
         var yearTickets = await db.SupportTickets
             .AsNoTracking()
             .Where(t => t.UserId == userId &&
+                        t.Category == SupportTicketCategory.Technical &&
                         t.CreatedAtUtc >= yearStart.Value &&
                         t.CreatedAtUtc < yearEnd.Value)
             .Select(t => t.Priority)
@@ -202,7 +244,12 @@ public class SupportTicketService(
             UrgentUsed: urgentUsed,
             UrgentLimit: AnnualUrgentQuota,
             StandardUsed: standardUsed,
-            StandardLimit: AnnualStandardQuota);
+            StandardLimit: AnnualStandardQuota,
+            BillingMonthlyUsed: billingMonthlyUsed,
+            BillingMonthlyLimit: MonthlyBillingTicketQuota,
+            BillingOpenCount: billingOpenCount,
+            BillingOpenLimit: MaxOpenBillingTickets,
+            BillingMonthResetAtUtc: billingMonthEnd);
     }
 
     public (bool Valid, string? NormalizedPath, string? FileName, string? ErrorMessage, SupportOperationCode ErrorCode) ValidateAttachmentPath(
@@ -259,8 +306,17 @@ public class SupportTicketService(
         string? systemVersion = null,
         string? attachmentPath = null,
         DateTime? nowUtc = null,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default,
+        SupportTicketCategory category = SupportTicketCategory.Technical,
+        string? orderTransactionId = null,
+        string? checkoutEmail = null,
+        string? deviceOrCodeHint = null)
     {
+        if (!Enum.IsDefined(category))
+        {
+            return new SupportOperationResult(false, "Please select a valid ticket category.", Code: SupportOperationCode.InvalidCategory);
+        }
+
         var trimmedSubject = subject.Trim();
         var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedSubject))
@@ -291,49 +347,130 @@ public class SupportTicketService(
 
         var now = nowUtc ?? DateTime.UtcNow;
         var quota = await CalculateSupportQuotaAsync(customer.Id, now, cancellationToken);
-        if (!quota.HasActiveSupport || !quota.CurrentYearStartUtc.HasValue)
-        {
-            return new SupportOperationResult(
-                false,
-                "An active AnduinOS 2 Pro Official Support plan is required to submit support tickets.",
-                Code: SupportOperationCode.SupportNotActive);
-        }
 
-        if (priority == SupportTicketPriority.Urgent && quota.UrgentRemaining <= 0)
-        {
-            return new SupportOperationResult(
-                false,
-                $"You have used all {quota.UrgentLimit} urgent support requests for your current support year.",
-                Code: SupportOperationCode.UrgentQuotaExceeded,
-                Limit: quota.UrgentLimit);
-        }
-
-        if (priority == SupportTicketPriority.Standard && quota.StandardRemaining <= 0)
-        {
-            return new SupportOperationResult(
-                false,
-                $"You have used all {quota.StandardLimit} standard support requests for your current support year.",
-                Code: SupportOperationCode.StandardQuotaExceeded,
-                Limit: quota.StandardLimit);
-        }
-
+        SupportTicketPriority effectivePriority;
+        DateTime supportYearStart;
         LicenseActivation? relatedDevice = null;
-        if (licenseActivationId.HasValue)
-        {
-            relatedDevice = await db.LicenseActivations
-                .AsNoTracking()
-                .Include(a => a.LicenseCode)
-                .FirstOrDefaultAsync(
-                    a => a.Id == licenseActivationId.Value && a.LicenseCode.OwnerUserId == customer.Id,
-                    cancellationToken);
+        string? cleanSystemVersion = null;
+        string? cleanOrderTxId = null;
+        string? cleanCheckoutEmail = null;
+        string? cleanDeviceOrCodeHint = null;
 
-            if (relatedDevice == null)
+        if (category == SupportTicketCategory.Technical)
+        {
+            if (!quota.HasActiveSupport || !quota.CurrentYearStartUtc.HasValue)
             {
-                return new SupportOperationResult(false, "The selected device was not found under your account.", Code: SupportOperationCode.DeviceNotFound);
+                return new SupportOperationResult(
+                    false,
+                    "An active AnduinOS 2 Pro Official Support plan is required for technical support tickets. You can still submit a Billing & Account ticket.",
+                    Code: SupportOperationCode.SupportNotActive);
             }
+
+            if (priority == SupportTicketPriority.Urgent && quota.UrgentRemaining <= 0)
+            {
+                return new SupportOperationResult(
+                    false,
+                    $"You have used all {quota.UrgentLimit} urgent support requests for your current support year.",
+                    Code: SupportOperationCode.UrgentQuotaExceeded,
+                    Limit: quota.UrgentLimit);
+            }
+
+            if (priority == SupportTicketPriority.Standard && quota.StandardRemaining <= 0)
+            {
+                return new SupportOperationResult(
+                    false,
+                    $"You have used all {quota.StandardLimit} standard support requests for your current support year.",
+                    Code: SupportOperationCode.StandardQuotaExceeded,
+                    Limit: quota.StandardLimit);
+            }
+
+            if (licenseActivationId.HasValue)
+            {
+                relatedDevice = await db.LicenseActivations
+                    .AsNoTracking()
+                    .Include(a => a.LicenseCode)
+                    .FirstOrDefaultAsync(
+                        a => a.Id == licenseActivationId.Value && a.LicenseCode.OwnerUserId == customer.Id,
+                        cancellationToken);
+
+                if (relatedDevice == null)
+                {
+                    return new SupportOperationResult(false, "The selected device was not found under your account.", Code: SupportOperationCode.DeviceNotFound);
+                }
+            }
+
+            effectivePriority = priority;
+            supportYearStart = quota.CurrentYearStartUtc.Value;
+            cleanSystemVersion = string.IsNullOrWhiteSpace(systemVersion) ? null : Truncate(systemVersion.Trim(), 128);
+        }
+        else
+        {
+            // Billing & Account tickets are open to all signed-in users, forced to Standard / Sev3,
+            // and capped at 4 per UTC calendar month and 2 concurrent open tickets.
+            effectivePriority = SupportTicketPriority.Standard;
+
+            if (quota.BillingMonthlyRemaining <= 0)
+            {
+                return new SupportOperationResult(
+                    false,
+                    $"You have used all {quota.BillingMonthlyLimit} billing and account tickets for this month.",
+                    Code: SupportOperationCode.BillingMonthlyQuotaExceeded,
+                    Limit: quota.BillingMonthlyLimit);
+            }
+
+            if (quota.BillingOpenCount >= quota.BillingOpenLimit)
+            {
+                return new SupportOperationResult(
+                    false,
+                    $"You already have {quota.BillingOpenLimit} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved.",
+                    Code: SupportOperationCode.BillingOpenLimitExceeded,
+                    Limit: quota.BillingOpenLimit);
+            }
+
+            var trimmedOrderTx = orderTransactionId?.Trim();
+            if (!string.IsNullOrEmpty(trimmedOrderTx))
+            {
+                if (trimmedOrderTx.Length > 128)
+                {
+                    return new SupportOperationResult(false, "Order or transaction ID cannot exceed 128 characters.", Code: SupportOperationCode.OrderTransactionIdTooLong);
+                }
+
+                cleanOrderTxId = trimmedOrderTx;
+            }
+
+            var trimmedCheckoutEmail = checkoutEmail?.Trim();
+            if (!string.IsNullOrEmpty(trimmedCheckoutEmail))
+            {
+                if (trimmedCheckoutEmail.Length > 256)
+                {
+                    return new SupportOperationResult(false, "Checkout email cannot exceed 256 characters.", Code: SupportOperationCode.CheckoutEmailTooLong);
+                }
+
+                if (!MailAddress.TryCreate(trimmedCheckoutEmail, out var parsed) ||
+                    !parsed.Address.Equals(trimmedCheckoutEmail, StringComparison.OrdinalIgnoreCase) ||
+                    !trimmedCheckoutEmail.Contains('.'))
+                {
+                    return new SupportOperationResult(false, "Please enter a valid checkout or PayPal email address.", Code: SupportOperationCode.CheckoutEmailInvalid);
+                }
+
+                cleanCheckoutEmail = trimmedCheckoutEmail;
+            }
+
+            var trimmedHint = deviceOrCodeHint?.Trim();
+            if (!string.IsNullOrEmpty(trimmedHint))
+            {
+                if (trimmedHint.Length > 64)
+                {
+                    return new SupportOperationResult(false, "Device ID or activation code hint cannot exceed 64 characters.", Code: SupportOperationCode.DeviceOrCodeHintTooLong);
+                }
+
+                cleanDeviceOrCodeHint = trimmedHint;
+            }
+
+            supportYearStart = new DateTime(now.Year, now.Month, 1, 0, 0, 0, DateTimeKind.Utc);
         }
 
-        var initialSeverity = SupportTicket.GetInitialSeverity(priority);
+        var initialSeverity = SupportTicket.GetInitialSeverity(category, effectivePriority);
         var ticketNumber = await GenerateUniqueTicketNumberAsync(now, cancellationToken);
         var displayName = ResolveDisplayName(customer);
 
@@ -342,11 +479,15 @@ public class SupportTicketService(
             TicketNumber = ticketNumber,
             UserId = customer.Id,
             LicenseActivationId = relatedDevice?.Id,
-            Priority = priority,
+            Category = category,
+            Priority = effectivePriority,
             Status = SupportTicketStatus.Open,
             Subject = trimmedSubject,
-            SystemVersion = string.IsNullOrWhiteSpace(systemVersion) ? null : Truncate(systemVersion.Trim(), 128),
-            SupportYearStartUtc = quota.CurrentYearStartUtc.Value,
+            SystemVersion = cleanSystemVersion,
+            OrderTransactionId = cleanOrderTxId,
+            CheckoutEmail = cleanCheckoutEmail,
+            DeviceOrCodeHint = cleanDeviceOrCodeHint,
+            SupportYearStartUtc = supportYearStart,
             CreatedAtUtc = now,
             UpdatedAtUtc = now,
             AwaitingSupportSinceUtc = now,
@@ -703,11 +844,13 @@ public class SupportTicketService(
         var pendingSeveritySynced = 0;
         var syncFailures = 0;
 
-        // 1. Escalate overdue open tickets (Standard sev3 -> sev2, Urgent sev2 -> sev1).
+        // 1. Escalate overdue open Technical tickets only (Standard sev3 -> sev2, Urgent sev2 -> sev1).
+        // Billing & Account tickets remain fixed at sev3 and never auto-escalate.
         var overdueTickets = await db.SupportTickets
             .Include(t => t.User)
             .Include(t => t.LicenseActivation)
-            .Where(t => t.Status == SupportTicketStatus.Open &&
+            .Where(t => t.Category == SupportTicketCategory.Technical &&
+                        t.Status == SupportTicketStatus.Open &&
                         !t.IsEscalated &&
                         t.AwaitingSupportSinceUtc.HasValue &&
                         t.AwaitingSupportSinceUtc.Value <= cutoff)
@@ -853,29 +996,70 @@ public class SupportTicketService(
         {
             ticket.AlertCenterReportId ??= Guid.NewGuid();
             var investigateUrl = await alertCenter.BuildTicketInvestigateUrlAsync(ticket.Id);
-            var deviceLine = relatedDevice != null
-                ? DevicePresentationHelper.GetDisplayName(relatedDevice) + " (" + DevicePresentationHelper.GetHardwareSummary(relatedDevice) + ")"
-                : "Not specified";
+            var isBilling = ticket.Category == SupportTicketCategory.BillingAndAccount;
+            var categoryLabel = isBilling ? "Billing & Account" : "Technical Support";
+            var categoryKey = isBilling ? "billing_and_account" : "technical";
 
             var descriptionLines = new List<string>
             {
                 $"**Ticket**: `{ticket.TicketNumber}`",
+                $"**Category**: {categoryLabel}",
                 $"**Priority**: {ticket.Priority} (Initial severity: `{ticket.AlertCenterLevel}`)",
-                $"**Customer**: {ResolveDisplayName(customer)} ({customer?.Email ?? ticket.UserId})",
-                $"**Device**: {deviceLine}"
+                $"**Customer**: {ResolveDisplayName(customer)} ({customer?.Email ?? ticket.UserId})"
             };
-            if (!string.IsNullOrWhiteSpace(ticket.SystemVersion))
+
+            if (isBilling)
             {
-                descriptionLines.Add($"**System Version**: {ticket.SystemVersion}");
+                if (!string.IsNullOrWhiteSpace(ticket.OrderTransactionId))
+                {
+                    descriptionLines.Add($"**Order / Transaction ID**: `{ticket.OrderTransactionId}`");
+                }
+
+                if (!string.IsNullOrWhiteSpace(ticket.CheckoutEmail))
+                {
+                    descriptionLines.Add($"**Checkout / PayPal Email**: `{ticket.CheckoutEmail}`");
+                }
+
+                if (!string.IsNullOrWhiteSpace(ticket.DeviceOrCodeHint))
+                {
+                    descriptionLines.Add($"**Device / Code Hint**: `{ticket.DeviceOrCodeHint}`");
+                }
+
+                var lookupKey = !string.IsNullOrWhiteSpace(ticket.OrderTransactionId)
+                    ? ticket.OrderTransactionId
+                    : ticket.CheckoutEmail;
+                if (!string.IsNullOrWhiteSpace(lookupKey))
+                {
+                    var commerceUrl = await alertCenter.BuildCommerceSearchUrlAsync(lookupKey);
+                    if (!string.IsNullOrWhiteSpace(commerceUrl))
+                    {
+                        descriptionLines.Add($"**Commerce Admin Lookup**: [Search order in Commerce Admin]({commerceUrl})");
+                    }
+                }
+            }
+            else
+            {
+                var deviceLine = relatedDevice != null
+                    ? DevicePresentationHelper.GetDisplayName(relatedDevice) + " (" + DevicePresentationHelper.GetHardwareSummary(relatedDevice) + ")"
+                    : "Not specified";
+                descriptionLines.Add($"**Device**: {deviceLine}");
+                if (!string.IsNullOrWhiteSpace(ticket.SystemVersion))
+                {
+                    descriptionLines.Add($"**System Version**: {ticket.SystemVersion}");
+                }
             }
 
             descriptionLines.Add(string.Empty);
             descriptionLines.Add(initialContent);
 
+            var title = isBilling
+                ? Truncate($"[{ticket.TicketNumber}] [Billing] {ticket.Subject}", 200)
+                : Truncate($"[{ticket.TicketNumber}] {ticket.Subject}", 200);
+
             var request = new CreateIncidentRequest
             {
                 ReportId = ticket.AlertCenterReportId.Value,
-                Title = Truncate($"[{ticket.TicketNumber}] {ticket.Subject}", 200),
+                Title = title,
                 Content = Truncate(string.Join("\n", descriptionLines), 4000),
                 Level = ticket.AlertCenterLevel,
                 OccurredAtUtc = new DateTimeOffset(DateTime.SpecifyKind(ticket.CreatedAtUtc, DateTimeKind.Utc)),
@@ -885,16 +1069,21 @@ public class SupportTicketService(
                     ["source"] = "licenseserver",
                     ["ticket_id"] = ticket.Id.ToString(),
                     ["ticket_number"] = ticket.TicketNumber,
+                    ["category"] = categoryKey,
                     ["priority"] = ticket.Priority.ToString().ToLowerInvariant()
                 },
                 Context = new JObject
                 {
                     ["ticketId"] = ticket.Id,
                     ["ticketNumber"] = ticket.TicketNumber,
+                    ["category"] = categoryKey,
                     ["priority"] = ticket.Priority.ToString(),
                     ["customerEmail"] = customer?.Email ?? string.Empty,
                     ["customerName"] = ResolveDisplayName(customer),
-                    ["systemVersion"] = ticket.SystemVersion ?? string.Empty
+                    ["systemVersion"] = ticket.SystemVersion ?? string.Empty,
+                    ["orderTransactionId"] = ticket.OrderTransactionId ?? string.Empty,
+                    ["checkoutEmail"] = ticket.CheckoutEmail ?? string.Empty,
+                    ["deviceOrCodeHint"] = ticket.DeviceOrCodeHint ?? string.Empty
                 }
             };
 

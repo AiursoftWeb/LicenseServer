@@ -601,11 +601,22 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Property<DateTime?>("AwaitingSupportSinceUtc")
                         .HasColumnType("datetime(6)");
 
+                    b.Property<int>("Category")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CheckoutEmail")
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
                     b.Property<DateTime?>("ClosedAtUtc")
                         .HasColumnType("datetime(6)");
 
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime(6)");
+
+                    b.Property<string>("DeviceOrCodeHint")
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
 
                     b.Property<DateTime?>("EscalatedAtUtc")
                         .HasColumnType("datetime(6)");
@@ -618,6 +629,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
 
                     b.Property<int?>("LicenseActivationId")
                         .HasColumnType("int");
+
+                    b.Property<string>("OrderTransactionId")
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
 
                     b.Property<int>("Priority")
                         .HasColumnType("int");
@@ -665,6 +680,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .IsUnique();
 
                     b.HasIndex("Status", "IsEscalated", "AwaitingSupportSinceUtc");
+
+                    b.HasIndex("UserId", "Category", "CreatedAtUtc");
+
+                    b.HasIndex("UserId", "Category", "Status");
 
                     b.HasIndex("UserId", "SupportYearStartUtc", "Priority");
 

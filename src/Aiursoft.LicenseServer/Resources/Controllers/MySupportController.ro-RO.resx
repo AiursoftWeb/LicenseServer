@@ -1,26 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
-    <value>Este necesar un plan de suport AnduinOS 2 Pro activ pentru a deschide tichete de suport noi.</value>
-  </data>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>Descrierea nu poate depăși 8000 de caractere.</value>
   </data>
@@ -60,7 +56,7 @@
   <data name="Ticket marked as resolved." xml:space="preserve">
     <value>Tichetul a fost marcat ca rezolvat.</value>
   </data>
-  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+  <data name="We couldn't find your uploaded attachment. Please upload it again." xml:space="preserve">
     <value>Nu am putut găsi atașamentul încărcat de dumneavoastră. Vă rugăm să îl încărcați din nou.</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
@@ -75,5 +71,28 @@
   <data name="Your request has been completed." xml:space="preserve">
     <value>Solicitarea dumneavoastră a fost finalizată.</value>
   </data>
-
+  <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
+    <value>Este necesar un plan activ de asistență AnduinOS 2 Pro pentru tichetele tehnice. Puteți deschide în continuare un tichet de Facturare și cont.</value>
+  </data>
+  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
+    <value>Adresa de e-mail de la plată nu poate depăși 256 de caractere.</value>
+  </data>
+  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
+    <value>ID-ul dispozitivului sau indiciul codului nu poate depăși 64 de caractere.</value>
+  </data>
+  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
+    <value>ID-ul comenzii sau al tranzacției nu poate depăși 128 de caractere.</value>
+  </data>
+  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
+    <value>Introduceți o adresă de e-mail validă folosită la plată sau pe PayPal.</value>
+  </data>
+  <data name="Please select a valid ticket category." xml:space="preserve">
+    <value>Selectați o categorie validă pentru tichet.</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Aveți deja {0} tichete de facturare și cont deschise. Răspundeți la un tichet existent sau așteptați rezolvarea unuia.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Ați folosit toate cele {0} tichete de facturare și cont din această lună. Limita se resetează pe 1 ale lunii viitoare.</value>
+  </data>
 </root>

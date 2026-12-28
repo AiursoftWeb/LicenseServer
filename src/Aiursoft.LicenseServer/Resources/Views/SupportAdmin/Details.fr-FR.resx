@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="AlertCenter Incident" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AlertCenter Incident" xml:space="preserve">
     <value>Incident AlertCenter</value>
   </data>
   <data name="Assign" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>En attente depuis</value>
   </data>
   <data name="Back to Queue" xml:space="preserve">
-    <value>Retour à la file d&apos;attente</value>
+    <value>Retour à la file d'attente</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Fermé</value>
@@ -55,7 +54,7 @@
     <value>Échappement à</value>
   </data>
   <data name="Escalation Rule" xml:space="preserve">
-    <value>Règle d&apos;escalade</value>
+    <value>Règle d'escalade</value>
   </data>
   <data name="First Staff Reply" xml:space="preserve">
     <value>Première réponse du personnel</value>
@@ -67,7 +66,7 @@
     <value>Note interne</value>
   </data>
   <data name="Internal notes are hidden from the customer and do NOT pause the SLA escalation timer." xml:space="preserve">
-    <value>Les notes internes sont masquées au client et ne mettent PAS en pause le minuteur d&apos;escalade SLA.</value>
+    <value>Les notes internes sont masquées au client et ne mettent PAS en pause le minuteur d'escalade SLA.</value>
   </data>
   <data name="Last Error" xml:space="preserve">
     <value>Dernière erreur</value>
@@ -132,5 +131,34 @@
   <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
     <value>Rédigez votre réponse au client ou une note interne au personnel...</value>
   </data>
-
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Facturation et compte</value>
+  </data>
+  <data name="Billing &amp; Order Details" xml:space="preserve">
+    <value>Détails de facturation et commande</value>
+  </data>
+  <data name="Billing Monthly Used" xml:space="preserve">
+    <value>Facturation utilisée ce mois-ci</value>
+  </data>
+  <data name="Billing Open" xml:space="preserve">
+    <value>Tickets facturation ouverts</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>E-mail de commande</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>Indice d’appareil / code</value>
+  </data>
+  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
+    <value>Fixe sev3 (sans escalade auto)</value>
+  </data>
+  <data name="Look up in Commerce Admin" xml:space="preserve">
+    <value>Rechercher dans Commerce Admin</value>
+  </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>ID de commande / transaction</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Technique</value>
+  </data>
 </root>

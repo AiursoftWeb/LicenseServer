@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
+
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Takaisin tukipyyntöihin</value>
+  </data>
+  <data name="Brief summary of your request" xml:space="preserve">
+    <value>Lyhyt yhteenveto pyynnöstäsi</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="Get help with orders, missing activation codes, checkout emails, or invoices." xml:space="preserve">
+    <value>Saa apua tilauksiin, puuttuviin aktivointikoodeihin, ostosähköposteihin tai laskuihin.</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Yhdistä olemassa oleva aktivointikoodi</value>
+  </data>
+  <data name="Monthly Allowance" xml:space="preserve">
+    <value>Kuukausikiintiö</value>
+  </data>
+  <data name="Need technical support for AnduinOS 2 Pro?" xml:space="preserve">
+    <value>Tarvitsetko teknistä tukea AnduinOS 2 Prolle?</value>
+  </data>
+  <data name="New Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Uusi laskutus- ja tilipyyntö</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Avoimet pyynnöt</value>
+  </data>
+  <data name="Open a Technical Ticket" xml:space="preserve">
+    <value>Avaa tekninen pyyntö</value>
+  </data>
+  <data name="Order Reference (Optional)" xml:space="preserve">
+    <value>Tilausviite (valinnainen)</value>
+  </data>
+  <data name="Private upload (up to 25 MB). Screenshots, PDFs, or receipts." xml:space="preserve">
+    <value>Yksityinen lataus (enint. 25 Mt). Kuvakaappaukset, PDF:t tai kuitit.</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Jäljellä tässä kuussa</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Nollautuu</value>
+  </data>
+  <data name="Share details about your order, billing, or account question." xml:space="preserve">
+    <value>Kerro tilaukseesi, laskutukseesi tai tiliisi liittyvät tiedot.</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Lähetä tukipyyntö</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Sinulla on jo {0} avointa laskutus- ja tilipyyntöä. Vastaa aiempaan pyyntöön tai odota, että yksi on ratkaistu.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Olet käyttänyt kaikki {0} tämän kuukauden laskutus- ja tilipyyntöä. Kiintiösi nollautuu seuraavan kuun 1. päivänä.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>esim. 4 viimeistä merkkiä kuten 6T0E7 tai laitenimi</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>esim. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>nimi@example.com</value>
+  </data>
+</root>

@@ -6,9 +6,9 @@
 
 <div class="row mb-4 align-items-center g-3">
     <div class="col">
-        <h3 class="mb-1 fw-semibold">@Localizer["New Support Ticket"]</h3>
+        <h3 class="mb-1 fw-semibold">@Localizer["New Technical Support Ticket"]</h3>
         <p class="text-muted mb-0">
-            @Localizer["Describe the issue you are facing and optionally attach logs or screenshots."]
+            @Localizer["Describe the technical issue and attach diagnostic logs or screenshots."]
         </p>
     </div>
     <div class="col-auto">
@@ -28,11 +28,23 @@
 
 @if (!Model.Quota.HasActiveSupport)
 {
-    <div class="alert alert-warning" role="alert">
-        <div class="alert-message">
-            <strong>@Localizer["Official Support Not Active"]:</strong>
-            @Localizer["You need an active AnduinOS 2 Pro support plan to submit new support tickets."]
-            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="alert-link ms-1">@Localizer["Link Existing Activation Code"]</a>
+    <div class="card lp-card">
+        <div class="card-body text-center py-5 px-4">
+            <div class="lp-empty-icon mb-3">
+                <i data-lucide="shield-alert"></i>
+            </div>
+            <h4 class="mb-2">@Localizer["Technical Support Requires an Active Pro License"]</h4>
+            <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
+                @Localizer["Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year."]
+            </p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-primary px-4">
+                    <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
+                </a>
+                <a asp-action="CreateBilling" class="btn btn-outline-primary px-4">
+                    <i class="align-middle me-1" data-lucide="receipt"></i> @Localizer["Open Billing & Account Ticket"]
+                </a>
+            </div>
         </div>
     </div>
 }
@@ -41,9 +53,6 @@ else
     <div class="row g-4">
         <div class="col-12 col-lg-8">
             <div class="card">
-                <div class="card-header">
-                    <h5 class="card-title mb-0">@Localizer["Ticket Details"]</h5>
-                </div>
                 <div class="card-body">
                     <form asp-action="Create" method="post">
                         <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
@@ -133,15 +142,19 @@ else
                         <span class="text-muted">@Localizer["Standard Remaining"]</span>
                         <span class="fw-semibold">@Model.Quota.StandardRemaining / @Model.Quota.StandardLimit</span>
                     </div>
-                    <hr />
                     <p class="mb-2">
                         <strong>@Localizer["Standard Ticket"]</strong>:
                         @string.Format(CultureInfo.CurrentUICulture, Localizer["Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                     </p>
-                    <p class="mb-0">
+                    <p class="mb-3">
                         <strong>@Localizer["Urgent Ticket"]</strong>:
                         @string.Format(CultureInfo.CurrentUICulture, Localizer["For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
                     </p>
+                    <hr />
+                    <div class="text-muted">
+                        @Localizer["Order, invoice, or missing code?"]
+                        <a asp-action="CreateBilling" class="fw-medium text-decoration-none ms-1">@Localizer["Open a Billing & Account ticket"]</a>
+                    </div>
                 </div>
             </div>
         </div>

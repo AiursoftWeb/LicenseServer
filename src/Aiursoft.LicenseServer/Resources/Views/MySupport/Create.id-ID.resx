@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Tidak terikat pada perangkat tertentu --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -36,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Pilih Mendesak jika masalah ini menghalangi pekerjaan harian Anda. Tiket yang tidak dijawab akan otomatis ditingkatkan setelah {0} jam.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Jelaskan masalah yang Anda hadapi dan secara opsional lampirkan log atau tangkapan layar.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Jelaskan masalah teknis dan lampirkan log diagnostik atau tangkapan layar.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Unggahan privat terenkripsi (maks. 25 MB). Mendukung tangkapan layar, file log, PDF, dan arsip ZIP/TAR.</value>
@@ -45,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Untuk masalah sistem yang menghalangi pekerjaan harian Anda. Ditangani dengan prioritas tertinggi dan otomatis ditingkatkan jika tidak dijawab setelah {0} jam.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Tiket Dukungan Baru</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi yang Ada</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Dukungan Resmi Tidak Aktif</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Tautkan kode aktivasi AnduinOS 2 Pro untuk membuka 4 tiket teknis mendesak dan 25 standar per tahun.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Tiket Dukungan Teknis Baru</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Buka Tiket Tagihan &amp; Akun</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Buka tiket Tagihan &amp; Akun</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Pesanan, faktur, atau kode hilang?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Silakan jelaskan apa yang terjadi, langkah-langkah untuk mereproduksi, dan pesan kesalahan apa pun.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Unggah brankas terenkripsi privat (maks. 25 MB). Didukung: tangkapan layar, log, pdf, arsip zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA &amp; Kuota Tahunan</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standar</value>
@@ -69,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Tiket Standar</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Dimulai pada Sev2 dan secara otomatis meningkat menjadi Sev1 jika tidak ditangani selama</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Dimulai pada Sev3 dan secara otomatis meningkat ke Sev2 jika tidak ditangani selama</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Kirim Tiket</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Respons Dukungan &amp; Kuota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Detail Tiket</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Dukungan Teknis Memerlukan Lisensi Pro Aktif</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Mendesak</value>
@@ -93,22 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Tiket Mendesak</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Tiket mendesak diprioritaskan segera dan otomatis ditingkatkan jika tidak dijawab dalam</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Anda memerlukan rencana dukungan AnduinOS 2 Pro yang aktif untuk mengirim tiket dukungan baru.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>mis., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>mis., AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>tersisa</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi yang Ada</value>
   </data>
 </root>

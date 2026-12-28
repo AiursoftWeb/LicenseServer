@@ -81,9 +81,17 @@
 <div class="card mb-4">
     <div class="card-body">
         <form method="get" class="row g-2 align-items-end">
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-3">
                 <label class="form-label small text-muted mb-1">@Localizer["Search"]</label>
-                <input type="text" name="searchQuery" value="@Model.SearchQuery" class="form-control" placeholder="@Localizer["Ticket #, subject, customer name or email"]" />
+                <input type="text" name="searchQuery" value="@Model.SearchQuery" class="form-control" placeholder="@Localizer["Ticket #, txn_, email, subject"]" />
+            </div>
+            <div class="col-6 col-md-2">
+                <label class="form-label small text-muted mb-1">@Localizer["Category"]</label>
+                <select name="categoryFilter" class="form-select">
+                    <option value="">@Localizer["All Categories"]</option>
+                    <option value="@((int)SupportTicketCategory.Technical)" selected="@(Model.CategoryFilter == SupportTicketCategory.Technical)">@Localizer["Technical"]</option>
+                    <option value="@((int)SupportTicketCategory.BillingAndAccount)" selected="@(Model.CategoryFilter == SupportTicketCategory.BillingAndAccount)">@Localizer["Billing & Account"]</option>
+                </select>
             </div>
             <div class="col-6 col-md-2">
                 <label class="form-label small text-muted mb-1">@Localizer["Status"]</label>
@@ -103,10 +111,10 @@
                     <option value="@((int)SupportTicketPriority.Standard)" selected="@(Model.PriorityFilter == SupportTicketPriority.Standard)">@Localizer["Standard"]</option>
                 </select>
             </div>
-            <div class="col-12 col-md-2">
+            <div class="col-6 col-md-1">
                 <div class="form-check mb-2">
                     <input class="form-check-input" type="checkbox" id="escalatedOnly" name="escalatedOnly" value="true" checked="@Model.EscalatedOnly" />
-                    <label class="form-check-label small" for="escalatedOnly">@Localizer["Escalated only"]</label>
+                    <label class="form-check-label small" for="escalatedOnly">@Localizer["Escalated"]</label>
                 </div>
             </div>
             <div class="col-12 col-md-2 d-flex gap-2">
@@ -122,13 +130,13 @@
         <table class="table table-hover align-middle mb-0">
             <thead>
                 <tr>
-                    <th>@Localizer["Ticket"]</th>
+                    <th class="text-nowrap">@Localizer["Ticket"]</th>
                     <th>@Localizer["Subject & Customer"]</th>
-                    <th>@Localizer["Priority / Sev"]</th>
-                    <th>@Localizer["Status"]</th>
-                    <th>@Localizer["Waiting / SLA"]</th>
-                    <th>@Localizer["Assignee"]</th>
-                    <th class="text-end">@Localizer["Action"]</th>
+                    <th class="text-nowrap">@Localizer["Priority / Sev"]</th>
+                    <th class="text-nowrap">@Localizer["Status"]</th>
+                    <th class="text-nowrap">@Localizer["Waiting / SLA"]</th>
+                    <th class="text-nowrap">@Localizer["Assignee"]</th>
+                    <th class="text-end text-nowrap">@Localizer["Action"]</th>
                 </tr>
             </thead>
             <tbody>
@@ -159,7 +167,7 @@
                                                 _ => "bg-secondary-subtle text-secondary"
                         };
                         <tr>
-                            <td class="font-monospace small fw-semibold">
+                            <td class="font-monospace small fw-semibold text-nowrap">
                                 @ticket.TicketNumber
                                 @if (!string.IsNullOrWhiteSpace(ticket.AlertCenterLastError))
                                 {
@@ -171,14 +179,28 @@
                                 }
                             </td>
                             <td>
-                                <a asp-action="Details" asp-route-id="@ticket.Id" class="fw-semibold text-decoration-none d-block">
-                                    @ticket.Subject
-                                </a>
+                                <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                                    @if (ticket.Category == SupportTicketCategory.BillingAndAccount)
+                                    {
+                                        <span class="badge bg-info-subtle text-info">@Localizer["Billing & Account"]</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary-subtle text-secondary">@Localizer["Technical"]</span>
+                                    }
+                                    <a asp-action="Details" asp-route-id="@ticket.Id" class="fw-semibold text-decoration-none">
+                                        @ticket.Subject
+                                    </a>
+                                </div>
                                 <span class="small text-muted">
                                     @(ticket.User?.DisplayName ?? ticket.UserId)
                                     @if (!string.IsNullOrWhiteSpace(ticket.User?.Email))
                                     {
                                         <span>(&lt;@ticket.User.Email&gt;)</span>
+                                    }
+                                    @if (!string.IsNullOrWhiteSpace(ticket.OrderTransactionId))
+                                    {
+                                        <span class="badge bg-light text-dark border font-monospace ms-1" dir="ltr">@ticket.OrderTransactionId</span>
                                     }
                                 </span>
                             </td>
@@ -202,16 +224,24 @@
                             <td>
                                 <span class="badge @statusBadge">@ticket.Status</span>
                             </td>
-                            <td class="small">
+                            <td class="small text-nowrap">
                                 @if (ticket.Status == SupportTicketStatus.Open && ticket.AwaitingSupportSinceUtc.HasValue)
                                 {
                                     var elapsed = DateTime.UtcNow - ticket.AwaitingSupportSinceUtc.Value;
-                                    <div class="@(elapsed.TotalHours >= Model.EscalationHours ? "text-danger fw-semibold" : "text-muted")">
+                                    var isBillingTicket = ticket.Category == SupportTicketCategory.BillingAndAccount;
+                                    <div class="@(!isBillingTicket && elapsed.TotalHours >= Model.EscalationHours ? "text-danger fw-semibold" : "text-muted")">
                                         @Localizer["Waiting"] @(Math.Max(0, elapsed.TotalHours).ToString("0.0", CultureInfo.InvariantCulture))h
                                     </div>
-                                    <div class="text-muted">
-                                        <span data-utc-time="@ticket.AwaitingSupportSinceUtc.Value.ToHtmlDateTime()"></span>
-                                    </div>
+                                    if (isBillingTicket)
+                                    {
+                                        <div class="text-muted small">@Localizer["No auto-escalation"]</div>
+                                    }
+                                    else
+                                    {
+                                        <div class="text-muted">
+                                            <span data-utc-time="@ticket.AwaitingSupportSinceUtc.Value.ToHtmlDateTime()"></span>
+                                        </div>
+                                    }
                                 }
                                 else
                                 {
@@ -221,8 +251,8 @@
                             <td class="small text-muted">
                                 @(ticket.AssignedToUser?.DisplayName ?? Localizer["Unassigned"].Value)
                             </td>
-                            <td class="text-end">
-                                <a asp-action="Details" asp-route-id="@ticket.Id" class="btn btn-sm btn-outline-primary">
+                            <td class="text-end text-nowrap">
+                                <a asp-action="Details" asp-route-id="@ticket.Id" class="btn btn-sm btn-outline-primary text-nowrap">
                                     @Localizer["Manage"]
                                 </a>
                             </td>

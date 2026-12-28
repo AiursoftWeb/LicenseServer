@@ -21,6 +21,11 @@ public class CommerceAlertServiceTests
         public Task<string?> BuildTicketInvestigateUrlAsync(int ticketId) =>
             Task.FromResult<string?>($"https://licenses.anduinos.com/SupportAdmin/Details/{ticketId}");
 
+        public Task<string?> BuildCommerceSearchUrlAsync(string searchQuery) =>
+            Task.FromResult(string.IsNullOrWhiteSpace(searchQuery)
+                ? null
+                : $"https://licenses.anduinos.com/CommerceAdmin/Index?searchQuery={Uri.EscapeDataString(searchQuery.Trim())}");
+
         public Task<string?> BuildIncidentUrlAsync(Guid incidentId) =>
             Task.FromResult<string?>($"https://alertcenter.aiursoft.com/Incidents/Details/{incidentId}");
 

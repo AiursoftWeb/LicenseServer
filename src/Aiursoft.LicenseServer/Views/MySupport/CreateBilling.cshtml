@@ -1,0 +1,164 @@
+@using System.Globalization
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Services.Support
+@model Aiursoft.LicenseServer.Models.MySupportViewModels.CreateBillingViewModel
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["New Billing & Account Ticket"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Get help with orders, missing activation codes, checkout emails, or invoices."]
+        </p>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            <i class="align-middle me-1" data-lucide="arrow-left"></i> @Localizer["Back to Tickets"]
+        </a>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible" role="alert">
+        <div class="alert-message">@Model.ErrorMessage</div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+@if (Model.Quota.BillingMonthlyRemaining <= 0)
+{
+    <div class="alert alert-warning mb-4" role="alert">
+        <div class="alert-message">
+            @string.Format(CultureInfo.CurrentUICulture, Localizer["You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month."].Value, Model.Quota.BillingMonthlyLimit)
+        </div>
+    </div>
+}
+else if (Model.Quota.BillingOpenCount >= Model.Quota.BillingOpenLimit)
+{
+    <div class="alert alert-warning mb-4" role="alert">
+        <div class="alert-message">
+            @string.Format(CultureInfo.CurrentUICulture, Localizer["You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved."].Value, Model.Quota.BillingOpenLimit)
+        </div>
+    </div>
+}
+
+<div class="row g-4">
+    <div class="col-12 col-lg-8">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="CreateBilling" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Subject" class="form-label fw-medium"></label>
+                        <input asp-for="Subject" class="form-control" maxlength="200" placeholder="@Localizer["Brief summary of your request"]" required />
+                        <span asp-validation-for="Subject" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Content" class="form-label fw-medium"></label>
+                        <textarea asp-for="Content" class="form-control" rows="6" maxlength="8000" placeholder="@Localizer["Share details about your order, billing, or account question."]" required></textarea>
+                        <span asp-validation-for="Content" class="text-danger small"></span>
+                    </div>
+
+                    <div class="lp-billing-fields-box mb-3">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <i data-lucide="receipt" class="text-primary" style="width: 16px; height: 16px;"></i>
+                            <span class="fw-semibold small">@Localizer["Order Reference (Optional)"]</span>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label asp-for="OrderTransactionId" class="form-label small fw-medium"></label>
+                                <input asp-for="OrderTransactionId" dir="ltr" class="form-control font-monospace" maxlength="128" placeholder="@Localizer["e.g., txn_01makn..."]" />
+                                <span asp-validation-for="OrderTransactionId" class="text-danger small"></span>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label asp-for="CheckoutEmail" class="form-label small fw-medium"></label>
+                                <input asp-for="CheckoutEmail" type="email" dir="ltr" class="form-control" maxlength="256" placeholder="@Localizer["name@example.com"]" />
+                                <span asp-validation-for="CheckoutEmail" class="text-danger small"></span>
+                            </div>
+                            <div class="col-12">
+                                <label asp-for="DeviceOrCodeHint" class="form-label small fw-medium"></label>
+                                <input asp-for="DeviceOrCodeHint" dir="ltr" class="form-control font-monospace" maxlength="64" placeholder="@Localizer["e.g., last 4 characters like 6T0E7 or device hostname"]" />
+                                <span asp-validation-for="DeviceOrCodeHint" class="text-danger small"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="AttachmentPath" class="form-label fw-medium"></label>
+                        <vc:file-upload asp-for="@Model.AttachmentPath"
+                                        subfolder="@Model.UploadSubfolder"
+                                        is-vault="true"
+                                        allowed-extensions="@SupportTicketService.AllowedAttachmentExtensions"
+                                        max-size-in-mb="@SupportTicketService.MaxAttachmentSizeInMb"></vc:file-upload>
+                        <div class="form-text">
+                            @Localizer["Private upload (up to 25 MB). Screenshots, PDFs, or receipts."]
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-primary" disabled="@(!Model.Quota.CanSubmitBillingTicket)">
+                            <i class="align-middle me-1" data-lucide="send"></i> @Localizer["Submit Ticket"]
+                        </button>
+                        <a asp-action="Index" class="btn btn-outline-secondary">@Localizer["Cancel"]</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title mb-0">@Localizer["Monthly Allowance"]</h5>
+            </div>
+            <div class="card-body small">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Remaining This Month"]</span>
+                    <span class="fw-semibold">@Model.Quota.BillingMonthlyRemaining / @Model.Quota.BillingMonthlyLimit</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Open Tickets"]</span>
+                    <span class="fw-semibold">@Model.Quota.BillingOpenCount / @Model.Quota.BillingOpenLimit</span>
+                </div>
+                @if (Model.Quota.BillingMonthResetAtUtc.HasValue)
+                {
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="text-muted">@Localizer["Resets"]</span>
+                        <span data-utc-time="@Model.Quota.BillingMonthResetAtUtc.Value.ToHtmlDateTime()"></span>
+                    </div>
+                }
+                <hr />
+                <div class="text-muted">
+                    @Localizer["Need technical support for AnduinOS 2 Pro?"]
+                    @if (Model.Quota.HasActiveSupport)
+                    {
+                        <a asp-action="Create" class="fw-medium text-decoration-none ms-1">@Localizer["Open a Technical Ticket"]</a>
+                    }
+                    else
+                    {
+                        <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="fw-medium text-decoration-none ms-1">@Localizer["Link Existing Activation Code"]</a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/node_modules/dropify/dist/css/dropify.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/styles/uploader.css" asp-append-version="true" />
+}
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
+}
+
+@* Localization keys referenced inside C# expressions so dotlang extracts them:
+   @Localizer["You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month."]
+   @Localizer["You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved."]
+*@

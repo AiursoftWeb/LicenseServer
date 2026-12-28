@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Action" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Action" xml:space="preserve">
     <value>Acción</value>
   </data>
   <data name="Active" xml:space="preserve">
@@ -140,5 +139,80 @@
   </data>
   <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
     <value>Vincula tu código de activación de AnduinOS 2 Pro para desbloquear 4 tickets urgentes y 25 tickets estándar de soporte oficial por año de soporte.</value>
+  </data>
+  <data name="Already purchased AnduinOS 2 Pro or can't find your order?" xml:space="preserve">
+    <value>¿Ya compraste AnduinOS 2 Pro o no encuentras tu pedido?</value>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Disponible</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Facturación y cuenta</value>
+  </data>
+  <data name="Billing &amp; Account Support" xml:space="preserve">
+    <value>Soporte de facturación y cuenta</value>
+  </data>
+  <data name="Billing &amp; Account Tickets" xml:space="preserve">
+    <value>Tickets de facturación y cuenta</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Categoría</value>
+  </data>
+  <data name="Device / Reference" xml:space="preserve">
+    <value>Dispositivo / referencia</value>
+  </data>
+  <data name="Expired on" xml:space="preserve">
+    <value>Caducó el</value>
+  </data>
+  <data name="How can we help you today?" xml:space="preserve">
+    <value>¿En qué podemos ayudarte hoy?</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Vincular código de activación existente</value>
+  </data>
+  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
+    <value>Vincula tu código de activación de 20 caracteres para activar el soporte técnico Pro, o abre un ticket de Facturación y cuenta en cualquier momento si perdiste tu código, escribiste mal tu correo o necesitas ayuda con una factura.</value>
+  </data>
+  <data name="Monthly allowance" xml:space="preserve">
+    <value>Cupo mensual</value>
+  </data>
+  <data name="New Billing / Account Ticket" xml:space="preserve">
+    <value>Nuevo ticket de facturación/cuenta</value>
+  </data>
+  <data name="Official Technical Support" xml:space="preserve">
+    <value>Soporte técnico oficial</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Abrir ticket de facturación y cuenta</value>
+  </data>
+  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
+    <value>Abiertos: {0} / {1} máx. · Se reinicia cada mes.</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Se reinicia el</value>
+  </data>
+  <data name="Standard Technical Left" xml:space="preserve">
+    <value>Técnico estándar restantes</value>
+  </data>
+  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
+    <value>Envía solicitudes técnicas para AnduinOS 2 Pro o abre un ticket de Facturación y cuenta para pedidos, códigos de activación y facturas.</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Técnico</value>
+  </data>
+  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Hasta {0} tickets abiertos a la vez · Gratis para pedidos, códigos perdidos y facturas.</value>
+  </data>
+  <data name="Urgent Technical Left" xml:space="preserve">
+    <value>Técnico urgente restantes</value>
+  </data>
+  <data name="left this month" xml:space="preserve">
+    <value>restantes este mes</value>
+  </data>
+  <data name="Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Ticket de facturación y cuenta</value>
+  </data>
+  <data name="New Technical Ticket" xml:space="preserve">
+    <value>Nuevo ticket técnico</value>
   </data>
 </root>
