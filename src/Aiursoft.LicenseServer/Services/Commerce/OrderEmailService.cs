@@ -301,9 +301,12 @@ public partial class OrderEmailService(
         var benefitsUrl = $"{portalBaseUrl}/Benefits";
         var certificatePortalUrl = isBound ? myLicensesUrl : $"{myLicensesUrl}?redeem=true";
         const string docsUrl = "https://docs.anduinos.com";
+        const string downloadIsoUrl = "https://www.anduinos.com";
 
         var instructions = emailLocalizer["Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series."].Value;
+        var sameIsoNote = emailLocalizer["AnduinOS 2 and Pro share the same ISO — already installed? Enter your code in About AnduinOS to upgrade without reinstalling."].Value;
         var benefitsLabel = emailLocalizer["Explore Your Pro Benefits"].Value;
+        var downloadIsoLabel = emailLocalizer["Download AnduinOS 2 ISO"].Value;
         var installGuideLabel = emailLocalizer["Installation Guide"].Value;
         var manageLabel = emailLocalizer["Manage Devices & Support"].Value;
         var printableCoaLabel = emailLocalizer["Printable Certificate of Authenticity"].Value;
@@ -341,8 +344,10 @@ public partial class OrderEmailService(
 
         text.AppendLine();
         text.AppendLine(instructions);
+        text.AppendLine(sameIsoNote);
         text.AppendLine();
         text.AppendLine($"{benefitsLabel}: {benefitsUrl}");
+        text.AppendLine($"{downloadIsoLabel}: {downloadIsoUrl}");
         text.AppendLine($"{installGuideLabel}: {docsUrl}");
         text.AppendLine($"{manageLabel}: {myLicensesUrl}");
         text.AppendLine($"{printableCoaLabel}: {certificatePortalUrl}");
@@ -451,6 +456,9 @@ public partial class OrderEmailService(
                     <a href="{{Encode(docsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
                     <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;margin:0 0 8px 0;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(manageLabel)}}</a>
                   </div>
+                  <p style="margin:0 0 12px;font-size:13px;line-height:1.55;color:#526579;">
+                    {{Encode(sameIsoNote)}} <a href="{{Encode(downloadIsoUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(downloadIsoLabel)}}</a>
+                  </p>
                   <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
                     {{Encode(coaQuestion)}} <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(coaLinkText)}}</a>
                   </p>

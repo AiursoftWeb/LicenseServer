@@ -209,12 +209,67 @@ public class BenefitsControllerTests : TestBase
     }
 
     [TestMethod]
+    public async Task MyLicensesAndDashboardShowReadySupportAndBenefitsLinksBeforeFirstActivation()
+    {
+        var (email, _) = await RegisterAndLoginAsync();
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var licenseService = scope.ServiceProvider.GetRequiredService<LicenseManagementService>();
+            var user = await db.Users.FirstAsync(u => u.Email == email);
+
+            var issued = await licenseService.IssueNextCodeAsync(
+                channel: LicenseIssueChannel.Gift,
+                issuedByUserId: user.Id,
+                ownerUserId: user.Id,
+                recipientNote: "Unactivated Pro Buyer Test",
+                externalOrderId: "ORD-UNACT-001",
+                issueReason: "Integration test unactivated Pro buyer",
+                maxActiveDevices: 7,
+                maxLifetimeDevices: 45,
+                ipAddress: "127.0.0.1");
+
+            // Simulate a bound Pro license whose support clock has not started yet
+            var tracked = await db.LicenseCodes.FirstAsync(c => c.Id == issued.Id);
+            tracked.SupportStartAtUtc = null;
+            tracked.SupportExpiresAtUtc = null;
+            await db.SaveChangesAsync();
+        }
+
+        // /MyLicenses shows "Ready on First Activation" (not scary gray "Not Active"), Pro Benefits pill, and ISO download link
+        var myLicensesResp = await Http.GetAsync("/MyLicenses");
+        myLicensesResp.EnsureSuccessStatusCode();
+        var myLicensesHtml = await myLicensesResp.Content.ReadAsStringAsync();
+        Assert.Contains("Ready on First Activation", myLicensesHtml);
+        Assert.Contains("href=\"/Benefits\"", myLicensesHtml);
+        Assert.Contains("Download AnduinOS 2 ISO", myLicensesHtml);
+        Assert.Contains("share the same ISO", myLicensesHtml);
+        Assert.DoesNotContain(">Not Active<", myLicensesHtml);
+
+        // /Dashboard also shows "Ready on First Activation" instead of "Not Active"
+        var dashResp = await Http.GetAsync("/Dashboard");
+        dashResp.EnsureSuccessStatusCode();
+        var dashHtml = await dashResp.Content.ReadAsStringAsync();
+        Assert.Contains("Ready on First Activation", dashHtml);
+        Assert.DoesNotContain(">Not Active<", dashHtml);
+
+        // /Benefits shows the same-ISO quick-start strip when 0 devices activated
+        var benefitsResp = await Http.GetAsync("/Benefits");
+        benefitsResp.EnsureSuccessStatusCode();
+        var benefitsHtml = await benefitsResp.Content.ReadAsStringAsync();
+        Assert.Contains("Download AnduinOS 2 ISO", benefitsHtml);
+        Assert.Contains("share the same ISO", benefitsHtml);
+    }
+
+    [TestMethod]
     public async Task BuyPageAndDashboardExposeBenefitsLink()
     {
         var buyResponse = await Http.GetAsync("/Buy");
         buyResponse.EnsureSuccessStatusCode();
         var buyHtml = await buyResponse.Content.ReadAsStringAsync();
         Assert.Contains("Explore Your Pro Benefits", buyHtml);
+        Assert.Contains("Download AnduinOS 2 ISO", buyHtml);
         Assert.Contains("href=\"/Benefits\"", buyHtml);
 
         var dashResponse = await Http.GetAsync("/Dashboard");

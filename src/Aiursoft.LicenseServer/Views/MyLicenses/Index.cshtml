@@ -168,6 +168,20 @@
                                 <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["Get Help"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span></a>
                             </div>
                         }
+                        else if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                        {
+                            <div class="h4 mb-0 fw-semibold text-muted">@Localizer["Expired"]</div>
+                            <div class="small text-muted">
+                                <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium">@Localizer["View Support"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span></a>
+                            </div>
+                        }
+                        else if (activeLicenses.Any())
+                        {
+                            <div class="h5 mb-1 fw-semibold text-primary">@Localizer["Ready on First Activation"]</div>
+                            <div class="small text-muted">
+                                @Localizer["1 year starts when you activate your first PC."]
+                            </div>
+                        }
                         else
                         {
                             <div class="h4 mb-0 fw-semibold text-muted">@Localizer["Not Active"]</div>
@@ -176,7 +190,7 @@
                             </div>
                         }
                     </div>
-                    <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : "lp-icon-server")">
+                    <span class="lp-stat-icon @(Model.SupportSummary.HasActiveSupport ? "lp-icon-success" : (activeLicenses.Any() && !Model.SupportSummary.SupportExpiresAtUtc.HasValue ? "lp-icon-desktop" : "lp-icon-server"))">
                         <i data-lucide="headphones"></i>
                     </span>
                 </div>
@@ -320,6 +334,13 @@
                                         <i data-lucide="award" style="width: 14px; height: 14px;"></i>
                                         <span>@Localizer["Certificate"]</span>
                                     </a>
+                                    <a asp-controller="Benefits"
+                                       asp-action="Index"
+                                       class="btn btn-sm btn-outline-success d-inline-flex align-items-center gap-1 rounded-pill px-3"
+                                       title="@Localizer["See all 6 features unlocked by this license"]">
+                                        <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+                                        <span>@Localizer["Pro Benefits"]</span>
+                                    </a>
                                 }
                             </div>
                         </div>
@@ -349,9 +370,20 @@
                                     <i data-lucide="monitor"></i>
                                 </div>
                                 <h6 class="fw-semibold mb-1">@Localizer["Ready for Your First Computer"]</h6>
-                                <p class="text-muted small mb-0 mx-auto" style="max-width: 460px;">
-                                    @Localizer["Enter this activation code during AnduinOS 2 Pro setup or in About AnduinOS. Your computer will appear here automatically."]
+                                <p class="text-muted small mb-3 mx-auto" style="max-width: 560px;">
+                                    @Localizer["AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed."]
                                 </p>
+                                <div class="d-flex justify-content-center align-items-center gap-2 flex-wrap">
+                                    <a asp-controller="Benefits" asp-action="Index" class="btn btn-primary btn-sm rounded-3 px-3">
+                                        <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["View Pro Benefits"]
+                                    </a>
+                                    <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm rounded-3 px-3">
+                                        <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download AnduinOS 2 ISO"]
+                                    </a>
+                                    <a asp-controller="MySupport" asp-action="Index" class="btn btn-link btn-sm text-decoration-none">
+                                        @Localizer["Need installation help?"]
+                                    </a>
+                                </div>
                             </div>
                         }
                         else if (license.Status == LicenseCodeStatus.Refunded)
