@@ -21,12 +21,15 @@
                     @Localizer["Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan."]
                 </p>
             </div>
-            <div class="col-auto d-flex gap-2">
+            <div class="col-auto d-flex gap-2 flex-wrap">
                 <a asp-controller="Account" asp-action="Login" class="btn btn-primary shadow-sm">
                     <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In"]
                 </a>
+                <a asp-controller="Benefits" asp-action="Index" class="btn btn-outline-primary">
+                    <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Pro Benefits"]
+                </a>
                 <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary">
-                    <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Learn About Pro"]
+                    <i class="align-middle me-1" data-lucide="external-link"></i> @Localizer["Learn About Pro"]
                 </a>
             </div>
         </div>
@@ -43,6 +46,9 @@
                 <div class="d-flex justify-content-center gap-2 flex-wrap">
                     <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg px-4">
                         <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In to Continue"]
+                    </a>
+                    <a asp-controller="Benefits" asp-action="Index" class="btn btn-outline-primary btn-lg">
+                        <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Explore Pro Benefits"]
                     </a>
                     <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary btn-lg">
                         @Localizer["Back to Home"]
@@ -236,6 +242,53 @@
                 </div>
             </div>
         </div>
+
+        @if (activeLicensesCount > 0)
+        {
+            <div class="card lp-card lp-benefits-callout lp-benefits-callout-pro mb-4">
+                <div class="card-body p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div class="d-flex align-items-start gap-3">
+                        <span class="lp-stat-icon lp-icon-success flex-shrink-0">
+                            <i data-lucide="sparkles"></i>
+                        </span>
+                        <div>
+                            <h5 class="fw-semibold mb-1">@Localizer["Your Pro Benefits Are Unlocked"]</h5>
+                            <p class="text-muted small mb-0">
+                                @Localizer["Offline update packages, exclusive Pro wallpapers, 1-year official support, LUKS2 recovery, 7 computers, and your printable certificate."]
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0">
+                        <a asp-controller="Benefits" asp-action="Index" class="btn btn-primary shadow-sm">
+                            <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["View My Pro Benefits"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="card lp-card lp-benefits-callout mb-4">
+                <div class="card-body p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div class="d-flex align-items-start gap-3">
+                        <span class="lp-stat-icon lp-icon-desktop flex-shrink-0">
+                            <i data-lucide="sparkles"></i>
+                        </span>
+                        <div>
+                            <h5 class="fw-semibold mb-1">@Localizer["Pro Benefits"]</h5>
+                            <p class="text-muted small mb-0">
+                                @Localizer["Explore all 6 Pro perks — offline updates, exclusive wallpapers, 1-year support, LUKS2 recovery, 7 PCs, and printable certificate."]
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0">
+                        <a asp-controller="Benefits" asp-action="Index" class="btn btn-outline-primary">
+                            <i class="align-middle me-1" data-lucide="sparkles"></i> @Localizer["Explore Pro Benefits"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
 
         <div class="d-flex justify-content-between align-items-center mb-3">
             <div>

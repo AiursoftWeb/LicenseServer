@@ -1,0 +1,536 @@
+@model Aiursoft.LicenseServer.Models.BenefitsViewModels.IndexViewModel
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Services.Licensing
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+}
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/license-portal.js" asp-append-version="true" defer></script>
+}
+
+@{
+    var isProMember = Model.IsSignedIn && Model.HasActiveProLicense;
+    var usagePct = DevicePresentationHelper.GetUsagePercent(Model.TotalActiveDevices, Model.TotalDeviceSlots);
+    var usageBarClass = DevicePresentationHelper.GetUsageBarClass(Model.TotalActiveDevices, Model.TotalDeviceSlots);
+    var remainingDays = Model.SupportSummary.SupportExpiresAtUtc.HasValue
+        ? Math.Max(0, (int)Math.Ceiling((Model.SupportSummary.SupportExpiresAtUtc.Value - DateTime.UtcNow).TotalDays))
+        : 0;
+    var benefitCardClass = isProMember ? "card lp-card lp-card-hover lp-benefit-card lp-benefit-card-unlocked w-100" : "card lp-card lp-card-hover lp-benefit-card w-100";
+}
+
+<div class="container-fluid p-0">
+    @if (isProMember)
+    {
+        <div class="card lp-card lp-benefits-hero lp-benefits-hero-pro mb-4">
+            <div class="card-body p-4 p-lg-5">
+                <div class="row align-items-center g-4 mb-4">
+                    <div class="col">
+                        <div class="d-inline-flex align-items-center gap-2 lp-benefits-pill lp-benefits-pill-pro mb-3">
+                            <span class="lp-status-dot lp-status-dot-active"></span>
+                            <span>@Localizer["AnduinOS 2 Pro · Active Member"]</span>
+                        </div>
+                        <h1 class="h2 fw-bold mb-2">@Localizer["Your AnduinOS 2 Pro Benefits"]</h1>
+                        <p class="text-muted mb-0">
+                            @if (!string.IsNullOrWhiteSpace(Model.UserDisplayName))
+                            {
+                                @Localizer["Welcome back, {0}. All 6 Pro benefits are unlocked on your account.", Model.UserDisplayName]
+                            }
+                            else
+                            {
+                                @Localizer["All 6 Pro benefits are unlocked on your account."]
+                            }
+                        </p>
+                    </div>
+                    <div class="col-auto d-flex flex-wrap gap-2">
+                        @if (Model.FirstActiveLicenseId.HasValue)
+                        {
+                            <a asp-controller="MyLicenses"
+                               asp-action="Certificate"
+                               asp-route-id="@Model.FirstActiveLicenseId.Value"
+                               class="btn btn-primary shadow-sm">
+                                <i class="align-middle me-1" data-lucide="award"></i> @Localizer["Print Certificate"]
+                            </a>
+                        }
+                        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-primary">
+                            <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Manage Devices"]
+                        </a>
+                        <a asp-controller="MySupport" asp-action="Index" class="btn btn-outline-secondary">
+                            <i class="align-middle me-1" data-lucide="headphones"></i> @Localizer["Open Support Center"]
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <div class="lp-benefits-metric h-100">
+                            <div class="text-muted small mb-1">@Localizer["Active Licenses"]</div>
+                            <div class="d-flex align-items-baseline gap-2">
+                                <span class="fs-3 fw-bold">@Model.ActiveLicensesCount</span>
+                                <span class="small text-muted">@Localizer["Lifetime for AnduinOS 2.x"]</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="lp-benefits-metric h-100">
+                            <div class="text-muted small mb-1">@Localizer["Active Devices"]</div>
+                            <div class="d-flex align-items-baseline justify-content-between mb-2">
+                                <span class="fs-3 fw-bold" dir="ltr">
+                                    @Model.TotalActiveDevices
+                                    <span class="fs-6 text-muted fw-normal">/ @Model.TotalDeviceSlots</span>
+                                </span>
+                                <span class="small text-muted">
+                                    @(Math.Max(0, Model.TotalDeviceSlots - Model.TotalActiveDevices)) @Localizer["device slots available"]
+                                </span>
+                            </div>
+                            <div class="progress lp-progress lp-progress-sm">
+                                <div class="progress-bar @usageBarClass" role="progressbar" style="width: @usagePct%;" aria-valuenow="@usagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="lp-benefits-metric h-100">
+                            <div class="text-muted small mb-1">@Localizer["Official Support"]</div>
+                            @if (Model.SupportSummary.HasActiveSupport && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                            {
+                                <div class="d-flex align-items-center gap-2 mb-1">
+                                    <span class="fs-4 fw-bold text-success">@Localizer["Active"]</span>
+                                    <span class="badge bg-success-subtle text-success">@remainingDays @Localizer["days left"]</span>
+                                </div>
+                                <div class="small text-muted">
+                                    @Localizer["Valid through"]
+                                    <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                                </div>
+                            }
+                            else if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                            {
+                                <div class="fs-4 fw-bold text-muted mb-1">@Localizer["Expired"]</div>
+                                <div class="small text-muted">
+                                    @Localizer["Valid through"]
+                                    <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="fs-5 fw-semibold mb-1">@Localizer["Ready on First Activation"]</div>
+                                <div class="small text-muted">@Localizer["Starts automatically when you activate your first PC."]</div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="card lp-card lp-benefits-hero lp-benefits-hero-guest mb-4">
+            <div class="card-body p-4 p-lg-5">
+                <div class="row align-items-center g-4">
+                    <div class="col">
+                        <div class="d-inline-flex align-items-center gap-2 lp-benefits-pill lp-benefits-pill-guest mb-3">
+                            <i data-lucide="sparkles" style="width: 14px; height: 14px;"></i>
+                            <span>@Localizer["AnduinOS 2 Pro · Benefits Guide"]</span>
+                        </div>
+                        <h1 class="h2 fw-bold mb-2">@Localizer["Everything Included with AnduinOS 2 Pro"]</h1>
+                        <p class="text-muted mb-0" style="max-width: 720px;">
+                            @if (Model.IsSignedIn)
+                            {
+                                @Localizer["Explore all 6 Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing."]
+                            }
+                            else
+                            {
+                                @Localizer["Already bought a license as a guest? Every guide below works right away without an account, or sign in anytime to manage devices and print your certificate."]
+                            }
+                        </p>
+                    </div>
+                    <div class="col-auto d-flex flex-wrap gap-2">
+                        @if (Model.IsSignedIn)
+                        {
+                            <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#benefitsRedeemCodeModal">
+                                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                            </button>
+                        }
+                        else
+                        {
+                            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-primary shadow-sm">
+                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Redeem"]
+                            </a>
+                        }
+                        @if (Model.PaddleCheckoutEnabled)
+                        {
+                            <a asp-controller="Buy" asp-action="Index" class="btn btn-outline-primary">
+                                <i class="align-middle me-1" data-lucide="shopping-cart"></i> @Localizer["Buy AnduinOS 2 Pro"]
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+        <div>
+            <h4 class="mb-0 fw-semibold">@Localizer["Your 6 Pro Benefits"]</h4>
+            <small class="text-muted">@Localizer["Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro."]</small>
+        </div>
+    </div>
+
+    <div class="row g-3">
+        @* 1. Offline Update Packages *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-desktop">
+                                <i data-lucide="package"></i>
+                            </span>
+                            @if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Unlocked"]
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["Offline Update Packages"]</h5>
+                        <p class="text-muted small mb-3">
+                            @Localizer["Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC."]
+                        </p>
+                        <div class="lp-benefit-guide-box">
+                            <div class="small fw-semibold mb-1">@Localizer["How to use"]</div>
+                            <div class="small text-muted">
+                                @Localizer["Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater."]
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-1">
+                        <a href="https://www.anduinos.com/pro/offline-update-package" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                            <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download Offline Update Packages"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* 2. Exclusive Pro Wallpapers *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-vm">
+                                <i data-lucide="image"></i>
+                            </span>
+                            @if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Unlocked"]
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["Exclusive Pro Wallpapers"]</h5>
+                        <div class="row g-3 align-items-center mb-3">
+                            <div class="col-12 col-sm-7">
+                                <p class="text-muted small mb-0">
+                                    @Localizer["Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use."]
+                                </p>
+                            </div>
+                            <div class="col-12 col-sm-5">
+                                <div class="lp-benefit-wallpaper-thumb">
+                                    <img src="~/images/anduinos-desktop.webp"
+                                         width="2048"
+                                         height="1152"
+                                         alt="@Localizer["AnduinOS 2 Pro exclusive desktop wallpaper preview"]" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lp-benefit-guide-box">
+                            <div class="small fw-semibold mb-1">@Localizer["How to use"]</div>
+                            <div class="small text-muted">
+                                @Localizer["Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click."]
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-1">
+                        <a href="https://docs.anduinos.com/AnduinOS-Pro.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
+                            <i class="align-middle me-1" data-lucide="book-open"></i> @Localizer["Pro Features Guide"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* 3. 1-Year Official Team Support *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-success">
+                                <i data-lucide="headphones"></i>
+                            </span>
+                            @if (isProMember && Model.SupportSummary.HasActiveSupport)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@remainingDays @Localizer["days left"]
+                                </span>
+                            }
+                            else if (isProMember && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Expired"]</span>
+                            }
+                            else if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Unlocked"]
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["1-Year Official Team Support"]</h5>
+                        <p class="text-muted small mb-3">
+                            @Localizer["Direct ticketed assistance from the AnduinOS team: 4 Urgent tickets (24/7, 25-min target) and 25 Standard tickets (24-hr target) per active support year."]
+                        </p>
+                        <div class="lp-benefit-guide-box">
+                            @if (isProMember && Model.SupportSummary.HasActiveSupport && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                            {
+                                <div class="small fw-semibold text-success mb-1">@Localizer["Active"] &middot; @remainingDays @Localizer["days left"]</div>
+                                <div class="small text-muted">
+                                    @Localizer["Valid through"]
+                                    <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
+                                </div>
+                            }
+                            else if (isProMember && !Model.SupportSummary.SupportExpiresAtUtc.HasValue)
+                            {
+                                <div class="small fw-semibold mb-1">@Localizer["Ready on First Activation"]</div>
+                                <div class="small text-muted">@Localizer["Starts automatically when you activate your first PC."]</div>
+                            }
+                            else
+                            {
+                                <div class="small fw-semibold mb-1">@Localizer["How to use"]</div>
+                                <div class="small text-muted">@Localizer["Link your activation code in this portal anytime to submit and track official support tickets."]</div>
+                            }
+                        </div>
+                    </div>
+                    <div class="pt-1">
+                        <a asp-controller="MySupport" asp-action="Index" class="btn btn-outline-primary btn-sm">
+                            <i class="align-middle me-1" data-lucide="headphones"></i> @Localizer["Open Support Center"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* 4. Full-Disk Encryption & Independent Recovery *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-laptop">
+                                <i data-lucide="shield-check"></i>
+                            </span>
+                            @if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Unlocked"]
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["Full-Disk Encryption & Recovery"]</h5>
+                        <p class="text-muted small mb-3">
+                            @Localizer["Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB."]
+                        </p>
+                        <div class="lp-benefit-guide-box">
+                            <div class="small text-muted">
+                                @Localizer["Zero telemetry, offline forever — your encrypted disk is never locked by any online check."]
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-1 d-flex flex-wrap gap-2">
+                        <a href="https://docs.anduinos.com/Applications/System/Rescue-Center/Rescue-Center.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
+                            <i class="align-middle me-1" data-lucide="life-buoy"></i> @Localizer["Rescue Center Guide"]
+                        </a>
+                        <a href="https://docs.anduinos.com/AnduinOS-Pro.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">
+                            <i class="align-middle me-1" data-lucide="book-open"></i> @Localizer["Pro Features Guide"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* 5. Up to 7 Active Computers · Offline Forever *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-laptop">
+                                <i data-lucide="laptop"></i>
+                            </span>
+                            @if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1" dir="ltr">
+                                    @Model.TotalActiveDevices / @Model.TotalDeviceSlots
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["Up to 7 Active Computers"]</h5>
+                        <p class="text-muted small mb-3">
+                            @Localizer["Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown."]
+                        </p>
+                        @if (isProMember && Model.TotalDeviceSlots > 0)
+                        {
+                            <div class="lp-benefit-guide-box">
+                                <div class="d-flex justify-content-between align-items-center small mb-2">
+                                    <span class="fw-semibold">@Localizer["Active Devices"]</span>
+                                    <span class="text-muted" dir="ltr">@Model.TotalActiveDevices / @Model.TotalDeviceSlots</span>
+                                </div>
+                                <div class="progress lp-progress lp-progress-sm mb-2">
+                                    <div class="progress-bar @usageBarClass" role="progressbar" style="width: @usagePct%;" aria-valuenow="@usagePct" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                                <div class="small text-muted">
+                                    @Localizer["No background daemon, no desktop watermark — once activated, your PC works offline forever."]
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="lp-benefit-guide-box">
+                                <div class="small text-muted">
+                                    @Localizer["No background daemon, no desktop watermark — once activated, your PC works offline forever."]
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    <div class="pt-1">
+                        <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-primary btn-sm">
+                            <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["Manage My Devices"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @* 6. Certificate of Authenticity & 70x21mm Case Sticker *@
+        <div class="col-12 col-lg-6 d-flex">
+            <div class="@benefitCardClass">
+                <div class="card-body p-4 d-flex flex-column justify-content-between gap-3">
+                    <div>
+                        <div class="d-flex align-items-start justify-content-between gap-2 mb-3">
+                            <span class="lp-stat-icon lp-icon-warning">
+                                <i data-lucide="award"></i>
+                            </span>
+                            @if (isProMember)
+                            {
+                                <span class="badge bg-success-subtle text-success px-2 py-1">
+                                    <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["Unlocked"]
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary-subtle text-secondary px-2 py-1">@Localizer["Included with Pro"]</span>
+                            }
+                        </div>
+                        <h5 class="fw-semibold mb-2">@Localizer["Certificate of Authenticity & Case Sticker"]</h5>
+                        <p class="text-muted small mb-3">
+                            @Localizer["Print your official AnduinOS 2 Pro Certificate of Authenticity along with a precision 70×21mm PC case badge label ready to cut and stick on your desktop or laptop."]
+                        </p>
+                        @if (!isProMember)
+                        {
+                            <div class="lp-benefit-guide-box">
+                                <div class="small text-muted">
+                                    @Localizer["Sign in and redeem your code anytime to view, save as PDF, or print your certificate."]
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    <div class="pt-1">
+                        @if (isProMember && Model.FirstActiveLicenseId.HasValue)
+                        {
+                            <a asp-controller="MyLicenses"
+                               asp-action="Certificate"
+                               asp-route-id="@Model.FirstActiveLicenseId.Value"
+                               class="btn btn-primary btn-sm">
+                                <i class="align-middle me-1" data-lucide="printer"></i> @Localizer["Print My Certificate"]
+                            </a>
+                        }
+                        else if (Model.IsSignedIn)
+                        {
+                            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#benefitsRedeemCodeModal">
+                                <i class="align-middle me-1" data-lucide="key-round"></i> @Localizer["Redeem Code to Print"]
+                            </button>
+                        }
+                        else
+                        {
+                            <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-outline-primary btn-sm">
+                                <i class="align-middle me-1" data-lucide="log-in"></i> @Localizer["Sign In & Redeem to Print"]
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.IsSignedIn && !isProMember)
+{
+    <div class="modal fade" id="benefitsRedeemCodeModal" tabindex="-1" aria-labelledby="benefitsRedeemCodeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <form asp-controller="MyLicenses" asp-action="Redeem" method="post">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="benefitsRedeemCodeModalLabel">
+                            <i class="align-middle me-1 text-primary" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-muted small mb-3">
+                            @Localizer["Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view."]
+                        </p>
+                        <div class="mb-2">
+                            <label for="benefitsRedeemCodeInput" class="form-label fw-medium">@Localizer["Activation Code"]</label>
+                            <input id="benefitsRedeemCodeInput"
+                                   name="redeemCodeInput"
+                                   type="text"
+                                   dir="ltr"
+                                   class="form-control form-control-lg font-monospace text-center lp-redeem-input"
+                                   placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
+                                   maxlength="32"
+                                   data-lp-format-code
+                                   required />
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Redeem Code"]
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+}

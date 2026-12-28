@@ -164,6 +164,10 @@
                     <div id="paddleDeliveryEmailStatus" class="alert-message"></div>
                 </div>
                 <div class="d-flex flex-wrap gap-2">
+                    <a asp-controller="Benefits" asp-action="Index" class="btn btn-success rounded-3">
+                        <i class="align-middle me-1" data-lucide="sparkles"></i>
+                        @Localizer["Explore Your Pro Benefits"]
+                    </a>
                     <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-primary rounded-3">
                         <i class="align-middle me-1" data-lucide="laptop"></i>
                         @Localizer["Manage Devices / Redeem (Optional)"]

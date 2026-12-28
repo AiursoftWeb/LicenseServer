@@ -66,6 +66,8 @@ public class OrderEmailServiceTests
         Assert.Contains("txn_01guest_test", email.TextBody);
         Assert.Contains("INV-2026-999", email.HtmlBody);
         Assert.Contains("https://docs.anduinos.com", email.HtmlBody);
+        Assert.Contains("https://licenses.anduinos.com/Benefits", email.TextBody);
+        Assert.Contains("https://licenses.anduinos.com/Benefits", email.HtmlBody);
         Assert.Contains("https://licenses.anduinos.com/MyLicenses", email.HtmlBody);
         Assert.DoesNotContain("Linked to your Aiursoft account", email.HtmlBody);
         Assert.Contains("Paddle", email.HtmlBody);
