@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>1 ปีนับจากวันที่ซื้อ</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>ดาวน์โหลดไฟล์ ISO ของ AnduinOS 2</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>กรอกรหัสนี้ระหว่างการตั้งค่า หรือในเครื่องมือเปิดใช้งานในตัวของ AnduinOS ครอบคลุมคอมพิวเตอร์ที่ใช้งานพร้อมกันสูงสุด 7 เครื่องสำหรับผู้ใช้รายบุคคล 1 คนในรุ่นตระกูล AnduinOS 2.x</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[ทดสอบแซนด์บ็อกซ์] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>รหัสยืนยันคำสั่งซื้อของคุณ</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>ยืนยันคำสั่งซื้อแบบผู้เยี่ยมชมของคุณ</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>กรอกรหัสยืนยัน 6 หลักนี้ใน AnduinOS License Center เพื่อผูกคำสั่งซื้อ คอมพิวเตอร์ที่เปิดใช้งาน และฝ่ายสนับสนุนอย่างเป็นทางการเข้ากับบัญชีของคุณ</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>รหัสนี้จะหมดอายุภายใน 10 นาที และใช้ได้เพียงครั้งเดียว</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>หากคุณไม่ได้ขอรหัสนี้ (เช่น บนคอมพิวเตอร์ที่ใช้ร่วมกันหรือยืมมา) คุณสามารถละเว้นอีเมลนี้ได้อย่างปลอดภัย — ไลเซนส์ของคุณจะยังคงได้รับการปกป้อง</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>วันที่สั่งซื้อ</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>ซื้อโดยไม่ได้ลงชื่อเข้าใช้หรือไม่? หลังจากลงชื่อเข้าใช้พอร์ทัลไลเซนส์ ให้คลิกลิงก์ด้านบน (หรือกรอกรหัสเปิดใช้งาน 20 หลัก) เพื่อจัดการอุปกรณ์และรับการสนับสนุนอย่างเป็นทางการ</value>
+  </data>
 </root>

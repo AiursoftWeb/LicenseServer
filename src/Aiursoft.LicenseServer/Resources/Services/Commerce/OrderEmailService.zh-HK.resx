@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>自購買日起 1 年</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>下載 AnduinOS 2 ISO</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>請在安裝設定過程中或 AnduinOS 內置啟用工具中輸入此啟用碼。單人購買即可於 AnduinOS 2.x 系列覆蓋最多 7 部活躍電腦。</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[沙盒測試] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>你的訂單驗證碼</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>驗證你的訪客訂單</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>請於 AnduinOS License Center 輸入此 6 位驗證碼，將你的訂單、已啟用電腦及官方支援連結至目前帳戶。</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>此驗證碼將於 10 分鐘後失效，且只可使用一次。</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>如果這並非你的操作（例如在共用或借用的電腦上），請放心忽略此電郵 — 你的授權將保持安全不受影響。</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>訂單日期</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>免登入購買？登入授權入口網站後，點擊上方連結（或輸入 20 位啟用碼），即可管理裝置及使用官方支援。</value>
+  </data>
 </root>

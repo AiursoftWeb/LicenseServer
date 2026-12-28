@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Device name updated." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Device name updated." xml:space="preserve">
     <value>Laitteen nimi päivitetty.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -59,5 +58,50 @@
   </data>
   <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Tätä aktivointikoodia ei voitu liittää. Yritä uudelleen.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Tämä tilaus on jo liitetty tilillesi.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Tämä tilauslinkki on virheellinen, vanhentunut tai jo käytetty. Voit silti liittää 20 merkin aktivointikoodisi tai ottaa yhteyttä laskutustukeen.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Liittämätöntä tilausta ei löytynyt.</value>
+  </data>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6-numeroinen vahvistuskoodi on lähetetty osoitteeseen {0}. Syötä se alle liittääksesi tilauksen.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Odota {0} sekuntia ennen uuden vahvistuskoodin pyytämistä.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Liian monta vahvistuskoodipyyntöä. Yritä myöhemmin uudelleen tai syötä 20 merkin aktivointikoodisi.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Tälle tilaukselle ei ole tallennettu sähköpostiosoitetta. Syötä 20 merkin aktivointikoodisi tai ota yhteyttä laskutustukeen.</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Vahvistussähköpostia ei voitu lähettää juuri nyt. Yritä pian uudelleen, syötä 20 merkin aktivointikoodisi tai ota yhteyttä laskutustukeen.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Tilaus on liitetty tilillesi. Lisenssisi, aktivoidut tietokoneesi ja virallinen tukesi on nyt synkronoitu.</value>
+  </data>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Tämä tilaus on jo liitetty toiseen tiliin.</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Syötä sähköpostistasi saamasi 6-numeroinen vahvistuskoodi.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Pyydä ensin vahvistuskoodi.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Tämä vahvistuskoodi on vanhentunut. Pyydä uusi koodi.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Liian monta virheellistä yritystä. Pyydä uusi vahvistuskoodi.</value>
+  </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Virheellinen vahvistuskoodi. Sinulla on {0} yritystä jäljellä.</value>
   </data>
 </root>

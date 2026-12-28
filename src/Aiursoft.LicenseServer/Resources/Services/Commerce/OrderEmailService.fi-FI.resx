@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>1 vuosi ostopäivästä</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>Lataa AnduinOS 2 ISO</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>Syötä tämä koodi asennuksen aikana tai AnduinOS:n sisäänrakennetussa aktivointityökalussa. Kattaa enintään 7 aktiivista tietokonetta yhdelle yksityiskäyttäjälle AnduinOS 2.x -sarjassa.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Hiekkalaatikkotesti] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Tilauksesi vahvistuskoodi</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Vahvista vierastilauksesi</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Syötä tämä 6-numeroinen vahvistuskoodi AnduinOS License Centerissä liittääksesi tilauksesi, aktivoidut tietokoneet ja virallisen tuen tilillesi.</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Tämä koodi vanhenee 10 minuutissa ja sitä voidaan käyttää vain kerran.</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Jos et pyytänyt tätä koodia (esim. jaetulla tai lainatulla tietokoneella), voit jättää tämän viestin huomiotta — lisenssisi pysyy suojattuna.</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Tilauspäivä</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Ostitko kirjautumatta? Kirjauduttuasi lisenssiportaaliin napsauta yllä olevaa linkkiä (tai syötä 20 merkin aktivointikoodisi) hallitaksesi laitteita ja saadaksesi virallista tukea.</value>
+  </data>
 </root>

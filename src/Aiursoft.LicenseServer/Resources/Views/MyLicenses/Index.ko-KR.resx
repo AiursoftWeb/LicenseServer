@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>첫 번째 PC를 활성화하는 시점부터 1년이 시작됩니다.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>로그인 상태에서 완료한 온라인 구매가 여기에 표시됩니다. 직접 연결한 비회원 구매나 선물은 내 라이선스에 표시됩니다.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>이 브라우저에서 최근 미연결 게스트 주문이 발견되었습니다</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>보안을 위해 이메일 또는 20자리 활성화 코드로 소유권을 확인하기 전까지는 가려진 주문 정보만 표시합니다.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>인증하고 주문 연결</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>내 주문 아님 — 브라우저에서 지우기</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6자리 코드 보내기</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>코드 다시 보내기</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__초 후 다시 보내기</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>활성 기기 __COUNT__대</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · 기록된 이메일 없음</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>라이선스 보호를 위해 주문을 연결하기 전에 __EMAIL__(으)로 6자리 인증 코드를 보내드립니다.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>이 브라우저에 최근 게스트 주문(__EMAIL__)이 기억되어 있습니다. 해당 결제 이메일로 받은 6자리 코드로 확인하거나 20자리 활성화 코드를 입력하세요.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>이 주문에 기록된 이메일 주소가 없습니다. 20자리 활성화 코드를 입력하거나 결제 지원에 문의하세요.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>문제가 발생했습니다. 다시 시도해 주세요.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>이메일과 일치하는 미연결 게스트 주문을 찾았습니다</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>간단한 6자리 코드로 이메일을 인증하여 라이선스, 활성화된 컴퓨터 및 공식 지원을 이 계정에 연결하세요.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>PayPal 이메일로 일치</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>활성 기기 {0}대</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>선물이었습니다 — 무시</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>게스트 주문 인증 및 연결</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>대신 20자리 코드 사용</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6자리 인증 코드</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>받은편지함(및 스팸함)을 확인하세요. 코드는 10분간 유효합니다.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>인증 및 연결</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>더 이상 해당 이메일에 접근할 수 없나요?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>결제 및 계정 티켓 열기</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>게스트 주문 연결</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>아래에서 확인하면 이 게스트 구매, 활성화된 컴퓨터 및 공식 지원이 로그인한 계정에 연결됩니다.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>내 계정에 주문 연결</value>
   </data>
 </root>

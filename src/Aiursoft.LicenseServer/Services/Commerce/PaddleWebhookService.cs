@@ -38,7 +38,7 @@ public class PaddleWebhookService(
     public const string FulfillmentEmailQueueName = "Paddle Order Emails";
     public const string CommerceAlertQueueName = "Commerce Alerts";
     private const int MaxAutoFulfillQuantity = 50;
-    private const int MinClaimTokenLength = 24;
+    public const int MinClaimTokenLength = 24;
 
     // Serializes order upsert + license fulfillment so concurrent transaction.paid and
     // transaction.completed deliveries for the same transaction never collide or double-issue.
@@ -568,6 +568,8 @@ public class PaddleWebhookService(
             customerEmail = GetString(customData, "customer_email");
         }
 
+        var payerEmail = ExtractPayerEmail(data);
+
         var customUserId = customData?["user_id"]?.Value<string>()?.Trim();
         var customUserBindToken = customData?["user_bind_token"]?.Value<string>()?.Trim();
         User? buyerUser = null;
@@ -641,6 +643,7 @@ public class PaddleWebhookService(
                     Quantity = matchedQuantity,
                     UserId = buyerUser?.Id,
                     CustomerEmail = customerEmail,
+                    PayerEmail = payerEmail,
                     BillingCountry = billingCountry,
                     CustomerLocale = customerLocale,
                     CurrencyCode = currencyCode,
@@ -674,14 +677,14 @@ public class PaddleWebhookService(
                                  o.ProviderTransactionId == transactionId,
                             cancellationToken);
                     ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                        invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
+                        invoiceNumber, customerEmail, payerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
                 }
             }
             else
             {
                 order = existingOrder;
                 ApplyOrderMetadataUpdate(order, eventId, customerId, matchedPriceId, claimTokenHash,
-                    invoiceNumber, customerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
+                    invoiceNumber, customerEmail, payerEmail, billingCountry, customerLocale, feeMinor, earningsMinor, buyerUser, now);
             }
 
             // FINANCIAL INVARIANT (MR !77): Canceled is a terminal Paddle transaction state alongside
@@ -762,6 +765,7 @@ public class PaddleWebhookService(
         string? claimTokenHash,
         string? invoiceNumber,
         string? customerEmail,
+        string? payerEmail,
         string? billingCountry,
         string? customerLocale,
         long? feeMinor,
@@ -781,6 +785,11 @@ public class PaddleWebhookService(
         if (!string.IsNullOrWhiteSpace(customerEmail) && string.IsNullOrWhiteSpace(order.CustomerEmail))
         {
             order.CustomerEmail = customerEmail;
+        }
+
+        if (!string.IsNullOrWhiteSpace(payerEmail) && string.IsNullOrWhiteSpace(order.PayerEmail))
+        {
+            order.PayerEmail = payerEmail;
         }
 
         if (!string.IsNullOrWhiteSpace(billingCountry) && string.IsNullOrWhiteSpace(order.BillingCountry))
@@ -1255,6 +1264,8 @@ public class PaddleWebhookService(
 
                 order.Status = CommerceOrderStatus.Refunded;
                 order.RefundedAtUtc ??= now;
+                order.ClaimTokenHash = null;
+                order.EmailClaimTokenHash = null;
                 await db.SaveChangesAsync(cancellationToken);
 
                 if (string.Equals(action, "chargeback", StringComparison.OrdinalIgnoreCase) &&
@@ -1397,6 +1408,40 @@ public class PaddleWebhookService(
         }
 
         return ((int)totalQty, firstMatchedPrice);
+    }
+
+    public static string? ExtractPayerEmail(JObject data)
+    {
+        if (data["payments"] is not JArray payments || payments.Count == 0)
+        {
+            return null;
+        }
+
+        string? fallback = null;
+        foreach (var token in payments)
+        {
+            if (token is not JObject payment)
+            {
+                continue;
+            }
+
+            var paypal = GetObject(GetObject(payment, "method_details"), "paypal");
+            var email = GetString(paypal, "email");
+            if (string.IsNullOrWhiteSpace(email) || email.Length > 256 || !email.Contains('@'))
+            {
+                continue;
+            }
+
+            var status = GetString(payment, "status");
+            if (string.Equals(status, "captured", StringComparison.OrdinalIgnoreCase))
+            {
+                return email;
+            }
+
+            fallback ??= email;
+        }
+
+        return fallback;
     }
 
     private static string? ExtractTransactionId(string eventType, JObject data)

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>تبدأ السنة الأولى عند تفعيل أول جهاز كمبيوتر لديك.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>تظهر هنا المشتريات التي تمت أثناء تسجيل الدخول. أما مشتريات الضيوف المرتبطة يدويًا أو الهدايا فتظهر ضمن تراخيصي.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>تم العثور على طلب ضيف حديث غير مرتبط في هذا المتصفح</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>لحمايتك، نعرض تفاصيل الطلب مقنّعة فقط حتى تتحقق من الملكية عبر البريد الإلكتروني أو رمز التفعيل المكون من 20 حرفًا.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>التحقق وربط الطلب</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>ليس لي — مسح من هذا المتصفح</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>إرسال رمز من 6 أرقام</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>إعادة إرسال الرمز</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>إعادة الإرسال خلال __SECONDS__ ثانية</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ جهاز نشط</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · لا يوجد بريد إلكتروني مسجل</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>لحماية ترخيصك، سنرسل رمز تحقق من 6 أرقام إلى __EMAIL__ قبل ربط هذا الطلب.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>يتذكر هذا المتصفح طلب ضيف حديثًا (__EMAIL__). تحقق من الملكية باستخدام رمز من 6 أرقام يُرسل إلى بريد الدفع أو أدخل رمز التفعيل المكون من 20 حرفًا.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>لا يوجد بريد إلكتروني مسجل لهذا الطلب. أدخل رمز التفعيل المكون من 20 حرفًا أو تواصل مع دعم الفوترة لربطه.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>حدث خطأ ما. يرجى المحاولة مرة أخرى.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>عثرنا على طلبات ضيف غير مرتبطة تطابق بريدك الإلكتروني</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>تحقق من بريدك الإلكتروني برمز سريع من 6 أرقام لربط تراخيصك وأجهزتك المفعلة والدعم الرسمي بهذا الحساب.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>متطابق عبر بريد PayPal</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} جهاز نشط</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>كانت هذه هدية — تجاهل</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>التحقق وربط طلب الضيف</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>استخدام رمز من 20 حرفًا بدلاً من ذلك</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>رمز التحقق من 6 أرقام</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>تحقق من بريدك الوارد (ومجلد الرسائل غير المرغوب فيها). تنتهي صلاحية الرمز خلال 10 دقائق.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>تحقق واربط</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>لم يعد بإمكانك الوصول إلى هذا البريد الإلكتروني؟</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>فتح تذكرة فوترة وحساب</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>اربط طلب الضيف الخاص بك</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>أكد أدناه لربط طلب الضيف هذا وأجهزته المفعلة والدعم الرسمي بحسابك المسجل.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>ربط الطلب بحسابي</value>
   </data>
 </root>

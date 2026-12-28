@@ -1605,3 +1605,74 @@
     background-color: rgba(255, 255, 255, 0.04);
     border-color: rgba(255, 255, 255, 0.1);
 }
+
+/* =========================================
+   Guest Order Claim Flow (#2791)
+   ========================================= */
+
+.lp-claim-banner {
+    border: 1px solid rgba(59, 125, 221, 0.28);
+    border-inline-start: 4px solid #175cd3;
+    border-radius: 0.9rem;
+    padding: 1.15rem 1.25rem;
+    background: linear-gradient(135deg, rgba(23, 92, 211, 0.05) 0%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+[data-bs-theme="dark"] .lp-claim-banner {
+    border-color: rgba(96, 165, 250, 0.35);
+    border-inline-start-color: #60a5fa;
+    background: linear-gradient(135deg, rgba(59, 125, 221, 0.14) 0%, rgba(30, 41, 59, 0.65) 100%);
+}
+
+.lp-claim-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 0.65rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(23, 92, 211, 0.12);
+    color: #175cd3;
+}
+
+.lp-claim-icon-hint {
+    background-color: rgba(245, 158, 11, 0.14);
+    color: #b45309;
+}
+
+[data-bs-theme="dark"] .lp-claim-icon {
+    background-color: rgba(96, 165, 250, 0.18);
+    color: #93c5fd;
+}
+
+[data-bs-theme="dark"] .lp-claim-icon-hint {
+    background-color: rgba(251, 191, 36, 0.18);
+    color: #fcd34d;
+}
+
+.lp-claim-order-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    flex-wrap: wrap;
+    padding: 0.8rem 0.95rem;
+    border-radius: 0.65rem;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+[data-bs-theme="dark"] .lp-claim-order-row {
+    border-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(15, 23, 42, 0.45);
+}
+
+.lp-otp-input {
+    font-size: 1.5rem;
+    letter-spacing: 0.35em;
+    font-weight: 700;
+}
+
+[dir="rtl"] .lp-otp-input {
+    letter-spacing: 0.35em;
+}

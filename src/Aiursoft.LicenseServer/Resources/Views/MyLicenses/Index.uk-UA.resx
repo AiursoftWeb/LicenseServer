@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 рік почнеться з моменту активації вашого першого ПК.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Онлайн-покупки, здійснені після входу, з’являються тут. Гостьові покупки, прив’язані вручну, і подарунки відображаються в розділі «Мої ліцензії».</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>У цьому браузері знайдено недавнє неприв’язане гостьове замовлення</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>З міркувань безпеки ми показуємо приховані дані замовлення, доки ви не підтвердите власність через пошту або 20-значний код активації.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Підтвердити та прив’язати</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Не моє — очистити з браузера</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Надіслати 6-значний код</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Надіслати код повторно</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Повторно через __SECONDS__ с</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>Активних пристроїв: __COUNT__</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Пошту не вказано</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Щоб захистити вашу ліцензію, ми надішлемо 6-значний код на __EMAIL__ перед прив’язкою замовлення.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Цей браузер пам’ятає недавнє гостьове замовлення (__EMAIL__). Підтвердьте власність кодом із листа або введіть 20-значний код активації.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>До цього замовлення не записано пошту. Введіть 20-значний код або зверніться до підтримки з оплати.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Щось пішло не так. Спробуйте ще раз.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Ми знайшли неприв’язані гостьові замовлення, що відповідають вашій пошті</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Підтвердьте пошту 6-значним кодом, щоб прив’язати ліцензії, активовані комп’ютери та офіційну підтримку до цього акаунта.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Збіг за поштою PayPal</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>Активних пристроїв: {0}</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Це був подарунок — ігнорувати</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Підтвердити та прив’язати гостьове замовлення</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Використати 20-значний код</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-значний код підтвердження</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Перевірте вхідні (і папку «Спам»). Код діє 10 хвилин.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Підтвердити та прив’язати</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Більше немає доступу до цієї пошти?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Відкрити звернення щодо оплати та акаунта</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Прив’яжіть ваше гостьове замовлення</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Підтвердьте нижче, щоб прив’язати цю гостьову покупку, активовані комп’ютери та офіційну підтримку до вашого акаунта.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Прив’язати замовлення до акаунта</value>
   </data>
 </root>

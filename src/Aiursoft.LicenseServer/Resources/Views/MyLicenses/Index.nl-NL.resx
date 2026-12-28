@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Het jaar start zodra u uw eerste pc activeert.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Online aankopen die je ingelogd hebt gedaan verschijnen hier. Handmatig gekoppelde gastaankopen of geschenken staan onder Mijn licenties.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Recente niet-gekoppelde gastbestelling gevonden in deze browser</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Voor de veiligheid tonen we alleen gemaskeerde details totdat je eigendom bevestigt via e-mail of je activeringscode van 20 tekens.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verifiëren en koppelen</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Niet van mij — wissen uit browser</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6-cijferige code verzenden</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Code opnieuw verzenden</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Opnieuw verzenden over __SECONDS__s</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ actief apparaat/apparaten</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Geen e-mail bekend</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Om je licentie te beschermen sturen we een 6-cijferige verificatiecode naar __EMAIL__ voordat we deze bestelling koppelen.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Deze browser onthoudt een recente gastbestelling (__EMAIL__). Verifieer eigendom met een 6-cijferige code naar dat betaale-mailadres of voer je code van 20 tekens in.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Er staat geen e-mailadres bij deze bestelling. Voer je activeringscode van 20 tekens in of neem contact op met facturatieondersteuning.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Er is iets misgegaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>We hebben niet-gekoppelde gastbestellingen gevonden die overeenkomen met je e-mail</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifieer je e-mail met een snelle 6-cijferige code om licenties, geactiveerde computers en officiële ondersteuning aan dit account te koppelen.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Gekoppeld via PayPal-e-mail</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} actief apparaat/apparaten</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Dit was een cadeau — negeren</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Gastbestelling verifiëren en koppelen</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Gebruik in plaats daarvan code van 20 tekens</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-cijferige verificatiecode</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Controleer je inbox (en spammap). De code verloopt over 10 minuten.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verifiëren en koppelen</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Geen toegang meer tot dat e-mailadres?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Open een facturerings- en accountticket</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Koppel je gastbestelling</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bevestig hieronder om deze gastaankoop, de geactiveerde computers en officiële ondersteuning aan je account te koppelen.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Bestelling aan mijn account koppelen</value>
   </data>
 </root>

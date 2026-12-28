@@ -120,6 +120,112 @@
     </div>
 }
 
+<div id="guestClaimConfig"
+     class="d-none"
+     data-inspect-url="@Url.Action("InspectLocalHints", "MyLicenses")"
+     data-send-otp-url="@Url.Action("SendClaimOtp", "MyLicenses")"
+     data-verify-otp-url="@Url.Action("VerifyClaimOtp", "MyLicenses")"
+     data-dismiss-url="@Url.Action("DismissOrderClaim", "MyLicenses")"
+     data-ui-locale="@CultureInfo.CurrentUICulture.Name"
+     data-auto-open-claim="@(Model.AutoOpenClaimModal ? "true" : "false")"
+     data-i18n-local-title="@Localizer["Recent unlinked guest order found in this browser"]"
+     data-i18n-local-subtitle="@Localizer["For security, we only show masked order details until you verify ownership via email or your 20-character activation code."]"
+     data-i18n-verify-link="@Localizer["Verify & Link Order"]"
+     data-i18n-not-mine="@Localizer["Not mine — clear from this browser"]"
+     data-i18n-send-code="@Localizer["Send 6-Digit Code"]"
+     data-i18n-resend-code="@Localizer["Resend Code"]"
+     data-i18n-resend-wait="@Localizer["Resend in __SECONDS__s"]"
+     data-i18n-sandbox="@Localizer["Sandbox"]"
+     data-i18n-devices-active="@Localizer["__COUNT__ active device(s)"]"
+     data-i18n-order-meta="@Localizer["__DATE__ · __EMAIL__"]"
+     data-i18n-order-meta-no-email="@Localizer["__DATE__ · No email on record"]"
+     data-i18n-step1-email-match="@Localizer["To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order."]"
+     data-i18n-step1-local-hint="@Localizer["This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code."]"
+     data-i18n-step1-no-email="@Localizer["No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it."]"
+     data-i18n-generic-error="@Localizer["Something went wrong. Please try again."]">
+</div>
+
+@if (Model.EmailMatchedClaims.Any())
+{
+    <div class="lp-claim-banner mb-4" id="emailMatchedClaimBanner">
+        <div class="d-flex align-items-start gap-3">
+            <span class="lp-claim-icon flex-shrink-0">
+                <i data-lucide="package-check"></i>
+            </span>
+            <div class="flex-grow-1 min-w-0">
+                <h5 class="mb-1 fw-semibold">@Localizer["We found unlinked guest orders matching your email"]</h5>
+                <p class="small text-muted mb-3">
+                    @Localizer["Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account."]
+                </p>
+                <div class="d-flex flex-column gap-2">
+                    @foreach (var claim in Model.EmailMatchedClaims)
+                    {
+                        var editionLabel = DevicePresentationHelper.GetEditionDisplayName(claim.ProductEdition);
+                        var dateLabel = claim.CreatedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+                        <div class="lp-claim-order-row" data-claim-order-row="@claim.OrderId">
+                            <div class="min-w-0">
+                                <div class="d-flex align-items-center flex-wrap gap-2">
+                                    <span class="fw-semibold" dir="ltr">@editionLabel &times; @claim.Quantity</span>
+                                    @if (claim.IsSandbox)
+                                    {
+                                        <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                    }
+                                    @if (claim.MatchedViaPayerEmail)
+                                    {
+                                        <span class="badge bg-info-subtle text-info">@Localizer["Matched via PayPal email"]</span>
+                                    }
+                                    @if (claim.ActiveDeviceCount > 0)
+                                    {
+                                        <span class="badge bg-success-subtle text-success">@string.Format(CultureInfo.CurrentUICulture, Localizer["{0} active device(s)"].Value, claim.ActiveDeviceCount)</span>
+                                    }
+                                </div>
+                                <div class="small text-muted mt-1" dir="ltr">@dateLabel &middot; @claim.MaskedEmail</div>
+                            </div>
+                            <div class="d-flex align-items-center gap-2 flex-wrap">
+                                <button type="button"
+                                        class="btn btn-primary btn-sm text-nowrap"
+                                        data-lp-open-claim
+                                        data-claim-source="email"
+                                        data-order-id="@claim.OrderId"
+                                        data-product-name="@editionLabel"
+                                        data-quantity="@claim.Quantity"
+                                        data-order-date="@dateLabel"
+                                        data-masked-email="@claim.MaskedEmail"
+                                        data-has-email="true"
+                                        data-active-devices="@claim.ActiveDeviceCount"
+                                        data-is-sandbox="@(claim.IsSandbox ? "true" : "false")">
+                                    <i class="align-middle me-1" data-lucide="shield-check" style="width: 14px; height: 14px;"></i>@Localizer["Verify & Link Order"]
+                                </button>
+                                <button type="button"
+                                        class="btn btn-outline-secondary btn-sm text-nowrap"
+                                        data-lp-dismiss-claim
+                                        data-order-id="@claim.OrderId">
+                                    @Localizer["This was a gift — ignore"]
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<div class="lp-claim-banner mb-4 d-none" id="localGuestClaimBanner">
+    <div class="d-flex align-items-start gap-3">
+        <span class="lp-claim-icon lp-claim-icon-hint flex-shrink-0">
+            <i data-lucide="history"></i>
+        </span>
+        <div class="flex-grow-1 min-w-0">
+            <h5 class="mb-1 fw-semibold">@Localizer["Recent unlinked guest order found in this browser"]</h5>
+            <p class="small text-muted mb-3">
+                @Localizer["For security, we only show masked order details until you verify ownership via email or your 20-character activation code."]
+            </p>
+            <div class="d-flex flex-column gap-2" id="localGuestClaimList"></div>
+        </div>
+    </div>
+</div>
+
 @if (Model.Licenses.Any())
 {
     <div class="row g-3 mb-4">
@@ -710,6 +816,120 @@
     }
 </div>
 
+<!-- Guest Order Verification Claim Modal (2-Step OTP) -->
+<div class="modal fade" id="claimGuestOrderModal" tabindex="-1" aria-labelledby="claimGuestOrderModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="claimGuestOrderModalLabel">
+                    <i class="align-middle me-1 text-primary" data-lucide="shield-check"></i> @Localizer["Verify & Link Guest Order"]
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="p-3 bg-body-tertiary border rounded-3 mb-3">
+                    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                        <strong id="claimModalProduct" dir="ltr">AnduinOS 2 Pro</strong>
+                        <span id="claimModalSandboxBadge" class="badge bg-warning text-dark d-none">@Localizer["Sandbox"]</span>
+                    </div>
+                    <div class="small text-muted mt-1" id="claimModalMeta" dir="ltr"></div>
+                </div>
+
+                <div id="claimModalFeedback" class="alert d-none small mb-3" role="alert"></div>
+
+                <div id="claimModalStep1">
+                    <p class="small text-muted mb-3" id="claimModalStep1Text"></p>
+                    <div class="d-grid gap-2">
+                        <button type="button" id="claimSendOtpBtn" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="mail"></i> <span id="claimSendOtpBtnLabel">@Localizer["Send 6-Digit Code"]</span>
+                        </button>
+                        <button type="button" id="claimSwitchToRedeemBtn" class="btn btn-outline-secondary">
+                            <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Use 20-Character Code Instead"]
+                        </button>
+                    </div>
+                </div>
+
+                <div id="claimModalStep2" class="d-none">
+                    <label for="claimOtpInput" class="form-label fw-medium">@Localizer["6-Digit Verification Code"]</label>
+                    <input type="text"
+                           id="claimOtpInput"
+                           class="form-control form-control-lg font-monospace text-center lp-otp-input mb-2"
+                           dir="ltr"
+                           inputmode="numeric"
+                           autocomplete="one-time-code"
+                           maxlength="7"
+                           placeholder="000000" />
+                    <div class="form-text mb-3">@Localizer["Check your inbox (and spam folder). The code expires in 10 minutes."]</div>
+                    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                        <button type="button" id="claimResendOtpBtn" class="btn btn-link btn-sm p-0 text-decoration-none">@Localizer["Resend Code"]</button>
+                        <button type="button" id="claimVerifyOtpBtn" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Verify & Link"]
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-3 pt-3 border-top small text-muted text-center">
+                    @Localizer["Can't access that email anymore?"]
+                    <a asp-controller="MySupport" asp-action="CreateBilling" class="fw-medium text-decoration-none ms-1">@Localizer["Open a Billing & Account ticket"]</a>
+                </div>
+            </div>
+            <div class="modal-footer justify-content-between">
+                <button type="button" id="claimModalDismissBtn" class="btn btn-outline-secondary btn-sm">@Localizer["This was a gift — ignore"]</button>
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Close"]</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.PendingEmailClaim != null)
+{
+    var emailClaimEdition = DevicePresentationHelper.GetEditionDisplayName(Model.PendingEmailClaim.ProductEdition);
+    var emailClaimDate = Model.PendingEmailClaim.CreatedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+    <div class="modal fade" id="emailClaimConfirmModal" data-lp-auto-open="true" tabindex="-1" aria-labelledby="emailClaimConfirmModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <form asp-action="ClaimByEmailToken" method="post">
+                    <input type="hidden" name="orderId" value="@Model.PendingEmailClaim.OrderId" />
+                    <input type="hidden" name="token" value="@Model.PendingEmailClaim.Token" />
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="emailClaimConfirmModalLabel">
+                            <i class="align-middle me-1 text-success" data-lucide="package-check"></i> @Localizer["Link Your Guest Order"]
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="small text-muted mb-3">
+                            @Localizer["Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account."]
+                        </p>
+                        <div class="p-3 bg-body-tertiary border rounded-3 mb-2">
+                            <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                                <strong dir="ltr">@emailClaimEdition &times; @Model.PendingEmailClaim.Quantity</strong>
+                                @if (Model.PendingEmailClaim.IsSandbox)
+                                {
+                                    <span class="badge bg-warning text-dark">@Localizer["Sandbox"]</span>
+                                }
+                            </div>
+                            <div class="small text-muted mt-1" dir="ltr">
+                                @emailClaimDate &middot; @Model.PendingEmailClaim.MaskedEmail
+                                @if (Model.PendingEmailClaim.ActiveDeviceCount > 0)
+                                {
+                                    <span>&middot; @string.Format(CultureInfo.CurrentUICulture, Localizer["{0} active device(s)"].Value, Model.PendingEmailClaim.ActiveDeviceCount)</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Link Order to My Account"]
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+}
+
 <!-- Redeem Activation Code Modal -->
 <div class="modal fade" id="redeemCodeModal" data-lp-auto-open="@(Model.AutoOpenRedeem ? "true" : "false")" tabindex="-1" aria-labelledby="redeemCodeModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
@@ -824,6 +1044,7 @@
 @* Localization keys referenced inside C# expressions so dotlang extracts them:
    @Localizer["{0} slots available"]
    @Localizer["{0} / {1} active"]
+   @Localizer["{0} active device(s)"]
    @Localizer["Completed"]
    @Localizer["Partially Refunded"]
    @Localizer["Processing Issue"]

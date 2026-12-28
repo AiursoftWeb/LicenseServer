@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 år starter, når du aktiverer din første pc.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Onlinekøb foretaget mens du er logget ind vises her. Gæstekøb der tilknyttes manuelt eller modtages som gaver vises under Mine licenser.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Seneste utilknyttede gæsteordre fundet i denne browser</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Af sikkerhedshensyn viser vi kun maskerede ordredetaljer, indtil du bekræfter ejerskab via e-mail eller din aktiveringskode på 20 tegn.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Bekræft og tilknyt ordre</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Ikke min — ryd fra denne browser</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Send 6-cifret kode</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Send kode igen</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Send igen om __SECONDS__s</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ aktiv(e) enhed(er)</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Ingen e-mail registreret</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>For at beskytte din licens sender vi en 6-cifret bekræftelseskode til __EMAIL__, før ordren tilknyttes.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Denne browser husker en nylig gæsteordre (__EMAIL__). Bekræft ejerskab med en 6-cifret kode sendt til denne kasse-e-mail — eller indtast din aktiveringskode på 20 tegn.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Der er ikke registreret nogen e-mailadresse på denne ordre. Indtast din aktiveringskode på 20 tegn, eller kontakt faktureringssupport.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Noget gik galt. Prøv igen.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Vi fandt utilknyttede gæsteordrer, der matcher din e-mail</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Bekræft din e-mail med en hurtig 6-cifret kode for at tilknytte dine licenser, aktiverede computere og officielle support til denne konto.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Matchet via PayPal-e-mail</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} aktiv(e) enhed(er)</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Det var en gave — ignorér</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Bekræft og tilknyt gæsteordre</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Brug kode på 20 tegn i stedet</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-cifret bekræftelseskode</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Tjek din indbakke (og spammappe). Koden udløber om 10 minutter.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Bekræft og tilknyt</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Har du ikke længere adgang til den e-mail?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Åbn en fakturerings- og kontosag</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Tilknyt din gæsteordre</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bekræft nedenfor for at tilknytte dette gæstekøb, dets aktiverede computere og officielle support til din konto.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Tilknyt ordre til min konto</value>
   </data>
 </root>

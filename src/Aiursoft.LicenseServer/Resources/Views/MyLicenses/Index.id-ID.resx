@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Masa 1 tahun dimulai saat Anda mengaktifkan PC pertama Anda.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Pembelian online saat masuk akan muncul di sini. Pembelian tamu yang ditautkan manual atau hadiah muncul di Lisensi Saya.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Pesanan tamu terbaru yang belum tertaut ditemukan di browser ini</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Demi keamanan, kami hanya menampilkan detail pesanan tersamar sampai Anda memverifikasi kepemilikan melalui email atau kode aktivasi 20 karakter.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan Pesanan</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Bukan milik saya — hapus dari browser ini</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Kirim Kode 6 Digit</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Kirim Ulang Kode</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Kirim ulang dalam __SECONDS__ dtk</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ perangkat aktif</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Tidak ada email tercatat</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Untuk menjaga keamanan lisensi Anda, kami akan mengirim kode verifikasi 6 digit ke __EMAIL__ sebelum menautkan pesanan ini.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Browser ini menyimpan catatan pesanan tamu terbaru (__EMAIL__). Verifikasi kepemilikan dengan kode 6 digit ke email pembayaran tersebut — atau masukkan kode aktivasi 20 karakter Anda.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Tidak ada alamat email pada pesanan ini. Masukkan kode aktivasi 20 karakter Anda atau hubungi dukungan penagihan.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Terjadi kesalahan. Silakan coba lagi.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Kami menemukan pesanan tamu belum tertaut yang cocok dengan email Anda</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifikasi email Anda dengan kode 6 digit untuk menautkan lisensi, komputer yang diaktifkan, dan dukungan resmi ke akun ini.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Cocok melalui email PayPal</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} perangkat aktif</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Ini hadiah — abaikan</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan Pesanan Tamu</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Gunakan Kode 20 Karakter</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>Kode Verifikasi 6 Digit</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Periksa kotak masuk (dan folder spam). Kode kedaluwarsa dalam 10 menit.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Tidak dapat mengakses email itu lagi?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Buka tiket Penagihan &amp; Akun</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Tautkan Pesanan Tamu Anda</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Konfirmasi di bawah untuk menautkan pembelian tamu ini, komputer aktif, dan dukungan resmi ke akun Anda.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Tautkan Pesanan ke Akun Saya</value>
   </data>
 </root>

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Device name updated." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Device name updated." xml:space="preserve">
     <value>Nama perangkat diperbarui.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -59,5 +58,50 @@
   </data>
   <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Kami tidak dapat menautkan kode aktivasi tersebut. Silakan coba lagi.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Pesanan ini sudah ditautkan ke akun Anda.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Tautan pesanan ini tidak valid, kedaluwarsa, atau sudah digunakan. Anda masih dapat menautkan kode aktivasi 20 karakter atau menghubungi dukungan penagihan.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Kami tidak dapat menemukan pesanan yang belum tertaut tersebut.</value>
+  </data>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>Kode verifikasi 6 digit telah dikirim ke {0}. Masukkan di bawah untuk menautkan pesanan ini.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Harap tunggu {0} detik sebelum meminta kode verifikasi lain.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Terlalu banyak permintaan kode verifikasi. Silakan coba lagi nanti atau masukkan kode aktivasi 20 karakter Anda.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Tidak ada alamat email yang tercatat pada pesanan ini. Silakan masukkan kode aktivasi 20 karakter atau hubungi dukungan penagihan.</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Kami tidak dapat mengirim email verifikasi saat ini. Silakan coba lagi sebentar lagi, masukkan kode 20 karakter, atau hubungi dukungan penagihan.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Pesanan ditautkan ke akun Anda. Lisensi, komputer yang diaktifkan, dan dukungan resmi kini telah disinkronkan.</value>
+  </data>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Pesanan ini sudah ditautkan ke akun lain.</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Silakan masukkan kode verifikasi 6 digit dari email Anda.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Silakan minta kode verifikasi terlebih dahulu.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Kode verifikasi ini telah kedaluwarsa. Silakan minta kode baru.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Terlalu banyak percobaan yang salah. Silakan minta kode verifikasi baru.</value>
+  </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Kode verifikasi salah. Tersisa {0} percobaan.</value>
   </data>
 </root>

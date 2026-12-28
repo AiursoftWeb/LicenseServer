@@ -75,6 +75,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Property<long?>("EarningsMinor")
                         .HasColumnType("bigint");
 
+                    b.Property<string>("EmailClaimTokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
                     b.Property<int>("Environment")
                         .HasColumnType("int");
 
@@ -103,6 +107,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
 
                     b.Property<DateTime?>("PaidAtUtc")
                         .HasColumnType("datetime(6)");
+
+                    b.Property<string>("PayerEmail")
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
 
                     b.Property<string>("ProductEdition")
                         .IsRequired()
@@ -165,6 +173,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .HasColumnType("varchar(450)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("CustomerEmail");
+
+                    b.HasIndex("PayerEmail");
 
                     b.HasIndex("UserId");
 
@@ -513,6 +525,58 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.ToTable("LicensePoolStates");
                 });
 
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.OrderClaimChallenge", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("AttemptCount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CodeHash")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
+                    b.Property<string>("CodeSalt")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("varchar(32)");
+
+                    b.Property<int>("CommerceOrderId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("ConsumedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime>("ExpiresAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("TargetEmail")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId", "CreatedAtUtc");
+
+                    b.HasIndex("CommerceOrderId", "UserId", "CreatedAtUtc");
+
+                    b.ToTable("OrderClaimChallenges");
+                });
+
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.PreviewActivation", b =>
                 {
                     b.Property<int>("Id")
@@ -818,6 +882,35 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.ToTable("AspNetUsers", (string)null);
                 });
 
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.UserDismissedOrderClaim", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("CommerceOrderId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("DismissedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CommerceOrderId");
+
+                    b.HasIndex("UserId", "CommerceOrderId")
+                        .IsUnique();
+
+                    b.ToTable("UserDismissedOrderClaims");
+                });
+
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
                 {
                     b.Property<string>("Id")
@@ -1013,6 +1106,25 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Navigation("OwnerUser");
                 });
 
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.OrderClaimChallenge", b =>
+                {
+                    b.HasOne("Aiursoft.LicenseServer.Entities.CommerceOrder", "CommerceOrder")
+                        .WithMany()
+                        .HasForeignKey("CommerceOrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Aiursoft.LicenseServer.Entities.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("CommerceOrder");
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>
                 {
                     b.HasOne("Aiursoft.LicenseServer.Entities.User", "AssignedToUser")
@@ -1054,6 +1166,25 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Navigation("AuthorUser");
 
                     b.Navigation("SupportTicket");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.UserDismissedOrderClaim", b =>
+                {
+                    b.HasOne("Aiursoft.LicenseServer.Entities.CommerceOrder", "CommerceOrder")
+                        .WithMany()
+                        .HasForeignKey("CommerceOrderId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Aiursoft.LicenseServer.Entities.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("CommerceOrder");
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>

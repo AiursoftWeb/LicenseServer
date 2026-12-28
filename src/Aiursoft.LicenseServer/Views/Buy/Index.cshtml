@@ -131,7 +131,8 @@
          data-i18n-bound-to-account="@Localizer["Linked to your Aiursoft account."]"
          data-i18n-manage-guest="@Localizer["Link Code & Manage Devices"]"
          data-i18n-manage-bound="@Localizer["Manage Devices & Support"]"
-         data-i18n-retry-check="@Localizer["Check Again"]">
+         data-i18n-retry-check="@Localizer["Check Again"]"
+         data-i18n-public-cleared="@Localizer["Saved purchase hint cleared from this browser."]">
     </div>
 }
 
@@ -166,12 +167,18 @@
                     <div id="paddleDeliveryEmailStatus" class="alert-message"></div>
                 </div>
                 <div id="paddleDeliveryGuestNotice" class="alert alert-warning border-warning-subtle small d-none mb-3" role="status">
-                    <div class="alert-message d-flex align-items-start gap-2 mb-0">
-                        <i data-lucide="alert-triangle" class="flex-shrink-0 mt-1" style="width: 16px; height: 16px;"></i>
-                        <span>
-                            <strong>@Localizer["Save your activation code now."]</strong>
-                            @Localizer["Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets."]
-                        </span>
+                    <div class="alert-message d-flex align-items-start justify-content-between gap-2 flex-wrap mb-0">
+                        <div class="d-flex align-items-start gap-2">
+                            <i data-lucide="alert-triangle" class="flex-shrink-0 mt-1" style="width: 16px; height: 16px;"></i>
+                            <span>
+                                <strong>@Localizer["Save your activation code now."]</strong>
+                                @Localizer["Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets."]
+                            </span>
+                        </div>
+                        <button type="button" id="paddleClearLocalHintBtn" class="btn btn-sm btn-outline-dark flex-shrink-0">
+                            <i class="align-middle me-1" data-lucide="trash-2" style="width: 14px; height: 14px;"></i>
+                            <span>@Localizer["Public computer? Clear saved browser record"]</span>
+                        </button>
                     </div>
                 </div>
                 <div class="d-flex flex-wrap gap-2">

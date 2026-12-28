@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.UiStack.Layout;
 
@@ -39,6 +40,12 @@ public class IndexViewModel : UiStackLayoutViewModel
     public bool AutoOpenCheckout { get; set; }
 
     public bool AutoOpenRedeem { get; set; }
+
+    public List<ClaimableOrderCandidate> EmailMatchedClaims { get; set; } = [];
+
+    public PendingEmailClaimInfo? PendingEmailClaim { get; set; }
+
+    public bool AutoOpenClaimModal { get; set; }
 
     [Display(Name = "Activation Code")]
     [MaxLength(64)]

@@ -173,13 +173,19 @@ public static class AuthenticationExtensions
             oidcRoles.Add(appSettings.DefaultRole);
         }
 
+        var emailVerified = string.Equals(
+            principal.FindFirst("email_verified")?.Value,
+            "true",
+            StringComparison.OrdinalIgnoreCase);
+
         var syncResult = await accountSynchronizer.SynchronizeAsync(new OidcUserProfile(
             LoginProvider: context.Scheme.Name,
             ProviderKey: providerKey,
             UserName: username,
             DisplayName: string.IsNullOrWhiteSpace(displayName) ? username : displayName,
             Email: email,
-            Roles: oidcRoles));
+            Roles: oidcRoles,
+            EmailVerified: emailVerified));
         if (!syncResult.Succeeded)
         {
             var errors = string.Join(", ", syncResult.Errors.Select(error => error.Description));

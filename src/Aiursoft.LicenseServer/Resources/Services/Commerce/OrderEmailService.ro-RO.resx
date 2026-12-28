@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>1 an de la achiziție</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>Descarcă ISO AnduinOS 2</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>Introduceți acest cod în timpul configurării sau în instrumentul de activare integrat din AnduinOS. Acoperă până la 7 PC-uri active pentru un singur utilizator individual din seria AnduinOS 2.x.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Test Sandbox] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Codul tău de verificare a comenzii</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Verifică comanda de vizitator</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Introdu acest cod de verificare de 6 cifre în AnduinOS License Center pentru a conecta comanda, calculatoarele activate și suportul oficial la contul tău.</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Acest cod expiră în 10 minute și poate fi folosit o singură dată.</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Dacă nu ai solicitat acest cod (de exemplu pe un calculator partajat sau împrumutat), ignoră acest e-mail — licența ta rămâne protejată.</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Data comenzii</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Ai cumpărat fără conectare? După conectarea în portalul de licențe, apasă linkul de mai sus (sau introdu codul de activare de 20 de caractere) pentru a gestiona dispozitivele și suportul oficial.</value>
+  </data>
 </root>

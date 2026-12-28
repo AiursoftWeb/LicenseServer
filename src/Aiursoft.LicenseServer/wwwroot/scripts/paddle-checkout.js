@@ -9,6 +9,9 @@
 
     const PENDING_TX_STORAGE_KEY = 'anduinos_paddle_pending_tx';
     const PENDING_TX_TTL_MS = 15 * 60 * 1000;
+    const RECENT_GUEST_ORDERS_KEY = 'anduinos_recent_guest_orders';
+    const RECENT_GUEST_ORDERS_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+    const MAX_RECENT_GUEST_ORDERS = 5;
     const POLL_DELAYS_MS = [1000, 1500, 1500, 2000, 2000, 2500, 2500, 3000, 3000, 3500, 4000, 4500, 5000, 5000];
 
     const DEFAULT_I18N = {
@@ -32,7 +35,8 @@
         boundToAccount: 'Linked to your Aiursoft account.',
         manageGuest: 'Link Code & Manage Devices',
         manageBound: 'Manage Devices & Support',
-        retryCheck: 'Check Again'
+        retryCheck: 'Check Again',
+        publicCleared: 'Saved purchase hint cleared from this browser.'
     };
 
     function formatTemplate(template, vars) {
@@ -94,6 +98,74 @@
         }
     }
 
+    // Stores ONLY { transactionId, claimToken, savedAt } (never plaintext codes or emails).
+    function saveRecentGuestOrderHint(transactionId, claimToken) {
+        if (!transactionId || !claimToken) {
+            return;
+        }
+        try {
+            const now = Date.now();
+            let items = [];
+            const raw = window.localStorage.getItem(RECENT_GUEST_ORDERS_KEY);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed)) {
+                    items = parsed.filter(item =>
+                        item &&
+                        typeof item.transactionId === 'string' &&
+                        typeof item.claimToken === 'string' &&
+                        typeof item.savedAt === 'number' &&
+                        now - item.savedAt <= RECENT_GUEST_ORDERS_TTL_MS &&
+                        item.transactionId !== transactionId);
+                }
+            }
+            items.unshift({
+                transactionId,
+                claimToken,
+                savedAt: now
+            });
+            window.localStorage.setItem(
+                RECENT_GUEST_ORDERS_KEY,
+                JSON.stringify(items.slice(0, MAX_RECENT_GUEST_ORDERS)));
+        } catch {
+            // Ignore storage errors in strict private browsing modes.
+        }
+    }
+
+    function removeRecentGuestOrderHint(transactionId) {
+        if (!transactionId) {
+            return;
+        }
+        try {
+            const raw = window.localStorage.getItem(RECENT_GUEST_ORDERS_KEY);
+            if (!raw) {
+                return;
+            }
+            const parsed = JSON.parse(raw);
+            if (!Array.isArray(parsed)) {
+                window.localStorage.removeItem(RECENT_GUEST_ORDERS_KEY);
+                return;
+            }
+            const filtered = parsed.filter(item => item && item.transactionId !== transactionId);
+            if (filtered.length === 0) {
+                window.localStorage.removeItem(RECENT_GUEST_ORDERS_KEY);
+            } else {
+                window.localStorage.setItem(RECENT_GUEST_ORDERS_KEY, JSON.stringify(filtered));
+            }
+        } catch {
+            // Ignore storage errors.
+        }
+    }
+
+    function clearAllRecentGuestOrderHints() {
+        clearPendingGuestTx();
+        try {
+            window.localStorage.removeItem(RECENT_GUEST_ORDERS_KEY);
+        } catch {
+            // Ignore storage errors.
+        }
+    }
+
     function getAntiForgeryToken() {
         const input = document.querySelector('input[name="__RequestVerificationToken"]');
         return input ? input.value : '';
@@ -141,7 +213,8 @@
                 boundToAccount: d.i18nBoundToAccount || DEFAULT_I18N.boundToAccount,
                 manageGuest: d.i18nManageGuest || DEFAULT_I18N.manageGuest,
                 manageBound: d.i18nManageBound || DEFAULT_I18N.manageBound,
-                retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck
+                retryCheck: d.i18nRetryCheck || DEFAULT_I18N.retryCheck,
+                publicCleared: d.i18nPublicCleared || DEFAULT_I18N.publicCleared
             }
         };
     }
@@ -235,6 +308,11 @@
         }
 
         clearPendingGuestTx();
+        if (data.boundToAccount) {
+            removeRecentGuestOrderHint(transactionId);
+        } else if (config.mode === 'guest' && claimToken) {
+            saveRecentGuestOrderHint(transactionId, claimToken);
+        }
         hideFulfillmentBanner();
         if (txBadge) {
             txBadge.textContent = transactionId || '';
@@ -343,6 +421,7 @@
 
         if (config.mode === 'guest' && claimToken) {
             savePendingGuestTx(transactionId, claimToken, effectiveEmail);
+            saveRecentGuestOrderHint(transactionId, claimToken);
         }
 
         if (pollTimer) {
@@ -590,6 +669,17 @@
                 if (typeof activeRetryHandler === 'function') {
                     activeRetryHandler();
                 }
+            });
+        }
+
+        const clearLocalHintBtn = document.getElementById('paddleClearLocalHintBtn');
+        if (clearLocalHintBtn) {
+            clearLocalHintBtn.addEventListener('click', () => {
+                clearAllRecentGuestOrderHints();
+                clearLocalHintBtn.disabled = true;
+                clearLocalHintBtn.classList.remove('btn-outline-dark');
+                clearLocalHintBtn.classList.add('btn-outline-success');
+                clearLocalHintBtn.textContent = config.i18n.publicCleared;
             });
         }
 

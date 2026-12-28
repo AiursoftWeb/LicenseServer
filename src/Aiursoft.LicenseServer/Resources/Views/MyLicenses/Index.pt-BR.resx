@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>O período de 1 ano começa quando você ativa seu primeiro PC.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>As compras online feitas com login aparecem aqui. Compras como convidado vinculadas manualmente ou recebidas de presente aparecem em Minhas licenças.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Pedido de convidado recente não vinculado encontrado neste navegador</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Por segurança, exibimos apenas detalhes mascarados até que você confirme a propriedade por e-mail ou pelo código de ativação de 20 caracteres.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verificar e vincular pedido</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Não é meu — limpar deste navegador</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Enviar código de 6 dígitos</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Reenviar código</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Reenviar em __SECONDS__s</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ dispositivo(s) ativo(s)</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Sem e-mail registrado</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Para proteger sua licença, enviaremos um código de verificação de 6 dígitos para __EMAIL__ antes de vincular este pedido.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Este navegador lembra um pedido de convidado recente (__EMAIL__). Confirme a propriedade com um código de 6 dígitos enviado para esse e-mail de compra ou digite seu código de 20 caracteres.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Nenhum e-mail registrado neste pedido. Digite seu código de ativação de 20 caracteres ou contate o suporte financeiro.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Algo deu errado. Tente novamente.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Encontramos pedidos de convidado não vinculados que correspondem ao seu e-mail</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifique seu e-mail com um código rápido de 6 dígitos para vincular suas licenças, computadores ativados e suporte oficial a esta conta.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Correspondido via e-mail do PayPal</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} dispositivo(s) ativo(s)</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Foi um presente — ignorar</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Verificar e vincular pedido de convidado</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Usar código de 20 caracteres</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>Código de verificação de 6 dígitos</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Verifique sua caixa de entrada (e spam). O código expira em 10 minutos.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verificar e vincular</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Não tem mais acesso a esse e-mail?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Abrir chamado financeiro e de conta</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Vincule seu pedido de convidado</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Confirme abaixo para vincular esta compra de convidado, seus computadores ativados e o suporte oficial à sua conta.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Vincular pedido à minha conta</value>
   </data>
 </root>

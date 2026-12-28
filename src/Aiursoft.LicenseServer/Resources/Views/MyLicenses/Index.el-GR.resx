@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Το 1 έτος ξεκινά όταν ενεργοποιήσετε τον πρώτο σας υπολογιστή.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Οι ηλεκτρονικές αγορές που γίνονται όσο είστε συνδεδεμένοι εμφανίζονται εδώ. Οι αγορές επισκέπτη που συνδέθηκαν χειροκίνητα ή τα δώρα εμφανίζονται στις Άδειές μου.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Βρέθηκε πρόσφατη μη συνδεδεμένη παραγγελία επισκέπτη σε αυτό το πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Για ασφάλεια, εμφανίζουμε μόνο καλυμμένα στοιχεία παραγγελίας μέχρι να επαληθεύσετε την ιδιοκτησία μέσω email ή του 20ψήφιου κωδικού ενεργοποίησης.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση παραγγελίας</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Δεν είναι δική μου — εκκαθάριση</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Αποστολή 6ψήφιου κωδικού</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Εκ νέου αποστολή</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Εκ νέου αποστολή σε __SECONDS__s</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ ενεργή(ές) συσκευή(ές)</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Δεν υπάρχει email</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Για την προστασία της άδειάς σας, θα στείλουμε έναν 6ψήφιο κωδικό στο __EMAIL__ πριν συνδέσουμε αυτή την παραγγελία.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Αυτό το πρόγραμμα περιήγησης θυμάται μια πρόσφατη παραγγελία επισκέπτη (__EMAIL__). Επαληθεύστε την ιδιοκτησία με 6ψήφιο κωδικό στο email αγοράς ή εισαγάγετε τον 20ψήφιο κωδικό σας.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Δεν υπάρχει email καταχωρημένο σε αυτή την παραγγελία. Εισαγάγετε τον 20ψήφιο κωδικό ενεργοποίησης ή επικοινωνήστε με την υποστήριξη χρεώσεων.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Κάτι πήγε στραβά. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Βρήκαμε μη συνδεδεμένες παραγγελίες επισκέπτη που ταιριάζουν με το email σας</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Επαληθεύστε το email σας με έναν 6ψήφιο κωδικό για να συνδέσετε άδειες, υπολογιστές και επίσημη υποστήριξη σε αυτόν τον λογαριασμό.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Ταυτοποιήθηκε μέσω PayPal email</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} ενεργή(ές) συσκευή(ές)</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Ήταν δώρο — παράβλεψη</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση παραγγελίας επισκέπτη</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Χρήση 20ψήφιου κωδικού αντ' αυτού</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6ψήφιος κωδικός επαλήθευσης</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Ελέγξτε τα εισερχόμενα (και την ανεπιθύμητη αλληλογραφία). Ο κωδικός λήγει σε 10 λεπτά.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Δεν έχετε πλέον πρόσβαση σε αυτό το email;</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Άνοιγμα αιτήματος χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Σύνδεση της παραγγελίας επισκέπτη σας</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Επιβεβαιώστε παρακάτω για να συνδέσετε αυτή την αγορά επισκέπτη, τους υπολογιστές και την επίσημη υποστήριξη στον λογαριασμό σας.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Σύνδεση παραγγελίας στον λογαριασμό μου</value>
   </data>
 </root>

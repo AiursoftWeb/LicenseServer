@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Device name updated." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Device name updated." xml:space="preserve">
     <value>Nome do dispositivo atualizado.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -59,5 +58,50 @@
   </data>
   <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Não foi possível vincular esse código de ativação. Tente novamente.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Este pedido já está vinculado à sua conta.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Este link de pedido é inválido, expirou ou já foi usado. Você ainda pode vincular seu código de ativação de 20 caracteres ou entrar em contato com o suporte financeiro.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Não encontramos esse pedido não vinculado.</value>
+  </data>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>Um código de verificação de 6 dígitos foi enviado para {0}. Digite-o abaixo para vincular este pedido.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Aguarde {0} segundos antes de solicitar outro código de verificação.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Muitas solicitações de código de verificação. Tente novamente mais tarde ou digite seu código de ativação de 20 caracteres.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Nenhum e-mail está registrado neste pedido. Digite seu código de ativação de 20 caracteres ou contate o suporte financeiro.</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Não foi possível enviar o e-mail de verificação agora. Tente novamente em instantes, digite seu código de 20 caracteres ou contate o suporte financeiro.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Pedido vinculado à sua conta. Suas licenças, computadores ativados e suporte oficial agora estão sincronizados.</value>
+  </data>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Este pedido já está vinculado a outra conta.</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Digite o código de verificação de 6 dígitos do seu e-mail.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Solicite um código de verificação primeiro.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Este código de verificação expirou. Solicite um novo código.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Muitas tentativas incorretas. Solicite um novo código de verificação.</value>
+  </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Código de verificação incorreto. Restam {0} tentativa(s).</value>
   </data>
 </root>

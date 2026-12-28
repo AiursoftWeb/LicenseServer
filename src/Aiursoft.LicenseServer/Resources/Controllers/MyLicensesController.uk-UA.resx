@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Device name updated." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Device name updated." xml:space="preserve">
     <value>Назву пристрою оновлено.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -59,5 +58,50 @@
   </data>
   <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Не вдалося прив’язати цей код активації. Будь ласка, спробуйте ще раз.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Це замовлення вже прив’язане до вашого облікового запису.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Це посилання на замовлення недійсне, прострочене або вже використане. Ви все ще можете прив’язати 20-значний код активації або звернутися до підтримки з оплати.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Не вдалося знайти це неприв’язане замовлення.</value>
+  </data>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6-значний код підтвердження надіслано на {0}. Введіть його нижче, щоб прив’язати замовлення.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Зачекайте {0} секунд перед повторним запитом коду.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Занадто багато запитів коду підтвердження. Спробуйте пізніше або введіть 20-значний код активації.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>До цього замовлення не записано електронну пошту. Введіть 20-значний код активації або зверніться до підтримки з оплати.</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Зараз не вдалося надіслати лист підтвердження. Спробуйте трохи пізніше, введіть 20-значний код або зверніться до підтримки з оплати.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Замовлення прив’язано до вашого облікового запису. Ліцензії, активовані комп’ютери та офіційна підтримка синхронізовані.</value>
+  </data>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Це замовлення вже прив’язане до іншого облікового запису.</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Введіть 6-значний код підтвердження з електронного листа.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Спочатку запитайте код підтвердження.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Термін дії цього коду минув. Запитайте новий код.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Занадто багато помилкових спроб. Запитайте новий код підтвердження.</value>
+  </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Невірний код підтвердження. Залишилося спроб: {0}.</value>
   </data>
 </root>

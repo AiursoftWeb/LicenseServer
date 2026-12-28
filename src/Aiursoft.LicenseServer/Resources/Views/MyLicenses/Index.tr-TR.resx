@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 yıllık süre ilk bilgisayarınızı etkinleştirdiğinizde başlar.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -383,5 +382,95 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Oturum açıkken yapılan çevrimiçi satın alımlar burada görünür. Elle bağlanan misafir alımları veya hediyeler Lisanslarım bölümünde yer alır.</value>
+  </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Bu tarayıcıda yakın tarihli bağlantısız bir misafir sipariş bulundu</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Güvenlik için, sahipliği e-posta veya 20 karakterli etkinleştirme kodunuzla doğrulayana kadar yalnızca maskelenmiş ayrıntıları gösteririz.</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Doğrula ve Siparişi Bağla</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Bana ait değil — tarayıcıdan temizle</value>
+  </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6 Haneli Kod Gönder</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Kodu Tekrar Gönder</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__ sn içinde tekrar gönder</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ etkin cihaz</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Kayıtlı e-posta yok</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Lisansınızı korumak için bu siparişi bağlamadan önce __EMAIL__ adresine 6 haneli bir doğrulama kodu göndereceğiz.</value>
+  </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Bu tarayıcı yakın tarihli bir misafir siparişi (__EMAIL__) hatırlıyor. Bu satın alma e-postasına gönderilen 6 haneli kodla doğrulayın veya 20 karakterli etkinleştirme kodunuzu girin.</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Bu siparişte kayıtlı e-posta yok. Bağlamak için 20 karakterli kodunuzu girin veya fatura desteğiyle iletişime geçin.</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Bir şeyler ters gitti. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>E-postanızla eşleşen bağlantısız misafir siparişler bulduk</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Lisanslarınızı, etkinleştirilen bilgisayarlarınızı ve resmi desteğinizi bu hesaba bağlamak için e-postanızı 6 haneli kodla doğrulayın.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>PayPal e-postasıyla eşleşti</value>
+  </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} etkin cihaz</value>
+  </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Hediyeydi — yok say</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Misafir Siparişi Doğrula ve Bağla</value>
+  </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Bunun Yerine 20 Karakterli Kod Kullan</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6 Haneli Doğrulama Kodu</value>
+  </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Gelen kutunuzu (ve spam klasörünü) kontrol edin. Kod 10 dakika geçerlidir.</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Doğrula ve Bağla</value>
+  </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>O e-postaya artık erişemiyor musunuz?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Fatura ve Hesap talebi aç</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Misafir Siparişinizi Bağlayın</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bu misafir satın alımını, etkinleştirilen bilgisayarları ve resmi desteği hesabınıza bağlamak için aşağıdan onaylayın.</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Siparişi Hesabıma Bağla</value>
   </data>
 </root>
