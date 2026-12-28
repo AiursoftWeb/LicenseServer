@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>اختر «عاجل» إذا كانت هذه المشكلة تعيق عملك اليومي. يتم تصعيد التذاكر غير المجابة تلقائيًا بعد {0} ساعات.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>صف المشكلة التي تواجهها وأرفق اختياريًا سجلات أو لقطات شاشة.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>صف المشكلة الفنية وأرفق سجلات التشخيص أو لقطات الشاشة.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>رفع خاص مشفّر (حتى 25 ميجابايت). يدعم لقطات الشاشة، وملفات السجل، وملفات PDF، وأرشيفات ZIP/TAR.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>مخصصة لمشاكل النظام التي تعيق عملك اليومي. يتم التعامل معها بأولوية قصوى ويتم تصعيدها تلقائياً إذا لم يتم الرد عليها بعد {0} ساعات.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>تذكرة دعم جديدة</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>ربط رمز تفعيل حالي</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>الدعم الرسمي غير مفعّل</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>اربط رمز تفعيل AnduinOS 2 Pro لفتح 4 تذاكر فنية عاجلة و25 تذكرة قياسية سنويًا.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>تذكرة دعم فني جديدة</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>فتح تذكرة فوترة وحساب</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>فتح تذكرة فوترة وحساب</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>مشكلة في طلب أو فاتورة أو رمز مفقود؟</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>يرجى وصف ما حدث، والخطوات لإعادة الإنتاج، وأي رسائل خطأ.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>رفع إلى خزنة مشفرة خاصة (حتى 25 م.ب). المدعوم: لقطات الشاشة، السجلات، pdf، أرشيفات zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>اتفاقية مستوى الخدمة والحصة السنوية</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>قياسي</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>تذكرة قياسية</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>يبدأ بمستوى Sev2 ويتصاعد تلقائيًا إلى Sev1 إذا لم يتم التعامل معه خلال</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>يبدأ عند Sev3 ويتصاعد تلقائيًا إلى Sev2 إذا لم تتم المعالجة لمدة</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>إرسال التذكرة</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>استجابة الدعم والحصة</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>تفاصيل التذكرة</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>يتطلب الدعم الفني ترخيص Pro نشطًا</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>عاجل</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>تذكرة عاجلة</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>تُعطى التذاكر العاجلة الأولوية فورًا وتُصعَّد تلقائيًا إذا لم يتم الرد عليها خلال</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>تحتاج إلى خطة دعم نشطة لـ AnduinOS 2 Pro لتقديم تذاكر دعم جديدة.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>على سبيل المثال، AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>على سبيل المثال، AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>متبقٍ</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>ربط رمز تفعيل حالي</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>جميع الحسابات</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>متاح لجميع الحسابات المسجّلة. يُعالج بأولوية قياسية للطلبات والرموز المفقودة والفواتير.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>الفوترة والحساب</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>تُعالج تذاكر الفوترة والحساب دائمًا بأولوية قياسية ولا تستهلك حصة الدعم الفني Pro.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>اختر الفوترة والحساب للطلبات والرموز المفقودة والفواتير — أو الدعم الفني لنظام AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>التثبيت والأجهزة والتحديثات والتشفير واستكشاف الأخطاء مع سجلات التشخيص.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>رمز التفعيل المفقود أو بريد الدفع الخاطئ أو البحث عن الطلب أو الفواتير أو الاسترداد.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>التذاكر المفتوحة</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>مرجع الطلب (اختياري — يساعدنا في العثور على طلبك بسرعة)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro نشط</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>يتطلب Pro</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>المتبقي هذا الشهر</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>يتجدد في</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>الدعم الفني</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>الدعم الفني (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>نوع التذكرة</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>لديك بالفعل {0} من تذاكر الفوترة والحساب المفتوحة. يرجى الرد على تذكرة حالية أو الانتظار حتى تُحل إحداها.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>لقد استخدمت جميع تذاكر الفوترة والحساب ({0}) لهذا الشهر. يُعاد تعيين الحصة في اليوم الأول من الشهر القادم.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>مثال: آخر 4 أحرف مثل 6T0E7 أو اسم الجهاز</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>مثال: txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>name@example.com</value>
   </data>
 </root>

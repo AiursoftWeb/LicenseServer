@@ -63,6 +63,11 @@ public class MySupportController(
     [HttpGet]
     public async Task<IActionResult> Create(SupportTicketCategory? category, CancellationToken cancellationToken)
     {
+        if (category == SupportTicketCategory.BillingAndAccount)
+        {
+            return RedirectToAction(nameof(CreateBilling));
+        }
+
         var user = await userManager.GetUserAsync(User);
         if (user == null)
         {
@@ -70,19 +75,6 @@ public class MySupportController(
         }
 
         var model = await BuildCreateViewModelAsync(user.Id, new CreateViewModel(), cancellationToken);
-        if (category.HasValue && Enum.IsDefined(category.Value))
-        {
-            model.Category = !model.Quota.HasActiveSupport && category.Value == SupportTicketCategory.Technical
-                ? SupportTicketCategory.BillingAndAccount
-                : category.Value;
-        }
-        else
-        {
-            model.Category = model.Quota.HasActiveSupport
-                ? SupportTicketCategory.Technical
-                : SupportTicketCategory.BillingAndAccount;
-        }
-
         return this.StackView(model);
     }
 
@@ -111,7 +103,56 @@ public class MySupportController(
             systemVersion: model.SystemVersion,
             attachmentPath: model.AttachmentPath,
             cancellationToken: cancellationToken,
-            category: model.Category,
+            category: SupportTicketCategory.Technical);
+
+        if (!result.Success || result.Ticket == null)
+        {
+            model.ErrorMessage = FormatSupportMessage(result);
+            await BuildCreateViewModelAsync(user.Id, model, cancellationToken);
+            return this.StackView(model);
+        }
+
+        TempData["StatusMessage"] = FormatSupportMessage(result);
+        return RedirectToAction(nameof(Details), new { id = result.Ticket.Id });
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> CreateBilling(CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var model = await BuildCreateBillingViewModelAsync(user.Id, new CreateBillingViewModel(), cancellationToken);
+        return this.StackView(model);
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> CreateBilling(CreateBillingViewModel model, CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        if (!ModelState.IsValid)
+        {
+            await BuildCreateBillingViewModelAsync(user.Id, model, cancellationToken);
+            return this.StackView(model);
+        }
+
+        var result = await supportTicketService.CreateTicketAsync(
+            customer: user,
+            subject: model.Subject,
+            priority: SupportTicketPriority.Standard,
+            content: model.Content,
+            attachmentPath: model.AttachmentPath,
+            cancellationToken: cancellationToken,
+            category: SupportTicketCategory.BillingAndAccount,
             orderTransactionId: model.OrderTransactionId,
             checkoutEmail: model.CheckoutEmail,
             deviceOrCodeHint: model.DeviceOrCodeHint);
@@ -119,7 +160,7 @@ public class MySupportController(
         if (!result.Success || result.Ticket == null)
         {
             model.ErrorMessage = FormatSupportMessage(result);
-            await BuildCreateViewModelAsync(user.Id, model, cancellationToken);
+            await BuildCreateBillingViewModelAsync(user.Id, model, cancellationToken);
             return this.StackView(model);
         }
 
@@ -248,6 +289,16 @@ public class MySupportController(
             ? localizer["Your request has been completed."].Value
             : localizer["Something went wrong while updating your support ticket. Please try again."].Value
     };
+
+    private async Task<CreateBillingViewModel> BuildCreateBillingViewModelAsync(
+        string userId,
+        CreateBillingViewModel model,
+        CancellationToken cancellationToken)
+    {
+        model.Quota = await supportTicketService.CalculateSupportQuotaAsync(userId, cancellationToken: cancellationToken);
+        model.UploadSubfolder = SupportTicketService.GetUserAttachmentSubfolder(userId);
+        return model;
+    }
 
     private async Task<CreateViewModel> BuildCreateViewModelAsync(
         string userId,

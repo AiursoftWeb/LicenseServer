@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>如果此问题阻碍了您的日常工作，请选择“紧急”。未回复的工单将在 {0} 小时后自动升级。</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>请描述您遇到的问题，如有需要也可附上日志或截图。</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>请描述您遇到的技术问题，并可附上诊断日志或截图。</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>加密私有上传（最大 25 MB）。支持截图、日志文件、PDF 以及 ZIP/TAR 归档文件。</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>适用于阻碍您日常工作的系统问题。将以最高优先级处理，若 {0} 小时后未得到回复，将自动升级处理。</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>新建支持工单</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>官方支持未激活</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>关联您的 AnduinOS 2 Pro 激活码，即可解锁每年 4 次紧急和 25 次标准技术工单。</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>新建技术支持工单</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>提交账单与账户工单</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>提交账单与账户工单</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>订单、发票或找不到激活码？</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>请描述发生了什么、复现步骤以及任何错误信息。</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>私有加密保险库上传（最大 25 MB）。支持格式：截图、日志、pdf、zip/tar 归档文件。</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA 与年度配额</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>标准</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>标准工单</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>初始为 Sev2，若未在指定时间内处理，将自动升级为 Sev1</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>初始为 Sev3 级别，若未处理将在</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>提交工单</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>支持响应与配额</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>工单详情</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>技术支持需要有效的 Pro 许可</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>紧急</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>紧急工单</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>紧急工单会立即优先处理，若在此时间内未得到回复将自动升级</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>您需要拥有有效的 AnduinOS 2 Pro 支持计划才能提交新的支持工单。</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>例如：AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>例如，AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>剩余</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>关联已有激活码</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>全部账号可用</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>所有登录账号均可使用，按标准优先级处理订单、找回激活码与发票问题。</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>账单与账户</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>账单与账户工单固定按标准优先级处理，不占用 Pro 技术支持配额。</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>订单、找回激活码和发票请选择「账单与账户」；AnduinOS 2 Pro 使用与故障请选择「技术支持」。</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>安装、硬件兼容、系统更新、磁盘加密及带诊断日志的故障排查。</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>找不到激活码、结账邮箱填错、订单查询、发票或退款咨询。</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>当前未结工单</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>订单信息（选填 — 帮助我们更快定位您的订单）</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro 已激活</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>需 Pro 许可</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>本月剩余</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>重置时间</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>技术支持</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>技术支持（Pro）</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>工单类型</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>您当前已有 {0} 张未结的账单与账户工单。请在现有工单中回复，或等待其中一张解决后再提交。</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>您本月已用完 {0} 张账单与账户工单额度，额度将于下月 1 日重置。</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>例如：激活码末 4 位 6T0E7 或设备主机名</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>例如：txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>name@example.com</value>
   </data>
 </root>

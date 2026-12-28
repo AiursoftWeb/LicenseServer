@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Vælg Haster, hvis dette problem blokerer dit daglige arbejde. Ubesvarede tickets eskaleres automatisk efter {0} timer.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Beskriv problemet, du står over for, og vedhæft evt. logfiler eller skærmbilleder.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Beskriv det tekniske problem, og vedhæft diagnostiske logfiler eller skærmbilleder.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Krypteret privat upload (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF'er og ZIP/TAR-arkiver.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Til systemproblemer, der blokerer dit daglige arbejde. Håndteres med højeste prioritet og eskaleres automatisk, hvis der ikke gives svar efter {0} timer.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Ny supportticket</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tilknyt eksisterende aktiveringskode</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Officiel support ikke aktiv</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Tilknyt din AnduinOS 2 Pro-aktiveringskode for at låse op for 4 akutte og 25 standard tekniske billetter om året.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Ny teknisk supportbillet</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Opret billet om fakturering og konto</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Opret en billet om fakturering og konto</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Ordre, faktura eller manglende kode?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Beskriv venligst, hvad der skete, trinene til at genskabe problemet, og eventuelle fejlbeskeder.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Privat krypteret vault-upload (op til 25 MB). Understøttet: skærmbilleder, logs, pdf, zip/tar-arkiver.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA og årlig kvote</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standard</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Standardsag</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Startes ved Sev2 og eskalerer automatisk til Sev1, hvis den ikke behandles inden for</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Startes ved Sev3 og eskalerer automatisk til Sev2, hvis den ikke behandles inden for</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Indsend ticket</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Supportrespons &amp; kvote</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Ticketdetaljer</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Teknisk support kræver en aktiv Pro-licens</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Haster</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Haster-sag</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Akutte billetter prioriteres øjeblikkeligt og eskaleres automatisk, hvis de ikke besvares inden for</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Du har brug for en aktiv AnduinOS 2 Pro-supportplan for at indsende nye supporttickets.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>f.eks. AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>f.eks. AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>tilbage</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tilknyt eksisterende aktiveringskode</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Alle konti</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Tilgængelig for alle indloggede konti. Behandles med standardprioritet for ordrer, manglende koder og fakturaer.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Fakturering og konto</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Billetter om fakturering og konto behandles altid med standardprioritet og bruger ikke din tekniske Pro-kvote.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Vælg Fakturering og konto til ordrer, manglende koder og fakturaer — eller Teknisk support til AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Installation, hardware, opdateringer, kryptering og fejlfinding med diagnostiske logfiler.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Manglende aktiveringskode, forkert kasse-e-mail, ordresøgning, fakturaer eller refusion.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Åbne billetter</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Ordrereference (valgfri — hjælper os med at finde din ordre hurtigt)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro aktiv</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Pro påkrævet</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Tilbage denne måned</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Nulstilles</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Teknisk support</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Teknisk support (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Billettype</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Du har allerede {0} åbne billetter om fakturering og konto. Svar på en eksisterende billet, eller vent til en er løst.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Du har brugt alle {0} billetter om fakturering og konto i denne måned. Din kvote nulstilles den 1. i næste måned.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>f.eks. sidste 4 tegn som 6T0E7 eller enhedsnavn</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>f.eks. txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>navn@example.com</value>
   </data>
 </root>

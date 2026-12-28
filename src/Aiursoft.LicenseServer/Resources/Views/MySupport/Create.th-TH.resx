@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>เลือก "เร่งด่วน" หากปัญหานี้ขัดขวางการทำงานประจำวันของคุณ ใบคำขอที่ยังไม่ได้รับการตอบกลับจะถูกยกระดับโดยอัตโนมัติหลังจาก {0} ชั่วโมง</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>อธิบายปัญหาที่คุณกำลังเผชิญอยู่ และแนบไฟล์บันทึกหรือภาพหน้าจอได้ตามความเหมาะสม</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>อธิบายปัญหาทางเทคนิคและแนบบันทึกการวินิจฉัยหรือภาพหน้าจอ</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>การอัปโหลดส่วนตัวแบบเข้ารหัส (สูงสุด 25 MB) รองรับภาพหน้าจอ ไฟล์บันทึก PDF และไฟล์บีบอัด ZIP/TAR</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>สำหรับปัญหาของระบบที่ขัดขวางการทำงานประจำวันของคุณ จะได้รับการจัดการด้วยความสำคัญสูงสุด และจะถูกยกระดับโดยอัตโนมัติหากไม่ได้รับการตอบกลับภายใน {0} ชั่วโมง</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>ใบคำขอสนับสนุนใหม่</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>การสนับสนุนอย่างเป็นทางการไม่ได้เปิดใช้งาน</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งาน AnduinOS 2 Pro เพื่อปลดล็อกคำขอฝ่ายเทคนิคเร่งด่วน 4 รายการและทั่วไป 25 รายการต่อปี</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>คำขอฝ่ายสนับสนุนเทคนิคใหม่</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>เปิดคำขอการชำระเงินและบัญชี</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>เปิดคำขอการชำระเงินและบัญชี</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>คำสั่งซื้อ ใบแจ้งหนี้ หรือรหัสหาย?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>กรุณาระบุรายละเอียดสิ่งที่เกิดขึ้น ขั้นตอนในการสร้างปัญหาซ้ำ และข้อความแสดงข้อผิดพลาดใดๆ</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>อัปโหลดตู้เซฟส่วนตัวแบบเข้ารหัส (สูงสุด 25 MB) รองรับ: ภาพหน้าจอ, ไฟล์บันทึก, PDF, แฟ้มบีบอัด zip/tar</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA และโควตาประจำปี</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>มาตรฐาน</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>ใบคำขอมาตรฐาน</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>เริ่มที่ Sev2 และจะยกระดับเป็น Sev1 อัตโนมัติหากไม่ได้รับการจัดการภายใน</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>เริ่มต้นที่ Sev3 และจะยกระดับเป็น Sev2 โดยอัตโนมัติหากไม่ได้รับการจัดการภายใน</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>ส่งใบคำขอสนับสนุน</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>การตอบกลับและการใช้สิทธิ์</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>รายละเอียดใบคำขอ</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>ฝ่ายสนับสนุนเทคนิคต้องมีสิทธิ์ Pro ที่ใช้งานอยู่</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>เร่งด่วน</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>ใบคำขอด่วน</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>ตั๋วเร่งด่วนจะถูกจัดลำดับความสำคัญทันทีและจะยกระดับอัตโนมัติหากไม่ได้รับการตอบกลับภายใน</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>คุณต้องมีแผนสนับสนุน AnduinOS 2 Pro ที่ยังใช้งานได้เพื่อส่งใบคำขอสนับสนุนใหม่</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>เช่น AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>เช่น AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>คงเหลือ</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>ทุกบัญชี</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>เปิดให้ทุกบัญชีที่เข้าสู่ระบบ ดูแลด้วยระดับความสำคัญปกติสำหรับคำสั่งซื้อ รหัสที่หายไป และใบแจ้งหนี้</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>การชำระเงินและบัญชี</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>คำขอการชำระเงินและบัญชีจะถูกดูแลด้วยระดับปกติเสมอ และไม่หักโควตาเทคนิค Pro ของคุณ</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>เลือก การชำระเงินและบัญชี สำหรับคำสั่งซื้อ รหัสหาย และใบแจ้งหนี้ หรือ ฝ่ายเทคนิค สำหรับ AnduinOS 2 Pro</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>การติดตั้ง ฮาร์ดแวร์ การอัปเดต การเข้ารหัส และการแก้ปัญหาพร้อมบันทึกการวินิจฉัย</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>ไม่ได้รับรหัสเปิดใช้งาน พิมพ์อีเมลผิด ค้นหาคำสั่งซื้อ ใบแจ้งหนี้ หรือการคืนเงิน</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>คำขอที่เปิดอยู่</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>ข้อมูลอ้างอิงคำสั่งซื้อ (ไม่บังคับ — ช่วยค้นหาคำสั่งซื้อได้เร็วขึ้น)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro ใช้งานอยู่</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>ต้องใช้ Pro</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>คงเหลือเดือนนี้</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>รีเซ็ตวันที่</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>ฝ่ายสนับสนุนเทคนิค</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>ฝ่ายสนับสนุนเทคนิค (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>ประเภทคำขอ</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>คุณมีคำขอการชำระเงินและบัญชีที่เปิดอยู่แล้ว {0} รายการ กรุณาตอบกลับคำขอเดิมหรือรอให้รายการหนึ่งได้รับการแก้ไข</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>คุณใช้สิทธิ์คำขอการชำระเงินและบัญชีครบ {0} รายการสำหรับเดือนนี้แล้ว สิทธิ์จะรีเซ็ตในวันที่ 1 ของเดือนถัดไป</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>เช่น 4 ตัวท้ายอย่าง 6T0E7 หรือชื่อเครื่อง</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>เช่น txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>name@example.com</value>
   </data>
 </root>

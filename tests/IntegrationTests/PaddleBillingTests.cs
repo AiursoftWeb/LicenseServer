@@ -705,7 +705,7 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains("data-lp-auto-open=\"true\"", emptyHtml);
         Assert.Contains("No Licenses Linked to This Account Yet", emptyHtml);
         Assert.Contains("Guest purchases are not linked automatically", emptyHtml);
-        Assert.Contains("/MySupport/Create?category=BillingAndAccount", emptyHtml);
+        Assert.Contains("/MySupport/CreateBilling", emptyHtml);
         Assert.Contains("will not consume a device slot", emptyHtml);
         var emptyCalloutIdx = emptyHtml.IndexOf("lp-empty-callout", StringComparison.Ordinal);
         Assert.IsGreaterThan(0, emptyCalloutIdx);

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
+
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Tillbaka till ärenden</value>
+  </data>
+  <data name="Brief summary of your request" xml:space="preserve">
+    <value>Kort sammanfattning av ditt ärende</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="Get help with orders, missing activation codes, checkout emails, or invoices." xml:space="preserve">
+    <value>Få hjälp med ordrar, saknade aktiveringskoder, kassa-e-post eller fakturor.</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Koppla befintlig aktiveringskod</value>
+  </data>
+  <data name="Monthly Allowance" xml:space="preserve">
+    <value>Månadskvot</value>
+  </data>
+  <data name="Need technical support for AnduinOS 2 Pro?" xml:space="preserve">
+    <value>Behöver du teknisk support för AnduinOS 2 Pro?</value>
+  </data>
+  <data name="New Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Nytt ärende för fakturering och konto</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Öppna ärenden</value>
+  </data>
+  <data name="Open a Technical Ticket" xml:space="preserve">
+    <value>Öppna ett tekniskt ärende</value>
+  </data>
+  <data name="Order Reference (Optional)" xml:space="preserve">
+    <value>Orderreferens (valfritt)</value>
+  </data>
+  <data name="Private upload (up to 25 MB). Screenshots, PDFs, or receipts." xml:space="preserve">
+    <value>Privat uppladdning (upp till 25 MB). Skärmdumpar, PDF:er eller kvitton.</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Kvar denna månad</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Återställs</value>
+  </data>
+  <data name="Share details about your order, billing, or account question." xml:space="preserve">
+    <value>Dela detaljer om din order, fakturering eller kontofråga.</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Skicka ärende</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Du har redan {0} öppna ärenden för fakturering och konto. Svara på ett befintligt ärende eller vänta tills ett är löst.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Du har använt alla {0} ärenden för fakturering och konto denna månad. Din kvot återställs den 1:a nästa månad.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>t.ex. sista 4 tecken som 6T0E7 eller enhetsnamn</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>t.ex. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>namn@example.com</value>
+  </data>
+</root>

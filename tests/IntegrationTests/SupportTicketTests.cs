@@ -915,17 +915,24 @@ public class SupportTicketTests : TestBase
         Assert.Contains("4 / 4", indexHtml);
         Assert.Contains("Open Billing & Account Ticket", indexHtml);
 
-        var createGetResp = await Http.GetAsync("/MySupport/Create?category=BillingAndAccount");
-        Assert.AreEqual(HttpStatusCode.OK, createGetResp.StatusCode);
+        // Legacy query URL redirects cleanly to the dedicated CreateBilling page.
+        var legacyRedirectResp = await Http.GetAsync("/MySupport/Create?category=BillingAndAccount");
+        Assert.AreEqual(HttpStatusCode.Found, legacyRedirectResp.StatusCode);
+        Assert.AreEqual("/MySupport/CreateBilling", legacyRedirectResp.Headers.Location?.OriginalString);
 
-        // Forged Technical ticket POST by 0-license user is rejected.
+        var createBillingGetResp = await Http.GetAsync("/MySupport/CreateBilling");
+        Assert.AreEqual(HttpStatusCode.OK, createBillingGetResp.StatusCode);
+        var createBillingHtml = await createBillingGetResp.Content.ReadAsStringAsync();
+        Assert.Contains("New Billing & Account Ticket", createBillingHtml);
+        Assert.DoesNotContain("All Accounts", createBillingHtml);
+
+        // Technical ticket POST by 0-license user is rejected. (The gate page has no form, so obtain an anti-CSRF token from CreateBilling.)
         var forgedResp = await PostForm("/MySupport/Create", new Dictionary<string, string>
         {
-            ["Category"] = ((int)SupportTicketCategory.Technical).ToString(),
             ["Subject"] = "Should Be Blocked Tech Ticket",
             ["Priority"] = ((int)SupportTicketPriority.Urgent).ToString(),
             ["Content"] = "Attempting to bypass Pro check."
-        }, tokenUrl: "/MySupport/Create?category=BillingAndAccount");
+        }, tokenUrl: "/MySupport/CreateBilling");
         Assert.AreEqual(HttpStatusCode.OK, forgedResp.StatusCode);
         using (var scope = Server!.Services.CreateScope())
         {
@@ -933,17 +940,15 @@ public class SupportTicketTests : TestBase
             Assert.IsFalse(await db.SupportTickets.AnyAsync(t => t.Subject == "Should Be Blocked Tech Ticket"));
         }
 
-        // Valid Billing ticket POST with attempted Priority=Urgent is forced to Standard/sev3.
-        var billingResp = await PostForm("/MySupport/Create", new Dictionary<string, string>
+        // Valid Billing ticket POST on /MySupport/CreateBilling creates Standard/sev3 ticket.
+        var billingResp = await PostForm("/MySupport/CreateBilling", new Dictionary<string, string>
         {
-            ["Category"] = ((int)SupportTicketCategory.BillingAndAccount).ToString(),
             ["Subject"] = "HTTP Billing Ticket 2790",
-            ["Priority"] = ((int)SupportTicketPriority.Urgent).ToString(),
             ["OrderTransactionId"] = "txn_http_2790",
             ["CheckoutEmail"] = "buyer.http@example.com",
             ["DeviceOrCodeHint"] = "9F2K1",
             ["Content"] = "Please help locate my guest order."
-        }, tokenUrl: "/MySupport/Create?category=BillingAndAccount");
+        }, tokenUrl: "/MySupport/CreateBilling");
         Assert.AreEqual(HttpStatusCode.Found, billingResp.StatusCode);
         var detailsUrl = billingResp.Headers.Location?.OriginalString ?? string.Empty;
         Assert.Contains("/MySupport/Details/", detailsUrl);

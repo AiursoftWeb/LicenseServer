@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
+
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>Zurück zu den Tickets</value>
+  </data>
+  <data name="Brief summary of your request" xml:space="preserve">
+    <value>Kurze Zusammenfassung Ihres Anliegens</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Get help with orders, missing activation codes, checkout emails, or invoices." xml:space="preserve">
+    <value>Hilfe bei Bestellungen, fehlenden Aktivierungscodes, Kauf-E-Mails oder Rechnungen.</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Vorhandenen Aktivierungscode verknüpfen</value>
+  </data>
+  <data name="Monthly Allowance" xml:space="preserve">
+    <value>Monatliches Kontingent</value>
+  </data>
+  <data name="Need technical support for AnduinOS 2 Pro?" xml:space="preserve">
+    <value>Brauchen Sie technischen Support für AnduinOS 2 Pro?</value>
+  </data>
+  <data name="New Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Neues Abrechnungs- &amp; Kontoticket</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Offene Tickets</value>
+  </data>
+  <data name="Open a Technical Ticket" xml:space="preserve">
+    <value>Technisches Ticket öffnen</value>
+  </data>
+  <data name="Order Reference (Optional)" xml:space="preserve">
+    <value>Bestellreferenz (optional)</value>
+  </data>
+  <data name="Private upload (up to 25 MB). Screenshots, PDFs, or receipts." xml:space="preserve">
+    <value>Privater Upload (bis 25 MB). Screenshots, PDFs oder Belege.</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Diesen Monat übrig</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Zurücksetzung am</value>
+  </data>
+  <data name="Share details about your order, billing, or account question." xml:space="preserve">
+    <value>Beschreiben Sie Details zu Ihrer Bestellung, Abrechnung oder Kontofrage.</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>Ticket einreichen</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Sie haben bereits {0} offene Tickets zu Abrechnung &amp; Konto. Bitte antworten Sie auf ein bestehendes Ticket oder warten Sie, bis eines gelöst wurde.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Sie haben alle {0} Tickets zu Abrechnung &amp; Konto für diesen Monat aufgebraucht. Ihr Kontingent wird am 1. des nächsten Monats zurückgesetzt.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>z. B. letzte 4 Zeichen wie 6T0E7 oder Gerätename</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>z. B. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+</root>

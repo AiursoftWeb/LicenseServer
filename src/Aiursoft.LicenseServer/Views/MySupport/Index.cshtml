@@ -33,13 +33,16 @@
         </a>
         @if (Model.Quota.HasActiveSupport)
         {
+            <a asp-action="CreateBilling" class="btn btn-outline-primary">
+                <i class="align-middle me-1" data-lucide="receipt"></i> @Localizer["Billing & Account Ticket"]
+            </a>
             <a asp-action="Create" class="btn btn-primary shadow-sm">
-                <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Support Ticket"]
+                <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Technical Ticket"]
             </a>
         }
         else
         {
-            <a asp-action="Create" asp-route-category="@SupportTicketCategory.BillingAndAccount" class="btn btn-primary shadow-sm">
+            <a asp-action="CreateBilling" class="btn btn-primary shadow-sm">
                 <i class="align-middle me-1" data-lucide="receipt"></i> @Localizer["New Billing / Account Ticket"]
             </a>
         }
@@ -254,7 +257,7 @@ else
                 <a asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="true" class="btn btn-primary btn-lg px-4 shadow-sm">
                     <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                 </a>
-                <a asp-action="Create" asp-route-category="@SupportTicketCategory.BillingAndAccount" class="btn btn-outline-primary btn-lg px-4">
+                <a asp-action="CreateBilling" class="btn btn-outline-primary btn-lg px-4">
                     <i class="align-middle me-1" data-lucide="receipt"></i> @Localizer["Open Billing & Account Ticket"]
                 </a>
             </div>
@@ -270,9 +273,14 @@ else if (!Model.Tickets.Any())
             <p class="text-muted mx-auto mb-4" style="max-width: 520px;">
                 @Localizer["Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime."]
             </p>
-            <a asp-action="Create" class="btn btn-primary">
-                <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Support Ticket"]
-            </a>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <a asp-action="Create" class="btn btn-primary">
+                    <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["New Technical Ticket"]
+                </a>
+                <a asp-action="CreateBilling" class="btn btn-outline-primary">
+                    <i class="align-middle me-1" data-lucide="receipt"></i> @Localizer["Billing & Account Ticket"]
+                </a>
+            </div>
         </div>
     </div>
 }

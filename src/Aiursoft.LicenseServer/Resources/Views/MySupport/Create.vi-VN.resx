@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Chọn Khẩn cấp nếu vấn đề này đang cản trở công việc hàng ngày của bạn. Các yêu cầu không được phản hồi sẽ được tự động nâng mức ưu tiên sau {0} giờ.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Mô tả vấn đề bạn đang gặp phải và có thể đính kèm nhật ký hoặc ảnh chụp màn hình.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Mô tả sự cố kỹ thuật và đính kèm nhật ký chẩn đoán hoặc ảnh chụp màn hình.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Tải lên riêng tư được mã hóa (tối đa 25 MB). Hỗ trợ ảnh chụp màn hình, tệp nhật ký, tệp PDF và tệp nén ZIP/TAR.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Dành cho các vấn đề hệ thống gây cản trở công việc hàng ngày của bạn. Được xử lý với ưu tiên cao nhất và tự động nâng mức ưu tiên nếu không được phản hồi sau {0} giờ.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Yêu cầu hỗ trợ mới</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Hỗ trợ chính thức không hoạt động</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Liên kết mã kích hoạt AnduinOS 2 Pro để mở khóa 4 phiếu kỹ thuật khẩn cấp và 25 phiếu tiêu chuẩn mỗi năm.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Phiếu hỗ trợ kỹ thuật mới</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Mở phiếu Thanh toán &amp; Tài khoản</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Mở phiếu Thanh toán &amp; Tài khoản</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Đơn hàng, hóa đơn hoặc mất mã?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Vui lòng mô tả những gì đã xảy ra, các bước để tái hiện vấn đề và bất kỳ thông báo lỗi nào.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Tải lên kho lưu trữ riêng được mã hóa (tối đa 25 MB). Hỗ trợ: ảnh chụp màn hình, nhật ký, pdf, tệp nén zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA &amp; Hạn mức hàng năm</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Tiêu chuẩn</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Yêu cầu tiêu chuẩn</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Bắt đầu ở Sev2 và tự động nâng mức ưu tiên lên Sev1 nếu không được xử lý trong</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Bắt đầu ở Sev3 và tự động nâng mức ưu tiên lên Sev2 nếu không được xử lý trong</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Gửi yêu cầu</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Phản hồi hỗ trợ &amp; Hạn mức</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Chi tiết yêu cầu</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Hỗ trợ kỹ thuật yêu cầu giấy phép Pro đang hoạt động</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Khẩn cấp</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Yêu cầu khẩn cấp</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Vé khẩn cấp được ưu tiên ngay lập tức và tự động nâng mức ưu tiên nếu không được trả lời trong</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Bạn cần một gói hỗ trợ AnduinOS 2 Pro đang hoạt động để gửi các yêu cầu hỗ trợ mới.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>vd., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>vd., AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>còn lại</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Liên kết mã kích hoạt hiện có</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Mọi tài khoản</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Dành cho tất cả tài khoản đã đăng nhập. Xử lý theo mức ưu tiên tiêu chuẩn cho đơn hàng, mất mã và hóa đơn.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Thanh toán &amp; Tài khoản</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Phiếu Thanh toán &amp; Tài khoản luôn ở mức ưu tiên tiêu chuẩn và không trừ lượt hỗ trợ kỹ thuật Pro.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Chọn Thanh toán &amp; Tài khoản cho đơn hàng, mất mã và hóa đơn — hoặc Hỗ trợ kỹ thuật cho AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Cài đặt, phần cứng, cập nhật, mã hóa và xử lý sự cố kèm nhật ký chẩn đoán.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Thiếu mã kích hoạt, sai email thanh toán, tra cứu đơn hàng, hóa đơn hoặc hoàn tiền.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Phiếu đang mở</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Thông tin đơn hàng (không bắt buộc — giúp tìm đơn nhanh hơn)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro đang hoạt động</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Yêu cầu Pro</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Còn lại tháng này</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Đặt lại</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Hỗ trợ kỹ thuật</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Hỗ trợ kỹ thuật (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Loại phiếu hỗ trợ</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Bạn đang có {0} phiếu Thanh toán &amp; Tài khoản mở. Vui lòng trả lời phiếu hiện có hoặc đợi một phiếu được giải quyết.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Bạn đã dùng hết {0} phiếu Thanh toán &amp; Tài khoản trong tháng này. Lượt mới sẽ được đặt lại vào ngày 1 tháng sau.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>vd: 4 ký tự cuối như 6T0E7 hoặc tên máy</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>vd: txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>ten@example.com</value>
   </data>
 </root>

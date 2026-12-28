@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Pilih Mendesak jika masalah ini menghalangi pekerjaan harian Anda. Tiket yang tidak dijawab akan otomatis ditingkatkan setelah {0} jam.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Jelaskan masalah yang Anda hadapi dan secara opsional lampirkan log atau tangkapan layar.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Jelaskan masalah teknis dan lampirkan log diagnostik atau tangkapan layar.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Unggahan privat terenkripsi (maks. 25 MB). Mendukung tangkapan layar, file log, PDF, dan arsip ZIP/TAR.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Untuk masalah sistem yang menghalangi pekerjaan harian Anda. Ditangani dengan prioritas tertinggi dan otomatis ditingkatkan jika tidak dijawab setelah {0} jam.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Tiket Dukungan Baru</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi yang Ada</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Dukungan Resmi Tidak Aktif</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Tautkan kode aktivasi AnduinOS 2 Pro untuk membuka 4 tiket teknis mendesak dan 25 standar per tahun.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Tiket Dukungan Teknis Baru</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Buka Tiket Tagihan &amp; Akun</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Buka tiket Tagihan &amp; Akun</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Pesanan, faktur, atau kode hilang?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Silakan jelaskan apa yang terjadi, langkah-langkah untuk mereproduksi, dan pesan kesalahan apa pun.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Unggah brankas terenkripsi privat (maks. 25 MB). Didukung: tangkapan layar, log, pdf, arsip zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA &amp; Kuota Tahunan</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standar</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Tiket Standar</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Dimulai pada Sev2 dan secara otomatis meningkat menjadi Sev1 jika tidak ditangani selama</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Dimulai pada Sev3 dan secara otomatis meningkat ke Sev2 jika tidak ditangani selama</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Kirim Tiket</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Respons Dukungan &amp; Kuota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Detail Tiket</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Dukungan Teknis Memerlukan Lisensi Pro Aktif</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Mendesak</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Tiket Mendesak</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Tiket mendesak diprioritaskan segera dan otomatis ditingkatkan jika tidak dijawab dalam</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Anda memerlukan rencana dukungan AnduinOS 2 Pro yang aktif untuk mengirim tiket dukungan baru.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>mis., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>mis., AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>tersisa</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi yang Ada</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Semua Akun</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Tersedia untuk semua akun yang masuk. Ditangani dengan prioritas Standar untuk pesanan, kode hilang, dan faktur.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Tagihan &amp; Akun</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Tiket Tagihan &amp; Akun selalu ditangani dengan prioritas Standar dan tidak mengurangi kuota teknis Pro Anda.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Pilih Tagihan &amp; Akun untuk pesanan, kode hilang, dan faktur — atau Dukungan Teknis untuk AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Instalasi, perangkat keras, pembaruan, enkripsi, dan pemecahan masalah dengan log diagnostik.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Kode aktivasi hilang, salah email pembayaran, pencarian pesanan, faktur, atau pengembalian dana.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Tiket Terbuka</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Referensi Pesanan (Opsional — membantu kami menemukan pesanan Anda lebih cepat)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro Aktif</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Perlu Pro</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Tersisa Bulan Ini</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Reset pada</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Dukungan Teknis</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Dukungan Teknis (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Jenis Tiket</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Anda sudah memiliki {0} tiket tagihan dan akun yang terbuka. Silakan balas tiket yang ada atau tunggu hingga salah satu selesai.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Anda telah menggunakan semua {0} tiket tagihan dan akun untuk bulan ini. Kuota Anda direset setiap tanggal 1 bulan berikutnya.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>mis. 4 karakter terakhir seperti 6T0E7 atau nama host</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>mis. txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>nama@example.com</value>
   </data>
 </root>

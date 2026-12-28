@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
+
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Back to Tickets" xml:space="preserve">
+    <value>العودة إلى التذاكر</value>
+  </data>
+  <data name="Brief summary of your request" xml:space="preserve">
+    <value>ملخص موجز لطلبك</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="Get help with orders, missing activation codes, checkout emails, or invoices." xml:space="preserve">
+    <value>احصل على مساعدة بشأن الطلبات أو رموز التفعيل المفقودة أو بريد الدفع أو الفواتير.</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>ربط رمز تفعيل حالي</value>
+  </data>
+  <data name="Monthly Allowance" xml:space="preserve">
+    <value>الحصة الشهرية</value>
+  </data>
+  <data name="Need technical support for AnduinOS 2 Pro?" xml:space="preserve">
+    <value>هل تحتاج إلى دعم فني لنظام AnduinOS 2 Pro؟</value>
+  </data>
+  <data name="New Billing &amp; Account Ticket" xml:space="preserve">
+    <value>تذكرة فوترة وحساب جديدة</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>التذاكر المفتوحة</value>
+  </data>
+  <data name="Open a Technical Ticket" xml:space="preserve">
+    <value>فتح تذكرة دعم فني</value>
+  </data>
+  <data name="Order Reference (Optional)" xml:space="preserve">
+    <value>مرجع الطلب (اختياري)</value>
+  </data>
+  <data name="Private upload (up to 25 MB). Screenshots, PDFs, or receipts." xml:space="preserve">
+    <value>رفع خاص (حتى 25 ميجابايت). لقطات شاشة أو PDF أو إيصالات.</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>المتبقي هذا الشهر</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>يتجدد في</value>
+  </data>
+  <data name="Share details about your order, billing, or account question." xml:space="preserve">
+    <value>شارك تفاصيل طلبك أو سؤالك حول الفوترة أو الحساب.</value>
+  </data>
+  <data name="Submit Ticket" xml:space="preserve">
+    <value>إرسال التذكرة</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>لديك بالفعل {0} من تذاكر الفوترة والحساب المفتوحة. يرجى الرد على تذكرة حالية أو الانتظار حتى تُحل إحداها.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>لقد استخدمت جميع تذاكر الفوترة والحساب ({0}) لهذا الشهر. يُعاد تعيين الحصة في اليوم الأول من الشهر القادم.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>مثال: آخر 4 أحرف مثل 6T0E7 أو اسم الجهاز</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>مثال: txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
+  </data>
+</root>

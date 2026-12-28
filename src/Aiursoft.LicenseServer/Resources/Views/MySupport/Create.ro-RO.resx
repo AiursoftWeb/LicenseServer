@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Alegeți Urgent dacă această problemă vă blochează munca zilnică. Tichetele nerăspunse sunt escaladate automat după {0} ore.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Descrieți problema cu care vă confruntați și atașați, opțional, jurnale sau capturi de ecran.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Descrieți problema tehnică și atașați jurnale de diagnostic sau capturi de ecran.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Încărcare privată criptată (până la 25 MB). Suportă capturi de ecran, fișiere de jurnal, PDF-uri și arhive ZIP/TAR.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Pentru probleme de sistem care blochează munca dvs. zilnică. Tratate cu prioritate maximă și escaladate automat dacă nu primesc răspuns după {0} ore.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Tichet nou de suport</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Asociază cod de activare existent</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Suportul oficial nu este activ</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Asociați codul de activare AnduinOS 2 Pro pentru 4 tichete tehnice urgente și 25 standard pe an.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Tichet nou de asistență tehnică</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Deschide tichet facturare și cont</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Deschideți un tichet de facturare și cont</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Comandă, factură sau cod lipsă?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Vă rugăm să descrieți ce s-a întâmplat, pașii pentru reproducere și orice mesaje de eroare.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Încărcare în seif privat criptat (până la 25 MB). Formate acceptate: capturi de ecran, jurnale, PDF, arhive zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA și cota anuală</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standard</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Tichet standard</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Începe la Sev2 și se escalează automat la Sev1 dacă nu este tratat în</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Începe la Sev3 și se escalează automat la Sev2 dacă nu este gestionat timp de</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Trimite tichetul</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Răspuns la suport și cota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Detalii tichet</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Asistența tehnică necesită o licență Pro activă</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgent</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Tichet urgent</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Tichetele urgente sunt prioritate imediată și se escalează automat dacă nu primesc răspuns în</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Aveți nevoie de un plan de suport AnduinOS 2 Pro activ pentru a trimite noi tichete de suport.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>de ex., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>ex.: AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>rămase</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Asociază un cod de activare existent</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Toate conturile</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Disponibil pentru toate conturile autentificate. Tratat cu prioritate standard pentru comenzi, coduri lipsă și facturi.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Facturare și cont</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Tichetele de Facturare și cont sunt mereu tratate cu prioritate standard și nu consumă cota tehnică Pro.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Alegeți Facturare și cont pentru comenzi, coduri lipsă și facturi — sau Asistență tehnică pentru AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Instalare, hardware, actualizări, criptare și depanare cu jurnale de diagnostic.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Cod de activare lipsă, e-mail greșit la plată, căutare comandă, facturi sau rambursări.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Tichete deschise</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Referință comandă (opțional — ne ajută să găsim comanda rapid)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro activ</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Necesită Pro</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Rămase luna aceasta</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Se resetează</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Asistență tehnică</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Asistență tehnică (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Tip tichet</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Aveți deja {0} tichete de facturare și cont deschise. Răspundeți la un tichet existent sau așteptați rezolvarea unuia.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Ați folosit toate cele {0} tichete de facturare și cont din această lună. Limita se resetează pe 1 ale lunii viitoare.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>ex.: ultimele 4 caractere ca 6T0E7 sau numele dispozitivului</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>ex.: txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>nume@example.com</value>
   </data>
 </root>

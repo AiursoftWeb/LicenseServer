@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Choisissez Urgent si ce problème bloque votre travail quotidien. Les tickets sans réponse sont automatiquement escaladés après {0} heures.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Décrivez le problème auquel vous êtes confronté et joignez éventuellement des journaux ou des captures d'écran.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Décrivez le problème technique et joignez vos journaux de diagnostic ou captures.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Envoi privé chiffré (jusqu'à 25 Mo). Prend en charge les captures d'écran, les fichiers journaux, les PDF et les archives ZIP/TAR.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Pour les problèmes système qui bloquent votre travail quotidien. Traités en priorité absolue et automatiquement escaladés s'ils restent sans réponse après {0} heures.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Nouveau ticket de support</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Associer un code d’activation existant</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Support officiel inactif</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Associez votre code d’activation AnduinOS 2 Pro pour débloquer 4 tickets techniques urgents et 25 standard par an.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Nouveau ticket de support technique</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Ouvrir un ticket facturation et compte</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Ouvrir un ticket facturation et compte</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Commande, facture ou code manquant ?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Veuillez décrire ce qui s'est passé, les étapes pour reproduire le problème et tout message d'erreur.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Téléversement dans un coffre-fort chiffré privé (jusqu'à 25 Mo). Formats pris en charge : captures d'écran, journaux, PDF, archives zip/tar.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA et quota annuel</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standard</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Ticket standard</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Démarre au niveau Sev2 et est automatiquement escaladé au niveau Sev1 s'il n'est pas traité pendant</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Démarre à Sev3 et s'escalade automatiquement à Sev2 si non traité pendant</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Envoyer le ticket</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Réponse du support et quota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Détails du ticket</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Le support technique nécessite une licence Pro active</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgent</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Ticket urgent</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Les tickets urgents sont priorisés immédiatement et escaladés automatiquement s'ils restent sans réponse dans</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Vous devez disposer d'un plan de support AnduinOS 2 Pro actif pour soumettre de nouveaux tickets de support.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>p. ex., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>par ex. : AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>restant</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Associer un code d’activation existant</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Tous les comptes</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Disponible pour tous les comptes connectés. Traité en priorité standard pour les commandes, codes manquants et factures.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Facturation et compte</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Les tickets Facturation et compte sont toujours traités en priorité standard et ne déduisent pas votre quota technique Pro.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Choisissez Facturation et compte pour vos commandes, codes manquants et factures — ou Support technique pour AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Installation, matériel, mises à jour, chiffrement et dépannage avec journaux de diagnostic.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Code d’activation manquant, erreur d’e-mail de commande, recherche de commande, factures ou remboursements.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Tickets ouverts</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Référence de commande (facultatif — nous aide à retrouver votre commande vite)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro actif</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Pro requis</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Restants ce mois-ci</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Réinitialisation</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Support technique</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Support technique (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Type de ticket</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Vous avez déjà {0} tickets Facturation et compte ouverts. Veuillez répondre à un ticket existant ou attendre que l’un d’eux soit résolu.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Vous avez utilisé vos {0} tickets Facturation et compte pour ce mois. Votre quota est réinitialisé le 1er du mois prochain.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>ex. : 4 derniers caractères comme 6T0E7 ou nom d’hôte</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>ex. : txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>nom@example.com</value>
   </data>
 </root>

@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Kies Urgent als dit probleem uw dagelijkse werk blokkeert. Onbeantwoorde tickets worden automatisch geëscaleerd na {0} uur.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Beschrijf het probleem waar u tegenaan loopt en voeg optioneel logs of schermafbeeldingen toe.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Beschrijf het technische probleem en voeg diagnoselogboeken of schermafbeeldingen toe.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Versleutelde privé-upload (tot 25 MB). Ondersteunt schermafbeeldingen, logbestanden, PDF's en ZIP/TAR-archieven.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Voor systeemproblemen die uw dagelijkse werk verstoren. Behandeld met top prioriteit en automatisch geëscaleerd als er na {0} uur geen antwoord is.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Nieuw supportticket</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Bestaande activeringscode koppelen</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Officiële ondersteuning niet actief</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Koppel je AnduinOS 2 Pro-activeringscode voor 4 urgente en 25 standaard technische tickets per jaar.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Nieuw technisch ondersteuningsticket</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Facturatie- en accountticket openen</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Open een facturatie- en accountticket</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Bestelling, factuur of ontbrekende code?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Beschrijf wat er is gebeurd, de stappen om het te reproduceren en alle foutmeldingen.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Privat versleutelde kluisupload (tot 25 MB). Ondersteund: screenshots, logs, pdf, zip/tar-archieven.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA &amp; jaarlijkse quota</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standaard</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Standaard ticket</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Start op Sev2 en escaleert automatisch naar Sev1 als niet afgehandeld binnen</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Start op Sev3 en escaleert automatisch naar Sev2 als het niet wordt afgehandeld binnen</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Ticket indienen</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Ondersteuningsreactie en quota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Ticketdetails</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Technische ondersteuning vereist een actieve Pro-licentie</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Urgent</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Urgent ticket</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Urgente tickets worden direct geprioriteerd en automatisch geëscaleerd als ze niet binnen</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>U heeft een actief AnduinOS 2 Pro-ondersteuningsplan nodig om nieuwe supporttickets in te dienen.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>bijv. AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>bijv. AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>overig</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Bestaande activeringscode koppelen</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Alle accounts</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Beschikbaar voor alle ingelogde accounts. Behandeld met standaardprioriteit voor bestellingen, ontbrekende codes en facturen.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Facturatie en account</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Tickets voor facturatie en account worden altijd met standaardprioriteit behandeld en verbruiken geen technisch Pro-tegoed.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Kies Facturatie en account voor bestellingen, ontbrekende codes en facturen — of Technische ondersteuning voor AnduinOS 2 Pro.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Installatie, hardware, updates, versleuteling en probleemoplossing met diagnoselogboeken.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Ontbrekende activeringscode, fout afreken-e-mailadres, bestelling zoeken, facturen of terugbetalingen.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Openstaande tickets</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Bestelreferentie (optioneel — helpt ons je bestelling snel te vinden)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro actief</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Pro vereist</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Deze maand over</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Reset op</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Technische ondersteuning</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Technische ondersteuning (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Tickettype</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Je hebt al {0} openstaande tickets voor facturatie en account. Reageer op een bestaand ticket of wacht tot er een is opgelost.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Je hebt alle {0} tickets voor facturatie en account van deze maand gebruikt. Je tegoed wordt op de 1e van volgende maand gereset.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>bijv. laatste 4 tekens zoals 6T0E7 of apparaatnaam</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>bijv. txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>naam@example.com</value>
   </data>
 </root>

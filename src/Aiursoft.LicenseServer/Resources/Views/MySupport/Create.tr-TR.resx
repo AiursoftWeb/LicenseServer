@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Bu sorun günlük işlerinizi engelliyorsa Acil seçin. Yanıtlanmayan talepler {0} saat sonra otomatik olarak üst kademeye iletilir.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Karşılaştığınız sorunu açıklayın ve isteğe bağlı olarak günlükleri veya ekran görüntülerini ekleyin.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Teknik sorunu açıklayın ve tanılama günlüklerini veya ekran görüntülerini ekleyin.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Şifreli özel yükleme (en fazla 25 MB). Ekran görüntüleri, günlük dosyaları, PDF'ler ve ZIP/TAR arşivlerini destekler.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Günlük işlerinizi engelleyen sistem sorunları için. En yüksek öncelikle ele alınır ve {0} saat içinde yanıt verilmezse otomatik olarak üst seviyeye eskalasyon yapılır.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Yeni Destek Talebi</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Mevcut Aktivasyon Kodunu Bağla</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Resmî Destek Aktif Değil</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Yılda 4 acil ve 25 standart teknik talep açmak için AnduinOS 2 Pro aktivasyon kodunuzu bağlayın.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Yeni Teknik Destek Talebi</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Faturalama ve Hesap Talebi Aç</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Faturalama ve Hesap talebi aç</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Sipariş, fatura veya eksik kod mu?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Lütfen ne olduğunu, yeniden üretme adımlarını ve varsa hata mesajlarını açıklayın.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Özel şifreli kasaya yükleme (en fazla 25 MB). Desteklenenler: ekran görüntüleri, günlükler, pdf, zip/tar arşivleri.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA ve Yıllık Kota</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standart</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Standart Talep</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Sev2 seviyesinde başlar ve bu süre boyunca işlenmezse otomatik olarak Sev1 seviyesine yükseltilir</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Sev3 olarak başlar ve ... saat içinde ele alınmazsa otomatik olarak Sev2'ye yükseltilir</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Talebi Gönder</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Destek Yanıtı ve Kota</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Talep Detayları</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Teknik Destek İçin Aktif Pro Lisansı Gereklidir</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Acil</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Acil Talep</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Acil biletler derhal önceliklendirilir ve yanıtlanmazsa otomatik olarak yükseltilir</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Yeni destek biletleri göndermek için aktif bir AnduinOS 2 Pro destek planına ihtiyacınız var.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>ör., AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>ör. AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>kalan</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Mevcut Etkinleştirme Kodunu Bağla</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Tüm Hesaplar</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Giriş yapan tüm hesaplara açıktır. Siparişler, eksik kodlar ve faturalar için Standart öncelikle ele alınır.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Faturalama ve Hesap</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Faturalama ve Hesap talepleri her zaman Standart önceliklidir ve Pro teknik kotanızı kullanmaz.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Siparişler, eksik kodlar ve faturalar için Faturalama ve Hesap'ı — veya AnduinOS 2 Pro için Teknik Destek'i seçin.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Kurulum, donanım, güncellemeler, şifreleme ve tanılama günlükleriyle sorun giderme.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Eksik aktivasyon kodu, yanlış ödeme e-postası, sipariş sorgulama, faturalar veya iadeler.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Açık Talepler</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Sipariş Referansı (İsteğe bağlı — siparişinizi hızlı bulmamızı sağlar)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro Aktif</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Pro Gerekli</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Bu Ay Kalan</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Yenilenme</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Teknik Destek</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Teknik Destek (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Talep Türü</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Zaten {0} adet açık Faturalama ve Hesap talebiniz var. Lütfen mevcut bir talebe yanıt verin veya birinin çözülmesini bekleyin.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Bu ayki tüm {0} Faturalama ve Hesap talep hakkınızı kullandınız. Hakkınız gelecek ayın 1'inde yenilenir.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>örn. 6T0E7 gibi son 4 karakter veya cihaz adı</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>örn. txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>ad@example.com</value>
   </data>
 </root>

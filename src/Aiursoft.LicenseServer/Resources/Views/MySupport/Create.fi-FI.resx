@@ -35,8 +35,8 @@
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
     <value>Valitse Kiireellinen, jos tämä ongelma estää päivittäistä työtäsi. Vastaamattomat tukipyynnöt eskaloituvat automaattisesti {0} tunnin kuluttua.</value>
   </data>
-  <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
-    <value>Kuvaile kohtaamasi ongelma ja liitä tarvittaessa lokitiedostoja tai kuvakaappauksia.</value>
+  <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
+    <value>Kuvaile tekninen ongelma ja liitä diagnostiikkalokit tai kuvakaappaukset.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Salattu yksityinen lataus (enintään 25 Mt). Tukee kuvakaappauksia, lokitiedostoja, PDF-tiedostoja sekä ZIP/TAR-paketteja.</value>
@@ -44,20 +44,26 @@
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Systeemiongelmille, jotka estävät päivittäistä työtäsi. Käsitellään korkeimmalla prioriteetilla ja eskaloidaan automaattisesti, jos siihen ei vastata {0} tunnin jälkeen.</value>
   </data>
-  <data name="New Support Ticket" xml:space="preserve">
-    <value>Uusi tukipyyntö</value>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Yhdistä olemassa oleva aktivointikoodi</value>
   </data>
-  <data name="Official Support Not Active" xml:space="preserve">
-    <value>Virallinen tuki ei ole aktiivinen</value>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard technical tickets per year." xml:space="preserve">
+    <value>Yhdistä AnduinOS 2 Pro -aktivointikoodisi avataksesi 4 kiireellistä ja 25 normaalia teknistä tukipyyntöä vuodessa.</value>
+  </data>
+  <data name="New Technical Support Ticket" xml:space="preserve">
+    <value>Uusi tekninen tukipyyntö</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Avaa laskutus- ja tilipyyntö</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Avaa laskutus- ja tilipyyntö</value>
+  </data>
+  <data name="Order, invoice, or missing code?" xml:space="preserve">
+    <value>Tilaus, lasku tai puuttuva koodi?</value>
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Kuvaile, mitä tapahtui, toistamisohjeet ja mahdolliset virheilmoitukset.</value>
-  </data>
-  <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
-    <value>Yksityinen salattu varaston lataus (enintään 25 Mt). Tuetut: kuvaruutukaappaukset, lokitiedostot, pdf, zip/tar-arkistot.</value>
-  </data>
-  <data name="SLA &amp; Annual Quota" xml:space="preserve">
-    <value>SLA ja vuosikvota</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Tavallinen</value>
@@ -68,20 +74,14 @@
   <data name="Standard Ticket" xml:space="preserve">
     <value>Tavallinen tukipyyntö</value>
   </data>
-  <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Alkaa tasolta Sev2 ja eskalautuu automaattisesti tasolle Sev1, jos sitä ei käsitellä</value>
-  </data>
-  <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
-    <value>Alkaa tasolta Sev3 ja eskaloituu automaattisesti tasolle Sev2, jos sitä ei käsitellä</value>
-  </data>
   <data name="Submit Ticket" xml:space="preserve">
     <value>Lähetä tukipyyntö</value>
   </data>
   <data name="Support Response &amp; Quota" xml:space="preserve">
     <value>Tuen vaste ja kiintiö</value>
   </data>
-  <data name="Ticket Details" xml:space="preserve">
-    <value>Tukipyynnön tiedot</value>
+  <data name="Technical Support Requires an Active Pro License" xml:space="preserve">
+    <value>Tekninen tuki edellyttää aktiivista Pro-lisenssiä</value>
   </data>
   <data name="Urgent" xml:space="preserve">
     <value>Kiireellinen</value>
@@ -92,85 +92,10 @@
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Kiireellinen tukipyyntö</value>
   </data>
-  <data name="Urgent tickets are prioritized immediately and auto-escalate if unanswered within" xml:space="preserve">
-    <value>Kiireelliset liput priorisoidaan välittömästi ja ne eskaloituvat automaattisesti, jos niihin ei vastata</value>
-  </data>
-  <data name="You need an active AnduinOS 2 Pro support plan to submit new support tickets." xml:space="preserve">
-    <value>Tarvitset aktiivisen AnduinOS 2 Pro -tukisopimuksen uusien tukipyyntöjen lähettämiseen.</value>
-  </data>
-  <data name="e.g., AnduinOS 2.0.0 Pro (Resolute)" xml:space="preserve">
-    <value>esim. AnduinOS 2.0.0 Pro (Resolute)</value>
-  </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>esim. AnduinOS 2.0.7 Pro</value>
   </data>
   <data name="remaining" xml:space="preserve">
     <value>jäljellä</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Liitä olemassa oleva aktivointikoodi</value>
-  </data>
-  <data name="All Accounts" xml:space="preserve">
-    <value>Kaikki tilit</value>
-  </data>
-  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Kaikkien kirjautuneiden tilien käytettävissä. Käsitellään normaalilla kiireellisyydellä tilausten, puuttuvien koodien ja laskujen osalta.</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Laskutus ja tili</value>
-  </data>
-  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
-    <value>Laskutus- ja tilipyynnöt käsitellään aina normaalilla kiireellisyydellä eivätkä kuluta teknistä Pro-kiintiötäsi.</value>
-  </data>
-  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
-    <value>Valitse Laskutus ja tili tilauksille, puuttuville koodeille ja laskuille — tai Tekninen tuki AnduinOS 2 Prolle.</value>
-  </data>
-  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
-    <value>Asennus, laitteisto, päivitykset, salaus ja vianmääritys diagnostiikkalokien avulla.</value>
-  </data>
-  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
-    <value>Puuttuva aktivointikoodi, väärä ostosähköposti, tilaushaku, laskut tai hyvitykset.</value>
-  </data>
-  <data name="Open Tickets" xml:space="preserve">
-    <value>Avoimet pyynnöt</value>
-  </data>
-  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
-    <value>Tilausviite (valinnainen — auttaa meitä löytämään tilauksesi nopeasti)</value>
-  </data>
-  <data name="Pro Active" xml:space="preserve">
-    <value>Pro aktiivinen</value>
-  </data>
-  <data name="Pro Required" xml:space="preserve">
-    <value>Pro vaaditaan</value>
-  </data>
-  <data name="Remaining This Month" xml:space="preserve">
-    <value>Jäljellä tässä kuussa</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Nollautuu</value>
-  </data>
-  <data name="Technical Support" xml:space="preserve">
-    <value>Tekninen tuki</value>
-  </data>
-  <data name="Technical Support (Pro)" xml:space="preserve">
-    <value>Tekninen tuki (Pro)</value>
-  </data>
-  <data name="Ticket Type" xml:space="preserve">
-    <value>Tukipyynnön tyyppi</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Sinulla on jo {0} avointa laskutus- ja tilipyyntöä. Vastaa aiempaan pyyntöön tai odota, että yksi on ratkaistu.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Olet käyttänyt kaikki {0} tämän kuukauden laskutus- ja tilipyyntöä. Kiintiösi nollautuu seuraavan kuun 1. päivänä.</value>
-  </data>
-  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
-    <value>esim. 4 viimeistä merkkiä kuten 6T0E7 tai laitenimi</value>
-  </data>
-  <data name="e.g., txn_01makn..." xml:space="preserve">
-    <value>esim. txn_01makn...</value>
-  </data>
-  <data name="name@example.com" xml:space="preserve">
-    <value>nimi@example.com</value>
   </data>
 </root>
