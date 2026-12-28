@@ -74,6 +74,9 @@ public class BenefitsControllerTests : TestBase
         Assert.Contains("Offline Update Packages", html);
         Assert.Contains("Exclusive Pro Wallpapers", html);
         Assert.Contains("anduinos-wallpapers-pro", html);
+        Assert.Contains("pro-wallpaper-nz-wakatipu.webp", html);
+        Assert.Contains("pro-wallpaper-nz-pukaki.webp", html);
+        Assert.Contains("pro-wallpaper-nz-milford.webp", html);
         Assert.Contains("1-Year Official Team Support", html);
         Assert.Contains("Full-Disk Encryption & Recovery", html);
         Assert.Contains("https://docs.anduinos.com/Applications/System/Rescue-Center/Rescue-Center.html", html);
