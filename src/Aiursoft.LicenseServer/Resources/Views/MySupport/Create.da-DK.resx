@@ -40,7 +40,7 @@
     <value>Beskriv problemet, du står over for, og vedhæft evt. logfiler eller skærmbilleder.</value>
   </data>
   <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Krypteret privat upload (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF&apos;er og ZIP/TAR-arkiver.</value>
+    <value>Krypteret privat upload (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF'er og ZIP/TAR-arkiver.</value>
   </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Til systemproblemer, der blokerer dit daglige arbejde. Håndteres med højeste prioritet og eskaleres automatisk, hvis der ikke gives svar efter {0} timer.</value>
@@ -56,9 +56,6 @@
   </data>
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Privat krypteret vault-upload (op til 25 MB). Understøttet: skærmbilleder, logs, pdf, zip/tar-arkiver.</value>
-  </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Indløs en licens</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA og årlig kvote</value>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>tilbage</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tilknyt eksisterende aktiveringskode</value>
+  </data>
 </root>

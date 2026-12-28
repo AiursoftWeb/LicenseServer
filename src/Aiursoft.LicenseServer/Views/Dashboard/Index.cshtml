@@ -18,7 +18,7 @@
             <div class="col">
                 <h1 class="h2 fw-semibold mb-1">@Localizer["AnduinOS License Center"]</h1>
                 <p class="text-muted mb-0">
-                    @Localizer["Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan."]
+                    @Localizer["Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan."]
                 </p>
             </div>
             <div class="col-auto d-flex gap-2 flex-wrap">
@@ -120,7 +120,7 @@
             </div>
             <div class="col-auto d-flex gap-2 flex-wrap">
                 <button type="button" class="btn btn-primary shadow-sm" data-bs-toggle="modal" data-bs-target="#redeemCodeModal">
-                    <i class="align-middle me-1" data-lucide="plus"></i> @Localizer["Redeem Activation Code"]
+                    <i class="align-middle me-1" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                 </button>
                 <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-primary">
                     <i class="align-middle me-1" data-lucide="laptop"></i> @Localizer["My Devices & Licenses"]
@@ -168,7 +168,7 @@
                         }
                         else
                         {
-                            <div class="small text-muted">@Localizer["Redeem an activation code to link your PCs."]</div>
+                            <div class="small text-muted">@Localizer["Link an existing activation code to sync your PCs."]</div>
                         }
                     </div>
                 </div>
@@ -367,7 +367,7 @@
                         <span class="lp-device-icon lp-icon-desktop mb-3">
                             <i data-lucide="plus"></i>
                         </span>
-                        <h5 class="fw-semibold mb-1">@Localizer["Redeem Activation Code"]</h5>
+                        <h5 class="fw-semibold mb-1">@Localizer["Link Existing Activation Code"]</h5>
                         <span class="small text-muted">@Localizer["Link a new AnduinOS 2 Pro code to your account"]</span>
                     </div>
                 </button>
@@ -384,7 +384,7 @@
                 <form asp-controller="MyLicenses" asp-action="Redeem" method="post">
                     <div class="modal-header">
                         <h5 class="modal-title" id="redeemCodeModalLabel">
-                            <i class="align-middle me-1 text-primary" data-lucide="key-round"></i> @Localizer["Redeem Activation Code"]
+                            <i class="align-middle me-1 text-primary" data-lucide="link"></i> @Localizer["Link Existing Activation Code"]
                         </h5>
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
@@ -408,7 +408,7 @@
                     <div class="modal-footer">
                         <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">@Localizer["Cancel"]</button>
                         <button type="submit" class="btn btn-primary">
-                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Redeem Code"]
+                            <i class="align-middle me-1" data-lucide="check"></i> @Localizer["Link Activation Code"]
                         </button>
                     </div>
                 </form>

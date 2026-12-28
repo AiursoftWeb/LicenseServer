@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>硬體</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>擁有 AnduinOS 2 Pro 啟用碼嗎？在此輸入以追蹤所有已啟用的電腦及官方支援福利。</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>未啟用</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>授權</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>將 AnduinOS 2 Pro 啟用碼連結到您的帳戶，以管理您的裝置並查看您的官方支援狀態。</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>管理您的 AnduinOS 2 Pro 啟用碼、列印證書，並整理與每個授權連結的電腦。</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>尚無已啟用的電腦</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>尚未連結任何授權</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>尚無訂單</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>線上結帳目前已連接至 Paddle Sandbox，以進行端到端測試。不會扣除實際金額，且測試訂單與正式環境的帳務記錄相互隔離。</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>登入狀態下完成的線上購買項目會顯示在此處。手動兌換或作為禮物收到的授權將顯示在「我的授權」中。</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>訂單歷史</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次啟用後自動生效</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>兌換啟用碼</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>兌換啟用碼</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兌換 AnduinOS 2 Pro 啟用碼，即可解鎖最多 7 個啟用裝置空間。</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} 個可用席位</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>已在電腦上啟用，或先前免登入購買？輸入 20 位啟用碼即可連結至目前帳號——不會佔用裝置名額，已啟用的電腦與官方支援權益會立即同步顯示。</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>已經購買過 AnduinOS 2 Pro 或已在電腦上啟用，但這裡沒有顯示任何內容？</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>找不到啟用碼或訂單？</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>聯絡帳單支援</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>你可以在購買確認電子郵件中找到 20 位啟用碼。</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>免登入訂單不會自動連結至帳號。請輸入結帳電子郵件中的 20 位啟用碼，立即同步你的授權、已啟用電腦與官方支援。</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>連結啟用碼</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>連結現有啟用碼</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>目前帳號尚未連結任何授權</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>登入後完成的線上訂單會顯示於此。手動連結的免登入訂單或獲贈授權會顯示於「我的授權」。</value>
+  </data>
 </root>

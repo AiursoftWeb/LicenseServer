@@ -184,7 +184,7 @@ public class HomeControllerTests : TestBase
         }
         Assert.Contains("href=\"https://docs.anduinos.com\"", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("pro-buy-price-row\" dir=\"ltr\"", zhDecoded, StringComparison.Ordinal);
-        Assert.Contains("lp-rtl-flip", zhDecoded, StringComparison.Ordinal);
+        Assert.DoesNotContain("lp-rtl-flip", zhDecoded, StringComparison.Ordinal);
         Assert.Contains("lp-navbar-actions", zhDecoded, StringComparison.Ordinal);
 
         using var ogImageResp = await Http.GetAsync("/images/og-buy.png");

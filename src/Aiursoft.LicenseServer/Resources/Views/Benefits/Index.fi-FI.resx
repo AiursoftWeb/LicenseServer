@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Lataa offline-päivityspaketit</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Lataa uusin .atgz-paketti, kopioi se USB-tikulle ja tuo se AnduinOS:n sisäänrakennettuun Offline Updateriin.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Vanhentunut</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Tutustu kaikkiin Pro-etuihin alla. Lunasta aktivointikoodi milloin tahansa avataksesi laitteiden seurannan, virallisen tuen ja todistuksen tulostuksen yhdellä napsautuksella.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Koko levyn salaus ja palautus</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Valmiina ensimmäisestä aktivoinnista</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Lunasta aktivointikoodi</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Lunasta koodi</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Lunasta koodi tulostaaksesi</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center -opas</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Kirjaudu ja lunasta</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Kirjaudu ja lunasta tulostaaksesi</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Kirjaudu sisään ja lunasta koodisi milloin tahansa nähdäksesi todistuksen, tallentaaksesi sen PDF-muodossa tai tulostaaksesi sen.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Alkaa automaattisesti, kun aktivoit ensimmäisen tietokoneesi.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>laitepaikkaa vapaana</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liitä aktivointikoodi</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liitä olemassa oleva aktivointikoodi</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Tutustu kaikkiin Pro-etuihin alla. Liitä olemassa oleva aktivointikoodi milloin tahansa saadaksesi laitehallinnan, viralliset tukipyynnöt ja todistuksen tulostuksen.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Liitä koodi tulostaaksesi</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Kirjaudu ja liitä koodi</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Kirjaudu ja liitä tulostaaksesi</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Kirjaudu sisään ja liitä koodisi milloin tahansa nähdäksesi, tallentaaksesi PDF-muodossa tai tulostaaksesi todistuksesi.</value>
+  </data>
 </root>

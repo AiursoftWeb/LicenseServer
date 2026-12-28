@@ -349,7 +349,7 @@ public partial class OrderEmailService(
         text.AppendLine($"{benefitsLabel}: {benefitsUrl}");
         text.AppendLine($"{downloadIsoLabel}: {downloadIsoUrl}");
         text.AppendLine($"{installGuideLabel}: {docsUrl}");
-        text.AppendLine($"{manageLabel}: {myLicensesUrl}");
+        text.AppendLine($"{manageLabel}: {certificatePortalUrl}");
         text.AppendLine($"{printableCoaLabel}: {certificatePortalUrl}");
         if (isBound)
         {
@@ -454,7 +454,7 @@ public partial class OrderEmailService(
                   <div style="margin:0 0 18px;font-size:0;">
                     <a href="{{Encode(benefitsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};background-color:#175cd3;border:1px solid #175cd3;padding:11px 20px;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(benefitsLabel)}}</a>
                     <a href="{{Encode(docsUrl)}}" style="display:inline-block;margin:{{primaryButtonMargin}};border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(installGuideLabel)}}</a>
-                    <a href="{{Encode(myLicensesUrl)}}" style="display:inline-block;margin:0 0 8px 0;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(manageLabel)}}</a>
+                    <a href="{{Encode(certificatePortalUrl)}}" style="display:inline-block;margin:0 0 8px 0;border:1px solid #cbd5e1;padding:11px 18px;color:#334155;background-color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;line-height:1.25;border-radius:6px;">{{Encode(manageLabel)}}</a>
                   </div>
                   <p style="margin:0 0 12px;font-size:13px;line-height:1.55;color:#526579;">
                     {{Encode(sameIsoNote)}} <a href="{{Encode(downloadIsoUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(downloadIsoLabel)}}</a>

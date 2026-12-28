@@ -34,7 +34,7 @@
     <value>रद्द करें</value>
   </data>
   <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो &apos;आपातकालीन&apos; का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
+    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो 'आपातकालीन' का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
   </data>
   <data name="Describe the issue you are facing and optionally attach logs or screenshots." xml:space="preserve">
     <value>आप जिस समस्या का सामना कर रहे हैं, उसका विवरण दें और चाहें तो लॉग या स्क्रीनशॉट संलग्न करें।</value>
@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>निजी एन्क्रिप्टेड वॉल्ट अपलोड (25 MB तक)। समर्थित: स्क्रीनशॉट, लॉग, pdf, zip/tar आर्काइव।</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>लाइसेंस का उपयोग करें</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA व वार्षिक कोटा</value>
   </data>
@@ -73,7 +70,7 @@
     <value>मानक टिकट</value>
   </data>
   <data name="Starts at Sev2 and automatically escalates to Sev1 if unhandled for" xml:space="preserve">
-    <value>Sev2 से शुरू होता है और यदि @Model.EscalationHours.ToString(&quot;0.#&quot;, CultureInfo.InvariantCulture) घंटों के भीतर संभाला नहीं जाता है तो स्वतः Sev1 तक बढ़ जाता है</value>
+    <value>Sev2 से शुरू होता है और यदि @Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture) घंटों के भीतर संभाला नहीं जाता है तो स्वतः Sev1 तक बढ़ जाता है</value>
   </data>
   <data name="Starts at Sev3 and automatically escalates to Sev2 if unhandled for" xml:space="preserve">
     <value>Sev3 से शुरू होता है और यदि निपटाया नहीं जाता है तो स्वतः Sev2 तक बढ़ जाता है</value>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>शेष</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>मौजूदा सक्रियण कोड लिंक करें</value>
+  </data>
 </root>

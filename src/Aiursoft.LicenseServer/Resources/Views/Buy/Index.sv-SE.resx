@@ -42,17 +42,11 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>Aktivera en gång. Fungerar offline för alltid. Noll telemetri, noll vattenstämplar.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Redeem" xml:space="preserve">
-    <value>Har du redan en kod? Logga in &amp; Lösa in</value>
-  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Förhandsvisning av AnduinOS 2 Pro-skrivbordet</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS licenscentrum</value>
-  </data>
-  <data name="Backup code emailed to your checkout email" xml:space="preserve">
-    <value>Reservkod skickad via e-post till e-postadressen du angav i kassan</value>
   </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Innan du köper</value>
@@ -96,7 +90,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Ange denna kod under installationen av AnduinOS 2 Pro eller i Om AnduinOS — inget Aiursoft-konto krävs.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Ange den här koden under installationen av AnduinOS 2 Pro eller i AnduinOS inbyggda aktiveringsverktyg — inget Aiursoft-konto krävs.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -105,7 +99,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Ange din kod under AnduinOS 2 Pro-installationen eller i Om AnduinOS för en engångsaktivering online; därefter förblir ditt system aktiverat offline utan någon bakgrundstelemetri. Om du installerar om på samma maskin återanvänds dess befintliga slot, och om du byter dator kan du ta bort uttjänta enheter i Mina enheter.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Ange din kod under AnduinOS 2 Pro-inställningen eller i AnduinOS inbyggda aktiveringsverktyg för en engångsaktivering online; därefter förblir ditt system aktiverat offline utan någon bakgrundstelemetri. Om du ominstallerar på samma dator återanvänds dess befintliga tilldelning, och om du byter dator kan du ta bort omdisponerade enheter i Mina enheter.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -158,9 +152,6 @@
   </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Länkad till ditt Aiursoft-konto.</value>
-  </data>
-  <data name="Manage Devices / Redeem (Optional)" xml:space="preserve">
-    <value>Hantera enheter / Lösa in (valfritt)</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Fler möjligheter. Samma frihet. Extra skydd och officiellt stöd för din dagliga dator.</value>
@@ -243,9 +234,6 @@
   <data name="Receive your activation code instantly on screen and by email." xml:space="preserve">
     <value>Få ditt aktiveringskoder direkt på skärmen och via e-post.</value>
   </data>
-  <data name="Redeem a code" xml:space="preserve">
-    <value>Lös in en kod</value>
-  </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Återbetalningspolicy</value>
   </data>
@@ -255,14 +243,11 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what&apos;s included in Pro" xml:space="preserve">
+  <data name="See what's included in Pro" xml:space="preserve">
     <value>Se vad som ingår i Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Markera &amp; Ctrl+C</value>
-  </data>
-  <data name="Sign in or Redeem" xml:space="preserve">
-    <value>Logga in eller lösa in</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>Inloggad som</value>
@@ -312,5 +297,34 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din order e-post (__EMAIL__) har registrerats. Leverans av e-posten kan ta en stund – kopiera och spara din kod ovan.</value>
   </data>
-
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>Har du redan en kod? Logga in och koppla</value>
+  </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>Reservkod skickas till e-postadressen du anger i kassan — kontrollera stavningen (separat från PayPal-adressen)</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>Gästbeställningar visas inte automatiskt på ett konto — logga in och koppla den här koden när som helst för att hantera enheter eller öppna supportärenden.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Har du ett Aiursoft-konto? {0} för att automatiskt koppla beställning och officiell support — eller köp utan konto och koppla koden när du vill.</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Koppla kod och hantera enheter</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>Koppla en befintlig kod</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Hantera enheter och support</value>
+  </data>
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>Spara din aktiveringskod nu.</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>Logga in först</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>Logga in eller koppla kod</value>
+  </data>
 </root>

@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Hebt u een AnduinOS 2 Pro-activeringscode? Voeg deze hier toe om bij te houden welke computers zijn geactiveerd en welke officiële ondersteuningsvoordelen u heeft.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactief</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licentie</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Koppel een AnduinOS 2 Pro-activeringscode aan uw account om uw apparaten te beheren en uw officiële ondersteuningsstatus te bekijken.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Beheer uw AnduinOS 2 Pro-activeringscodes, druk certificaten af en organiseer de computers die aan elke licentie zijn gekoppeld.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Nog geen computers geactiveerd</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Nog geen licenties gekoppeld</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Nog geen bestellingen</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>De online checkout is momenteel verbonden met Paddle Sandbox voor end-to-end testing. Er wordt geen echt geld in rekening gebracht en testbestellingen zijn gescheiden van de productiefactureringsgegevens.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Online-aankopen die zijn voltooid terwijl u was ingelogd, verschijnen hier. Licenties die handmatig zijn ingewisseld of als cadeau zijn ontvangen, verschijnen onder Mijn licenties.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Bestelgeschiedenis</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Klaar bij eerste activering</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Activatiecode inwisselen</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Code inwisselen</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Los een AnduinOS 2 Pro-activatiecode in om tot 7 actieve apparaatslots te ontgrendelen.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} beschikbare slots</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Al geactiveerd op je computer of als gast gekocht? Vul je activeringscode van 20 tekens in om deze aan dit account te koppelen — dit kost geen apparaatplek en synchroniseert direct je geactiveerde computers en officiële ondersteuning.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Heb je AnduinOS 2 Pro al gekocht of op je pc geactiveerd, maar zie je hier niets staan?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Kun je je activeringscode of bestelling niet vinden?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contact opnemen met facturatie-support</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Je vindt je code van 20 tekens in je aankoopbevestiging per e-mail.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Gastaankopen worden niet automatisch gekoppeld. Vul je activeringscode van 20 tekens uit je bestel-e-mail in om je licentie, geactiveerde computers en officiële ondersteuning direct te synchroniseren.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Activeringscode koppelen</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Bestaande activeringscode koppelen</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Nog geen licenties aan dit account gekoppeld</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Online aankopen die je ingelogd hebt gedaan verschijnen hier. Handmatig gekoppelde gastaankopen of geschenken staan onder Mijn licenties.</value>
+  </data>
 </root>

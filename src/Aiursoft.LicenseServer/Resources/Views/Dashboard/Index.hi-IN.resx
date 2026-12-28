@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>&quot;फायर-एंड-फॉरगेट&quot; समर्थन लंबे समय तक चलने वाले कार्यों (जैसे ईमेल या एआई) के लिए, जिसमें कतार प्रबंधन, समानांतर प्रसंस्करण और रद्द करने के लिए एक GUI शामिल है।</value>
+    <value>"फायर-एंड-फॉरगेट" समर्थन लंबे समय तक चलने वाले कार्यों (जैसे ईमेल या एआई) के लिए, जिसमें कतार प्रबंधन, समानांतर प्रसंस्करण और रद्द करने के लिए एक GUI शामिल है।</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 अत्यावश्यक · 25 मानक / वर्ष</value>
@@ -108,7 +108,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>डेस्कटॉप</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>यूटीसी में विशेष रूप से विकसित करें जबकि सिस्टम स्वचालित रूप से उपयोगकर्ता के स्थानीय समय क्षेत्र में तारीखों को परिवर्तित और प्रदर्शित करता है।</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -234,15 +234,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>प्रथम सक्रियण पर प्रारंभ</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>एक्टिवेशन कोड रिडीम करें</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>कोड रिडीम करें</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>अपने पीसी को जोड़ने के लिए एक एक्टिवेशन कोड का उपयोग करें।</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>उत्तरदायी डिज़ाइन</value>
   </data>
@@ -264,19 +255,16 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>जारी रखने के लिए साइन इन करें</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>अपने AnduinOS 2 Pro कंप्यूटर देखने, सक्रियण कोड रिडीम करने और अपनी आधिकारिक सहायता योजना की जाँच करने के लिए साइन इन करें।</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>अपने खाते से साइन इन करें ताकि आप अपना एक्टिवेशन कोड लिंक कर सकें, एक नज़र में हर सक्रिय डेस्कटॉप या लैपटॉप देख सकें, अपने मशीनों को सुंदर नाम दे सकें, और जब भी आप अपग्रेड करें तब स्लॉट खाली कर सकें।</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>स्मार्ट कॉन्फ़िगरेशन ओवरराइड्स</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>उपयोगकर्ता के सिस्टम सेटिंग्स के अनुसार अनुकूलित होने वाला स्मार्ट डार्क मोड।</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>स्मार्ट डार्क मोड जो स्वचालित रूप से उपयोगकर्ता की सिस्टम सेटिंग्स के अनुकूल हो जाता है।</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -336,5 +324,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>उपकरण स्लॉट उपलब्ध</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>सक्रियण कोड लिंक करें</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>मौजूदा सक्रियण कोड लिंक करें</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>अपने पीसी सिंक करने के लिए मौजूदा सक्रियण कोड लिंक करें।</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>अपने AnduinOS 2 Pro कंप्यूटर देखने, मौजूदा सक्रियण कोड लिंक करने और अपनी आधिकारिक सहायता योजना जाँचने के लिए साइन इन करें।</value>
+  </data>
 </root>

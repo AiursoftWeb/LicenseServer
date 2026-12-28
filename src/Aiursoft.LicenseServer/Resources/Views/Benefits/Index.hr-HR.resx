@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Preuzmi izvanmrežne pakete ažuriranja</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Preuzmite najnoviji .atgz paket, kopirajte ga na USB pogon i uvezite ga u ugrađeni Offline Updater sustava AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Isteklo</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Istražite sve Pro pogodnosti u nastavku. Iskoristite aktivacijski kod u bilo kojem trenutku za praćenje uređaja, službenu podršku i ispis certifikata jednim klikom.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Potpuna enkripcija diska i oporavak</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Spremno pri prvoj aktivaciji</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Iskoristi aktivacijski kod</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Iskoristi kod</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Iskoristi kod za ispis</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Vodič za Rescue Center</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Prijavi se i iskoristi</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Prijavi se i iskoristi za ispis</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Prijavite se i iskoristite svoj kod u bilo kojem trenutku za pregled, spremanje kao PDF ili ispis certifikata.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Započinje automatski kada aktivirate svoje prvo računalo.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>slobodnih mjesta za uređaje</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Poveži aktivacijski kod</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Poveži postojeći aktivacijski kod</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Istražite sve Pro pogodnosti u nastavku. Povežite postojeći aktivacijski kod bilo kada za praćenje uređaja, službene zahtjeve podrške i ispis certifikata jednim klikom.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Poveži kod za ispis</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Prijavi se i poveži kod</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Prijavi se i poveži za ispis</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Prijavite se i povežite svoj kod bilo kada kako biste vidjeli, spremili kao PDF ili ispisali svoj certifikat.</value>
+  </data>
 </root>

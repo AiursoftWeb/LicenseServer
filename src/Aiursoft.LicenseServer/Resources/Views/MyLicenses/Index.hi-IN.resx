@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>हार्डवेयर</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>क्या आपके पास AnduinOS 2 Pro सक्रियण कोड है? इसे यहाँ जोड़ें ताकि आप अपने सभी सक्रिय कंप्यूटरों और आधिकारिक सहायता लाभों का ट्रैक रख सकें।</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>निष्क्रिय</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>लाइसेंस</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>अपने डिवाइस प्रबंधित करने और अपनी आधिकारिक सपोर्ट स्थिति देखने के लिए अपने खाते में AnduinOS 2 Pro एक्टिवेशन कोड लिंक करें।</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>अपने AnduinOS 2 Pro सक्रियण कोड प्रबंधित करें, प्रमाणपत्र प्रिंट करें और प्रत्येक लाइसेंस से जुड़े कंप्यूटरों का संगठन करें।</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>अभी तक कोई कंप्यूटर सक्रिय नहीं किया गया है</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>अभी तक कोई लाइसेंस जुड़ा नहीं है</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>अभी तक कोई ऑर्डर नहीं</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>ऑनलाइन चेकआउट वर्तमान में एंड-टू-एंड टेस्टिंग के लिए Paddle Sandbox से जुड़ा हुआ है। कोई वास्तविक धन नहीं देय है, और टेस्ट ऑर्डर प्रोडक्शन बिलिंग रिकॉर्ड्स से अलग हैं।</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>साइन इन करते हुए पूरे किए गए ऑनलाइन खरीदारी यहाँ दिखाई देंगी। मैन्युअली रिडीम किए गए लाइसेंस या उपहार के रूप में प्राप्त किए गए लाइसेंस &apos;मेरे लाइसेंस&apos; के तहत दिखाई देंगे।</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>ऑर्डर इतिहास</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>प्रथम सक्रियण पर प्रारंभ</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>सक्रियण कोड का उपयोग करें</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>कोड रिडीम करें</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>AnduinOS 2 Pro सक्रियण कोड का उपयोग करके अधिकतम 7 सक्रिय डिवाइस स्लॉट अनलॉक करें।</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} स्लॉट उपलब्ध</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>क्या आपने पहले ही कंप्यूटर पर सक्रिय कर लिया है या अतिथि के रूप में खरीदा था? अपना 20-अक्षर वाला सक्रियण कोड इस खाते से लिंक करने के लिए दर्ज करें — इससे कोई डिवाइस स्लॉट खर्च नहीं होगा और आपके सक्रिय कंप्यूटर तथा आधिकारिक सहायता तुरंत सिंक हो जाएँगे।</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>क्या आपने पहले ही AnduinOS 2 Pro खरीद लिया है या अपने पीसी पर सक्रिय कर लिया है, पर यहाँ कुछ नहीं दिख रहा?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>अपना सक्रियण कोड या ऑर्डर नहीं मिल रहा है?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>बिलिंग सहायता से संपर्क करें</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>अपना 20-अक्षर का कोड अपने खरीद पुष्टिकरण ईमेल में खोजें।</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>अतिथि खरीदारी अपने आप लिंक नहीं होती। अपना लाइसेंस, सक्रिय कंप्यूटर और आधिकारिक सहायता तुरंत सिंक करने के लिए अपने चेकआउट ईमेल से 20-अक्षर का कोड दर्ज करें।</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>सक्रियण कोड लिंक करें</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>मौजूदा सक्रियण कोड लिंक करें</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>इस खाते से अभी तक कोई लाइसेंस लिंक नहीं है</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>साइन इन रहते हुए की गई ऑनलाइन खरीदारी यहाँ दिखाई देती है। मैन्युअल रूप से लिंक की गई अतिथि खरीदारी या उपहार मेरे लाइसेंस में दिखते हैं।</value>
+  </data>
 </root>

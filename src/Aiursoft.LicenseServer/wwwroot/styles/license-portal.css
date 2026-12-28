@@ -197,6 +197,22 @@
     height: 34px;
 }
 
+.lp-empty-callout {
+    max-width: 580px;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: #f0f7ff;
+    border: 1px solid #bfdbfe;
+    color: #0f172a;
+    line-height: 1.5;
+}
+
+[data-bs-theme="dark"] .lp-empty-callout {
+    background: rgba(59, 130, 246, 0.12);
+    border-color: rgba(96, 165, 250, 0.3);
+    color: #e2e8f0;
+}
+
 /* Action icon buttons on device cards & tables */
 .lp-action-btn {
     width: 32px;
@@ -717,6 +733,17 @@
 .pro-buy-account-link:hover {
     color: #0284c7;
     text-decoration: underline;
+}
+
+.pro-buy-signin-hint {
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: #64748b;
+    text-align: center;
+}
+
+[data-bs-theme="dark"] .pro-buy-signin-hint {
+    color: #94a3b8;
 }
 
 .pro-buy-sandbox-pill {

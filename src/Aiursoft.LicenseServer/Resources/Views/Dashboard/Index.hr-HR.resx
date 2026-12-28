@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Podrška tipa &quot;pošalji i zaboravi&quot; za dugotrajne zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
+    <value>Podrška tipa "pošalji i zaboravi" za dugotrajne zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 hitna · 25 standardnih / god.</value>
@@ -99,7 +99,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Stolno računalo</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Razvijte isključivo u UTC formatu, dok sustav automatski pretvara i prikazuje datume u lokalnom vremenskom pojasu korisnika.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
@@ -213,15 +213,6 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Spremno pri prvoj aktivaciji</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Iskoristi aktivacijski kod</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Iskoristi kod</value>
-  </data>
-  <data name="Redeem an activation code to link your PCs." xml:space="preserve">
-    <value>Upotrijebite aktivacijski kod za povezivanje svojih PC-ova.</value>
-  </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responzivni dizajn</value>
   </data>
@@ -243,16 +234,13 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Prijavite se za nastavak</value>
   </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, redeem activation codes, and check your official support plan." xml:space="preserve">
-    <value>Prijavite se za pregled svojih računala AnduinOS 2 Pro, otkup aktivacijskih kodova i provjeru službenog plana podrške.</value>
-  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Prijavite se na svoj račun da biste povezali svoj aktivacijski kod, pregledali sve aktivirane stolne ili prijenosne računala na jednom mjestu, dodijelili svojim uređajima korisna imena i oslobodili mjesta kad god nadogradite.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Pametna nadgradnja postavki</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Pametni tamni način rada koji se prilagođava postavkama sustava korisnika.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -312,5 +300,16 @@
   <data name="device slots available" xml:space="preserve">
     <value>dostupnih slotova uređaja</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Poveži aktivacijski kod</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Poveži postojeći aktivacijski kod</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Povežite postojeći aktivacijski kod za sinkronizaciju računala.</value>
+  </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Prijavite se kako biste vidjeli svoja AnduinOS 2 Pro računala, povezali postojeće aktivacijske kodove i provjerili svoj plan službene podrške.</value>
+  </data>
 </root>

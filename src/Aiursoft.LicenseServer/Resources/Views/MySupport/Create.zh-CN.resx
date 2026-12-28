@@ -57,9 +57,6 @@
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>私有加密保险库上传（最大 25 MB）。支持格式：截图、日志、pdf、zip/tar 归档文件。</value>
   </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>兑换许可证</value>
-  </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA 与年度配额</value>
   </data>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>剩余</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
+  </data>
 </root>

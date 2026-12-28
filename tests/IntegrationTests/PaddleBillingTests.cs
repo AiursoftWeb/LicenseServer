@@ -603,6 +603,13 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains(LiveClientToken, buyHtml);
         Assert.Contains(LiveProPriceId, buyHtml);
         Assert.Contains("No account required", buyHtml);
+        Assert.Contains("Sign in first", buyHtml);
+        Assert.Contains("returnUrl=%2FBuy", buyHtml);
+        Assert.Contains("separate from PayPal email", buyHtml);
+        Assert.Contains("Already have a code? Sign in & Link", buyHtml);
+        Assert.Contains("/MyLicenses?redeem=true", buyHtml);
+        Assert.Contains("paddleDeliveryGuestNotice", buyHtml);
+        Assert.Contains("data-i18n-manage-guest", buyHtml);
         Assert.Contains("paddleFulfillmentRetryBtn", buyHtml);
         Assert.Contains("data-i18n-polling-with-email", buyHtml);
         Assert.DoesNotContain(LiveApiKey, buyHtml);
@@ -689,8 +696,26 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.IsFalse(validClaimJson["boundToAccount"]?.Value<bool>() ?? true);
         Assert.AreEqual(issuedDisplayCode, validClaimJson["codes"]?[0]?.Value<string>());
 
-        // 5. Guest optionally signs up and Redeems the code to manage devices.
+        // 5. Guest optionally signs up, sees the redesigned 0-license empty state with ?redeem=true auto-open, and links the code.
         var (registeredEmail, _) = await RegisterAndLoginAsync();
+        var emptyResp = await Http.GetAsync("/MyLicenses?redeem=true");
+        Assert.AreEqual(HttpStatusCode.OK, emptyResp.StatusCode);
+        var emptyHtml = await emptyResp.Content.ReadAsStringAsync();
+        Assert.Contains("data-lp-auto-open=\"true\"", emptyHtml);
+        Assert.Contains("No Licenses Linked to This Account Yet", emptyHtml);
+        Assert.Contains("Guest purchases are not linked automatically", emptyHtml);
+        Assert.Contains("mailto:leadership@aiursoft.com?subject=AnduinOS%202%20Pro%20Order%20Help", emptyHtml);
+        Assert.Contains("will not consume a device slot", emptyHtml);
+        var emptyCalloutIdx = emptyHtml.IndexOf("lp-empty-callout", StringComparison.Ordinal);
+        Assert.IsGreaterThan(0, emptyCalloutIdx);
+        var linkCtaIdx = emptyHtml.IndexOf("Link Existing Activation Code", emptyCalloutIdx, StringComparison.Ordinal);
+        var buyCtaIdx = emptyHtml.IndexOf("Buy AnduinOS 2 Pro ($29)", emptyCalloutIdx, StringComparison.Ordinal);
+        Assert.IsGreaterThan(emptyCalloutIdx, linkCtaIdx);
+        Assert.IsGreaterThan(linkCtaIdx, buyCtaIdx);
+        var buyBtnClassIdx = emptyHtml.IndexOf("btn-outline-success", emptyCalloutIdx, StringComparison.Ordinal);
+        Assert.IsGreaterThan(emptyCalloutIdx, buyBtnClassIdx);
+        Assert.IsLessThan(buyCtaIdx, buyBtnClassIdx);
+
         var redeemResp = await PostForm(
             "/MyLicenses/Redeem",
             new Dictionary<string, string> { { "redeemCodeInput", issuedDisplayCode } },

@@ -75,11 +75,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Завантажити пакети офлайн-оновлень</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Завантажте останній пакет .atgz, скопіюйте його на USB-накопичувач та імпортуйте у вбудованому Offline Updater в AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
-    <value>Введіть свій 20-символьний код активації AnduinOS 2 Pro, щоб прив&apos;язати його до облікового запису та відкрити перегляд переваг учасника.</value>
+    <value>Введіть свій 20-символьний код активації AnduinOS 2 Pro, щоб прив'язати його до облікового запису та відкрити перегляд переваг учасника.</value>
   </data>
   <data name="Everything Included with AnduinOS 2 Pro" xml:space="preserve">
     <value>Усе, що входить до AnduinOS 2 Pro</value>
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Термін дії минув</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Ознайомтеся з усіма перевагами Pro нижче. Активуйте код будь-коли, щоб відкрити відстеження пристроїв, офіційну підтримку та друк сертифіката в один клік.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Повне шифрування диска та відновлення</value>
@@ -112,7 +109,7 @@
     <value>Безстроково для AnduinOS 2.x</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
-    <value>Прив&apos;яжіть код активації на цьому порталі будь-коли, щоб надсилати та відстежувати офіційні звернення до підтримки.</value>
+    <value>Прив'яжіть код активації на цьому порталі будь-коли, щоб надсилати та відстежувати офіційні звернення до підтримки.</value>
   </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Керувати пристроями</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово з першої активації</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Активувати код</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Активувати код</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Активувати код для друку</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Посібник Rescue Center</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Увійти та активувати</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Увійти та активувати для друку</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Увійдіть і активуйте код будь-коли, щоб переглянути, зберегти у PDF або роздрукувати свій сертифікат.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Починається автоматично після активації першого ПК.</value>
@@ -184,7 +163,7 @@
     <value>Розблоковано</value>
   </data>
   <data name="Up to 7 Active Computers" xml:space="preserve">
-    <value>До 7 активних комп&apos;ютерів</value>
+    <value>До 7 активних комп'ютерів</value>
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Діє до</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>вільних слотів пристроїв</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Прив’язати код активації</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Прив’язати наявний код активації</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Ознайомтеся з усіма перевагами Pro нижче. Прив’яжіть наявний код активації будь-коли, щоб відкрити керування пристроями, офіційну підтримку та друк сертифіката.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Прив’язати код для друку</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Увійти та прив’язати код</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Увійти та прив’язати для друку</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Увійдіть і прив’яжіть код будь-коли, щоб переглянути, зберегти у PDF або роздрукувати сертифікат.</value>
+  </data>
 </root>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="-- Not tied to a specific device --" xml:space="preserve">
-    <value>-- Не прив&apos;язано до конкретного пристрою --</value>
+    <value>-- Не прив'язано до конкретного пристрою --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
     <value>Назад до тикетів</value>
@@ -56,9 +56,6 @@
   </data>
   <data name="Private encrypted vault upload (up to 25 MB). Supported: screenshots, logs, pdf, zip/tar archives." xml:space="preserve">
     <value>Приватне зашифроване зберігання (до 25 МБ). Підтримувані формати: знімки екрана, журнали, PDF, архіви zip/tar.</value>
-  </data>
-  <data name="Redeem a License" xml:space="preserve">
-    <value>Активувати ліцензію</value>
   </data>
   <data name="SLA &amp; Annual Quota" xml:space="preserve">
     <value>SLA та річна квота</value>
@@ -111,5 +108,7 @@
   <data name="remaining" xml:space="preserve">
     <value>залишилось</value>
   </data>
-
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Прив’язати наявний код активації</value>
+  </data>
 </root>

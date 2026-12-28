@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hårdvara</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Har du en aktiveringskod för AnduinOS 2 Pro? Lägg till den här för att hålla koll på alla dina aktiverade datorer och officiella supportfördelar.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inaktiv</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licens</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Länka en AnduinOS 2 Pro-aktiveringskod till ditt konto för att hantera dina enheter och visa din officiella supportstatus.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Hantera dina AnduinOS 2 Pro-aktiveringskoder, skriv ut certifikat och organisera datorerna som är länkade till varje licens.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Inga datorer aktiverade ännu</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>Inga licenser länkade ännu</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Inga beställningar ännu</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Webkassan är för närvarande ansluten till Paddle Sandbox för test från början till slut. Inga riktiga pengar debiteras, och testordrar är isolerade från produktionsbokföringsposter.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Onlineköp som slutförts medan du är inloggad visas här. Licenser som löses in manuellt eller som mottagits som gåvor visas under Mina licenser.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Orderhistorik</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Redo vid första aktiveringen</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Lös in aktiveringskod</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Lös in kod</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Lösa in en AnduinOS 2 Pro-aktiveringskod för att låsa upp upp till 7 aktiva enhetsplatser.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} platser tillgängliga</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Redan aktiverat på datorn eller köpt som gäst? Ange din 20-teckens aktiveringskod för att koppla den till det här kontot — ingen enhetsplats förbrukas och dina aktiverade datorer samt officiell support synkas direkt.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Har du redan köpt AnduinOS 2 Pro eller aktiverat på din dator, men inget visas här?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Hittar du inte din aktiveringskod eller beställning?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Kontakta faktureringssupport</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Du hittar din 20-teckenskod i bekräftelsemejlet för köpet.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Gästköp kopplas inte automatiskt. Ange din 20-teckens aktiveringskod från ditt köpmejl för att synka licens, aktiverade datorer och officiell support direkt.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Koppla aktiveringskod</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Koppla befintlig aktiveringskod</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Inga licenser kopplade till det här kontot ännu</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Onlineköp som görs inloggad visas här. Gästköp som kopplas manuellt eller tas emot som gåva visas under Mina licenser.</value>
+  </data>
 </root>

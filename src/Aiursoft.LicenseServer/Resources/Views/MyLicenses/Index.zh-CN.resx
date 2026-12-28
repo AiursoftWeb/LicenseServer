@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>硬件</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>拥有 AnduinOS 2 Pro 激活码？在此添加，以便跟踪所有已激活的计算机和官方支持权益。</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>未激活</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>许可证</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>将 AnduinOS 2 Pro 激活码绑定到您的账户，以管理您的设备并查看官方支持状态。</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>管理您的 AnduinOS 2 Pro 激活码，打印证书，并整理与每个许可证关联的计算机。</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>暂无已激活的计算机</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>尚未关联任何许可证</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>暂无订单</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>在线结账当前已连接到 Paddle Sandbox 以进行端到端测试。不会产生实际费用，且测试订单与生产环境账单记录相互隔离。</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>登录状态下完成的在线购买将显示在此处。手动兑换的许可证或收到的礼品许可证将显示在“我的许可证”下。</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>订单历史</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次激活后自动生效</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>兑换激活码</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>兑换激活码</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兑换 AnduinOS 2 Pro 激活码，以解锁最多 7 个活动设备槽位。</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>剩余 {0} 个设备名额</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>已在电脑上激活，或此前免登录购买？输入 20 位激活码即可关联到当前账号——不会占用设备名额，已激活的电脑与官方支持权益会立刻同步显示。</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>已经买过 AnduinOS 2 Pro 或已在电脑上激活，但这里什么都没显示？</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>找不到激活码或订单？</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>联系账单支持</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>你可以在购买确认邮件中找到 20 位激活码。</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>免登录订单不会自动绑定到账号。请输入结账邮件中的 20 位激活码，立刻同步你的许可证、已激活电脑与官方支持。</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>关联激活码</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>当前账号尚未关联任何许可证</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>登录后完成的线上订单会显示在这里。手动关联的免登录订单或获赠的许可证显示在「我的许可证」中。</value>
+  </data>
 </root>

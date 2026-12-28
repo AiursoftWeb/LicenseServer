@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Offline-Update-Pakete herunterladen</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Laden Sie das neueste .atgz-Paket herunter, kopieren Sie es auf einen USB-Stick und importieren Sie es im integrierten Offline Updater von AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Abgelaufen</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Entdecken Sie alle Pro-Vorteile unten. Lösen Sie jederzeit einen Aktivierungscode ein, um Geräteverwaltung, offiziellen Support und Zertifikatsdruck mit einem Klick freizuschalten.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Vollständige Festplattenverschlüsselung &amp; Wiederherstellung</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Bereit ab der ersten Aktivierung</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Aktivierungscode einlösen</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Code einlösen</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Code zum Drucken einlösen</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue-Center-Anleitung</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Anmelden &amp; einlösen</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Zum Drucken anmelden &amp; einlösen</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Melden Sie sich jederzeit an und lösen Sie Ihren Code ein, um Ihr Zertifikat anzuzeigen, als PDF zu speichern oder zu drucken.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Startet automatisch, sobald Sie Ihren ersten PC aktivieren.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>Geräteplätze verfügbar</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Aktivierungscode verknüpfen</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Vorhandenen Aktivierungscode verknüpfen</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Entdecken Sie alle Pro-Vorteile unten. Verknüpfen Sie jederzeit einen vorhandenen Aktivierungscode, um Live-Geräteverwaltung, offizielle Support-Tickets und Zertifikatsdruck mit einem Klick freizuschalten.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Code verknüpfen &amp; drucken</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Anmelden &amp; Code verknüpfen</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Anmelden &amp; zum Drucken verknüpfen</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Melden Sie sich an und verknüpfen Sie Ihren Code jederzeit, um Ihr Zertifikat anzusehen, als PDF zu speichern oder zu drucken.</value>
+  </data>
 </root>

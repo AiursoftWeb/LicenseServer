@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Скачать пакеты офлайн-обновлений</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Скачайте последний пакет .atgz, скопируйте его на USB-накопитель и импортируйте во встроенном средстве офлайн-обновления AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,9 +89,6 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Истекло</value>
-  </data>
-  <data name="Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Изучите все преимущества Pro ниже. Активируйте код в любое время, чтобы открыть отслеживание устройств, официальную поддержку и печать сертификата в один клик.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Полное шифрование диска и восстановление</value>
@@ -156,26 +153,8 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово к первой активации</value>
   </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Активировать код</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Активировать код</value>
-  </data>
-  <data name="Redeem Code to Print" xml:space="preserve">
-    <value>Активировать код для печати</value>
-  </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Руководство Rescue Center</value>
-  </data>
-  <data name="Sign In &amp; Redeem" xml:space="preserve">
-    <value>Войти и активировать</value>
-  </data>
-  <data name="Sign In &amp; Redeem to Print" xml:space="preserve">
-    <value>Войти и активировать для печати</value>
-  </data>
-  <data name="Sign in and redeem your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Войдите и активируйте код в любое время, чтобы просмотреть, сохранить в PDF или распечатать сертификат.</value>
   </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Начинается автоматически при активации первого ПК.</value>
@@ -204,5 +183,25 @@
   <data name="device slots available" xml:space="preserve">
     <value>слотов устройств доступно</value>
   </data>
-
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Привязать код активации</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Привязать существующий код активации</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Изучите все преимущества Pro ниже. Привяжите существующий код активации в любое время, чтобы получить отслеживание устройств, официальную поддержку и печать сертификата.</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Привязать код для печати</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Войти и привязать код</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Войти и привязать для печати</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Войдите и привяжите код в любое время, чтобы посмотреть, сохранить в PDF или распечатать сертификат.</value>
+  </data>
 </root>

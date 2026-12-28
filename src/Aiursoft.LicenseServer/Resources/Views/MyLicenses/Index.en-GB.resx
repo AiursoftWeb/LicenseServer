@@ -132,9 +132,6 @@
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
   </data>
-  <data name="Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits." xml:space="preserve">
-    <value>Have an AnduinOS 2 Pro activation code? Add it here to keep track of all your activated computers and official support benefits.</value>
-  </data>
   <data name="Inactive" xml:space="preserve">
     <value>Inactive</value>
   </data>
@@ -156,9 +153,6 @@
   <data name="License" xml:space="preserve">
     <value>Licence</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status." xml:space="preserve">
-    <value>Link an AnduinOS 2 Pro activation code to your account to manage your devices and view your official support status.</value>
-  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Manage your AnduinOS 2 Pro activation codes, print certificates, and organise the computers linked to each licence.</value>
   </data>
@@ -173,9 +167,6 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>No Computers Activated Yet</value>
-  </data>
-  <data name="No Licenses Linked Yet" xml:space="preserve">
-    <value>No Licences Linked Yet</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>No Orders Yet</value>
@@ -194,9 +185,6 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records.</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Licenses redeemed manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Online purchases completed while signed in appear here. Licences redeemed manually or received as gifts appear under My Licences.</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Order History</value>
@@ -248,12 +236,6 @@
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Ready on First Activation</value>
-  </data>
-  <data name="Redeem Activation Code" xml:space="preserve">
-    <value>Redeem Activation Code</value>
-  </data>
-  <data name="Redeem Code" xml:space="preserve">
-    <value>Redeem Code</value>
   </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots.</value>
@@ -372,5 +354,34 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slots available</value>
   </data>
-
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Can't find your activation code or order?</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contact billing support</value>
+  </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Find your 20-character code in your purchase confirmation email.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away.</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Link Activation Code</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Link Existing Activation Code</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>No Licenses Linked to This Account Yet</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses.</value>
+  </data>
 </root>
