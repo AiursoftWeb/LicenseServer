@@ -37,11 +37,11 @@
                         <p class="lp-benefits-hero-lead mb-0">
                             @if (!string.IsNullOrWhiteSpace(Model.UserDisplayName))
                             {
-                                @Localizer["Welcome back, {0}. All 6 Pro benefits are unlocked on your account.", Model.UserDisplayName]
+                                @Localizer["Welcome back, {0}. All your Pro benefits are unlocked on your account.", Model.UserDisplayName]
                             }
                             else
                             {
-                                @Localizer["All 6 Pro benefits are unlocked on your account."]
+                                @Localizer["All your Pro benefits are unlocked on your account."]
                             }
                         </p>
                     </div>
@@ -150,7 +150,7 @@
                         <p class="text-muted mb-0 lp-benefits-hero-lead-guest">
                             @if (Model.IsSignedIn)
                             {
-                                @Localizer["Explore all 6 Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing."]
+                                @Localizer["Explore all Pro perks below. Redeem an activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing."]
                             }
                             else
                             {
@@ -185,7 +185,7 @@
 
     <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3 px-1">
         <div>
-            <h2 class="h4 fw-bold mb-1">@Localizer["Your 6 Pro Benefits"]</h2>
+            <h2 class="h4 fw-bold mb-1">@Localizer["Included Pro Benefits"]</h2>
             <p class="text-muted small mb-0">@Localizer["Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro."]</p>
         </div>
     </div>
