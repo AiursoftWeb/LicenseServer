@@ -1227,15 +1227,43 @@
     border-color: rgba(255, 255, 255, 0.09);
 }
 
-.lp-benefit-wallpaper-thumb {
-    border-radius: 0.6rem;
+.lp-benefit-media,
+.lp-benefit-media-tile {
+    border-radius: 0.65rem;
     overflow: hidden;
     border: 1px solid rgba(128, 138, 158, 0.22);
-    aspect-ratio: 16 / 9;
     background-color: #0f172a;
 }
 
-.lp-benefit-wallpaper-thumb img {
+.lp-benefit-media {
+    aspect-ratio: 2 / 1;
+}
+
+.lp-benefit-media-light {
+    background-color: #f7f9fc;
+}
+
+[data-bs-theme="dark"] .lp-benefit-media,
+[data-bs-theme="dark"] .lp-benefit-media-tile {
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+.lp-benefit-media-grid {
+    display: grid;
+    gap: 0.5rem;
+    aspect-ratio: 2 / 1;
+}
+
+.lp-benefit-media-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lp-benefit-media-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.lp-benefit-media img,
+.lp-benefit-media-tile img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -1243,8 +1271,9 @@
     transition: transform 0.28s ease;
 }
 
-.lp-benefit-wallpaper-thumb:hover img {
-    transform: scale(1.05);
+.lp-benefit-media:hover img,
+.lp-benefit-media-tile:hover img {
+    transform: scale(1.03);
 }
 
 .lp-benefits-callout-pro {

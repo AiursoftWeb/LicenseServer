@@ -201,6 +201,13 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC."]
                         </p>
+                        <div class="lp-benefit-media mb-3">
+                            <img src="~/images/pro-benefit-offline-updater.webp"
+                                 width="960"
+                                 height="480"
+                                 loading="lazy"
+                                 alt="@Localizer["Offline Update Packages"]" />
+                        </div>
                         <div class="lp-benefit-guide-box">
                             <div class="small fw-semibold mb-1">@Localizer["How to use"]</div>
                             <div class="small text-muted">
@@ -241,33 +248,27 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use."]
                         </p>
-                        <div class="row g-2 mb-3">
-                            <div class="col-4">
-                                <div class="lp-benefit-wallpaper-thumb">
-                                    <img src="~/images/pro-wallpaper-nz-wakatipu.webp"
-                                         width="640"
-                                         height="360"
-                                         loading="lazy"
-                                         alt="@Localizer["AnduinOS 2 Pro exclusive desktop wallpaper preview"]" />
-                                </div>
+                        <div class="lp-benefit-media-grid lp-benefit-media-grid-3 mb-3">
+                            <div class="lp-benefit-media-tile">
+                                <img src="~/images/pro-wallpaper-nz-wakatipu.webp"
+                                     width="640"
+                                     height="360"
+                                     loading="lazy"
+                                     alt="@Localizer["AnduinOS 2 Pro exclusive desktop wallpaper preview"]" />
                             </div>
-                            <div class="col-4">
-                                <div class="lp-benefit-wallpaper-thumb">
-                                    <img src="~/images/pro-wallpaper-nz-pukaki.webp"
-                                         width="640"
-                                         height="360"
-                                         loading="lazy"
-                                         alt="" />
-                                </div>
+                            <div class="lp-benefit-media-tile">
+                                <img src="~/images/pro-wallpaper-nz-pukaki.webp"
+                                     width="640"
+                                     height="360"
+                                     loading="lazy"
+                                     alt="" />
                             </div>
-                            <div class="col-4">
-                                <div class="lp-benefit-wallpaper-thumb">
-                                    <img src="~/images/pro-wallpaper-nz-milford.webp"
-                                         width="640"
-                                         height="360"
-                                         loading="lazy"
-                                         alt="" />
-                                </div>
+                            <div class="lp-benefit-media-tile">
+                                <img src="~/images/pro-wallpaper-nz-milford.webp"
+                                     width="640"
+                                     height="360"
+                                     loading="lazy"
+                                     alt="" />
                             </div>
                         </div>
                         <div class="lp-benefit-guide-box">
@@ -320,6 +321,13 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Direct ticketed assistance from the AnduinOS team: 4 Urgent tickets (24/7, 25-min target) and 25 Standard tickets (24-hr target) per active support year."]
                         </p>
+                        <div class="lp-benefit-media lp-benefit-media-light mb-3">
+                            <img src="~/images/pro-benefit-support.webp"
+                                 width="960"
+                                 height="480"
+                                 loading="lazy"
+                                 alt="@Localizer["1-Year Official Team Support"]" />
+                        </div>
                         <div class="lp-benefit-guide-box">
                             @if (isProMember && Model.SupportSummary.HasActiveSupport && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
                             {
@@ -374,6 +382,22 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB."]
                         </p>
+                        <div class="lp-benefit-media-grid lp-benefit-media-grid-2 mb-3">
+                            <div class="lp-benefit-media-tile">
+                                <img src="~/images/pro-benefit-encryption.webp"
+                                     width="640"
+                                     height="380"
+                                     loading="lazy"
+                                     alt="@Localizer["Full-Disk Encryption & Recovery"]" />
+                            </div>
+                            <div class="lp-benefit-media-tile">
+                                <img src="~/images/pro-benefit-recovery.webp"
+                                     width="640"
+                                     height="380"
+                                     loading="lazy"
+                                     alt="" />
+                            </div>
+                        </div>
                         <div class="lp-benefit-guide-box">
                             <div class="small text-muted">
                                 @Localizer["Zero telemetry, offline forever — your encrypted disk is never locked by any online check."]
@@ -416,6 +440,13 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown."]
                         </p>
+                        <div class="lp-benefit-media lp-benefit-media-light mb-3">
+                            <img src="~/images/pro-benefit-devices.webp"
+                                 width="960"
+                                 height="480"
+                                 loading="lazy"
+                                 alt="@Localizer["Up to 7 Active Computers"]" />
+                        </div>
                         @if (isProMember && Model.TotalDeviceSlots > 0)
                         {
                             <div class="lp-benefit-guide-box">
@@ -473,6 +504,13 @@
                         <p class="text-muted small mb-3">
                             @Localizer["Print your official AnduinOS 2 Pro Certificate of Authenticity along with a precision 70×21mm PC case badge label ready to cut and stick on your desktop or laptop."]
                         </p>
+                        <div class="lp-benefit-media mb-3">
+                            <img src="~/images/pro-benefit-certificate.webp"
+                                 width="960"
+                                 height="480"
+                                 loading="lazy"
+                                 alt="@Localizer["Certificate of Authenticity & Case Sticker"]" />
+                        </div>
                         @if (!isProMember)
                         {
                             <div class="lp-benefit-guide-box">
