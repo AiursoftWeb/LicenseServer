@@ -88,6 +88,10 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
         builder.Entity<SupportTicket>()
             .HasIndex(t => new { t.UserId, t.SupportYearStartUtc, t.Priority });
         builder.Entity<SupportTicket>()
+            .HasIndex(t => new { t.UserId, t.Category, t.CreatedAtUtc });
+        builder.Entity<SupportTicket>()
+            .HasIndex(t => new { t.UserId, t.Category, t.Status });
+        builder.Entity<SupportTicket>()
             .HasIndex(t => new { t.Status, t.IsEscalated, t.AwaitingSupportSinceUtc });
         builder.Entity<SupportTicket>()
             .HasIndex(t => t.AlertCenterIncidentId);

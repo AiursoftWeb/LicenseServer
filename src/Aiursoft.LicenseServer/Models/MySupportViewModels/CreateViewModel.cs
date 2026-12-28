@@ -12,6 +12,9 @@ public class CreateViewModel : UiStackLayoutViewModel
         PageTitle = "New Support Ticket";
     }
 
+    [Display(Name = "Ticket Type")]
+    public SupportTicketCategory Category { get; set; } = SupportTicketCategory.Technical;
+
     [Required(ErrorMessage = "The {0} is required.")]
     [MaxLength(200, ErrorMessage = "The {0} cannot exceed {1} characters.")]
     [Display(Name = "Subject")]
@@ -26,6 +29,18 @@ public class CreateViewModel : UiStackLayoutViewModel
     [MaxLength(128, ErrorMessage = "The {0} cannot exceed {1} characters.")]
     [Display(Name = "AnduinOS Version (Optional)")]
     public string? SystemVersion { get; set; }
+
+    [MaxLength(128, ErrorMessage = "The {0} cannot exceed {1} characters.")]
+    [Display(Name = "Order / Transaction ID (Optional)")]
+    public string? OrderTransactionId { get; set; }
+
+    [MaxLength(256, ErrorMessage = "The {0} cannot exceed {1} characters.")]
+    [Display(Name = "Checkout or PayPal Email (Optional)")]
+    public string? CheckoutEmail { get; set; }
+
+    [MaxLength(64, ErrorMessage = "The {0} cannot exceed {1} characters.")]
+    [Display(Name = "Device ID or Last 4 of Activation Code (Optional)")]
+    public string? DeviceOrCodeHint { get; set; }
 
     [Required(ErrorMessage = "The {0} is required.")]
     [MaxLength(8000, ErrorMessage = "The {0} cannot exceed {1} characters.")]

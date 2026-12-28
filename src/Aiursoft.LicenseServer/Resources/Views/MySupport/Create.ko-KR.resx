@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- 특정 장치에 연결되지 않음 --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>기존 활성화 코드 연결</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>모든 계정</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>로그인한 모든 계정에서 이용 가능합니다. 주문, 코드 분실, 영수증 문의를 일반 우선순위로 처리합니다.</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>결제 및 계정</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>결제 및 계정 티켓은 항상 일반 우선순위로 처리되며 Pro 기술 지원 횟수를 차감하지 않습니다.</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>주문, 코드 분실, 영수증은 결제 및 계정을, AnduinOS 2 Pro 사용 문제는 기술 지원을 선택하세요.</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>설치, 하드웨어, 업데이트, 암호화 및 진단 로그 기반 문제 해결.</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>활성화 코드 분실, 결제 이메일 오입력, 주문 조회, 영수증 또는 환불 문의.</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>열린 티켓</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>주문 참조 정보 (선택 — 주문을 빠르게 찾는 데 도움이 됩니다)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro 활성</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Pro 필요</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>이번 달 잔여</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>초기화:</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>기술 지원</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>기술 지원 (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>티켓 유형</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>현재 열려 있는 결제 및 계정 티켓이 {0}건 있습니다. 기존 티켓에 답장하거나 해결될 때까지 기다려 주세요.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>이번 달 결제 및 계정 티켓 {0}건을 모두 사용했습니다. 다음 달 1일에 초기화됩니다.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>예: 끝 4자리(6T0E7) 또는 기기 이름</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>예: txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
   </data>
 </root>

@@ -603,6 +603,7 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains(LiveClientToken, buyHtml);
         Assert.Contains(LiveProPriceId, buyHtml);
         Assert.Contains("No account required", buyHtml);
+        Assert.Contains("mailto:leadership@aiursoft.com", buyHtml);
         Assert.Contains("Sign in first", buyHtml);
         Assert.Contains("returnUrl=%2FBuy", buyHtml);
         Assert.Contains("separate from PayPal email", buyHtml);
@@ -704,7 +705,7 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains("data-lp-auto-open=\"true\"", emptyHtml);
         Assert.Contains("No Licenses Linked to This Account Yet", emptyHtml);
         Assert.Contains("Guest purchases are not linked automatically", emptyHtml);
-        Assert.Contains("mailto:leadership@aiursoft.com?subject=AnduinOS%202%20Pro%20Order%20Help", emptyHtml);
+        Assert.Contains("/MySupport/Create?category=BillingAndAccount", emptyHtml);
         Assert.Contains("will not consume a device slot", emptyHtml);
         var emptyCalloutIdx = emptyHtml.IndexOf("lp-empty-callout", StringComparison.Ordinal);
         Assert.IsGreaterThan(0, emptyCalloutIdx);

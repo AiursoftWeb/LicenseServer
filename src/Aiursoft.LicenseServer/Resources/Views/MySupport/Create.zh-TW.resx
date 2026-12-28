@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- 未綁定特定裝置 --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>連結現有啟用碼</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>全部帳號可用</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>所有登入帳號均可使用，按標準優先級處理訂單、找回啟用碼與發票問題。</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>帳單與帳號</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>帳單與帳號工單固定按標準優先級處理，不佔用 Pro 技術支援配額。</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>訂單、找回啟用碼與發票請選擇「帳單與帳號」；AnduinOS 2 Pro 使用與故障請選擇「技術支援」。</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>安裝、硬體相容、系統更新、磁碟加密及附診斷日誌的故障排查。</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>找不到啟用碼、結帳信箱填錯、訂單查詢、發票或退款諮詢。</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>目前未結工單</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>訂單資訊（選填 — 協助我們更快定位您的訂單）</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro 已啟用</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>需 Pro 授權</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>本月剩餘</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>重設時間</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>技術支援</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>技術支援（Pro）</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>工單類型</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>您目前已有 {0} 張未結的帳單與帳號工單。請於現有工單回覆，或等待其中一張解決後再提交。</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>您本月已用完 {0} 張帳單與帳號工單額度，額度將於下月 1 日重設。</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>例如：啟用碼末 4 碼 6T0E7 或裝置主機名稱</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>例如：txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
   </data>
 </root>

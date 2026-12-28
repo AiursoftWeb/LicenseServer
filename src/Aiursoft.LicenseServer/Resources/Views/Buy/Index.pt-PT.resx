@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas de água.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -326,5 +325,17 @@
   </data>
   <data name="Sign in or Link Code" xml:space="preserve">
     <value>Iniciar sessão ou associar código</value>
+  </data>
+  <data name="Can't sign in or can't find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
+    <value>Não consegue iniciar sessão ou encontrar a encomenda? {0} ou envie e-mail para {1} com o ID da transação.</value>
+  </data>
+  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
+    <value>Precisa de ajuda com uma encomenda, fatura ou código de ativação?</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Abrir pedido de faturação e conta</value>
+  </data>
+  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Inicie sessão para abrir um pedido de faturação e conta</value>
   </data>
 </root>

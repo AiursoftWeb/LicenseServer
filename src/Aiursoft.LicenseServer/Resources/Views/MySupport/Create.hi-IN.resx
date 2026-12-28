@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- किसी विशिष्ट डिवाइस से जुड़ा नहीं है --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>मौजूदा सक्रियण कोड लिंक करें</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>सभी खाते</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>सभी साइन-इन किए गए खातों के लिए उपलब्ध। ऑर्डर, खोए कोड और चालान के लिए सामान्य प्राथमिकता पर संभाला जाता है।</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>बिलिंग और खाता</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>बिलिंग और खाता टिकट हमेशा सामान्य प्राथमिकता पर संभाले जाते हैं और आपका Pro तकनीकी कोटा खर्च नहीं करते।</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>ऑर्डर, खोए कोड और चालान के लिए बिलिंग और खाता चुनें — या AnduinOS 2 Pro के लिए तकनीकी सहायता।</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>इंस्टॉलेशन, हार्डवेयर, अपडेट, एन्क्रिप्शन और डायग्नोस्टिक लॉग के साथ समस्या निवारण।</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>एक्टिवेशन कोड न मिलना, गलत चेकआउट ईमेल, ऑर्डर खोज, चालान या रिफंड।</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>खुले टिकट</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>ऑर्डर संदर्भ (वैकल्पिक — ऑर्डर जल्दी ढूँढ़ने में मदद करता है)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro सक्रिय</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Pro आवश्यक</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>इस महीने शेष</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>रीसेट तिथि</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>तकनीकी सहायता</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>तकनीकी सहायता (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>टिकट का प्रकार</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>आपके पहले से ही {0} खुले बिलिंग और खाता टिकट हैं। कृपया किसी मौजूदा टिकट का उत्तर दें या किसी एक के हल होने की प्रतीक्षा करें।</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>आपने इस महीने के सभी {0} बिलिंग और खाता टिकट उपयोग कर लिए हैं। आपका कोटा अगले महीने की 1 तारीख को रीसेट होगा।</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>जैसे 6T0E7 जैसे अंतिम 4 अक्षर या डिवाइस नाम</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>जैसे txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>name@example.com</value>
   </data>
 </root>

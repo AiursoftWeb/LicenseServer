@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Không gắn với thiết bị cụ thể --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>Mọi tài khoản</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Dành cho tất cả tài khoản đã đăng nhập. Xử lý theo mức ưu tiên tiêu chuẩn cho đơn hàng, mất mã và hóa đơn.</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Thanh toán &amp; Tài khoản</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>Phiếu Thanh toán &amp; Tài khoản luôn ở mức ưu tiên tiêu chuẩn và không trừ lượt hỗ trợ kỹ thuật Pro.</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Chọn Thanh toán &amp; Tài khoản cho đơn hàng, mất mã và hóa đơn — hoặc Hỗ trợ kỹ thuật cho AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>Cài đặt, phần cứng, cập nhật, mã hóa và xử lý sự cố kèm nhật ký chẩn đoán.</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>Thiếu mã kích hoạt, sai email thanh toán, tra cứu đơn hàng, hóa đơn hoặc hoàn tiền.</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Phiếu đang mở</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>Thông tin đơn hàng (không bắt buộc — giúp tìm đơn nhanh hơn)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro đang hoạt động</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Yêu cầu Pro</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Còn lại tháng này</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Đặt lại</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Hỗ trợ kỹ thuật</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>Hỗ trợ kỹ thuật (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>Loại phiếu hỗ trợ</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Bạn đang có {0} phiếu Thanh toán &amp; Tài khoản mở. Vui lòng trả lời phiếu hiện có hoặc đợi một phiếu được giải quyết.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Bạn đã dùng hết {0} phiếu Thanh toán &amp; Tài khoản trong tháng này. Lượt mới sẽ được đặt lại vào ngày 1 tháng sau.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>vd: 4 ký tự cuối như 6T0E7 hoặc tên máy</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>vd: txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>ten@example.com</value>
   </data>
 </root>

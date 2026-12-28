@@ -14,6 +14,8 @@ public class IndexViewModel : UiStackLayoutViewModel
 
     public SupportTicketStatus? StatusFilter { get; set; }
 
+    public SupportTicketCategory? CategoryFilter { get; set; }
+
     public SupportTicketPriority? PriorityFilter { get; set; }
 
     public bool EscalatedOnly { get; set; }

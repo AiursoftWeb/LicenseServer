@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Belirli bir cihaza bağlı değil --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Mevcut Etkinleştirme Kodunu Bağla</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>Tüm Hesaplar</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Giriş yapan tüm hesaplara açıktır. Siparişler, eksik kodlar ve faturalar için Standart öncelikle ele alınır.</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Faturalama ve Hesap</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>Faturalama ve Hesap talepleri her zaman Standart önceliklidir ve Pro teknik kotanızı kullanmaz.</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Siparişler, eksik kodlar ve faturalar için Faturalama ve Hesap'ı — veya AnduinOS 2 Pro için Teknik Destek'i seçin.</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>Kurulum, donanım, güncellemeler, şifreleme ve tanılama günlükleriyle sorun giderme.</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>Eksik aktivasyon kodu, yanlış ödeme e-postası, sipariş sorgulama, faturalar veya iadeler.</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Açık Talepler</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>Sipariş Referansı (İsteğe bağlı — siparişinizi hızlı bulmamızı sağlar)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro Aktif</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Pro Gerekli</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Bu Ay Kalan</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Yenilenme</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Teknik Destek</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>Teknik Destek (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>Talep Türü</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Zaten {0} adet açık Faturalama ve Hesap talebiniz var. Lütfen mevcut bir talebe yanıt verin veya birinin çözülmesini bekleyin.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Bu ayki tüm {0} Faturalama ve Hesap talep hakkınızı kullandınız. Hakkınız gelecek ayın 1'inde yenilenir.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>örn. 6T0E7 gibi son 4 karakter veya cihaz adı</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>örn. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>ad@example.com</value>
   </data>
 </root>

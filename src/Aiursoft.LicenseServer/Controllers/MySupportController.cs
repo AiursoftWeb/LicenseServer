@@ -61,7 +61,7 @@ public class MySupportController(
     }
 
     [HttpGet]
-    public async Task<IActionResult> Create(CancellationToken cancellationToken)
+    public async Task<IActionResult> Create(SupportTicketCategory? category, CancellationToken cancellationToken)
     {
         var user = await userManager.GetUserAsync(User);
         if (user == null)
@@ -70,6 +70,19 @@ public class MySupportController(
         }
 
         var model = await BuildCreateViewModelAsync(user.Id, new CreateViewModel(), cancellationToken);
+        if (category.HasValue && Enum.IsDefined(category.Value))
+        {
+            model.Category = !model.Quota.HasActiveSupport && category.Value == SupportTicketCategory.Technical
+                ? SupportTicketCategory.BillingAndAccount
+                : category.Value;
+        }
+        else
+        {
+            model.Category = model.Quota.HasActiveSupport
+                ? SupportTicketCategory.Technical
+                : SupportTicketCategory.BillingAndAccount;
+        }
+
         return this.StackView(model);
     }
 
@@ -97,7 +110,11 @@ public class MySupportController(
             licenseActivationId: model.LicenseActivationId,
             systemVersion: model.SystemVersion,
             attachmentPath: model.AttachmentPath,
-            cancellationToken: cancellationToken);
+            cancellationToken: cancellationToken,
+            category: model.Category,
+            orderTransactionId: model.OrderTransactionId,
+            checkoutEmail: model.CheckoutEmail,
+            deviceOrCodeHint: model.DeviceOrCodeHint);
 
         if (!result.Success || result.Ticket == null)
         {
@@ -200,7 +217,20 @@ public class MySupportController(
         SupportOperationCode.DescriptionTooLong => localizer["Description cannot exceed 8000 characters."].Value,
         SupportOperationCode.InvalidAttachmentPath => localizer["The uploaded attachment is invalid. Please upload the file again."].Value,
         SupportOperationCode.AttachmentNotFound => localizer["We couldn't find your uploaded attachment. Please upload it again."].Value,
-        SupportOperationCode.SupportNotActive => localizer["An active AnduinOS 2 Pro support plan is required to open new support tickets."].Value,
+        SupportOperationCode.SupportNotActive => localizer["An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing & Account ticket."].Value,
+        SupportOperationCode.BillingMonthlyQuotaExceeded => string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month."].Value,
+            result.Limit ?? SupportTicketService.MonthlyBillingTicketQuota),
+        SupportOperationCode.BillingOpenLimitExceeded => string.Format(
+            CultureInfo.CurrentUICulture,
+            localizer["You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved."].Value,
+            result.Limit ?? SupportTicketService.MaxOpenBillingTickets),
+        SupportOperationCode.OrderTransactionIdTooLong => localizer["Order or transaction ID cannot exceed 128 characters."].Value,
+        SupportOperationCode.CheckoutEmailTooLong => localizer["Checkout email cannot exceed 256 characters."].Value,
+        SupportOperationCode.CheckoutEmailInvalid => localizer["Please enter a valid checkout or PayPal email address."].Value,
+        SupportOperationCode.DeviceOrCodeHintTooLong => localizer["Device ID or activation code hint cannot exceed 64 characters."].Value,
+        SupportOperationCode.InvalidCategory => localizer["Please select a valid ticket category."].Value,
         SupportOperationCode.UrgentQuotaExceeded => string.Format(
             CultureInfo.CurrentUICulture,
             localizer["You have used all {0} urgent support tickets for your current support year."].Value,

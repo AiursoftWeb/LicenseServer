@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Action" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Action" xml:space="preserve">
     <value>操作</value>
   </data>
   <data name="Active" xml:space="preserve">
@@ -140,5 +139,74 @@
   </data>
   <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
     <value>关联你的 AnduinOS 2 Pro 激活码，即可解锁每个支持年度 4 次紧急和 25 次标准官方支持工单。</value>
+  </data>
+  <data name="Already purchased AnduinOS 2 Pro or can't find your order?" xml:space="preserve">
+    <value>已经购买了 AnduinOS 2 Pro，或找不到订单？</value>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>账单与账户</value>
+  </data>
+  <data name="Billing &amp; Account Support" xml:space="preserve">
+    <value>账单与账户支持</value>
+  </data>
+  <data name="Billing &amp; Account Tickets" xml:space="preserve">
+    <value>账单与账户工单</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Device / Reference" xml:space="preserve">
+    <value>设备 / 订单参考</value>
+  </data>
+  <data name="Expired on" xml:space="preserve">
+    <value>已过期：</value>
+  </data>
+  <data name="How can we help you today?" xml:space="preserve">
+    <value>今天需要什么帮助？</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>关联已有激活码</value>
+  </data>
+  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
+    <value>关联你的 20 位激活码即可解锁 Pro 官方技术支持；若忘记激活码、填错结账邮箱或需要发票帮助，可随时提交账单与账户工单。</value>
+  </data>
+  <data name="Monthly allowance" xml:space="preserve">
+    <value>本月额度</value>
+  </data>
+  <data name="New Billing / Account Ticket" xml:space="preserve">
+    <value>新建账单 / 账户工单</value>
+  </data>
+  <data name="Official Technical Support" xml:space="preserve">
+    <value>官方技术支持</value>
+  </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>提交账单与账户工单</value>
+  </data>
+  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
+    <value>未结：{0} / 上限 {1} · 按月重置。</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>重置时间</value>
+  </data>
+  <data name="Standard Technical Left" xml:space="preserve">
+    <value>标准技术工单剩余</value>
+  </data>
+  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
+    <value>提交 AnduinOS 2 Pro 技术支持请求，或就订单、激活码与发票问题创建账单与账户工单。</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>技术支持</value>
+  </data>
+  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
+    <value>同时最多 {0} 张未结工单 · 免费受理订单、找回激活码与发票问题。</value>
+  </data>
+  <data name="Urgent Technical Left" xml:space="preserve">
+    <value>紧急技术工单剩余</value>
+  </data>
+  <data name="left this month" xml:space="preserve">
+    <value>本月剩余</value>
   </data>
 </root>

@@ -261,7 +261,7 @@
                 </div>
                 <div class="mt-3 small text-muted">
                     @Localizer["Can't find your activation code or order?"]
-                    <a href="mailto:leadership@aiursoft.com?subject=AnduinOS%202%20Pro%20Order%20Help" class="fw-medium text-decoration-none ms-1">@Localizer["Contact billing support"]</a>
+                    <a asp-controller="MySupport" asp-action="Create" asp-route-category="@SupportTicketCategory.BillingAndAccount" class="fw-medium text-decoration-none ms-1">@Localizer["Contact billing support"]</a>
                 </div>
             </div>
         </div>

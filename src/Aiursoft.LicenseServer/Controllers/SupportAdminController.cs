@@ -34,6 +34,7 @@ public class SupportAdminController(
         LinkOrder = 1)]
     public async Task<IActionResult> Index(
         SupportTicketStatus? statusFilter,
+        SupportTicketCategory? categoryFilter,
         SupportTicketPriority? priorityFilter,
         bool escalatedOnly,
         string? searchQuery,
@@ -64,6 +65,11 @@ public class SupportAdminController(
             query = query.Where(t => t.Status == statusFilter.Value);
         }
 
+        if (categoryFilter.HasValue)
+        {
+            query = query.Where(t => t.Category == categoryFilter.Value);
+        }
+
         if (priorityFilter.HasValue)
         {
             query = query.Where(t => t.Priority == priorityFilter.Value);
@@ -80,6 +86,9 @@ public class SupportAdminController(
             query = query.Where(t =>
                 t.TicketNumber.Contains(term) ||
                 t.Subject.Contains(term) ||
+                (t.OrderTransactionId != null && t.OrderTransactionId.Contains(term)) ||
+                (t.CheckoutEmail != null && t.CheckoutEmail.Contains(term)) ||
+                (t.DeviceOrCodeHint != null && t.DeviceOrCodeHint.Contains(term)) ||
                 (t.User != null && ((t.User.Email != null && t.User.Email.Contains(term)) ||
                                     t.User.DisplayName.Contains(term))));
         }
@@ -98,6 +107,7 @@ public class SupportAdminController(
         {
             Tickets = tickets,
             StatusFilter = statusFilter,
+            CategoryFilter = categoryFilter,
             PriorityFilter = priorityFilter,
             EscalatedOnly = escalatedOnly,
             SearchQuery = searchQuery,

@@ -4,6 +4,12 @@ using Newtonsoft.Json;
 
 namespace Aiursoft.LicenseServer.Entities;
 
+public enum SupportTicketCategory
+{
+    Technical = 0,
+    BillingAndAccount = 1
+}
+
 public enum SupportTicketPriority
 {
     Standard = 0,
@@ -46,6 +52,8 @@ public class SupportTicket
     [ForeignKey(nameof(LicenseActivationId))]
     public LicenseActivation? LicenseActivation { get; set; }
 
+    public SupportTicketCategory Category { get; set; } = SupportTicketCategory.Technical;
+
     public SupportTicketPriority Priority { get; set; } = SupportTicketPriority.Standard;
 
     public SupportTicketStatus Status { get; set; } = SupportTicketStatus.Open;
@@ -56,6 +64,15 @@ public class SupportTicket
 
     [MaxLength(128)]
     public string? SystemVersion { get; set; }
+
+    [MaxLength(128)]
+    public string? OrderTransactionId { get; set; }
+
+    [MaxLength(256)]
+    public string? CheckoutEmail { get; set; }
+
+    [MaxLength(64)]
+    public string? DeviceOrCodeHint { get; set; }
 
     [MaxLength(450)]
     public string? AssignedToUserId { get; set; }
@@ -105,6 +122,9 @@ public class SupportTicket
 
     public static string GetInitialSeverity(SupportTicketPriority priority) =>
         priority == SupportTicketPriority.Urgent ? Sev2 : Sev3;
+
+    public static string GetInitialSeverity(SupportTicketCategory category, SupportTicketPriority priority) =>
+        category == SupportTicketCategory.BillingAndAccount ? Sev3 : GetInitialSeverity(priority);
 
     public static string GetEscalatedSeverity(SupportTicketPriority priority) =>
         priority == SupportTicketPriority.Urgent ? Sev1 : Sev2;

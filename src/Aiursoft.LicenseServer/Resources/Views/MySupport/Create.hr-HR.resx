@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Nije vezano za određeni uređaj --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Poveži postojeći aktivacijski kod</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>Svi računi</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Dostupno svim prijavljenim računima. Obrađuje se standardnim prioritetom za narudžbe, kodove i račune.</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Naplata i račun</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>Zahtjevi za naplatu i račun uvijek se obrađuju kao standardni i ne troše vašu Pro tehničku kvotu.</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Odaberite Naplata i račun za narudžbe, kodove i račune — ili Tehnička podrška za AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>Instalacija, hardver, ažuriranja, šifriranje i rješavanje problema uz dijagnostičke zapise.</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>Nedostaje aktivacijski kod, pogrešna e-pošta kupnje, provjera narudžbe, računi ili povrati.</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Otvoreni zahtjevi</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>Referenca narudžbe (neobavezno — pomaže nam brzo pronaći narudžbu)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro aktivan</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Potreban Pro</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Preostalo ovaj mjesec</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Obnavlja se</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Tehnička podrška</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>Tehnička podrška (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>Vrsta zahtjeva</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Već imate {0} otvorenih zahtjeva za naplatu i račun. Odgovorite na postojeći zahtjev ili pričekajte da se jedan riješi.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Iskoristili ste svih {0} zahtjeva za naplatu i račun ovaj mjesec. Kvota se obnavlja 1. sljedećeg mjeseca.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>npr. zadnja 4 znaka poput 6T0E7 ili naziv uređaja</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>npr. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>ime@example.com</value>
   </data>
 </root>

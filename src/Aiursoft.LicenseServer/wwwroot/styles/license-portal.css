@@ -1573,3 +1573,89 @@
     background: linear-gradient(90deg, rgba(25, 135, 84, 0.16) 0%, rgba(59, 125, 221, 0.12) 100%);
     border-color: rgba(52, 211, 153, 0.3);
 }
+
+/* =========================================
+   Support Ticket Tiering (#2790)
+   ========================================= */
+
+.lp-ticket-type-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+@media (max-width: 767.98px) {
+    .lp-ticket-type-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.lp-ticket-type-card {
+    position: relative;
+    display: block;
+    cursor: pointer;
+    border: 1px solid var(--bs-border-color, #dee2e6);
+    border-radius: 0.75rem;
+    padding: 0.9rem 1rem;
+    background-color: var(--bs-body-bg, #ffffff);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.lp-ticket-type-card:hover:not(.lp-ticket-type-card-disabled) {
+    border-color: rgba(59, 125, 221, 0.55);
+}
+
+.lp-ticket-type-card.is-selected {
+    border-color: #3b7ddd;
+    background-color: rgba(59, 125, 221, 0.06);
+    box-shadow: 0 0 0 0.18rem rgba(59, 125, 221, 0.15);
+}
+
+.lp-ticket-type-card-disabled {
+    cursor: not-allowed;
+    opacity: 0.76;
+    background-color: rgba(108, 117, 125, 0.06);
+}
+
+[data-bs-theme="dark"] .lp-ticket-type-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-bs-theme="dark"] .lp-ticket-type-card.is-selected {
+    border-color: #60a5fa;
+    background-color: rgba(59, 125, 221, 0.18);
+    box-shadow: 0 0 0 0.18rem rgba(96, 165, 250, 0.22);
+}
+
+[data-bs-theme="dark"] .lp-ticket-type-card-disabled {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.lp-billing-fields-box {
+    border: 1px solid rgba(59, 125, 221, 0.22);
+    border-radius: 0.75rem;
+    padding: 1rem 1.1rem;
+    background-color: rgba(59, 125, 221, 0.04);
+}
+
+[data-bs-theme="dark"] .lp-billing-fields-box {
+    border-color: rgba(96, 165, 250, 0.28);
+    background-color: rgba(59, 125, 221, 0.1);
+}
+
+.pro-buy-support-fallback {
+    margin-top: 1.15rem;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--bs-secondary-color, #5c6878);
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--bs-border-color-translucent, rgba(15, 23, 42, 0.08));
+    background-color: rgba(255, 255, 255, 0.75);
+}
+
+[data-bs-theme="dark"] .pro-buy-support-fallback {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.1);
+}

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="-- Not tied to a specific device --" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-- Not tied to a specific device --" xml:space="preserve">
     <value>-- Nieprzypisane do konkretnego urządzenia --</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
@@ -110,5 +109,68 @@
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Powiąż istniejący kod aktywacyjny</value>
+  </data>
+  <data name="All Accounts" xml:space="preserve">
+    <value>Wszystkie konta</value>
+  </data>
+  <data name="Available to all signed-in accounts. Handled at Standard priority for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Dostępne dla wszystkich zalogowanych kont. Obsługiwane z priorytetem standardowym w sprawach zamówień, kodów i faktur.</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Płatności i konto</value>
+  </data>
+  <data name="Billing &amp; Account tickets are always handled as Standard priority and do not use your Pro technical quota." xml:space="preserve">
+    <value>Zgłoszenia płatności i konta są zawsze obsługiwane jako standardowe i nie zużywają Twojego limitu technicznego Pro.</value>
+  </data>
+  <data name="Choose Billing &amp; Account for orders, missing codes, and invoices — or Technical Support for AnduinOS 2 Pro." xml:space="preserve">
+    <value>Wybierz Płatności i konto dla zamówień, brakujących kodów i faktur — lub Wsparcie techniczne dla AnduinOS 2 Pro.</value>
+  </data>
+  <data name="Installation, hardware, updates, encryption, and troubleshooting with diagnostic logs." xml:space="preserve">
+    <value>Instalacja, sprzęt, aktualizacje, szyfrowanie i diagnostyka problemów z logami.</value>
+  </data>
+  <data name="Missing activation code, wrong checkout email, order lookup, invoices, or refunds." xml:space="preserve">
+    <value>Brakujący kod aktywacyjny, błędny e-mail przy zakupie, wyszukiwanie zamówienia, faktury lub zwroty.</value>
+  </data>
+  <data name="Open Tickets" xml:space="preserve">
+    <value>Otwarte zgłoszenia</value>
+  </data>
+  <data name="Order Reference (Optional — helps us locate your order fast)" xml:space="preserve">
+    <value>Numer zamówienia (opcjonalnie — przyspieszy odnalezienie zamówienia)</value>
+  </data>
+  <data name="Pro Active" xml:space="preserve">
+    <value>Pro aktywne</value>
+  </data>
+  <data name="Pro Required" xml:space="preserve">
+    <value>Wymaga Pro</value>
+  </data>
+  <data name="Remaining This Month" xml:space="preserve">
+    <value>Pozostało w tym miesiącu</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Wsparcie techniczne</value>
+  </data>
+  <data name="Technical Support (Pro)" xml:space="preserve">
+    <value>Wsparcie techniczne (Pro)</value>
+  </data>
+  <data name="Ticket Type" xml:space="preserve">
+    <value>Typ zgłoszenia</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Masz już {0} otwarte zgłoszenia dotyczące płatności i konta. Odpowiedz w istniejącym zgłoszeniu lub poczekaj na rozwiązanie jednego z nich.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Wykorzystałeś już wszystkie {0} zgłoszenia dotyczące płatności i konta w tym miesiącu. Limit odnowi się 1. dnia następnego miesiąca.</value>
+  </data>
+  <data name="e.g., last 4 characters like 6T0E7 or device hostname" xml:space="preserve">
+    <value>np. ostatnie 4 znaki jak 6T0E7 lub nazwa komputera</value>
+  </data>
+  <data name="e.g., txn_01makn..." xml:space="preserve">
+    <value>np. txn_01makn...</value>
+  </data>
+  <data name="name@example.com" xml:space="preserve">
+    <value>imie@example.com</value>
   </data>
 </root>

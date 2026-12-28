@@ -1,26 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="An active AnduinOS 2 Pro support plan is required to open new support tickets." xml:space="preserve">
-    <value>Der kræves en aktiv AnduinOS 2 Pro-supportplan for at oprette nye supporttickets.</value>
-  </data>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>Beskrivelsen må ikke overstige 8000 tegn.</value>
   </data>
@@ -60,7 +56,7 @@
   <data name="Ticket marked as resolved." xml:space="preserve">
     <value>Ticket markeret som løst.</value>
   </data>
-  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
+  <data name="We couldn't find your uploaded attachment. Please upload it again." xml:space="preserve">
     <value>Vi kunne ikke finde din uploaded vedhæftning. Upload den venligst igen.</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
@@ -75,5 +71,28 @@
   <data name="Your request has been completed." xml:space="preserve">
     <value>Din anmodning er blevet fuldført.</value>
   </data>
-
+  <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
+    <value>En aktiv AnduinOS 2 Pro-supportplan er påkrævet for tekniske supportbilletter. Du kan stadig oprette en billet om fakturering og konto.</value>
+  </data>
+  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
+    <value>E-mailadressen fra kassen må ikke overstige 256 tegn.</value>
+  </data>
+  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
+    <value>Enheds-ID eller tip om aktiveringskode må ikke overstige 64 tegn.</value>
+  </data>
+  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
+    <value>Ordre- eller transaktions-ID må ikke overstige 128 tegn.</value>
+  </data>
+  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
+    <value>Indtast en gyldig e-mailadresse fra kassen eller PayPal.</value>
+  </data>
+  <data name="Please select a valid ticket category." xml:space="preserve">
+    <value>Vælg en gyldig billetkategori.</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Du har allerede {0} åbne billetter om fakturering og konto. Svar på en eksisterende billet, eller vent til en er løst.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Du har brugt alle {0} billetter om fakturering og konto i denne måned. Din kvote nulstilles den 1. i næste måned.</value>
+  </data>
 </root>

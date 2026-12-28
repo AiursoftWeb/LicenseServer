@@ -28,6 +28,14 @@
     <div class="col">
         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
             <span class="badge bg-dark font-monospace">@Model.Ticket.TicketNumber</span>
+            @if (Model.Ticket.Category == SupportTicketCategory.BillingAndAccount)
+            {
+                <span class="badge bg-info-subtle text-info">@Localizer["Billing & Account"]</span>
+            }
+            else
+            {
+                <span class="badge bg-secondary-subtle text-secondary">@Localizer["Technical"]</span>
+            }
             @if (Model.Ticket.Priority == SupportTicketPriority.Urgent)
             {
                 <span class="badge bg-danger">@Localizer["Urgent"]</span>
@@ -220,7 +228,14 @@
                 <div class="d-flex justify-content-between mb-2">
                     <span class="text-muted">@Localizer["Escalation Rule"]</span>
                     <span class="fw-medium">
-                        @SupportTicket.GetInitialSeverity(Model.Ticket.Priority) &rarr; @SupportTicket.GetEscalatedSeverity(Model.Ticket.Priority) (@Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)h)
+                        @if (Model.Ticket.Category == SupportTicketCategory.BillingAndAccount)
+                        {
+                            @Localizer["Fixed sev3 (No auto-escalation)"]
+                        }
+                        else
+                        {
+                            @($"{SupportTicket.GetInitialSeverity(Model.Ticket.Priority)} → {SupportTicket.GetEscalatedSeverity(Model.Ticket.Priority)} ({Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture)}h)")
+                        }
                     </span>
                 </div>
                 @if (Model.Ticket.AwaitingSupportSinceUtc.HasValue && Model.Ticket.Status == SupportTicketStatus.Open)
@@ -313,6 +328,54 @@
                     <span class="text-muted">@Localizer["Standard Quota Used"]</span>
                     <span class="fw-medium">@Model.CustomerQuota.StandardUsed / @Model.CustomerQuota.StandardLimit</span>
                 </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Billing Monthly Used"]</span>
+                    <span class="fw-medium">@Model.CustomerQuota.BillingMonthlyUsed / @Model.CustomerQuota.BillingMonthlyLimit</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">@Localizer["Billing Open"]</span>
+                    <span class="fw-medium">@Model.CustomerQuota.BillingOpenCount / @Model.CustomerQuota.BillingOpenLimit</span>
+                </div>
+                @if (Model.Ticket.Category == SupportTicketCategory.BillingAndAccount ||
+                     !string.IsNullOrWhiteSpace(Model.Ticket.OrderTransactionId) ||
+                     !string.IsNullOrWhiteSpace(Model.Ticket.CheckoutEmail) ||
+                     !string.IsNullOrWhiteSpace(Model.Ticket.DeviceOrCodeHint))
+                {
+                    var commerceSearch = !string.IsNullOrWhiteSpace(Model.Ticket.OrderTransactionId)
+                        ? Model.Ticket.OrderTransactionId
+                        : !string.IsNullOrWhiteSpace(Model.Ticket.CheckoutEmail)
+                            ? Model.Ticket.CheckoutEmail
+                            : Model.Ticket.User?.Email;
+                    <hr />
+                    <div class="fw-semibold mb-2">@Localizer["Billing & Order Details"]</div>
+                    @if (!string.IsNullOrWhiteSpace(Model.Ticket.OrderTransactionId))
+                    {
+                        <div class="mb-1">
+                            <span class="text-muted">@Localizer["Order / Transaction ID"]:</span>
+                            <span class="font-monospace fw-medium text-break" dir="ltr">@Model.Ticket.OrderTransactionId</span>
+                        </div>
+                    }
+                    @if (!string.IsNullOrWhiteSpace(Model.Ticket.CheckoutEmail))
+                    {
+                        <div class="mb-1">
+                            <span class="text-muted">@Localizer["Checkout Email"]:</span>
+                            <span class="fw-medium text-break" dir="ltr">@Model.Ticket.CheckoutEmail</span>
+                        </div>
+                    }
+                    @if (!string.IsNullOrWhiteSpace(Model.Ticket.DeviceOrCodeHint))
+                    {
+                        <div class="mb-2">
+                            <span class="text-muted">@Localizer["Device / Code Hint"]:</span>
+                            <span class="font-monospace fw-medium text-break" dir="ltr">@Model.Ticket.DeviceOrCodeHint</span>
+                        </div>
+                    }
+                    @if (!string.IsNullOrWhiteSpace(commerceSearch))
+                    {
+                        <a asp-controller="CommerceAdmin" asp-action="Index" asp-route-searchQuery="@commerceSearch" class="btn btn-sm btn-outline-primary w-100 mt-1">
+                            <i class="align-middle me-1" data-lucide="search"></i> @Localizer["Look up in Commerce Admin"]
+                        </a>
+                    }
+                }
                 @if (Model.Ticket.LicenseActivation != null)
                 {
                     <hr />
