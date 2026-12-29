@@ -103,7 +103,7 @@ public sealed class CertificateViewModel
         var digestHex = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(digestSource)))[..12];
 
         const string downloadUrl = "https://www.anduinos.com/#download-links";
-        const string verifyUrl = "https://licenses.anduinos.com/MyLicenses?redeem=true";
+        const string benefitsUrl = "https://licenses.anduinos.com/Benefits";
 
         return new CertificateViewModel
         {
@@ -119,12 +119,12 @@ public sealed class CertificateViewModel
             BackUrl = backUrl,
             BackLabel = backLabel,
             DownloadUrl = downloadUrl,
-            VerificationUrl = verifyUrl,
+            VerificationUrl = benefitsUrl,
             BarcodeSvg = CertificateGraphicsService.GenerateCode128BSvg(formattedCode, barHeight: 46, quietZoneModules: 10, cssClass: "coa-barcode-svg"),
             StickerBarcodeSvg = CertificateGraphicsService.GenerateCode128BSvg(formattedCode, barHeight: 22, quietZoneModules: 6, cssClass: "coa-sticker-barcode-svg"),
             DownloadQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(downloadUrl, quietZone: 2, cssClass: "coa-qr-svg"),
-            VerificationQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(verifyUrl, quietZone: 2, cssClass: "coa-qr-svg"),
-            StickerQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(verifyUrl, quietZone: 1, cssClass: "coa-sticker-qr-svg")
+            VerificationQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(benefitsUrl, quietZone: 2, cssClass: "coa-qr-svg"),
+            StickerQrSvg = CertificateGraphicsService.GenerateQrCodeSvg(benefitsUrl, quietZone: 1, cssClass: "coa-sticker-qr-svg")
         };
     }
 
