@@ -35,6 +35,7 @@
             dismissUrl: d.dismissUrl || '/MyLicenses/DismissOrderClaim',
             uiLocale: (d.uiLocale || document.documentElement.lang || '').trim(),
             autoOpenClaim: d.autoOpenClaim === 'true',
+            hasLicenses: d.hasLicenses === 'true',
             i18n: {
                 verifyLink: d.i18nVerifyLink || 'Verify & Link Order',
                 notMine: d.i18nNotMine || 'Not mine — clear from this browser',
@@ -467,6 +468,30 @@
             }
             if (Array.isArray(data.hints) && data.hints.length > 0) {
                 renderLocalHintBanner(config, data.hints, tokenByTxId);
+                const filtered = data.hints.filter(h => !h.alreadyMatchedByUserEmail);
+                const redeemAuto = document.getElementById('redeemCodeModal')?.dataset.lpAutoOpen === 'true';
+                const emailClaimAuto = document.getElementById('emailClaimConfirmModal')?.dataset.lpAutoOpen === 'true';
+                if (filtered.length > 0 &&
+                    !config.hasLicenses &&
+                    !config.autoOpenClaim &&
+                    !redeemAuto &&
+                    !emailClaimAuto &&
+                    !document.querySelector('.modal.show')) {
+                    const first = filtered[0];
+                    openClaimModal(config, {
+                        source: 'local',
+                        orderId: first.orderId,
+                        transactionId: first.transactionId,
+                        claimToken: tokenByTxId.get(first.transactionId) || '',
+                        productName: first.productName,
+                        quantity: first.quantity,
+                        orderDate: first.orderDate,
+                        maskedEmail: first.maskedEmail,
+                        hasEmail: Boolean(first.hasCheckoutEmail),
+                        activeDevices: first.activeDeviceCount || 0,
+                        isSandbox: Boolean(first.isSandbox)
+                    });
+                }
             }
         } catch {
             // Silently ignore transient failures while checking optional local hints.
@@ -793,9 +818,7 @@
             const manageLink = document.getElementById('benefitsDeliveryManageLink');
             const manageLabel = document.getElementById('benefitsDeliveryManageLinkLabel');
             if (manageLink) {
-                const baseUrl = config.myLicensesUrl || '/MyLicenses';
-                const sep = baseUrl.includes('?') ? '&' : '?';
-                manageLink.setAttribute('href', data.boundToAccount ? baseUrl : `${baseUrl}${sep}redeem=true`);
+                manageLink.setAttribute('href', config.myLicensesUrl || '/MyLicenses');
             }
             if (manageLabel) {
                 manageLabel.textContent = data.boundToAccount ? config.i18n.manageBound : config.i18n.manageGuest;
@@ -813,8 +836,43 @@
         }
     }
 
+    async function initDashboardClaimRedirect() {
+        const host = document.getElementById('dashboardClaimCheckConfig');
+        if (!host) return;
+        try {
+            if (window.sessionStorage.getItem('anduinos_dashboard_claim_redirected') === '1') {
+                return;
+            }
+        } catch {
+            return;
+        }
+        const stored = loadRecentGuestHints();
+        if (stored.length === 0) return;
+
+        const inspectUrl = host.dataset.inspectUrl || '/MyLicenses/InspectLocalHints';
+        const myLicensesUrl = host.dataset.myLicensesUrl || '/MyLicenses';
+        try {
+            const data = await postJsonWithCsrf(inspectUrl, {
+                hints: stored.map(s => ({
+                    transactionId: s.transactionId,
+                    claimToken: s.claimToken
+                }))
+            });
+            if (Array.isArray(data.staleTransactionIds) && data.staleTransactionIds.length > 0) {
+                removeLocalGuestHints(data.staleTransactionIds);
+            }
+            if (Array.isArray(data.hints) && data.hints.length > 0) {
+                window.sessionStorage.setItem('anduinos_dashboard_claim_redirected', '1');
+                window.location.href = myLicensesUrl;
+            }
+        } catch {
+            // Silently ignore transient failures while checking optional local hints.
+        }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
         initBenefitsDelivery();
+        initDashboardClaimRedirect();
 
         if (document.querySelector('[data-lp-tab-pane]')) {
             const urlTab = new URLSearchParams(window.location.search).get('tab') || 'licenses';

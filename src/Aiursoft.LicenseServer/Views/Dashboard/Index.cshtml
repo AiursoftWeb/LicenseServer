@@ -96,6 +96,15 @@
     else
     {
         var activeLicensesCount = Model.Licenses.Count(l => l.Status == LicenseCodeStatus.Issued);
+        @if (!Model.Licenses.Any())
+        {
+            <div id="dashboardClaimCheckConfig"
+                 class="d-none"
+                 data-inspect-url="@Url.Action("InspectLocalHints", "MyLicenses")"
+                 data-my-licenses-url="@Url.Action("Index", "MyLicenses")">
+                @Html.AntiForgeryToken()
+            </div>
+        }
         var usagePct = DevicePresentationHelper.GetUsagePercent(Model.TotalActiveDevices, Model.TotalDeviceSlots);
         var usageBarClass = DevicePresentationHelper.GetUsageBarClass(Model.TotalActiveDevices, Model.TotalDeviceSlots);
         var remainingDays = Model.SupportSummary.SupportExpiresAtUtc.HasValue

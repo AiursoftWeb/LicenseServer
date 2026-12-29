@@ -128,6 +128,7 @@
      data-dismiss-url="@Url.Action("DismissOrderClaim", "MyLicenses")"
      data-ui-locale="@CultureInfo.CurrentUICulture.Name"
      data-auto-open-claim="@(Model.AutoOpenClaimModal ? "true" : "false")"
+     data-has-licenses="@(Model.Licenses.Any() ? "true" : "false")"
      data-i18n-local-title="@Localizer["Recent unlinked guest order found in this browser"]"
      data-i18n-local-subtitle="@Localizer["For security, we only show masked order details until you verify ownership via email or your 20-character activation code."]"
      data-i18n-verify-link="@Localizer["Verify & Link Order"]"
