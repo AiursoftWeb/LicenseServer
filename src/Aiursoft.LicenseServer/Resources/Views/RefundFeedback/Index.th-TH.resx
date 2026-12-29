@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(Completely optional)" xml:space="preserve">
+    <value>(ไม่บังคับเลย)</value>
+  </data>
+  <data name="(Optional — select any that apply)" xml:space="preserve">
+    <value>(ไม่บังคับ — เลือกได้มากกว่าหนึ่งข้อ)</value>
+  </data>
+  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
+    <value>ไม่ระบุตัวตน 100% · ไม่ต้องลงชื่อเข้าใช้</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>การสมัครบัญชีหรือพอร์ทัลใบอนุญาตใช้งานสับสน</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>ปัญหาการเปิดใช้งานหรือการติดตั้ง</value>
+  </data>
+  <data name="Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..." xml:space="preserve">
+    <value>บอกได้ตรงไปตรงมาตามต้องการ เช่น อะไรพัง ติดขัดตรงไหน หรืออะไรที่ทำให้สับสน...</value>
+  </data>
+  <data name="Contact email" xml:space="preserve">
+    <value>อีเมลติดต่อ</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>หาช่องทางฝ่ายสนับสนุนไม่พบเมื่อต้องการความช่วยเหลือ</value>
+  </data>
+  <data name="Feedback already submitted" xml:space="preserve">
+    <value>ส่งข้อเสนอแนะเรียบร้อยแล้ว</value>
+  </data>
+  <data name="Feedback link not recognized" xml:space="preserve">
+    <value>ไม่รู้จักลิงก์ข้อเสนอแนะนี้</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>ความเข้ากันได้ของฮาร์ดแวร์หรือซอฟต์แวร์</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>เพียงแค่ทดลอง / ไม่จำเป็นต้องใช้แล้ว</value>
+  </data>
+  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>เว้นว่างไว้เพื่อไม่ระบุตัวตน 100% กรอกเฉพาะกรณีที่คุณต้องการให้ทีมงานติดต่อกลับ</value>
+  </data>
+  <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
+    <value>ส่งได้ครั้งเดียว · ไม่มีการติดต่อเพื่อโฆษณา</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>เปิดคำขอการชำระเงินและบัญชี</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>อื่นๆ</value>
+  </data>
+  <data name="Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing &amp; Account support ticket." xml:space="preserve">
+    <value>โปรดเปิดลิงก์ส่วนตัวแบบใช้ครั้งเดียวจากอีเมลยืนยันการคืนเงินของคุณ หากต้องการความช่วยเหลือเกี่ยวกับคำสั่งซื้อ คุณสามารถเปิดคำร้องฝ่ายเรียกเก็บเงินและบัญชีได้</value>
+  </data>
+  <data name="Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com." xml:space="preserve">
+    <value>ลิงก์ข้อเสนอแนะการคืนเงินมีอายุ 30 วัน หากคุณยังต้องการแจ้งอะไรกับทีมงาน สามารถส่งอีเมลมาที่ leadership@aiursoft.com ได้เสมอ</value>
+  </data>
+  <data name="Return to AnduinOS" xml:space="preserve">
+    <value>กลับไปที่ AnduinOS</value>
+  </data>
+  <data name="Submit Anonymous Feedback" xml:space="preserve">
+    <value>ส่งข้อเสนอแนะแบบไม่ระบุตัวตน</value>
+  </data>
+  <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
+    <value>บอกเราว่าอะไรทำให้คุณไม่พอใจหรือเราควรปรับปรุงอะไร</value>
+  </data>
+  <data name="Thank you for your honest feedback" xml:space="preserve">
+    <value>ขอบคุณสำหรับข้อเสนอแนะที่ตรงไปตรงมาของคุณ</value>
+  </data>
+  <data name="This feedback link has expired" xml:space="preserve">
+    <value>ลิงก์ข้อเสนอแนะนี้หมดอายุแล้ว</value>
+  </data>
+  <data name="This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us." xml:space="preserve">
+    <value>ลิงก์แบบใช้ครั้งเดียวนี้ถูกใช้งานไปแล้ว ขอบคุณอีกครั้งที่สละเวลาแบ่งปันความคิดเห็นกับเรา</value>
+  </data>
+  <data name="Up to 5,000 characters. Please do not include passwords or sensitive payment details." xml:space="preserve">
+    <value>สูงสุด 5,000 ตัวอักษร โปรดอย่าระบุรหัสผ่านหรือข้อมูลการชำระเงินที่ละเอียดอ่อน</value>
+  </data>
+  <data name="We&apos;re sorry we let you down" xml:space="preserve">
+    <value>เราขออภัยที่ทำให้คุณผิดหวัง</value>
+  </data>
+  <data name="What made you decide to request a refund?" xml:space="preserve">
+    <value>อะไรทำให้คุณตัดสินใจขอคืนเงิน?</value>
+  </data>
+  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>คำตอบแบบไม่ระบุตัวตนของคุณถูกส่งตรงไปยังทีมวิศวกร AnduinOS แล้ว ทุกความคิดเห็นที่จริงใจช่วยให้เราพัฒนา AnduinOS ให้ลื่นไหลและเชื่อถือได้ยิ่งขึ้น</value>
+  </data>
+  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>คำตอบของคุณไม่ระบุตัวตนอย่างสมบูรณ์และไม่เชื่อมโยงกับคำสั่งซื้อ บัญชี หรืออีเมลการเรียกเก็บเงินของคุณ บอกเราตรงๆ ได้เลยว่าเกิดปัญหาอะไรเพื่อให้เราแก้ไข</value>
+  </data>
+</root>

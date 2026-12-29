@@ -137,6 +137,23 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
 
+                    b.Property<string>("RefundApologyEmailError")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime?>("RefundApologyEmailSentAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("RefundFeedbackSubmittedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("RefundFeedbackTokenExpiresAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("RefundFeedbackTokenHash")
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
                     b.Property<DateTime?>("RefundedAtUtc")
                         .HasColumnType("datetime(6)");
 
@@ -177,6 +194,8 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.HasIndex("CustomerEmail");
 
                     b.HasIndex("PayerEmail");
+
+                    b.HasIndex("RefundFeedbackTokenHash");
 
                     b.HasIndex("UserId");
 
@@ -630,6 +649,42 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                         .IsUnique();
 
                     b.ToTable("PreviewActivations");
+                });
+
+            modelBuilder.Entity("Aiursoft.LicenseServer.Entities.RefundFeedback", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Comment")
+                        .IsRequired()
+                        .HasMaxLength(5000)
+                        .HasColumnType("varchar(5000)");
+
+                    b.Property<string>("Locale")
+                        .HasMaxLength(16)
+                        .HasColumnType("varchar(16)");
+
+                    b.Property<string>("OptionalContactEmail")
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("ReasonTags")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<DateTime>("SubmittedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SubmittedAtUtc");
+
+                    b.ToTable("RefundFeedbacks");
                 });
 
             modelBuilder.Entity("Aiursoft.LicenseServer.Entities.SupportTicket", b =>

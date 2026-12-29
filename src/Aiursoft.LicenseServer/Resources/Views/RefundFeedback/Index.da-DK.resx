@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(Completely optional)" xml:space="preserve">
+    <value>(Helt valgfrit)</value>
+  </data>
+  <data name="(Optional — select any that apply)" xml:space="preserve">
+    <value>(Valgfrit — vælg alle relevante)</value>
+  </data>
+  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
+    <value>100 % anonym · Intet login påkrævet</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>Kontooprettelse eller licensportal var forvirrende</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>Aktiverings- eller installationsproblem</value>
+  </data>
+  <data name="Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..." xml:space="preserve">
+    <value>Vær så direkte som du vil — f.eks. hvad der gik galt, hvor du sad fast, eller hvad der virkede forvirrende...</value>
+  </data>
+  <data name="Contact email" xml:space="preserve">
+    <value>Kontakt-e-mail</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>Kunne ikke finde support ved behov</value>
+  </data>
+  <data name="Feedback already submitted" xml:space="preserve">
+    <value>Feedback er allerede indsendt</value>
+  </data>
+  <data name="Feedback link not recognized" xml:space="preserve">
+    <value>Feedbacklinket blev ikke genkendt</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>Hardware- eller softwarekompatibilitet</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>Bare til test / ikke længere nødvendigt</value>
+  </data>
+  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Lad feltet stå tomt for at forblive 100 % anonym. Udfyld det kun, hvis du ønsker, at vores team kontakter dig.</value>
+  </data>
+  <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
+    <value>Engangsindsendelse · Ingen salgsopfølgning</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Opret en billet om fakturering og konto</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Andet</value>
+  </data>
+  <data name="Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing &amp; Account support ticket." xml:space="preserve">
+    <value>Åbn venligst det personlige engangslink fra din refusionsbekræftelsesmail. Hvis du har brug for hjælp til en ordre, kan du oprette en fakturerings- og kontosag.</value>
+  </data>
+  <data name="Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com." xml:space="preserve">
+    <value>Feedbacklinks til refusion er gyldige i 30 dage. Hvis du stadig ønsker at dele noget med vores team, er du altid velkommen til at skrive til leadership@aiursoft.com.</value>
+  </data>
+  <data name="Return to AnduinOS" xml:space="preserve">
+    <value>Tilbage til AnduinOS</value>
+  </data>
+  <data name="Submit Anonymous Feedback" xml:space="preserve">
+    <value>Indsend anonym feedback</value>
+  </data>
+  <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
+    <value>Fortæl os hvad der frustrerede dig, eller hvad vi kan gøre bedre</value>
+  </data>
+  <data name="Thank you for your honest feedback" xml:space="preserve">
+    <value>Tak for din ærlige feedback</value>
+  </data>
+  <data name="This feedback link has expired" xml:space="preserve">
+    <value>Dette feedbacklink er udløbet</value>
+  </data>
+  <data name="This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us." xml:space="preserve">
+    <value>Dette engangslink til feedback er allerede blevet brugt. Endnu engang tak fordi du tog dig tid til at dele dine tanker med os.</value>
+  </data>
+  <data name="Up to 5,000 characters. Please do not include passwords or sensitive payment details." xml:space="preserve">
+    <value>Op til 5.000 tegn. Medtag venligst ikke adgangskoder eller følsomme betalingsoplysninger.</value>
+  </data>
+  <data name="We&apos;re sorry we let you down" xml:space="preserve">
+    <value>Vi beklager, at vi skuffede dig</value>
+  </data>
+  <data name="What made you decide to request a refund?" xml:space="preserve">
+    <value>Hvad fik dig til at anmode om en refusion?</value>
+  </data>
+  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Dit anonyme svar er sendt direkte til AnduinOS-udviklingsteamet. Hver ærlig bemærkning hjælper os med at gøre AnduinOS mere stabilt og brugervenligt.</value>
+  </data>
+  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Dit svar er helt anonymt og kobles aldrig til din ordre, konto eller fakturerings-e-mail. Fortæl os åbent, hvad der gik galt, så vi kan rette det.</value>
+  </data>
+</root>

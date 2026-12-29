@@ -81,7 +81,10 @@ public class AppPermissions
                 localizer["Allows viewing all customer support tickets, internal notes, and AlertCenter sync status."]),
             new(AppPermissionNames.CanManageSupportTickets,
                 localizer["Manage Support Tickets"],
-                localizer["Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter."])
+                localizer["Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter."]),
+            new(AppPermissionNames.CanReadRefundFeedback,
+                localizer["Read Refund Feedback"],
+                localizer["Allows viewing historical anonymous post-refund feedback submitted by customers."])
         ];
         return allPermission;
     }

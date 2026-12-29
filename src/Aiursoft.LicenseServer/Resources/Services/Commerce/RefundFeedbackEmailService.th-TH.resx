@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>ศูนย์รวมใบอนุญาต AnduinOS</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>อนุมัติเมื่อ</value>
+  </data>
+  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
+    <value>ช่วยเราปรับปรุง AnduinOS (30 วินาที ไม่ระบุตัวตน 100%)</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>หากปุ่มไม่ทำงาน โปรดเปิดลิงก์นี้:</value>
+  </data>
+  <data name="One-time private link · valid for 30 days · no promotional follow-ups." xml:space="preserve">
+    <value>ลิงก์ส่วนตัวใช้ได้ครั้งเดียว · ใช้ได้ 30 วัน · ไม่มีอีเมลโฆษณาติดตาม</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>ความเป็นส่วนตัว</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>ผลิตภัณฑ์</value>
+  </data>
+  <data name="Product by" xml:space="preserve">
+    <value>ผลิตภัณฑ์โดย</value>
+  </data>
+  <data name="Refund Approved" xml:space="preserve">
+    <value>อนุมัติการคืนเงินแล้ว</value>
+  </data>
+  <data name="Refund Policy" xml:space="preserve">
+    <value>นโยบายการคืนเงิน</value>
+  </data>
+  <data name="Refund Summary" xml:space="preserve">
+    <value>สรุปการคืนเงิน</value>
+  </data>
+  <data name="Refund processed by" xml:space="preserve">
+    <value>ดำเนินการคืนเงินโดย</value>
+  </data>
+  <data name="Refunded Amount" xml:space="preserve">
+    <value>จำนวนเงินที่คืน</value>
+  </data>
+  <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
+    <value>การเพิกถอนสิทธิ์ใบอนุญาตจะยุติเฉพาะการสนับสนุนอย่างเป็นทางการและสิทธิ์บนพอร์ทัลในอนาคตเท่านั้น คอมพิวเตอร์ ไฟล์ส่วนตัว และไดรฟ์ที่เข้ารหัส LUKS ของคุณจะไม่ถูกล็อกหรือได้รับผลกระทบใดๆ</value>
+  </data>
+  <data name="Share Anonymous Feedback" xml:space="preserve">
+    <value>ส่งข้อเสนอแนะแบบไม่ระบุตัวตน</value>
+  </data>
+  <data name="Terms" xml:space="preserve">
+    <value>ข้อกำหนด</value>
+  </data>
+  <data name="Transaction ID" xml:space="preserve">
+    <value>รหัสธุรกรรม</value>
+  </data>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
+    <value>เราขออภัยอย่างจริงใจที่ประสบการณ์ของคุณไม่เป็นไปตามคาดหวัง หากมีสิ่งใดทำให้คุณไม่สะดวก เช่น การเปิดใช้งาน การสมัครบัญชี ความเข้ากันได้ หรือเรื่องอื่นๆ เรายินดีอย่างยิ่งที่จะรับฟังโดยตรง ไม่ต้องลงชื่อเข้าใช้ และคำตอบของคุณจะไม่เชื่อมโยงกับคำสั่งซื้อหรืออีเมลของคุณ</value>
+  </data>
+  <data name="We are sorry to see you go" xml:space="preserve">
+    <value>เราเสียใจที่ต้องเห็นคุณจากไป</value>
+  </data>
+  <data name="Your AnduinOS 2 Pro Refund Has Been Approved" xml:space="preserve">
+    <value>การคืนเงิน AnduinOS 2 Pro ของคุณได้รับการอนุมัติแล้ว</value>
+  </data>
+  <data name="Your full refund ({0}) has been approved. Your local files remain completely untouched." xml:space="preserve">
+    <value>การคืนเงินเต็มจำนวน ({0}) ของคุณได้รับการอนุมัติแล้ว ไฟล์ในเครื่องของคุณยังคงปลอดภัยทั้งหมด</value>
+  </data>
+  <data name="Your full refund for AnduinOS 2 Pro has been approved. Depending on your bank or payment provider, the funds typically return to your original payment method within 3 to 10 business days." xml:space="preserve">
+    <value>การคืนเงินเต็มจำนวนสำหรับ AnduinOS 2 Pro ของคุณได้รับการอนุมัติแล้ว โดยทั่วไปเงินจะคืนกลับไปยังช่องทางการชำระเงินเดิมภายใน 3 ถึง 10 วันทำการ ขึ้นอยู่กับธนาคารหรือผู้ให้บริการชำระเงินของคุณ</value>
+  </data>
+  <data name="Your local files and encrypted disks remain untouched" xml:space="preserve">
+    <value>ไฟล์ในเครื่องและดิสก์ที่เข้ารหัสของคุณยังคงปลอดภัย</value>
+  </data>
+</root>

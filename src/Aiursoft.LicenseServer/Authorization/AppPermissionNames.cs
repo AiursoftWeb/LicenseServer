@@ -35,4 +35,7 @@ public static class AppPermissionNames
     // Support Tickets
     public const string CanReadSupportTickets = nameof(CanReadSupportTickets);
     public const string CanManageSupportTickets = nameof(CanManageSupportTickets);
+
+    // Refund Feedback
+    public const string CanReadRefundFeedback = nameof(CanReadRefundFeedback);
 }

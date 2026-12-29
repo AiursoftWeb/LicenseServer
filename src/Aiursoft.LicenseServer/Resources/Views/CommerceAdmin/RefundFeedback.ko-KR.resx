@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+    <value>(작성된 코멘트 없음 — 사유 태그만 선택됨.)</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>계정 등록 또는 라이선스 포털이 혼란스러움</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>정품 인증 또는 설치 문제</value>
+  </data>
+  <data name="Anonymous Refund Feedback" xml:space="preserve">
+    <value>익명 환불 피드백</value>
+  </data>
+  <data name="Back to Commerce &amp; Orders" xml:space="preserve">
+    <value>결제 및 주문으로 돌아가기</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>필요할 때 지원 창구를 찾기 어려움</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>하드웨어 또는 소프트웨어 호환성</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>단순 테스트 / 더 이상 필요 없음</value>
+  </data>
+  <data name="No refund feedback has been submitted yet." xml:space="preserve">
+    <value>아직 제출된 환불 피드백이 없습니다.</value>
+  </data>
+  <data name="Optional contact email provided by customer:" xml:space="preserve">
+    <value>고객이 선택적으로 입력한 연락처 이메일:</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
+    <value>실제 전액 환불 후 고객이 제출한 물리적 익명 피드백입니다. 주문 ID, 사용자 ID 또는 결제 이메일은 저장되지 않습니다.</value>
+  </data>
+  <data name="Requested Follow-Up" xml:space="preserve">
+    <value>회신 요청</value>
+  </data>
+  <data name="Top Reasons (Recent 200)" xml:space="preserve">
+    <value>주요 사유 (최근 200건)</value>
+  </data>
+  <data name="Total Feedbacks" xml:space="preserve">
+    <value>전체 피드백</value>
+  </data>
+</root>

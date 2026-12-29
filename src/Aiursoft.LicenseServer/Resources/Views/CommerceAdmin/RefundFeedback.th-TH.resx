@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+    <value>(ไม่มีข้อความเพิ่มเติม — เลือกเฉพาะแท็กเหตุผล)</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>การสมัครบัญชีหรือพอร์ทัลใบอนุญาตใช้งานสับสน</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>ปัญหาการเปิดใช้งานหรือการติดตั้ง</value>
+  </data>
+  <data name="Anonymous Refund Feedback" xml:space="preserve">
+    <value>ข้อเสนอแนะการคืนเงินแบบไม่ระบุตัวตน</value>
+  </data>
+  <data name="Back to Commerce &amp; Orders" xml:space="preserve">
+    <value>กลับไปที่การค้าและคำสั่งซื้อ</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>หาช่องทางฝ่ายสนับสนุนไม่พบเมื่อต้องการความช่วยเหลือ</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>ความเข้ากันได้ของฮาร์ดแวร์หรือซอฟต์แวร์</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>เพียงแค่ทดลอง / ไม่จำเป็นต้องใช้แล้ว</value>
+  </data>
+  <data name="No refund feedback has been submitted yet." xml:space="preserve">
+    <value>ยังไม่มีข้อเสนอแนะการคืนเงินที่ส่งเข้ามา</value>
+  </data>
+  <data name="Optional contact email provided by customer:" xml:space="preserve">
+    <value>อีเมลติดต่อเพิ่มเติมที่ลูกค้าให้ไว้:</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>อื่นๆ</value>
+  </data>
+  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
+    <value>ข้อเสนอแนะหลังการคืนเงินที่แยกตัวตนออกอย่างสมบูรณ์จากลูกค้าหลังคืนเงินเต็มจำนวน ไม่มีการเก็บหมายเลขคำสั่งซื้อ รหัสผู้ใช้ หรืออีเมลเรียกเก็บเงินที่นี่</value>
+  </data>
+  <data name="Requested Follow-Up" xml:space="preserve">
+    <value>ขอให้ติดต่อกลับ</value>
+  </data>
+  <data name="Top Reasons (Recent 200)" xml:space="preserve">
+    <value>เหตุผลหลัก (200 รายการล่าสุด)</value>
+  </data>
+  <data name="Total Feedbacks" xml:space="preserve">
+    <value>ข้อเสนอแนะทั้งหมด</value>
+  </data>
+</root>

@@ -22,6 +22,7 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<CommerceWebhookEvent> CommerceWebhookEvents => Set<CommerceWebhookEvent>();
     public DbSet<OrderClaimChallenge> OrderClaimChallenges => Set<OrderClaimChallenge>();
     public DbSet<UserDismissedOrderClaim> UserDismissedOrderClaims => Set<UserDismissedOrderClaim>();
+    public DbSet<RefundFeedback> RefundFeedbacks => Set<RefundFeedback>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -136,6 +137,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
         builder.Entity<CommerceOrder>()
             .HasIndex(o => o.PayerEmail);
         builder.Entity<CommerceOrder>()
+            .HasIndex(o => o.RefundFeedbackTokenHash);
+        builder.Entity<CommerceOrder>()
             .HasIndex(o => new { o.Environment, o.Status, o.CreatedAtUtc });
         builder.Entity<CommerceOrder>()
             .HasOne(o => o.User)
@@ -157,6 +160,9 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .WithMany()
             .HasForeignKey(c => c.UserId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        builder.Entity<RefundFeedback>()
+            .HasIndex(f => f.SubmittedAtUtc);
 
         builder.Entity<UserDismissedOrderClaim>()
             .HasIndex(d => new { d.UserId, d.CommerceOrderId })

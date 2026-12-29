@@ -36,6 +36,7 @@ public class PaddleWebhookService(
     CommerceAlertService? commerceAlertService = null) : IScopedDependency
 {
     public const string FulfillmentEmailQueueName = "Paddle Order Emails";
+    public const string RefundApologyEmailQueueName = "Refund Apology Emails";
     public const string CommerceAlertQueueName = "Commerce Alerts";
     private const int MaxAutoFulfillQuantity = 50;
     public const int MinClaimTokenLength = 24;
@@ -900,6 +901,31 @@ public class PaddleWebhookService(
         }
     }
 
+    private void EnqueueRefundApologyEmail(int orderId, long refundedAmountMinor, string transactionId)
+    {
+        if (!RefundFeedbackEmailService.TryAcquireInFlight(orderId))
+        {
+            return;
+        }
+
+        try
+        {
+            taskQueue.QueueWithDependency<RefundFeedbackEmailService>(
+                queueName: RefundApologyEmailQueueName,
+                taskName: $"Send refund apology email for order #{orderId} ({transactionId})",
+                task: service => service.SendQueuedRefundApologyEmailAsync(orderId, refundedAmountMinor));
+        }
+        catch (Exception ex)
+        {
+            RefundFeedbackEmailService.ReleaseInFlight(orderId);
+            logger.LogWarning(
+                ex,
+                "Failed to enqueue refund apology email for CommerceOrder #{OrderId} ({TransactionId}).",
+                orderId,
+                transactionId);
+        }
+    }
+
     private void EnqueueFulfillmentFailureAlert(CommerceOrderAlertSnapshot snapshot, string errorDetail)
     {
         if (snapshot.Environment != CommerceEnvironment.Live)
@@ -1180,6 +1206,7 @@ public class PaddleWebhookService(
         // so newly issued license codes can never slip past an approved refund sweep.
         (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, int RevokedCodes, string? Reason)? chargebackAlert = null;
         (CommerceOrderAlertSnapshot Snapshot, string AdjustmentId, long AdjustmentTotalMinor, bool IsFullRefund, int RevokedCodes, string? Reason)? refundAlert = null;
+        (int OrderId, long RefundedAmountMinor, string TransactionId)? refundApologyEmail = null;
         (WebhookEventStatus Status, string Note, int? OrderId) adjustmentResult;
 
         await OrderFulfillmentLock.WaitAsync(cancellationToken);
@@ -1288,6 +1315,19 @@ public class PaddleWebhookService(
                         IsFullRefund: true,
                         RevokedCodes: revokedCodes,
                         Reason: adjustmentReason);
+
+                    // Send a sincere, non-promotional refund apology email ONLY for real Live full refunds
+                    // (never chargebacks, partial refunds, Sandbox orders, or fraud-flagged refunds).
+                    if (order.Environment == CommerceEnvironment.Live &&
+                        !order.RefundApologyEmailSentAtUtc.HasValue &&
+                        !string.IsNullOrWhiteSpace(order.CustomerEmail) &&
+                        !RefundFeedbackService.IsFraudRefundReason(adjustmentReason))
+                    {
+                        refundApologyEmail = (
+                            order.Id,
+                            adjustmentTotalMinor > 0 ? adjustmentTotalMinor : order.TotalMinor,
+                            order.ProviderTransactionId);
+                    }
                 }
 
                 adjustmentResult = (WebhookEventStatus.Processed,
@@ -1360,6 +1400,14 @@ public class PaddleWebhookService(
                 refundAlert.Value.IsFullRefund,
                 refundAlert.Value.RevokedCodes,
                 refundAlert.Value.Reason);
+        }
+
+        if (refundApologyEmail.HasValue)
+        {
+            EnqueueRefundApologyEmail(
+                refundApologyEmail.Value.OrderId,
+                refundApologyEmail.Value.RefundedAmountMinor,
+                refundApologyEmail.Value.TransactionId);
         }
 
         return adjustmentResult;
