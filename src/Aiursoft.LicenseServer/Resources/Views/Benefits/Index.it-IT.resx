@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 anno di supporto ufficiale del team</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Scarica pacchetti offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
-    <value>Scarica il pacchetto .atgz più recente, copialo su una chiavetta USB e importalo nell'Offline Updater integrato in AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+    <value>Scarica il pacchetto .atgz più recente, copialo su una chiavetta USB e importalo nell&apos;Offline Updater integrato in AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Inserisci questo codice durante la configurazione di AnduinOS 2 Pro o in Informazioni su AnduinOS — non è richiesto un account Aiursoft.</value>
@@ -178,13 +178,13 @@
     <value>Stampa il mio certificato</value>
   </data>
   <data name="Print your official AnduinOS 2 Pro Certificate of Authenticity along with a precision 70×21mm PC case badge label ready to cut and stick on your desktop or laptop." xml:space="preserve">
-    <value>Stampa il tuo certificato ufficiale di autenticità AnduinOS 2 Pro insieme a un'etichetta adesiva di precisione 70×21 mm pronta da ritagliare e applicare sul PC o portatile.</value>
+    <value>Stampa il tuo certificato ufficiale di autenticità AnduinOS 2 Pro insieme a un&apos;etichetta adesiva di precisione 70×21 mm pronta da ritagliare e applicare sul PC o portatile.</value>
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guida alle funzioni Pro</value>
   </data>
   <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Proteggi i tuoi dati con la crittografia completa LUKS2 e ripristina configurazioni di sistema danneggiate in qualsiasi momento tramite l'ambiente di ripristino indipendente (AOS_RECOVERY) da GRUB.</value>
+    <value>Proteggi i tuoi dati con la crittografia completa LUKS2 e ripristina configurazioni di sistema danneggiate in qualsiasi momento tramite l&apos;ambiente di ripristino indipendente (AOS_RECOVERY) da GRUB.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pronto alla prima attivazione</value>
@@ -229,7 +229,7 @@
     <value>I tuoi vantaggi AnduinOS 2 Pro</value>
   </data>
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>La tua email dell'ordine (__EMAIL__) è stata registrata. La consegna dell'email potrebbe richiedere un momento: copia e salva il tuo codice qui sopra.</value>
+    <value>La tua email dell&apos;ordine (__EMAIL__) è stata registrata. La consegna dell&apos;email potrebbe richiedere un momento: copia e salva il tuo codice qui sopra.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Zero telemetria, offline per sempre: il tuo disco crittografato non viene mai bloccato da controlli online.</value>
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>slot dispositivo disponibili</value>
   </data>
+
 </root>

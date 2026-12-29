@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+      <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
     <value>ส่งรหัสยืนยัน 6 หลักไปยัง {0} แล้ว กรุณากรอกด้านล่างเพื่อผูกคำสั่งซื้อนี้</value>
   </data>
   <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
@@ -87,22 +87,23 @@
   <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
     <value>มีการขอรหัสยืนยันบ่อยเกินไป กรุณาลองใหม่ภายหลังหรือกรอกรหัสเปิดใช้งาน 20 หลัก</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>ไม่พบรหัสการเปิดใช้งานนั้น กรุณาตรวจสอบตัวสะกดและลองอีกครั้ง</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
+  <data name="We couldn&apos;t find that unlinked order." xml:space="preserve">
     <value>ไม่พบคำสั่งซื้อที่ยังไม่ได้ผูกบัญชีดังกล่าว</value>
   </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>ไม่สามารถเชื่อมโยงรหัสเปิดใช้งานนั้นได้ โปรดลองอีกครั้ง</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
     <value>ไม่สามารถลบอุปกรณ์นั้นได้ อาจถูกลบออกไปแล้ว</value>
   </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+  <data name="We couldn&apos;t send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
     <value>ไม่สามารถส่งอีเมลยืนยันได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง กรอกรหัส 20 หลัก หรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงิน</value>
   </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
     <value>ไม่สามารถอัปเดตชื่ออุปกรณ์ได้ กรุณาลองใหม่อีกครั้ง</value>
   </data>
+
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 ano de suporte oficial da equipe</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -84,7 +84,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Baixar pacotes de atualização offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Baixe o pacote .atgz mais recente, copie-o para um pen drive USB e importe-o no Offline Updater integrado do AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
@@ -151,7 +151,7 @@
     <value>Gerenciar meus dispositivos</value>
   </data>
   <data name="No background daemon, no desktop watermark — once activated, your PC works offline forever." xml:space="preserve">
-    <value>Sem serviço em segundo plano, sem marca d'água na área de trabalho — uma vez ativado, seu PC funciona offline para sempre.</value>
+    <value>Sem serviço em segundo plano, sem marca d&apos;água na área de trabalho — uma vez ativado, seu PC funciona offline para sempre.</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Suporte oficial</value>
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>vagas de dispositivo disponíveis</value>
   </data>
+
 </root>

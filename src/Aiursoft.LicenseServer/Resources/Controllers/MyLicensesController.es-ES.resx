@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+      <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
     <value>Se ha enviado un código de verificación de 6 dígitos a {0}. Introdúcelo abajo para vincular este pedido.</value>
   </data>
   <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
@@ -87,22 +87,23 @@
   <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
     <value>Demasiadas solicitudes de código de verificación. Inténtalo más tarde o introduce tu código de activación de 20 caracteres.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>No hemos podido encontrar ese código de activación. Comprueba si hay errores tipográficos e inténtalo de nuevo.</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
+  <data name="We couldn&apos;t find that unlinked order." xml:space="preserve">
     <value>No pudimos encontrar ese pedido sin vincular.</value>
   </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>No pudimos vincular ese código de activación. Inténtalo de nuevo.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
     <value>No se pudo eliminar ese dispositivo. Es posible que ya se haya eliminado.</value>
   </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+  <data name="We couldn&apos;t send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
     <value>No pudimos enviar el correo de verificación en este momento. Vuelve a intentarlo en breve, introduce tu código de activación de 20 caracteres o contacta con soporte de facturación.</value>
   </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
     <value>No se pudo actualizar el nombre del dispositivo. Inténtalo de nuevo.</value>
   </data>
+
 </root>

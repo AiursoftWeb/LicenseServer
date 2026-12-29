@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1 year from purchase" xml:space="preserve">
     <value>購入日から 1 年間</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -38,11 +39,17 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>AnduinOS 2 ISO をダウンロード</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>ご注文、アクティベーション済みのコンピューター、公式サポートをアカウントに紐付けるため、この 6 桁の確認コードを AnduinOS License Center に入力してください。</value>
+  </data>
+  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>セットアップ時、または AnduinOS 内蔵のアクティベーションツールにこのコードを入力してください。AnduinOS 2.x シリーズで個人ユーザー 1 名につき最大 7 台のアクティブ PC でご利用いただけます。</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
     <value>Pro 特典を確認する</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>このコードに心当たりがない場合（共有・借用 PC など）は、このメールをそのまま無視してください。ライセンスは保護され変更されません。</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>インストールガイド</value>
@@ -71,6 +78,9 @@
   <data name="Open your license portal to view or print anytime" xml:space="preserve">
     <value>ライセンスポータルを開いていつでも閲覧・印刷できます</value>
   </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>注文日</value>
+  </data>
   <data name="Order Summary" xml:space="preserve">
     <value>注文概要</value>
   </data>
@@ -82,6 +92,9 @@
   </data>
   <data name="Product" xml:space="preserve">
     <value>製品</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>サインインせずに購入しましたか？ライセンスポータルにサインイン後、上のリンクをクリックする（または 20 文字のアクティベーションコードを入力する）と、デバイス管理と公式サポートが利用できます。</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>返金ポリシー</value>
@@ -98,8 +111,14 @@
   <data name="Terms" xml:space="preserve">
     <value>利用規約</value>
   </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>このコードは 10 分で有効期限が切れ、1 回のみ使用できます。</value>
+  </data>
   <data name="Transaction ID" xml:space="preserve">
     <value>取引 ID</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>ゲスト注文を確認してください</value>
   </data>
   <data name="Want to print your official Certificate of Authenticity &amp; 70×21mm case label?" xml:space="preserve">
     <value>公式の正規ライセンス証明書と 70×21mm ケースラベルを印刷しますか？</value>
@@ -116,6 +135,9 @@
   <data name="Your AnduinOS 2 Pro activation codes:" xml:space="preserve">
     <value>AnduinOS 2 Pro アクティベーションコード：</value>
   </data>
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>ご注文の確認コード</value>
+  </data>
   <data name="Your activation code" xml:space="preserve">
     <value>アクティベーションコード</value>
   </data>
@@ -128,25 +150,5 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[サンドボックステスト] {0}</value>
   </data>
-  <data name="Your Order Verification Code" xml:space="preserve">
-    <value>ご注文の確認コード</value>
-  </data>
-  <data name="Verify your guest order" xml:space="preserve">
-    <value>ゲスト注文を確認してください</value>
-  </data>
-  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
-    <value>ご注文、アクティベーション済みのコンピューター、公式サポートをアカウントに紐付けるため、この 6 桁の確認コードを AnduinOS License Center に入力してください。</value>
-  </data>
-  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
-    <value>このコードは 10 分で有効期限が切れ、1 回のみ使用できます。</value>
-  </data>
-  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
-    <value>このコードに心当たりがない場合（共有・借用 PC など）は、このメールをそのまま無視してください。ライセンスは保護され変更されません。</value>
-  </data>
-  <data name="Order Date" xml:space="preserve">
-    <value>注文日</value>
-  </data>
-  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
-    <value>サインインせずに購入しましたか？ライセンスポータルにサインイン後、上のリンクをクリックする（または 20 文字のアクティベーションコードを入力する）と、デバイス管理と公式サポートが利用できます。</value>
-  </data>
+
 </root>

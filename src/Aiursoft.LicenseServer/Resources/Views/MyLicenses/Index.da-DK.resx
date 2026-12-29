@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 år starter, når du aktiverer din første pc.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -72,10 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Køb AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
+  <data name="Can&apos;t access that email anymore?" xml:space="preserve">
     <value>Har du ikke længere adgang til den e-mail?</value>
   </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
     <value>Kan du ikke finde din aktiveringskode eller ordre?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -474,4 +474,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} ledige pladser</value>
   </data>
+
 </root>

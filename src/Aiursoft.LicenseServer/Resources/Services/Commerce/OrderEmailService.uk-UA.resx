@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1 year from purchase" xml:space="preserve">
     <value>1 рік із дати покупки</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -38,11 +39,17 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>Завантажити ISO AnduinOS 2</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Введіть цей 6-значний код підтвердження в AnduinOS License Center, щоб прив’язати замовлення, активовані комп’ютери та офіційну підтримку до вашого облікового запису.</value>
+  </data>
+  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>Введіть цей код під час налаштування або у вбудованому інструменті активації AnduinOS. Охоплює до 7 активних ПК для одного індивідуального користувача у серії AnduinOS 2.x.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
     <value>Ознайомтеся з вашими перевагами Pro</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Якщо ви не запитували цей код (наприклад, на спільному або чужому комп’ютері), просто ігноруйте цей лист — ваша ліцензія залишиться захищеною.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>Посібник зі встановлення</value>
@@ -57,7 +64,7 @@
     <value>Збережіть цей лист для власного обліку.</value>
   </data>
   <data name="Linked to your Aiursoft account" xml:space="preserve">
-    <value>Прив'язано до вашого облікового запису Aiursoft</value>
+    <value>Прив&apos;язано до вашого облікового запису Aiursoft</value>
   </data>
   <data name="Manage Devices &amp; Support" xml:space="preserve">
     <value>Керування пристроями та підтримка</value>
@@ -71,6 +78,9 @@
   <data name="Open your license portal to view or print anytime" xml:space="preserve">
     <value>Відкрийте портал ліцензій, щоб переглянути або роздрукувати будь-коли</value>
   </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Дата замовлення</value>
+  </data>
   <data name="Order Summary" xml:space="preserve">
     <value>Підсумок замовлення</value>
   </data>
@@ -82,6 +92,9 @@
   </data>
   <data name="Product" xml:space="preserve">
     <value>Продукт</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Купили без входу? Після входу на портал ліцензій натисніть посилання вище (або введіть 20-значний код активації), щоб керувати пристроями та отримати офіційну підтримку.</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Політика повернення коштів</value>
@@ -98,8 +111,14 @@
   <data name="Terms" xml:space="preserve">
     <value>Умови</value>
   </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Цей код діє 10 хвилин і може бути використаний лише один раз.</value>
+  </data>
   <data name="Transaction ID" xml:space="preserve">
     <value>Ідентифікатор транзакції</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Підтвердьте гостьове замовлення</value>
   </data>
   <data name="Want to print your official Certificate of Authenticity &amp; 70×21mm case label?" xml:space="preserve">
     <value>Бажаєте роздрукувати офіційний Сертифікат автентичності та наліпку на корпус 70×21mm?</value>
@@ -116,6 +135,9 @@
   <data name="Your AnduinOS 2 Pro activation codes:" xml:space="preserve">
     <value>Ваші коди активації AnduinOS 2 Pro:</value>
   </data>
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Код підтвердження вашого замовлення</value>
+  </data>
   <data name="Your activation code" xml:space="preserve">
     <value>Ваш код активації</value>
   </data>
@@ -128,25 +150,5 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Тест пісочниці] {0}</value>
   </data>
-  <data name="Your Order Verification Code" xml:space="preserve">
-    <value>Код підтвердження вашого замовлення</value>
-  </data>
-  <data name="Verify your guest order" xml:space="preserve">
-    <value>Підтвердьте гостьове замовлення</value>
-  </data>
-  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
-    <value>Введіть цей 6-значний код підтвердження в AnduinOS License Center, щоб прив’язати замовлення, активовані комп’ютери та офіційну підтримку до вашого облікового запису.</value>
-  </data>
-  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
-    <value>Цей код діє 10 хвилин і може бути використаний лише один раз.</value>
-  </data>
-  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
-    <value>Якщо ви не запитували цей код (наприклад, на спільному або чужому комп’ютері), просто ігноруйте цей лист — ваша ліцензія залишиться захищеною.</value>
-  </data>
-  <data name="Order Date" xml:space="preserve">
-    <value>Дата замовлення</value>
-  </data>
-  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
-    <value>Купили без входу? Після входу на портал ліцензій натисніть посилання вище (або введіть 20-значний код активації), щоб керувати пристроями та отримати офіційну підтримку.</value>
-  </data>
+
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Rok wsparcia rozpoczyna się po aktywacji pierwszego komputera.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -72,10 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Kup AnduinOS 2 Pro (29 $)</value>
   </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
+  <data name="Can&apos;t access that email anymore?" xml:space="preserve">
     <value>Nie masz już dostępu do tego e-maila?</value>
   </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
     <value>Nie możesz znaleźć kodu aktywacyjnego lub zamówienia?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -244,7 +244,7 @@
     <value>Oficjalny plan wsparcia</value>
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
-    <value>Online'owy proces płatności jest obecnie połączony z Paddle Sandbox w celu testów end-to-end. Nie pobierane są żadne prawdziwe pieniądze, a testowe zamówienia są izolowane od produkcyjnych rekordów rozliczeniowych.</value>
+    <value>Online&apos;owy proces płatności jest obecnie połączony z Paddle Sandbox w celu testów end-to-end. Nie pobierane są żadne prawdziwe pieniądze, a testowe zamówienia są izolowane od produkcyjnych rekordów rozliczeniowych.</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Zakupy online wykonane po zalogowaniu pojawiają się tutaj. Zakupy jako gość powiązane ręcznie lub otrzymane w prezencie znajdziesz w zakładce Moje licencje.</value>
@@ -474,4 +474,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} dostępnych slotów</value>
   </data>
+
 </root>

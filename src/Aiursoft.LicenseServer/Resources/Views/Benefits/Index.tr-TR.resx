@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 Yıllık Resmi Ekip Desteği</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -73,7 +73,7 @@
     <value>Kodu Kopyala</value>
   </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
-    <value>AnduinOS 2 Pro'ya özel seçilmiş yüksek çözünürlüklü masaüstü duvar kağıtları (anduinos-wallpapers-pro), kişisel masaüstü kullanımınız için lisanslanmıştır.</value>
+    <value>AnduinOS 2 Pro&apos;ya özel seçilmiş yüksek çözünürlüklü masaüstü duvar kağıtları (anduinos-wallpapers-pro), kişisel masaüstü kullanımınız için lisanslanmıştır.</value>
   </data>
   <data name="Direct ticketed assistance from the AnduinOS team: 4 Urgent tickets (24/7, 25-min target) and 25 Standard tickets (24-hr target) per active support year." xml:space="preserve">
     <value>AnduinOS ekibinden doğrudan destek talebi yardımı: Her aktif destek yılı için 4 Acil talep (7/24, 25 dk hedef) ve 25 Standart talep (24 saat hedef).</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Çevrimdışı Güncelleme Paketlerini İndir</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
-    <value>En son .atgz paketini indirin, bir USB sürücüye kopyalayın ve AnduinOS'in yerleşik Offline Updater aracına aktarın.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+    <value>En son .atgz paketini indirin, bir USB sürücüye kopyalayın ve AnduinOS&apos;in yerleşik Offline Updater aracına aktarın.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
@@ -115,7 +115,7 @@
     <value>Dahil Edilen Pro Avantajları</value>
   </data>
   <data name="Included with Pro" xml:space="preserve">
-    <value>Pro'ya Dahil</value>
+    <value>Pro&apos;ya Dahil</value>
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Resmi haftalık çevrimdışı güncelleme paketleriyle internete bağlı olmayan veya izole AnduinOS 2 Pro bilgisayarlarını hedef bilgisayarda internet gerekmeden güncel tutun.</value>
@@ -169,7 +169,7 @@
     <value>Lütfen yukarıdaki aktivasyon kodunuzu kopyalayın ve kaydedin.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
-    <value>AnduinOS 2 Pro'dan en iyi şekilde yararlanmak için pratik rehberler ve doğrudan kısayollar.</value>
+    <value>AnduinOS 2 Pro&apos;dan en iyi şekilde yararlanmak için pratik rehberler ve doğrudan kısayollar.</value>
   </data>
   <data name="Print Certificate" xml:space="preserve">
     <value>Sertifikayı Yazdır</value>
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>cihaz yuvası kullanılabilir</value>
   </data>
+
 </root>

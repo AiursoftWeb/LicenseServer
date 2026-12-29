@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 års officiel teamsupport</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Download offline opdateringspakker</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
-    <value>Download den nyeste .atgz-pakke, kopier den til et USB-drev, og importer den i AnduinOS' indbyggede Offline Updater.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+    <value>Download den nyeste .atgz-pakke, kopier den til et USB-drev, og importer den i AnduinOS&apos; indbyggede Offline Updater.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
@@ -118,7 +118,7 @@
     <value>Inkluderet i Pro</value>
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
-    <value>Hold offline eller netværksisolerede AnduinOS 2 Pro-computere opdateret med officielle ugentlige offline opdateringspakker — ingen internetforbindelse kræves på mål-pc'en.</value>
+    <value>Hold offline eller netværksisolerede AnduinOS 2 Pro-computere opdateret med officielle ugentlige offline opdateringspakker — ingen internetforbindelse kræves på mål-pc&apos;en.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Livstid til AnduinOS 2.x</value>
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>enhedspladser tilgængelige</value>
   </data>
+
 </root>
