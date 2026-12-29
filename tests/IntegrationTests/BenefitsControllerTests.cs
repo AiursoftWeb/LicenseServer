@@ -268,9 +268,14 @@ public class BenefitsControllerTests : TestBase
         var buyResponse = await Http.GetAsync("/Buy");
         buyResponse.EnsureSuccessStatusCode();
         var buyHtml = await buyResponse.Content.ReadAsStringAsync();
-        Assert.Contains("Explore Your Pro Benefits", buyHtml);
-        Assert.Contains("Download AnduinOS 2 ISO", buyHtml);
-        Assert.Contains("href=\"/Benefits\"", buyHtml);
+        Assert.DoesNotContain("paddleClearLocalHintBtn", buyHtml);
+        Assert.DoesNotContain("paddleDeliveryResult", buyHtml);
+
+        var benefitsResponse = await Http.GetAsync("/Benefits");
+        benefitsResponse.EnsureSuccessStatusCode();
+        var benefitsHtml = await benefitsResponse.Content.ReadAsStringAsync();
+        Assert.Contains("Download AnduinOS 2 ISO", benefitsHtml);
+        Assert.Contains("Your AnduinOS 2 Pro Activation Code is Ready", benefitsHtml);
 
         var dashResponse = await Http.GetAsync("/Dashboard");
         dashResponse.EnsureSuccessStatusCode();

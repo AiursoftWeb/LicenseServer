@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 godina službene podrške tima</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Kopija je također poslana e-poštom na __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Aktivirajte do 7 osobnih stolnih, prijenosnih ili radnih računala jednim kodom. Ponovna instalacija na istom računalu automatski ponovno koristi isto mjesto, a mjesto možete osloboditi u bilo kojem trenutku bez čekanja.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Certifikat autentičnosti i naljepnica za kućište</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopirano!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Kopiraj kod</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Odabrane pozadine visoke razlučivosti ekskluzivne za AnduinOS 2 Pro (anduinos-wallpapers-pro), licencirane za vašu osobnu upotrebu.</value>
   </data>
@@ -75,8 +84,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Preuzmi izvanmrežne pakete ažuriranja</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Preuzmite najnoviji .atgz paket, kopirajte ga na USB pogon i uvezite ga u ugrađeni Offline Updater sustava AnduinOS.</value>
+  </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u — nije potreban Aiursoft račun.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Unesite svoj 20-znakovni aktivacijski kod za AnduinOS 2 Pro kako biste ga povezali s računom i otključali prikaz pogodnosti za članove.</value>
@@ -114,6 +126,9 @@
   <data name="Link Activation Code" xml:space="preserve">
     <value>Poveži aktivacijski kod</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Poveži kod i upravljaj uređajima</value>
+  </data>
   <data name="Link Code to Print" xml:space="preserve">
     <value>Poveži kod za ispis</value>
   </data>
@@ -123,8 +138,14 @@
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Povežite svoj aktivacijski kod na ovom portalu u bilo kojem trenutku kako biste poslali i pratili službene zahtjeve za podršku.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Povezano s vašim Aiursoft računom.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Upravljaj uređajima</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Upravljaj uređajima i podrškom</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Upravljaj mojim uređajima</value>
@@ -143,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Otvori centar za podršku</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Molimo kopirajte i spremite svoju aktivacijsku kod iznad.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Praktični vodiči i izravni prečaci za najbolje iskorištavanje sustava AnduinOS 2 Pro.</value>
@@ -168,6 +192,9 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Vodič za Rescue Center</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Odaberite i Ctrl+C</value>
+  </data>
   <data name="Sign In &amp; Link Code" xml:space="preserve">
     <value>Prijavi se i poveži kod</value>
   </data>
@@ -189,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Vrijedi do</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Pogledaj certifikat</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Dobro došli natrag, {0}. Sve vaše Pro pogodnosti otključane su na vašem računu.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Vaš aktivacijski kod za AnduinOS 2 Pro je spreman</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Vaše AnduinOS 2 Pro pogodnosti</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Bez telemetrije, zauvijek izvan mreže — vaš šifrirani disk nikada neće biti zaključan internetskom provjerom.</value>
@@ -204,5 +240,4 @@
   <data name="device slots available" xml:space="preserve">
     <value>slobodnih mjesta za uređaje</value>
   </data>
-
 </root>

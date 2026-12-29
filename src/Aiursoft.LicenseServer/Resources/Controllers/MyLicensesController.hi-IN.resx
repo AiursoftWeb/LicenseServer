@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6-अंकीय सत्यापन कोड {0} पर भेजा गया है। इस ऑर्डर को जोड़ने के लिए इसे नीचे दर्ज करें।</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>सक्रियण कोड आपके खाते से लिंक हो गया है। आपके डिवाइस और आधिकारिक सहायता अब सिंक हैं।</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>डिवाइस हटाया गया। अब एक स्लॉट एक अन्य कंप्यूटर के लिए उपलब्ध है।</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>गलत सत्यापन कोड। आपके पास {0} प्रयास शेष हैं।</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>इस ऑर्डर पर कोई ईमेल पता दर्ज नहीं है। कृपया अपना 20-अक्षर का सक्रियण कोड दर्ज करें या बिलिंग सहायता से संपर्क करें।</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>ऑर्डर आपके खाते से जुड़ गया। आपके लाइसेंस, सक्रिय कंप्यूटर और आधिकारिक सहायता अब सिंक हो गए हैं।</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>कृपया एक मान्य 20-अक्षर सक्रियण कोड दर्ज करें (उदाहरण के लिए, XXXXX-XXXXX-XXXXX-XXXXX)।</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>कृपया अपने ईमेल से प्राप्त 6-अंकीय सत्यापन कोड दर्ज करें।</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>कृपया पहले सत्यापन कोड का अनुरोध करें।</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>दूसरा सत्यापन कोड मांगने से पहले कृपया {0} सेकंड प्रतीक्षा करें।</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>प्रीव्यू कोड केवल AnduinOS सेटअप के दौरान या About AnduinOS में सीधे दर्ज किए जा सकते हैं, और इन्हें किसी खाते से जोड़ा नहीं जा सकता।</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>यह सक्रियण कोड अब मान्य नहीं है।</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>यह ऑर्डर पहले से किसी अन्य खाते से जुड़ा है।</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>यह ऑर्डर पहले से ही आपके खाते से जुड़ा हुआ है।</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>यह ऑर्डर लिंक अमान्य है, समाप्त हो गया है या पहले ही उपयोग हो चुका है। आप अभी भी अपना 20-अक्षर का सक्रियण कोड जोड़ सकते हैं या बिलिंग सहायता से संपर्क कर सकते हैं।</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>यह सत्यापन कोड समाप्त हो गया है। कृपया नया कोड मांगें।</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>बहुत अधिक गलत प्रयास। कृपया नया सत्यापन कोड मांगें।</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>बहुत अधिक सत्यापन कोड अनुरोध। कृपया बाद में पुनः प्रयास करें या अपना 20-अक्षर का सक्रियण कोड दर्ज करें।</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>हमने वह सक्रियण कोड नहीं पाया। कृपया वर्तनी त्रुटियों की जाँच करें और पुनः प्रयास करें।</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>हमें वह असंबद्ध ऑर्डर नहीं मिला।</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>हम उस सक्रियण कोड को लिंक नहीं कर सके। कृपया फिर से प्रयास करें।</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>हम उस डिवाइस को हटा नहीं पाए। हो सकता है कि वह पहले ही हटा दिया गया हो।</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>अभी सत्यापन ईमेल नहीं भेजा जा सका। कृपया थोड़ी देर बाद प्रयास करें, 20-अक्षर का सक्रियण कोड दर्ज करें या बिलिंग सहायता से संपर्क करें।</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>हम डिवाइस का नाम अपडेट नहीं कर सके। कृपया फिर से प्रयास करें।</value>
   </data>
-
 </root>

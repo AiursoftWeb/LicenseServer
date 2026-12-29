@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using System.Net.Mail;
 using System.Net.Mime;
+using System.Security.Cryptography;
 using System.Text;
 using System.Text.RegularExpressions;
 using Aiursoft.LicenseServer.Configuration;
@@ -208,13 +209,29 @@ public partial class OrderEmailService(
             portalBaseUrl = "https://licenses.anduinos.com";
         }
 
-        var payload = BuildFulfillmentEmail(order, activeCodes, portalBaseUrl, localizer, smtp.FromDisplayName);
+        string? generatedEmailClaimToken = null;
+        if (string.IsNullOrWhiteSpace(order.UserId) && order.Id > 0)
+        {
+            generatedEmailClaimToken = RandomNumberGenerator.GetHexString(64, lowercase: true);
+        }
+
+        var payload = BuildFulfillmentEmail(
+            order,
+            activeCodes,
+            portalBaseUrl,
+            localizer,
+            smtp.FromDisplayName,
+            generatedEmailClaimToken);
 
         try
         {
             await emailTransport.SendAsync(smtp, payload, cancellationToken);
             order.DeliveryEmailSentAtUtc = DateTime.UtcNow;
             order.DeliveryEmailError = null;
+            if (!string.IsNullOrWhiteSpace(generatedEmailClaimToken))
+            {
+                order.EmailClaimTokenHash = PaddleWebhookService.ComputeClaimTokenHash(generatedEmailClaimToken);
+            }
             logger.LogInformation(
                 "Sent AnduinOS 2 Pro fulfillment email for CommerceOrder #{OrderId} ({TransactionId}) to {Recipient} (locale={Locale}).",
                 order.Id, order.ProviderTransactionId, recipient, NormalizeLocale(order.CustomerLocale) ?? "en-US");
@@ -232,12 +249,218 @@ public partial class OrderEmailService(
         }
     }
 
+    public async Task<OrderEmailSendResult> TrySendOrderClaimOtpEmailAsync(
+        string recipientEmail,
+        string otpCode,
+        string productEdition,
+        DateTime orderCreatedAtUtc,
+        string? customerLocale,
+        bool isSandbox,
+        CancellationToken cancellationToken = default)
+    {
+        var recipient = recipientEmail.Trim();
+        if (string.IsNullOrWhiteSpace(recipient))
+        {
+            return new OrderEmailSendResult(false, "No recipient email address is available.");
+        }
+
+        var smtp = await smtpSettingsProvider.GetAsync();
+        if (!smtp.IsConfigured)
+        {
+            const string msg = "SMTP email delivery is not enabled or configured.";
+            logger.LogInformation("Skipping order claim OTP email to {Recipient}: {Reason}", recipient, msg);
+            return new OrderEmailSendResult(false, msg);
+        }
+
+        var payload = BuildOrderClaimOtpEmail(
+            recipientEmail: recipient,
+            otpCode: otpCode,
+            productEdition: productEdition,
+            orderCreatedAtUtc: orderCreatedAtUtc,
+            customerLocale: customerLocale,
+            isSandbox: isSandbox,
+            localizer: localizer,
+            configuredFromDisplayName: smtp.FromDisplayName);
+
+        try
+        {
+            await emailTransport.SendAsync(smtp, payload, cancellationToken);
+            logger.LogInformation(
+                "Sent order claim verification code email to {Recipient} (locale={Locale}).",
+                recipient, NormalizeLocale(customerLocale) ?? "en-US");
+            return new OrderEmailSendResult(true, null);
+        }
+        catch (Exception ex)
+        {
+            var err = Truncate($"SMTP delivery failed: {ex.Message}", 500);
+            logger.LogWarning(ex, "Failed to send order claim verification code email to {Recipient}.", recipient);
+            return new OrderEmailSendResult(false, err);
+        }
+    }
+
+    public static EmailMessagePayload BuildOrderClaimOtpEmail(
+        string recipientEmail,
+        string otpCode,
+        string productEdition,
+        DateTime orderCreatedAtUtc,
+        string? customerLocale,
+        bool isSandbox,
+        IStringLocalizer? localizer = null,
+        string? configuredFromDisplayName = null)
+    {
+        var culture = ResolveEmailCulture(customerLocale);
+        var previousCulture = CultureInfo.CurrentCulture;
+        var previousUiCulture = CultureInfo.CurrentUICulture;
+        CultureInfo.CurrentCulture = culture;
+        CultureInfo.CurrentUICulture = culture;
+        try
+        {
+            return BuildOrderClaimOtpEmailCore(
+                recipientEmail.Trim(),
+                otpCode.Trim(),
+                productEdition,
+                orderCreatedAtUtc,
+                isSandbox,
+                culture,
+                localizer ?? PassthroughLocalizer.Instance,
+                configuredFromDisplayName);
+        }
+        finally
+        {
+            CultureInfo.CurrentCulture = previousCulture;
+            CultureInfo.CurrentUICulture = previousUiCulture;
+        }
+    }
+
+    private static EmailMessagePayload BuildOrderClaimOtpEmailCore(
+        string recipientEmail,
+        string otpCode,
+        string productEdition,
+        DateTime orderCreatedAtUtc,
+        bool isSandbox,
+        CultureInfo culture,
+        IStringLocalizer emailLocalizer,
+        string? configuredFromDisplayName)
+    {
+        var isRtl = culture.TextInfo.IsRightToLeft;
+        var dir = isRtl ? "rtl" : "ltr";
+        var textAlign = isRtl ? "right" : "left";
+        var borderStartSide = isRtl ? "border-right" : "border-left";
+        var editionDisplay = DevicePresentationHelper.GetEditionDisplayName(productEdition);
+        var orderDateText = orderCreatedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) + " UTC";
+
+        var baseSubject = emailLocalizer["Your Order Verification Code"].Value;
+        var subject = isSandbox
+            ? emailLocalizer["[Sandbox Test] {0}", baseSubject].Value
+            : baseSubject;
+        var heading = emailLocalizer["Verify your guest order"].Value;
+        var intro = emailLocalizer["Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account."].Value;
+        var expiryNote = emailLocalizer["This code expires in 10 minutes and can only be used once."].Value;
+        var safetyNote = emailLocalizer["If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected."].Value;
+        var productLabel = emailLocalizer["Product"].Value;
+        var orderDateLabel = emailLocalizer["Order Date"].Value;
+        var keepRecordsText = emailLocalizer["Keep this email for your records."].Value;
+        var trimmedFrom = configuredFromDisplayName?.Trim();
+        var fromDisplayName = string.IsNullOrEmpty(trimmedFrom) ||
+                              string.Equals(trimmedFrom, "AnduinOS License Center", StringComparison.OrdinalIgnoreCase) ||
+                              string.Equals(trimmedFrom, "AnduinOS Licensing Center", StringComparison.OrdinalIgnoreCase)
+            ? emailLocalizer["AnduinOS License Center"].Value
+            : trimmedFrom;
+
+        var headerBg = isSandbox ? "#f7c948" : "#175cd3";
+        var headerFg = isSandbox ? "#382600" : "#ffffff";
+        var headerTitle = isSandbox
+            ? Encode(emailLocalizer["AnduinOS 2 Pro · Sandbox Test"].Value)
+            : "AnduinOS 2 Pro";
+
+        var text = new StringBuilder();
+        if (isSandbox)
+        {
+            text.AppendLine(emailLocalizer["[SANDBOX TEST ORDER — No real money was charged]"].Value);
+            text.AppendLine();
+        }
+
+        text.AppendLine(heading);
+        text.AppendLine();
+        text.AppendLine(intro);
+        text.AppendLine();
+        text.AppendLine($"  {otpCode}");
+        text.AppendLine();
+        text.AppendLine(expiryNote);
+        text.AppendLine($"{productLabel}: {editionDisplay}");
+        text.AppendLine($"{orderDateLabel}: {orderDateText}");
+        text.AppendLine();
+        text.AppendLine(safetyNote);
+
+        var summaryRows = new StringBuilder();
+        AppendSummaryRow(summaryRows, productLabel, editionDisplay, textAlign, forceLtr: true);
+        AppendSummaryRow(summaryRows, orderDateLabel, orderDateText, textAlign, forceLtr: true);
+
+        var sandboxNoticeHtml = isSandbox
+            ? $"<p style=\"margin:0 0 18px;padding:10px 14px;background-color:#fffbeb;border:1px solid #fcd34d;border-radius:6px;font-size:13px;line-height:1.5;color:#92400e;\"><strong>{Encode(emailLocalizer["SANDBOX TEST ORDER"].Value)}</strong> &mdash; {Encode(emailLocalizer["No real money was charged."].Value)}</p>"
+            : string.Empty;
+
+        var html = $$"""
+            <!doctype html>
+            <html lang="{{Encode(culture.Name)}}" dir="{{dir}}">
+            <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{Encode(subject)}}</title></head>
+            <body dir="{{dir}}" style="margin:0;padding:0;background-color:#f1f5f9;color:#172b4d;text-align:{{textAlign}};font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Hiragino Kaku Gothic ProN','Yu Gothic','Malgun Gothic','Noto Sans Arabic',Arial,Helvetica,sans-serif;">
+            <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">{{Encode(expiryNote)}}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+            <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f1f5f9;">
+            <tr><td align="center" style="padding:24px 12px;">
+            <table role="presentation" width="600" bgcolor="#ffffff" cellspacing="0" cellpadding="0" dir="{{dir}}" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dce3ed;border-radius:12px;text-align:{{textAlign}};">
+              <tr>
+                <td style="padding:18px 28px;background-color:{{headerBg}};border-radius:12px 12px 0 0;color:{{headerFg}};font-size:18px;font-weight:bold;letter-spacing:-0.01em;">
+                  {{headerTitle}}
+                </td>
+              </tr>
+              <tr>
+                <td bgcolor="#ffffff" style="padding:28px;background-color:#ffffff;color:#172b4d;">
+                  <h1 style="margin:0 0 8px;font-size:24px;line-height:1.3;color:#102a43;">{{Encode(heading)}}</h1>
+                  <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#526579;">{{Encode(intro)}}</p>
+                  {{sandboxNoticeHtml}}
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 18px;background-color:#f8fafc;border:1px solid #cbd5e1;{{borderStartSide}}:4px solid #175cd3;border-radius:8px;">
+                    <tr>
+                      <td style="padding:20px;text-align:center;">
+                        <div dir="ltr" style="font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Courier New',monospace;font-size:32px;font-weight:700;letter-spacing:8px;color:#0f172a;unicode-bidi:isolate;">{{Encode(otpCode)}}</div>
+                      </td>
+                    </tr>
+                  </table>
+                  <p style="margin:0 0 18px;font-size:13px;line-height:1.55;color:#526579;">{{Encode(expiryNote)}}</p>
+                  <table width="100%" cellspacing="0" cellpadding="0" style="width:100%;margin:0 0 18px;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6;">
+                    {{summaryRows}}
+                  </table>
+                  <p style="margin:0;padding:12px 14px;background-color:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:12px;line-height:1.55;color:#475569;">{{Encode(safetyNote)}}</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="padding:16px 28px;background-color:#f8fafc;border-top:1px solid #e2e8f0;border-radius:0 0 12px 12px;font-size:12px;line-height:1.6;color:#526579;">
+                  {{Encode(keepRecordsText)}}
+                </td>
+              </tr>
+            </table>
+            </td></tr>
+            </table>
+            </body>
+            </html>
+            """;
+
+        return new EmailMessagePayload(
+            ToAddress: recipientEmail,
+            Subject: subject,
+            TextBody: text.ToString(),
+            HtmlBody: html,
+            CultureName: culture.Name,
+            FromDisplayName: fromDisplayName);
+    }
+
     public static EmailMessagePayload BuildFulfillmentEmail(
         CommerceOrder order,
         IReadOnlyList<LicenseCode> activeCodes,
         string portalBaseUrl,
         IStringLocalizer? localizer = null,
-        string? configuredFromDisplayName = null)
+        string? configuredFromDisplayName = null,
+        string? emailClaimToken = null)
     {
         var culture = ResolveEmailCulture(order.CustomerLocale);
         var previousCulture = CultureInfo.CurrentCulture;
@@ -252,7 +475,8 @@ public partial class OrderEmailService(
                 portalBaseUrl,
                 culture,
                 localizer ?? PassthroughLocalizer.Instance,
-                configuredFromDisplayName);
+                configuredFromDisplayName,
+                emailClaimToken);
         }
         finally
         {
@@ -267,7 +491,8 @@ public partial class OrderEmailService(
         string portalBaseUrl,
         CultureInfo culture,
         IStringLocalizer emailLocalizer,
-        string? configuredFromDisplayName)
+        string? configuredFromDisplayName,
+        string? emailClaimToken)
     {
         var isSandbox = order.Environment == CommerceEnvironment.Sandbox;
         var isRtl = culture.TextInfo.IsRightToLeft;
@@ -299,12 +524,23 @@ public partial class OrderEmailService(
         var isBound = !string.IsNullOrWhiteSpace(order.UserId);
         var myLicensesUrl = $"{portalBaseUrl}/MyLicenses";
         var benefitsUrl = $"{portalBaseUrl}/Benefits";
-        var certificatePortalUrl = isBound ? myLicensesUrl : $"{myLicensesUrl}?redeem=true";
+        var hasSignedEmailClaim = !isBound &&
+                                  !string.IsNullOrWhiteSpace(emailClaimToken) &&
+                                  order.Id > 0 &&
+                                  emailClaimToken.Trim().Length >= PaddleWebhookService.MinClaimTokenLength;
+        var certificatePortalUrl = isBound
+            ? myLicensesUrl
+            : hasSignedEmailClaim
+                ? $"{myLicensesUrl}?emailClaim={order.Id}.{Uri.EscapeDataString(emailClaimToken!.Trim())}"
+                : $"{myLicensesUrl}?redeem=true";
         const string docsUrl = "https://docs.anduinos.com";
         const string downloadIsoUrl = "https://www.anduinos.com";
 
         var instructions = emailLocalizer["Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series."].Value;
         var sameIsoNote = emailLocalizer["AnduinOS 2 and Pro share the same ISO — already installed? Enter your code in About AnduinOS to upgrade without reinstalling."].Value;
+        var guestClaimNote = !isBound
+            ? emailLocalizer["Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support."].Value
+            : string.Empty;
         var benefitsLabel = emailLocalizer["Explore Your Pro Benefits"].Value;
         var downloadIsoLabel = emailLocalizer["Download AnduinOS 2 ISO"].Value;
         var installGuideLabel = emailLocalizer["Installation Guide"].Value;
@@ -354,6 +590,10 @@ public partial class OrderEmailService(
         if (isBound)
         {
             text.AppendLine($"{accountLabel}: {linkedAccountText}");
+        }
+        else
+        {
+            text.AppendLine(guestClaimNote);
         }
 
         text.AppendLine();
@@ -459,6 +699,7 @@ public partial class OrderEmailService(
                   <p style="margin:0 0 12px;font-size:13px;line-height:1.55;color:#526579;">
                     {{Encode(sameIsoNote)}} <a href="{{Encode(downloadIsoUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(downloadIsoLabel)}}</a>
                   </p>
+                  {{(!isBound ? $"<p style=\"margin:0 0 12px;padding:10px 14px;background-color:#eff6ff;border:1px solid #bfdbfe;border-radius:6px;font-size:13px;line-height:1.55;color:#1e3a8a;\">{Encode(guestClaimNote)}</p>" : string.Empty)}}
                   <p style="margin:0 0 22px;font-size:13px;line-height:1.55;color:#526579;">
                     {{Encode(coaQuestion)}} <a href="{{Encode(certificatePortalUrl)}}" style="color:#175cd3;text-decoration:underline;">{{Encode(coaLinkText)}}</a>
                   </p>

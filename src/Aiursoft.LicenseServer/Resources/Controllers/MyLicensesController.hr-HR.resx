@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6-znamenkasti kôd za potvrdu poslan je na {0}. Unesite ga u nastavku za povezivanje narudžbe.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Aktivacijski kod povezan je s vašim računom. Vaši uređaji i službena podrška sada su sinkronizirani.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Uređaj je uklonjen. Sada je jedan slot dostupan za drugi računalni uređaj.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Netočan kôd za potvrdu. Preostalo vam je {0} pokušaja.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Na ovoj narudžbi nije zabilježena adresa e-pošte. Unesite svoj aktivacijski kôd od 20 znakova ili kontaktirajte podršku za naplatu.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Narudžba je povezana s vašim računom. Licence, aktivirana računala i službena podrška sada su sinkronizirani.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Unesite ispravan aktivacijski kod od 20 znakova (primjer: XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Unesite 6-znamenkasti kôd za potvrdu iz svoje e-pošte.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Prvo zatražite kôd za potvrdu.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Pričekajte {0} sekundi prije zahtjeva za novim kôdom.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Pregledni kodovi mogu se unijeti samo izravno tijekom postavljanja sustava AnduinOS ili u odjeljku O programu AnduinOS, a ne mogu se povezati s računom.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Ovaj aktivacijski kod više nije valjan.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Ova je narudžba već povezana s drugim računom.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Ova je narudžba već povezana s vašim računom.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Ova poveznica narudžbe je nevažeća, istekla ili je već iskorištena. I dalje možete povezati svoj kôd od 20 znakova ili kontaktirati podršku za naplatu.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Ovaj je kôd za potvrdu istekao. Zatražite novi kôd.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Previše netočnih pokušaja. Zatražite novi kôd za potvrdu.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Previše zahtjeva za kôdom za potvrdu. Pokušajte kasnije ili unesite svoj aktivacijski kôd od 20 znakova.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Nismo mogli pronaći taj aktivacijski kod. Molimo provjerite greške u pisanju i pokušajte ponovno.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Nismo mogli pronaći tu nepovezanu narudžbu.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Nismo uspjeli povezati taj aktivacijski kod. Pokušajte ponovno.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Nismo uspjeli ukloniti tu uređaj. Moguće je da je već uklonjen.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Trenutačno nismo mogli poslati e-poštu za potvrdu. Pokušajte uskoro ponovno, unesite kôd od 20 znakova ili kontaktirajte podršku za naplatu.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Nismo mogli ažurirati naziv uređaja. Pokušajte ponovno.</value>
   </data>
-
 </root>

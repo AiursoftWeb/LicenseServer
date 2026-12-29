@@ -69,6 +69,7 @@ public class CommerceAdminController(
             orderQuery = orderQuery.Where(o =>
                 o.ProviderTransactionId.Contains(term) ||
                 (o.CustomerEmail != null && o.CustomerEmail.Contains(term)) ||
+                (o.PayerEmail != null && o.PayerEmail.Contains(term)) ||
                 (o.ProviderInvoiceNumber != null && o.ProviderInvoiceNumber.Contains(term)) ||
                 (o.User != null && ((o.User.Email != null && o.User.Email.Contains(term)) || o.User.DisplayName.Contains(term))));
         }

@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 年官方团队支持</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>激活码已同步发送至 __EMAIL__（如未收到请留意垃圾邮件箱）。</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>一个激活码即可覆盖个人名下最多 7 台台式机、笔记本或工作站。同一台电脑重装系统会自动复用原有槽位，换机时随时移除设备且无冷却时间。</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>官方真品证书与 70×21mm 机箱贴纸</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>已复制！</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>复制激活码</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>专为 AnduinOS 2 Pro 精选的高分辨率桌面壁纸合集（anduinos-wallpapers-pro），授权供您的个人桌面使用。</value>
   </data>
@@ -75,8 +84,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>下载离线更新包</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>下载最新的 .atgz 离线包并拷贝至 U 盘，然后在 AnduinOS 内置的离线更新器中导入即可。</value>
+  </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>请在 AnduinOS 2 Pro 安装过程中或“关于 AnduinOS”中输入此代码——无需 Aiursoft 账户。</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>输入您的 20 位 AnduinOS 2 Pro 激活码以绑定到当前账号，并解锁专属会员权益视图。</value>
@@ -114,6 +126,9 @@
   <data name="Link Activation Code" xml:space="preserve">
     <value>关联激活码</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>关联激活码并管理设备</value>
+  </data>
   <data name="Link Code to Print" xml:space="preserve">
     <value>关联激活码并打印</value>
   </data>
@@ -123,8 +138,14 @@
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>随时在此门户绑定您的激活码，即可提交并跟踪官方技术支持工单。</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>已自动绑定到您的 Aiursoft 账号，可随时在「我的设备」中查看。</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>管理设备</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>管理设备与支持</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>管理我的设备</value>
@@ -143,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>打开支持中心</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>请复制并妥善保存上方激活码。</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>实用上手指南与快捷入口，助您物尽其用地体验 AnduinOS 2 Pro。</value>
@@ -168,6 +192,9 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>救援中心指南</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>请选中后按 Ctrl+C 复制</value>
+  </data>
   <data name="Sign In &amp; Link Code" xml:space="preserve">
     <value>登录并关联激活码</value>
   </data>
@@ -189,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>查看证书</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>欢迎回来，{0}。您账号下的全部专业版权益已完全解锁。</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>您的 AnduinOS 2 Pro 激活码已就绪</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 专业版权益</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>零遥测、永久离线——您的加密磁盘绝不会被任何联网验证锁定。</value>
@@ -204,5 +240,4 @@
   <data name="device slots available" xml:space="preserve">
     <value>个可用设备名额</value>
   </data>
-
 </root>

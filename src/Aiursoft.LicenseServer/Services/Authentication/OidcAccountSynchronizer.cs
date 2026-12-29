@@ -13,7 +13,8 @@ public sealed record OidcUserProfile(
     string UserName,
     string DisplayName,
     string Email,
-    IReadOnlySet<string> Roles);
+    IReadOnlySet<string> Roles,
+    bool EmailVerified = true);
 
 public class OidcAccountSynchronizer(
     UserManager<User> userManager,
@@ -75,7 +76,7 @@ public class OidcAccountSynchronizer(
             localUser.UserName = await GetAvailableUserNameAsync(profile.UserName, profile.ProviderKey);
             localUser.DisplayName = profile.DisplayName;
             localUser.Email = profile.Email;
-            localUser.EmailConfirmed = true;
+            localUser.EmailConfirmed = profile.EmailVerified;
 
             var createResult = await userManager.CreateAsync(localUser);
             if (!createResult.Succeeded)
@@ -87,7 +88,7 @@ public class OidcAccountSynchronizer(
         {
             localUser.DisplayName = profile.DisplayName;
             localUser.Email = profile.Email;
-            localUser.EmailConfirmed = true;
+            localUser.EmailConfirmed = profile.EmailVerified;
             var updateResult = await userManager.UpdateAsync(localUser);
             if (!updateResult.Succeeded)
             {

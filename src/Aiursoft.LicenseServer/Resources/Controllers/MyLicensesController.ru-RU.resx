@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6-значный код подтверждения отправлен на {0}. Введите его ниже, чтобы привязать заказ.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Код активации привязан к вашему аккаунту. Устройства и официальная поддержка теперь синхронизированы.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Устройство удалено. Теперь один слот доступен для другого компьютера.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Неверный код подтверждения. Осталось попыток: {0}.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Для этого заказа не указан адрес электронной почты. Введите 20-значный код активации или обратитесь в поддержку по оплате.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Заказ привязан к вашей учетной записи. Лицензии, активированные компьютеры и официальная поддержка синхронизированы.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Введите действующий код активации из 20 символов (например, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Введите 6-значный код подтверждения из письма.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Сначала запросите код подтверждения.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Подождите {0} сек. перед запросом нового кода подтверждения.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Превью-коды можно вводить только непосредственно при установке AnduinOS или в разделе «О программе AnduinOS», они не могут быть привязаны к аккаунту.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Этот код активации больше недействителен.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Этот заказ уже привязан к другой учетной записи.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Этот заказ уже привязан к вашей учетной записи.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Эта ссылка заказа недействительна, устарела или уже использована. Вы все равно можете привязать 20-значный код активации или обратиться в поддержку по оплате.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Срок действия этого кода истек. Запросите новый код.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Слишком много неверных попыток. Запросите новый код подтверждения.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Слишком много запросов кода подтверждения. Попробуйте позже или введите 20-значный код активации.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Мы не смогли найти этот код активации. Пожалуйста, проверьте правильность ввода и попробуйте снова.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Не удалось найти этот непривязанный заказ.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Не удалось привязать этот код активации. Пожалуйста, попробуйте ещё раз.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Не удалось удалить это устройство. Возможно, оно уже было удалено.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Сейчас не удалось отправить письмо с кодом. Повторите попытку позже, введите 20-значный код или обратитесь в поддержку по оплате.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Не удалось обновить имя устройства. Попробуйте ещё раз.</value>
   </data>
-
 </root>

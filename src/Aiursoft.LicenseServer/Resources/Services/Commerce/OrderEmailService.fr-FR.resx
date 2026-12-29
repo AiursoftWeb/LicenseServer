@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
-    <value>1 an à compter de l&apos;achat</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
+    <value>1 an à compter de l'achat</value>
   </data>
   <data name="Account" xml:space="preserve">
     <value>Compte</value>
@@ -31,22 +30,22 @@
     <value>AnduinOS 2 Pro · Test Sandbox</value>
   </data>
   <data name="AnduinOS 2 and Pro share the same ISO — already installed? Enter your code in About AnduinOS to upgrade without reinstalling." xml:space="preserve">
-    <value>AnduinOS 2 et Pro partagent la même ISO : déjà installé ? Saisissez votre code dans À propos d&apos;AnduinOS pour passer en Pro sans réinstaller.</value>
+    <value>AnduinOS 2 et Pro partagent la même ISO : déjà installé ? Saisissez votre code dans À propos d'AnduinOS pour passer en Pro sans réinstaller.</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centre de licences AnduinOS</value>
   </data>
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
-    <value>Télécharger l&apos;ISO d&apos;AnduinOS 2</value>
+    <value>Télécharger l'ISO d'AnduinOS 2</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
-    <value>Saisissez ce code lors de la configuration ou dans l&apos;outil d&apos;activation intégré d&apos;AnduinOS. Couvre jusqu&apos;à 7 PC actifs pour un seul utilisateur sur la série AnduinOS 2.x.</value>
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+    <value>Saisissez ce code lors de la configuration ou dans l'outil d'activation intégré d'AnduinOS. Couvre jusqu'à 7 PC actifs pour un seul utilisateur sur la série AnduinOS 2.x.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
     <value>Découvrir vos avantages Pro</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
-    <value>Guide d&apos;installation</value>
+    <value>Guide d'installation</value>
   </data>
   <data name="Invoice" xml:space="preserve">
     <value>Facture</value>
@@ -67,7 +66,7 @@
     <value>Revendeur officiel (Merchant of Record)</value>
   </data>
   <data name="No real money was charged." xml:space="preserve">
-    <value>Aucun montant réel n&apos;a été débité.</value>
+    <value>Aucun montant réel n'a été débité.</value>
   </data>
   <data name="Open your license portal to view or print anytime" xml:space="preserve">
     <value>Ouvrez votre portail de licences pour les consulter ou les imprimer à tout moment</value>
@@ -76,7 +75,7 @@
     <value>Récapitulatif de la commande</value>
   </data>
   <data name="Printable Certificate of Authenticity" xml:space="preserve">
-    <value>Certificat d&apos;authenticité imprimable</value>
+    <value>Certificat d'authenticité imprimable</value>
   </data>
   <data name="Privacy" xml:space="preserve">
     <value>Confidentialité</value>
@@ -94,7 +93,7 @@
     <value>Fournisseur</value>
   </data>
   <data name="Support Until" xml:space="preserve">
-    <value>Support jusqu&apos;au</value>
+    <value>Support jusqu'au</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Conditions</value>
@@ -103,31 +102,51 @@
     <value>ID de transaction</value>
   </data>
   <data name="Want to print your official Certificate of Authenticity &amp; 70×21mm case label?" xml:space="preserve">
-    <value>Souhaitez-vous imprimer votre certificat d&apos;authenticité officiel et l&apos;étiquette boîtier 70×21mm ?</value>
+    <value>Souhaitez-vous imprimer votre certificat d'authenticité officiel et l'étiquette boîtier 70×21mm ?</value>
   </data>
   <data name="Your AnduinOS 2 Pro Activation Code" xml:space="preserve">
-    <value>Votre code d&apos;activation AnduinOS 2 Pro</value>
+    <value>Votre code d'activation AnduinOS 2 Pro</value>
   </data>
   <data name="Your AnduinOS 2 Pro Activation Codes" xml:space="preserve">
-    <value>Vos codes d&apos;activation AnduinOS 2 Pro</value>
+    <value>Vos codes d'activation AnduinOS 2 Pro</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code:" xml:space="preserve">
-    <value>Votre code d&apos;activation AnduinOS 2 Pro :</value>
+    <value>Votre code d'activation AnduinOS 2 Pro :</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation codes:" xml:space="preserve">
-    <value>Vos codes d&apos;activation AnduinOS 2 Pro :</value>
+    <value>Vos codes d'activation AnduinOS 2 Pro :</value>
   </data>
   <data name="Your activation code" xml:space="preserve">
-    <value>Votre code d&apos;activation</value>
+    <value>Votre code d'activation</value>
   </data>
   <data name="Your activation codes" xml:space="preserve">
-    <value>Vos codes d&apos;activation</value>
+    <value>Vos codes d'activation</value>
   </data>
   <data name="[SANDBOX TEST ORDER — No real money was charged]" xml:space="preserve">
-    <value>[COMMANDE DE TEST SANDBOX — Aucun montant réel n&apos;a été débité]</value>
+    <value>[COMMANDE DE TEST SANDBOX — Aucun montant réel n'a été débité]</value>
   </data>
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Test Sandbox] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Votre code de vérification de commande</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Vérifiez votre commande invité</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Saisissez ce code de vérification à 6 chiffres dans AnduinOS License Center pour associer votre commande, vos ordinateurs activés et le support officiel à votre compte.</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Ce code expire dans 10 minutes et ne peut être utilisé qu'une seule fois.</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Si vous n'avez pas demandé ce code (par exemple sur un ordinateur partagé ou prêté), ignorez simplement cet e-mail — votre licence reste protégée et inchangée.</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Date de commande</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Acheté sans connexion ? Une fois connecté au portail des licences, cliquez sur le lien ci-dessus (ou saisissez votre code d'activation à 20 caractères) pour gérer vos appareils et accéder au support officiel.</value>
+  </data>
 </root>

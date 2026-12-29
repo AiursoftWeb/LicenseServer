@@ -195,6 +195,11 @@
                                     <span class="badge bg-info-subtle text-info mb-1">@Localizer["Guest Checkout"]</span>
                                 }
                                 <div class="text-muted">@(order.CustomerEmail ?? order.User?.Email ?? "-")</div>
+                                @if (!string.IsNullOrWhiteSpace(order.PayerEmail) &&
+                                     !string.Equals(order.PayerEmail, order.CustomerEmail, StringComparison.OrdinalIgnoreCase))
+                                {
+                                    <div class="text-muted">@Localizer["Payer"]: @order.PayerEmail</div>
+                                }
                                 @if (!string.IsNullOrWhiteSpace(order.BillingCountry))
                                 {
                                     <span class="badge bg-light text-dark border">@order.BillingCountry</span>

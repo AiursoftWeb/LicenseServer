@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>Un cod de verificare de 6 cifre a fost trimis la {0}. Introdu-l mai jos pentru a asocia comanda.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Codul de activare a fost asociat contului tău. Dispozitivele și suportul oficial sunt acum sincronizate.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Dispozitiv eliminat. Un loc este acum disponibil pentru un alt computer.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Cod de verificare incorect. Mai ai {0} încercări.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Nu există niciun e-mail înregistrat la această comandă. Introdu codul de 20 de caractere sau contactează suportul de facturare.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Comanda a fost asociată contului tău. Licențele, calculatoarele activate și suportul oficial sunt acum sincronizate.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Vă rugăm să introduceți un cod de activare valid de 20 de caractere (de exemplu, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Introdu codul de verificare de 6 cifre din e-mail.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Solicită mai întâi un cod de verificare.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Te rugăm să aștepți {0} secunde înainte de a solicita un nou cod.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Codurile de previzualizare pot fi introduse doar direct în timpul configurării AnduinOS sau în Despre AnduinOS și nu pot fi asociate cu un cont.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Acest cod de activare nu mai este valid.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Această comandă este deja asociată unui alt cont.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Această comandă este deja asociată contului tău.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Acest link de comandă este invalid, expirat sau deja folosit. Poți asocia în continuare codul de activare de 20 de caractere sau contacta suportul de facturare.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Acest cod de verificare a expirat. Solicită un cod nou.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Prea multe încercări greșite. Solicită un cod nou de verificare.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Prea multe solicitări de cod de verificare. Încearcă mai târziu sau introdu codul de activare de 20 de caractere.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Nu am putut găsi acel cod de activare. Vă rugăm să verificați dacă există greșeli de tastare și să încercați din nou.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Nu am putut găsi acea comandă neasociată.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Nu am putut asocia acel cod de activare. Te rugăm să încerci din nou.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Nu am putut elimina acel dispozitiv. Este posibil să fi fost deja eliminat.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Nu am putut trimite e-mailul de verificare acum. Încearcă din nou în curând, introdu codul de 20 de caractere sau contactează suportul de facturare.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Nu am putut actualiza numele dispozitivului. Vă rugăm să încercați din nou.</value>
   </data>
-
 </root>

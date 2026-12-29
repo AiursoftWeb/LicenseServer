@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Το 1 έτος ξεκινά όταν ενεργοποιήσετε τον πρώτο σας υπολογιστή.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 Επείγοντα / έτος</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6ψήφιος κωδικός επαλήθευσης</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Ενέργειες</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Αγορά AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Δεν έχετε πλέον πρόσβαση σε αυτό το email;</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>Δεν βρίσκετε τον κωδικό ενεργοποίησης ή την παραγγελία σας;</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>Ελέγξτε ξανά</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Ελέγξτε τα εισερχόμενα (και την ανεπιθύμητη αλληλογραφία). Ο κωδικός λήγει σε 10 λεπτά.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Ολοκληρώθηκε</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Επιβεβαιώστε παρακάτω για να συνδέσετε αυτή την αγορά επισκέπτη, τους υπολογιστές και την επίσημη υποστήριξη στον λογαριασμό σας.</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>Επικοινωνήστε με την υποστήριξη χρεώσεων</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>Βρείτε τον κωδικό 20 χαρακτήρων στο email επιβεβαίωσης αγοράς.</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Για ασφάλεια, εμφανίζουμε μόνο καλυμμένα στοιχεία παραγγελίας μέχρι να επαληθεύσετε την ιδιοκτησία μέσω email ή του 20ψήφιου κωδικού ενεργοποίησης.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Λάβετε βοήθεια</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Σύνδεση παραγγελίας στον λογαριασμό μου</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Σύνδεση της παραγγελίας επισκέπτη σας</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Διαχειριστείτε τους κωδικούς ενεργοποίησης AnduinOS 2 Pro, εκτυπώστε πιστοποιητικά και οργανώστε τους υπολογιστές που συνδέονται με κάθε άδεια.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Ταυτοποιήθηκε μέσω PayPal email</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Οι Συσκευές &amp; Άδειες Χρήσης</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Καμία παραγγελία ακόμα</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Δεν υπάρχει email καταχωρημένο σε αυτή την παραγγελία. Εισαγάγετε τον 20ψήφιο κωδικό ενεργοποίησης ή επικοινωνήστε με την υποστήριξη χρεώσεων.</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>Μη Ενεργό</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Δεν είναι ενεργό ακόμη</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Δεν είναι δική μου — εκκαθάριση</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Επίσημη Υποστήριξη</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Οι ηλεκτρονικές αγορές που γίνονται όσο είστε συνδεδεμένοι εμφανίζονται εδώ. Οι αγορές επισκέπτη που συνδέθηκαν χειροκίνητα ή τα δώρα εμφανίζονται στις Άδειές μου.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Άνοιγμα αιτήματος χρέωσης &amp; λογαριασμού</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Ιστορικό Παραγγελιών</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Έτοιμο με την πρώτη ενεργοποίηση</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Βρέθηκε πρόσφατη μη συνδεδεμένη παραγγελία επισκέπτη σε αυτό το πρόγραμμα περιήγησης</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Εκτελέστε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro για να ξεκλειδώσετε έως και 7 ενεργές θέσεις συσκευών.</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Μετονομασία Συσκευής</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Εκ νέου αποστολή</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Εκ νέου αποστολή σε __SECONDS__s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Πωλητής</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Αποστολή 6ψήφιου κωδικού</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Διακομιστής</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Εμφάνιση ή απόκρυψη πλήρους κώδικα</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Κάτι πήγε στραβά. Δοκιμάστε ξανά.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Αυτός ο κωδικός ενεργοποίησης δεν είναι πλέον ενεργός για νέες ενεργοποιήσεις. Αν αντικαταστάθηκε από την υποστήριξη, παρακαλούμε χρησιμοποιήστε τον ενεργό σας κωδικό παραπάνω.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Αυτό το πρόγραμμα περιήγησης θυμάται μια πρόσφατη παραγγελία επισκέπτη (__EMAIL__). Επαληθεύστε την ιδιοκτησία με 6ψήφιο κωδικό στο email αγοράς ή εισαγάγετε τον 20ψήφιο κωδικό σας.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Αυτή η άδεια έχει επιστραφεί και δεν μπορεί πλέον να χρησιμοποιηθεί για νέες ενεργοποιήσεις. Τα υπάρχοντα τοπικά αρχεία σας δεν επηρεάζονται ποτέ.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Ήταν δώρο — παράβλεψη</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Μέχρι</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Για την προστασία της άδειάς σας, θα στείλουμε έναν 6ψήφιο κωδικό στο __EMAIL__ πριν συνδέσουμε αυτή την παραγγελία.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Σύνολο</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Συναλλαγή</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Χρήση 20ψήφιου κωδικού αντ' αυτού</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Έγκυρο έως</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση παραγγελίας επισκέπτη</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Επαλήθευση &amp; σύνδεση παραγγελίας</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Επαληθεύστε το email σας με έναν 6ψήφιο κωδικό για να συνδέσετε άδειες, υπολογιστές και επίσημη υποστήριξη σε αυτόν τον λογαριασμό.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Προβολή προνομίων Pro</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Εικονική Μηχανή</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Βρήκαμε μη συνδεδεμένες παραγγελίες επισκέπτη που ταιριάζουν με το email σας</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Ο κωδικός ενεργοποίησης AnduinOS 2 Pro σας έχει εκδοθεί και έχει σταλεί με email στο __EMAIL__! Επαναφόρτωση...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Ο κωδικός ενεργοποίησης AnduinOS 2 Pro έχει εκδοθεί! Επαναφόρτωση...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ ενεργή(ές) συσκευή(ές)</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Δεν υπάρχει email</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>ενεργές άδειες</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} ενεργές</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} ενεργή(ές) συσκευή(ές)</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>Διαθέσιμες θέσεις: {0}</value>
   </data>
-
 </root>

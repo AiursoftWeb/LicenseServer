@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 jaar officiële teamondersteuning</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Een kopie is ook per e-mail verzonden naar __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Activeer tot 7 persoonlijke desktops, laptops of werkstations met één code. Opnieuw installeren op dezelfde pc hergebruikt de plek automatisch en u kunt op elk moment zonder wachttijd een plek vrijmaken.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Echtheidscertificaat en behuizingssticker</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Gekopieerd!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Code kopiëren</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Zorgvuldig samengestelde bureaubladachtergronden in hoge resolutie exclusief voor AnduinOS 2 Pro (anduinos-wallpapers-pro), gelicentieerd voor persoonlijk gebruik.</value>
   </data>
@@ -75,8 +84,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Offline updatepakketten downloaden</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Download het nieuwste .atgz-pakket, kopieer het naar een USB-stick en importeer het in de ingebouwde Offline Updater van AnduinOS.</value>
+  </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Voer deze code in tijdens de installatie van AnduinOS 2 Pro of in Over AnduinOS — geen Aiursoft-account vereist.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Voer uw 20-tekens AnduinOS 2 Pro-activeringscode in om deze aan uw account te koppelen en uw ledenvoordelen te ontgrendelen.</value>
@@ -114,6 +126,9 @@
   <data name="Link Activation Code" xml:space="preserve">
     <value>Activeringscode koppelen</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Code koppelen en apparaten beheren</value>
+  </data>
   <data name="Link Code to Print" xml:space="preserve">
     <value>Code koppelen om te printen</value>
   </data>
@@ -123,8 +138,14 @@
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Koppel uw activeringscode op elk moment in dit portaal om officiële supporttickets in te dienen en te volgen.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Gelinkt aan uw Aiursoft-account.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Apparaten beheren</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Apparaten en ondersteuning beheren</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Mijn apparaten beheren</value>
@@ -143,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Ondersteuningscentrum openen</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Kopieer en bewaar uw activeringscode hierboven.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Praktische gidsen en directe snelkoppelingen om het maximale uit AnduinOS 2 Pro te halen.</value>
@@ -168,6 +192,9 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center-gids</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Selecteren &amp; Ctrl+C</value>
+  </data>
   <data name="Sign In &amp; Link Code" xml:space="preserve">
     <value>Inloggen en code koppelen</value>
   </data>
@@ -189,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Geldig tot</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Certificaat weergeven</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Welkom terug, {0}. Al uw Pro-voordelen zijn ontgrendeld voor uw account.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Uw AnduinOS 2 Pro-activatiecode is klaar</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-voordelen</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Uw bestel-e-mail (__EMAIL__) is geregistreerd. De bezorging van de e-mail kan even duren — kopieer en bewaar alstublieft uw code hierboven.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Geen telemetrie, altijd offline — uw versleutelde schijf wordt nooit vergrendeld door een online controle.</value>
@@ -204,5 +240,4 @@
   <data name="device slots available" xml:space="preserve">
     <value>apparaatslots beschikbaar</value>
   </data>
-
 </root>

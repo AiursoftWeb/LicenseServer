@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>{0} adresine 6 haneli bir doğrulama kodu gönderildi. Siparişi bağlamak için aşağıya girin.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Etkinleştirme kodu hesabınıza bağlandı. Cihazlarınız ve resmi desteğiniz artık eşitlendi.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Cihaz kaldırıldı. Artık başka bir bilgisayar için bir slot kullanılabilir.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Hatalı doğrulama kodu. {0} deneme hakkınız kaldı.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Bu siparişte kayıtlı bir e-posta adresi yok. Lütfen 20 karakterli etkinleştirme kodunuzu girin veya fatura desteğiyle iletişime geçin.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Sipariş hesabınıza bağlandı. Lisanslarınız, etkinleştirilen bilgisayarlarınız ve resmi desteğiniz artık senkronize.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Lütfen geçerli bir 20 karakterli etkinleştirme kodu girin (örneğin, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Lütfen e-postanızdaki 6 haneli doğrulama kodunu girin.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Lütfen önce bir doğrulama kodu isteyin.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Yeni bir doğrulama kodu istemeden önce lütfen {0} saniye bekleyin.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Önizleme kodları yalnızca AnduinOS kurulumu sırasında veya AnduinOS Hakkında bölümünde doğrudan girilebilir ve bir hesaba bağlanamaz.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Bu aktivasyon kodu artık geçerli değildir.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Bu sipariş zaten başka bir hesaba bağlı.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Bu sipariş zaten hesabınıza bağlı.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Bu sipariş bağlantısı geçersiz, süresi dolmuş veya daha önce kullanılmış. Yine de 20 karakterli etkinleştirme kodunuzu bağlayabilir veya fatura desteğiyle iletişime geçebilirsiniz.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Bu doğrulama kodunun süresi doldu. Lütfen yeni bir kod isteyin.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Çok fazla hatalı deneme. Lütfen yeni bir doğrulama kodu isteyin.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Çok fazla doğrulama kodu isteği. Lütfen daha sonra tekrar deneyin veya 20 karakterli etkinleştirme kodunuzu girin.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>O aktivasyon kodunu bulamadık. Lütfen yazım hatalarını kontrol edin ve tekrar deneyin.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Bu bağlantısız sipariş bulunamadı.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Bu etkinleştirme kodu bağlanamadı. Lütfen tekrar deneyin.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>O cihazı kaldıramadık. Muhtemelen zaten kaldırılmıştır.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Doğrulama e-postası şu anda gönderilemedi. Lütfen biraz sonra tekrar deneyin, 20 karakterli kodunuzu girin veya fatura desteğiyle iletişime geçin.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Cihaz adı güncellenemedi. Lütfen tekrar deneyin.</value>
   </data>
-
 </root>

@@ -898,6 +898,29 @@ public class LicenseManagementService(
                 CreatedAtUtc = now
             });
 
+            if (license.CommerceOrderId.HasValue)
+            {
+                var order = await db.CommerceOrders
+                    .FirstOrDefaultAsync(o => o.Id == license.CommerceOrderId.Value, cancellationToken);
+                if (order != null && string.IsNullOrWhiteSpace(order.UserId))
+                {
+                    var hasOtherUnboundOrOtherOwner = await db.LicenseCodes
+                        .AnyAsync(
+                            c => c.CommerceOrderId == order.Id &&
+                                 c.Id != license.Id &&
+                                 c.Status == LicenseCodeStatus.Issued &&
+                                 c.OwnerUserId != userId,
+                            cancellationToken);
+                    if (!hasOtherUnboundOrOtherOwner)
+                    {
+                        order.UserId = userId;
+                        order.ClaimTokenHash = null;
+                        order.EmailClaimTokenHash = null;
+                        order.UpdatedAtUtc = now;
+                    }
+                }
+            }
+
             await db.SaveChangesAsync(cancellationToken);
             return new LicenseRedeemResult(true, LicenseRedeemStatus.Redeemed);
         }

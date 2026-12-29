@@ -18,29 +18,50 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>Un code de vérification à 6 chiffres a été envoyé à {0}. Saisissez-le ci-dessous pour associer cette commande.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Code d’activation associé à votre compte. Vos appareils et votre support officiel sont maintenant synchronisés.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
-    <value>Nom de l&apos;appareil mis à jour.</value>
+    <value>Nom de l'appareil mis à jour.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Appareil supprimé. Un emplacement est désormais disponible pour un autre ordinateur.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Code de vérification incorrect. Il vous reste {0} tentative(s).</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Aucune adresse e-mail n'est enregistrée pour cette commande. Veuillez saisir votre code d'activation à 20 caractères ou contacter le support facturation.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Commande associée à votre compte. Vos licences, ordinateurs activés et support officiel sont désormais synchronisés.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
-    <value>Veuillez saisir un code d&apos;activation valide de 20 caractères (par exemple, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+    <value>Veuillez saisir un code d'activation valide de 20 caractères (par exemple, XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Veuillez saisir le code de vérification à 6 chiffres reçu par e-mail.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Veuillez d'abord demander un code de vérification.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Veuillez patienter {0} secondes avant de demander un nouveau code.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
-    <value>Les codes d&apos;aperçu ne peuvent être saisis directement que lors de la configuration d&apos;AnduinOS ou dans la section À propos d&apos;AnduinOS, et ne peuvent pas être liés à un compte.</value>
+    <value>Les codes d'aperçu ne peuvent être saisis directement que lors de la configuration d'AnduinOS ou dans la section À propos d'AnduinOS, et ne peuvent pas être liés à un compte.</value>
   </data>
   <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
     <value>Ce code d’activation a été remboursé et ne peut plus être associé.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
-    <value>Ce code d&apos;activation n&apos;a pas encore été activé à la vente. Veuillez vérifier à nouveau votre code ou contacter le support.</value>
+    <value>Ce code d'activation n'a pas encore été activé à la vente. Veuillez vérifier à nouveau votre code ou contacter le support.</value>
   </data>
   <data name="This activation code is already linked to another account." xml:space="preserve">
-    <value>Ce code d&apos;activation est déjà lié à un autre compte.</value>
+    <value>Ce code d'activation est déjà lié à un autre compte.</value>
   </data>
   <data name="This activation code is already linked to your account." xml:space="preserve">
     <value>Ce code d’activation est déjà lié à votre compte.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Ce code d’activation n’est plus valide.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
-    <value>Nous n&apos;avons pas trouvé ce code d&apos;activation. Veuillez vérifier les fautes de frappe et réessayer.</value>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Cette commande est déjà associée à un autre compte.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Cette commande est déjà associée à votre compte.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Ce lien de commande est invalide, expiré ou déjà utilisé. Vous pouvez toujours associer votre code d'activation à 20 caractères ou contacter le support facturation.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Ce code de vérification a expiré. Veuillez en demander un nouveau.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>Trop de tentatives incorrectes. Veuillez demander un nouveau code de vérification.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Trop de demandes de code de vérification. Réessayez plus tard ou saisissez votre code d'activation à 20 caractères.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>Nous n'avons pas trouvé ce code d'activation. Veuillez vérifier les fautes de frappe et réessayer.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Nous n'avons pas trouvé cette commande non associée.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Impossible d’associer ce code d’activation. Veuillez réessayer.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
-    <value>Nous n&apos;avons pas pu supprimer cet appareil. Il a peut-être déjà été supprimé.</value>
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+    <value>Nous n'avons pas pu supprimer cet appareil. Il a peut-être déjà été supprimé.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
-    <value>Impossible de mettre à jour le nom de l&apos;appareil. Veuillez réessayer.</value>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Impossible d'envoyer l'e-mail de vérification pour le moment. Veuillez réessayer dans quelques instants, saisir votre code à 20 caractères ou contacter le support facturation.</value>
   </data>
-
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+    <value>Impossible de mettre à jour le nom de l'appareil. Veuillez réessayer.</value>
+  </data>
 </root>

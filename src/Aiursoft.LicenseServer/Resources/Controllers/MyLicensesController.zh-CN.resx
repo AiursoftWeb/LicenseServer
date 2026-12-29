@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>已向 {0} 发送 6 位验证码，请在下方输入以关联此订单。</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>激活码已关联到你的账号，设备与官方支持权益现已同步。</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>设备已移除。现在有一个槽位可供另一台电脑使用。</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>验证码不正确，还剩 {0} 次尝试机会。</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>此订单未记录电子邮箱，请输入 20 位激活码或联系账单支持。</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>订单已成功关联至您的账号，许可证、已激活电脑和官方支持现已同步。</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>请输入有效的20位激活码（例如，XXXXX-XXXXX-XXXXX-XXXXX）。</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>请输入邮件中的 6 位验证码。</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>请先获取验证码。</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>请等待 {0} 秒后再重新获取验证码。</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>预览码只能在 AnduinOS 安装过程中或“关于 AnduinOS”中直接输入，无法关联到账户。</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>该激活码已不再有效。</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>此订单已被关联至其他账号。</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>此订单已关联至您的账号。</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>此订单链接无效、已过期或已被使用。您仍可输入 20 位激活码手动关联，或联系账单支持。</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>此验证码已过期，请重新获取。</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>错误次数过多，请重新获取验证码。</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>验证码请求过于频繁，请稍后再试，或直接输入 20 位激活码。</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>未找到该激活码。请检查是否有拼写错误，然后重试。</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>未找到该待关联订单。</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>无法关联该激活码，请重试。</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>无法移除该设备。它可能已被移除。</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>暂时无法发送验证邮件，请稍后再试、输入 20 位激活码，或联系账单支持。</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>无法更新设备名称，请重试。</value>
   </data>
-
 </root>

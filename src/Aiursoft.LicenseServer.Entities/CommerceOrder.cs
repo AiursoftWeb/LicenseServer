@@ -69,6 +69,9 @@ public class CommerceOrder
     [MaxLength(256)]
     public string? CustomerEmail { get; set; }
 
+    [MaxLength(256)]
+    public string? PayerEmail { get; set; }
+
     [MaxLength(16)]
     public string? BillingCountry { get; set; }
 
@@ -102,6 +105,9 @@ public class CommerceOrder
 
     [MaxLength(64)]
     public string? ClaimTokenHash { get; set; }
+
+    [MaxLength(64)]
+    public string? EmailClaimTokenHash { get; set; }
 
     public DateTime? DeliveryEmailSentAtUtc { get; set; }
 

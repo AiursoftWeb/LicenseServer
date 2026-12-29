@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 år startar när du aktiverar din första dator.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 Akuta / år</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-siffrig verifieringskod</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Åtgärder</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Köp AnduinOS 2 Pro (29 $)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Har du inte längre tillgång till den e-postadressen?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>Hittar du inte din aktiveringskod eller beställning?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>Kontrollera igen</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Kontrollera inkorgen (och skräpposten). Koden gäller i 10 minuter.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Slutförd</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bekräfta nedan för att koppla det här gästköpet, aktiverade datorer och officiell support till ditt konto.</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>Kontakta faktureringssupport</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>Du hittar din 20-teckenskod i bekräftelsemejlet för köpet.</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Av säkerhetsskäl visar vi bara maskerade orderdetaljer tills du verifierar ägarskap via e-post eller din aktiveringskod på 20 tecken.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Hämta hjälp</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Koppla befintlig aktiveringskod</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Koppla beställning till mitt konto</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Koppla din gästbeställning</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Hantera dina AnduinOS 2 Pro-aktiveringskoder, skriv ut certifikat och organisera datorerna som är länkade till varje licens.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Matchad via PayPal-e-post</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Mina enheter och licenser</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Inga beställningar ännu</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Ingen e-postadress finns registrerad på beställningen. Ange din kod på 20 tecken eller kontakta faktureringssupport.</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>Inaktiv</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Inte aktiv ännu</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Inte min — rensa från webbläsaren</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Officiell support</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Onlineköp som görs inloggad visas här. Gästköp som kopplas manuellt eller tas emot som gåva visas under Mina licenser.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Öppna ett fakturerings- och kontoärende</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Orderhistorik</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Redo vid första aktiveringen</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Senaste okopplade gästbeställning hittad i den här webbläsaren</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Lösa in en AnduinOS 2 Pro-aktiveringskod för att låsa upp upp till 7 aktiva enhetsplatser.</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Byt namn på enhet</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Skicka koden igen</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Skicka igen om __SECONDS__ s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Säljare</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Skicka 6-siffrig kod</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Server</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Visa eller dölj fullständig kod</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Något gick fel. Försök igen.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Denna aktiveringskod är inte längre aktiv för nya aktiveringar. Om den har ersatts av support, vänligen använd din aktiva kod ovan.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Den här webbläsaren minns en nylig gästbeställning (__EMAIL__). Verifiera ägarskap med en 6-siffrig kod till den e-postadressen eller ange koden på 20 tecken.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Denna licens har återbetalats och kan inte längre användas för nya aktiveringar. Dina befintliga lokala filer påverkas aldrig.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Det var en gåva — ignorera</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Till</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>För att skydda din licens skickar vi en 6-siffrig verifieringskod till __EMAIL__ innan vi kopplar beställningen.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Total</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Transaktion</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Använd 20-teckenskoden i stället</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Giltig fram till</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verifiera och koppla</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Verifiera och koppla gästbeställning</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verifiera och koppla beställning</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifiera din e-post med en snabb 6-siffrig kod för att koppla licenser, aktiverade datorer och officiell support till det här kontot.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Visa Pro-förmåner</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtuell maskin</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Vi hittade okopplade gästbeställningar som matchar din e-post</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Din aktiveringskod för AnduinOS 2 Pro har utfärdats och skickats via e-post till __EMAIL__! Laddar om...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Din aktiveringskod för AnduinOS 2 Pro har utfärdats! Laddar om...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ aktiv(a) enhet(er)</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Ingen e-post registrerad</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>aktiva licens(er)</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} aktiva</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} aktiv(a) enhet(er)</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} platser tillgängliga</value>
   </data>
-
 </root>

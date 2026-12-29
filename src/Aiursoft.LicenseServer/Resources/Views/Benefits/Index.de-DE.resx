@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 Jahr offizieller Team-Support</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Eine Kopie wurde zusätzlich an __EMAIL__ per E-Mail gesendet.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Aktivieren Sie bis zu 7 persönliche Desktops, Laptops oder Workstations mit einem Code. Eine Neuinstallation auf demselben PC nutzt denselben Platz automatisch wieder, und Plätze lassen sich jederzeit ohne Wartezeit freigeben.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Echtheitszertifikat &amp; Gehäuseaufkleber</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopiert!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Code kopieren</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Kuratierte hochauflösende Desktop-Hintergrundbilder exklusiv für AnduinOS 2 Pro (anduinos-wallpapers-pro), lizenziert für Ihre persönliche Desktop-Nutzung.</value>
   </data>
@@ -75,8 +84,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Offline-Update-Pakete herunterladen</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Laden Sie das neueste .atgz-Paket herunter, kopieren Sie es auf einen USB-Stick und importieren Sie es im integrierten Offline Updater von AnduinOS.</value>
+  </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Geben Sie diesen Code während der AnduinOS 2 Pro-Installation oder in „Über AnduinOS“ ein — kein Aiursoft-Konto erforderlich.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Geben Sie Ihren 20-stelligen AnduinOS 2 Pro-Aktivierungscode ein, um ihn mit Ihrem Konto zu verknüpfen und Ihre Mitgliedsvorteile freizuschalten.</value>
@@ -114,6 +126,9 @@
   <data name="Link Activation Code" xml:space="preserve">
     <value>Aktivierungscode verknüpfen</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Code verknüpfen &amp; Geräte verwalten</value>
+  </data>
   <data name="Link Code to Print" xml:space="preserve">
     <value>Code verknüpfen &amp; drucken</value>
   </data>
@@ -123,8 +138,14 @@
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Verknüpfen Sie Ihren Aktivierungscode jederzeit in diesem Portal, um offizielle Support-Tickets zu erstellen und zu verfolgen.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Mit Ihrem Aiursoft-Konto verknüpft.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Geräte verwalten</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Geräte &amp; Support verwalten</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Meine Geräte verwalten</value>
@@ -143,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Support-Center öffnen</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Bitte kopieren und speichern Sie Ihren Aktivierungscode oben.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Praktische Anleitungen und direkte Verknüpfungen für den optimalen Einsatz von AnduinOS 2 Pro.</value>
@@ -168,6 +192,9 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue-Center-Anleitung</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Markieren &amp; Strg+C</value>
+  </data>
   <data name="Sign In &amp; Link Code" xml:space="preserve">
     <value>Anmelden &amp; Code verknüpfen</value>
   </data>
@@ -189,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Gültig bis</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Zertifikat anzeigen</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Willkommen zurück, {0}. Alle Ihre Pro-Vorteile sind für Ihr Konto freigeschaltet.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Ihr AnduinOS 2 Pro Aktivierungscode ist bereit</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Ihre AnduinOS 2 Pro-Vorteile</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Ihre Bestell-E-Mail (__EMAIL__) wurde erfasst. Die Zustellung der E-Mail kann einen Moment dauern – bitte kopieren und speichern Sie Ihren Code oben.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Keine Telemetrie, dauerhaft offline — Ihre verschlüsselte Festplatte wird niemals durch eine Online-Prüfung gesperrt.</value>
@@ -204,5 +240,4 @@
   <data name="device slots available" xml:space="preserve">
     <value>Geräteplätze verfügbar</value>
   </data>
-
 </root>

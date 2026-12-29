@@ -20,6 +20,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<SupportTicketMessage> SupportTicketMessages => Set<SupportTicketMessage>();
     public DbSet<CommerceOrder> CommerceOrders => Set<CommerceOrder>();
     public DbSet<CommerceWebhookEvent> CommerceWebhookEvents => Set<CommerceWebhookEvent>();
+    public DbSet<OrderClaimChallenge> OrderClaimChallenges => Set<OrderClaimChallenge>();
+    public DbSet<UserDismissedOrderClaim> UserDismissedOrderClaims => Set<UserDismissedOrderClaim>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -130,12 +132,45 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
         builder.Entity<CommerceOrder>()
             .HasIndex(o => o.UserId);
         builder.Entity<CommerceOrder>()
+            .HasIndex(o => o.CustomerEmail);
+        builder.Entity<CommerceOrder>()
+            .HasIndex(o => o.PayerEmail);
+        builder.Entity<CommerceOrder>()
             .HasIndex(o => new { o.Environment, o.Status, o.CreatedAtUtc });
         builder.Entity<CommerceOrder>()
             .HasOne(o => o.User)
             .WithMany()
             .HasForeignKey(o => o.UserId)
             .OnDelete(DeleteBehavior.SetNull);
+
+        builder.Entity<OrderClaimChallenge>()
+            .HasIndex(c => new { c.CommerceOrderId, c.UserId, c.CreatedAtUtc });
+        builder.Entity<OrderClaimChallenge>()
+            .HasIndex(c => new { c.UserId, c.CreatedAtUtc });
+        builder.Entity<OrderClaimChallenge>()
+            .HasOne(c => c.CommerceOrder)
+            .WithMany()
+            .HasForeignKey(c => c.CommerceOrderId)
+            .OnDelete(DeleteBehavior.Cascade);
+        builder.Entity<OrderClaimChallenge>()
+            .HasOne(c => c.User)
+            .WithMany()
+            .HasForeignKey(c => c.UserId)
+            .OnDelete(DeleteBehavior.Cascade);
+
+        builder.Entity<UserDismissedOrderClaim>()
+            .HasIndex(d => new { d.UserId, d.CommerceOrderId })
+            .IsUnique();
+        builder.Entity<UserDismissedOrderClaim>()
+            .HasOne(d => d.User)
+            .WithMany()
+            .HasForeignKey(d => d.UserId)
+            .OnDelete(DeleteBehavior.Cascade);
+        builder.Entity<UserDismissedOrderClaim>()
+            .HasOne(d => d.CommerceOrder)
+            .WithMany()
+            .HasForeignKey(d => d.CommerceOrderId)
+            .OnDelete(DeleteBehavior.Cascade);
 
         builder.Entity<CommerceWebhookEvent>()
             .HasIndex(e => new { e.Environment, e.Channel, e.EventId })

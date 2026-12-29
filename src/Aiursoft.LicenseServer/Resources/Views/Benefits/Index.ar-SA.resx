@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>دعم رسمي من الفريق لمدة عام واحد</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>تم أيضًا إرسال نسخة إلى __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>فعّل حتى 7 أجهزة شخصية من حواسيب مكتبية أو محمولة برمز واحد. إعادة التثبيت على نفس الجهاز تعيد استخدام مقعده تلقائيًا، ويمكنك تحرير أي مقعد في أي وقت دون فترة انتظار.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>شهادة الأصالة وملصق الهيكل</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>تم النسخ!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>نسخ الرمز</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>خلفيات سطح مكتب منتقاة عالية الدقة حصرية لنظام AnduinOS 2 Pro (anduinos-wallpapers-pro)، مرخصة لاستخدامك الشخصي على سطح المكتب.</value>
   </data>
@@ -75,8 +84,11 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>تنزيل حزم التحديث دون اتصال</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>نزّل أحدث حزمة .atgz وانسخها إلى وحدة USB، ثم استوردها عبر أداة التحديث دون اتصال المدمجة في AnduinOS.</value>
+  </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» — لا يلزم وجود حساب Aiursoft.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>أدخل رمز تفعيل AnduinOS 2 Pro المكوّن من 20 حرفًا لربطه بحسابك وفتح عرض مزايا الأعضاء.</value>
@@ -114,6 +126,9 @@
   <data name="Link Activation Code" xml:space="preserve">
     <value>ربط رمز التفعيل</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>ربط الرمز وإدارة الأجهزة</value>
+  </data>
   <data name="Link Code to Print" xml:space="preserve">
     <value>ربط الرمز للطباعة</value>
   </data>
@@ -123,8 +138,14 @@
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>اربط رمز التفعيل الخاص بك في هذه البوابة في أي وقت لإرسال طلبات الدعم الرسمي ومتابعتها.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>مرتبط بحساب Aiursoft الخاص بك.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>إدارة الأجهزة</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>إدارة الأجهزة والدعم</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>إدارة أجهزتي</value>
@@ -143,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>فتح مركز الدعم</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>يرجى نسخ رمز التفعيل أعلاه وحفظه.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>أدلة عملية واختصارات مباشرة لتحقيق أقصى استفادة من AnduinOS 2 Pro.</value>
@@ -168,6 +192,9 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>دليل مركز الإنقاذ</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>حدد &amp; Ctrl+C</value>
+  </data>
   <data name="Sign In &amp; Link Code" xml:space="preserve">
     <value>تسجيل الدخول وربط الرمز</value>
   </data>
@@ -189,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>صالح حتى</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>عرض الشهادة</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>مرحبًا بعودتك، {0}. تم فتح جميع مزايا Pro الخاصة بك على حسابك.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>رمز تفعيل AnduinOS 2 Pro الخاص بك جاهز</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>مزايا AnduinOS 2 Pro الخاصة بك</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>دون أي قياس عن بُعد ويعمل دون اتصال للأبد — لن يُقفل قرصك المشفر أبدًا بأي فحص عبر الإنترنت.</value>
@@ -204,5 +240,4 @@
   <data name="device slots available" xml:space="preserve">
     <value>مقاعد أجهزة متاحة</value>
   </data>
-
 </root>

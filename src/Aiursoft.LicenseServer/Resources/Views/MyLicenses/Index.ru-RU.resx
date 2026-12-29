@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 год начнётся с момента активации вашего первого ПК.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 срочных / год</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-значный код подтверждения</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Действия</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Купить AnduinOS 2 Pro (29 $)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Нет доступа к этой почте?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>Не удаётся найти код активации или заказ?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>Проверить снова</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Проверьте входящие (и папку «Спам»). Код действует 10 минут.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Завершён</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Подтвердите ниже, чтобы привязать эту гостевую покупку, активированные компьютеры и официальную поддержку к вашему аккаунту.</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>Связаться с поддержкой по оплате</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>Найдите 20-значный код в письме с подтверждением покупки.</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>В целях безопасности мы показываем только скрытые данные заказа до подтверждения владения по почте или 20-значным кодом активации.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Получить помощь</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Привязать существующий код активации</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Привязать заказ к аккаунту</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Привязать гостевой заказ</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Управляйте кодами активации AnduinOS 2 Pro, печатайте сертификаты и организуйте компьютеры, связанные с каждой лицензией.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Совпадение по почте PayPal</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Мои устройства и лицензии</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Заказов пока нет</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Для этого заказа не указан email. Введите 20-значный код активации или обратитесь в поддержку по оплате.</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>Не активна</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Пока не активен</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Не мой — очистить из браузера</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Официальная поддержка</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Онлайн-покупки, совершённые после входа, отображаются здесь. Гостевые покупки, привязанные вручную, и подарки находятся в разделе «Мои лицензии».</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Открыть обращение по оплате и аккаунту</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>История заказов</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово к первой активации</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>В этом браузере найден недавний непривязанный гостевой заказ</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Активируйте код AnduinOS 2 Pro, чтобы разблокировать до 7 активных слотов устройств.</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Переименовать устройство</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Отправить код повторно</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Повторная отправка через __SECONDS__ с</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Продавец</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Отправить 6-значный код</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Сервер</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Показать или скрыть полный код</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Что-то пошло не так. Попробуйте еще раз.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Статус</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Этот код активации больше не действителен для новых активаций. Если он был заменен службой поддержки, используйте ваш активный код, указанный выше.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Этот браузер помнит недавний гостевой заказ (__EMAIL__). Подтвердите владение кодом из письма или введите 20-значный код активации.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Эта лицензия была возвращена и больше не может использоваться для новых активаций. Ваши существующие локальные файлы никогда не затрагиваются.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Это был подарок — скрыть</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>До</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Для защиты лицензии мы отправим 6-значный код подтверждения на __EMAIL__ перед привязкой заказа.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Всего</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Транзакция</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Использовать 20-значный код</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Действительно до</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Подтвердить и привязать</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Подтвердить и привязать гостевой заказ</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Подтвердить и привязать</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Подтвердите почту 6-значным кодом, чтобы привязать лицензии, активированные компьютеры и официальную поддержку к этому аккаунту.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Смотреть преимущества Pro</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Виртуальная машина</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Мы нашли непривязанные гостевые заказы, совпадающие с вашей почтой</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Ваш код активации AnduinOS 2 Pro был выдан и отправлен по электронной почте на __EMAIL__! Перезагрузка...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Ваш код активации AnduinOS 2 Pro был выпущен! Перезагрузка...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>Активных устройств: __COUNT__</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Почта не указана</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>действующая лицензия(и)</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} активно</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>Активных устройств: {0}</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>Доступно {0} слотов</value>
   </data>
-
 </root>

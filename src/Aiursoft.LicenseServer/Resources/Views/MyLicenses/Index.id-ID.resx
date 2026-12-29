@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Masa 1 tahun dimulai saat Anda mengaktifkan PC pertama Anda.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 Mendesak / thn</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>Kode Verifikasi 6 Digit</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Aksi</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Beli AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Tidak dapat mengakses email itu lagi?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>Tidak menemukan kode aktivasi atau pesanan Anda?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>Periksa Lagi</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Periksa kotak masuk (dan folder spam). Kode kedaluwarsa dalam 10 menit.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Selesai</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Konfirmasi di bawah untuk menautkan pembelian tamu ini, komputer aktif, dan dukungan resmi ke akun Anda.</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>Hubungi dukungan penagihan</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>Temukan kode 20 karakter Anda di email konfirmasi pembelian.</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Demi keamanan, kami hanya menampilkan detail pesanan tersamar sampai Anda memverifikasi kepemilikan melalui email atau kode aktivasi 20 karakter.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Dapatkan Bantuan</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Tautkan Kode Aktivasi yang Ada</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Tautkan Pesanan ke Akun Saya</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Tautkan Pesanan Tamu Anda</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Kelola kode aktivasi AnduinOS 2 Pro Anda, cetak sertifikat, dan atur komputer yang terhubung ke setiap lisensi.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Cocok melalui email PayPal</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Perangkat &amp; Lisensi Saya</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Belum Ada Pesanan</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Tidak ada alamat email pada pesanan ini. Masukkan kode aktivasi 20 karakter Anda atau hubungi dukungan penagihan.</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>Tidak Aktif</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Belum Aktif</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Bukan milik saya — hapus dari browser ini</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Dukungan Resmi</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Pembelian online saat masuk akan muncul di sini. Pembelian tamu yang ditautkan manual atau hadiah muncul di Lisensi Saya.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Buka tiket Penagihan &amp; Akun</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Riwayat Pesanan</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Siap saat Aktivasi Pertama</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Pesanan tamu terbaru yang belum tertaut ditemukan di browser ini</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Tukarkan kode aktivasi AnduinOS 2 Pro untuk membuka hingga 7 slot perangkat aktif.</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Ubah Nama Perangkat</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Kirim Ulang Kode</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Kirim ulang dalam __SECONDS__ dtk</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Penjual</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Kirim Kode 6 Digit</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Server</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Tampilkan atau sembunyikan kode lengkap</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Terjadi kesalahan. Silakan coba lagi.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Kode aktivasi ini tidak lagi aktif untuk aktivasi baru. Jika kode ini telah diganti oleh dukungan, silakan gunakan kode aktif Anda di atas.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Browser ini menyimpan catatan pesanan tamu terbaru (__EMAIL__). Verifikasi kepemilikan dengan kode 6 digit ke email pembayaran tersebut — atau masukkan kode aktivasi 20 karakter Anda.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Lisensi ini telah dikembalikan dan tidak dapat lagi digunakan untuk aktivasi baru. File lokal Anda yang sudah ada tidak akan terpengaruh.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Ini hadiah — abaikan</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Sampai</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Untuk menjaga keamanan lisensi Anda, kami akan mengirim kode verifikasi 6 digit ke __EMAIL__ sebelum menautkan pesanan ini.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Total</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Transaksi</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Gunakan Kode 20 Karakter</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Berlaku hingga</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan Pesanan Tamu</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verifikasi &amp; Tautkan Pesanan</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifikasi email Anda dengan kode 6 digit untuk menautkan lisensi, komputer yang diaktifkan, dan dukungan resmi ke akun ini.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Lihat Manfaat Pro</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Mesin Virtual</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Kami menemukan pesanan tamu belum tertaut yang cocok dengan email Anda</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Kode aktivasi AnduinOS 2 Pro Anda telah diterbitkan dan dikirimkan ke __EMAIL__! Memuat ulang...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Kode aktivasi AnduinOS 2 Pro Anda telah diterbitkan! Memuat ulang...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ perangkat aktif</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Tidak ada email tercatat</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>lisensi aktif</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} aktif</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} perangkat aktif</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slot tersedia</value>
   </data>
-
 </root>

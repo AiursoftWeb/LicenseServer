@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>最初の PC をアクティベーションした時点から1年間が開始されます。</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>緊急 4件/年</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6 桁の確認コード</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入（$29）</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>そのメールにアクセスできなくなりましたか？</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>アクティベーションコードや注文が見つかりませんか？</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>再確認する</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>受信トレイ（および迷惑メールフォルダ）を確認してください。コードは 10 分間有効です。</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>完了</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>下で確認すると、このゲスト購入、アクティベーション済み PC、公式サポートが現在のアカウントに紐付けられます。</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>請求サポートに問い合わせる</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>20 文字のコードは購入確認メールに記載されています。</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>セキュリティのため、メールまたは 20 文字のアクティベーションコードで所有確認するまで、一部伏せた情報のみ表示します。</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>ヘルプを取得</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>既存のアクティベーションコードを紐づける</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>このアカウントに注文を紐付ける</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>ゲスト注文を紐付ける</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>AnduinOS 2 Proのアクティベーションコードを管理し、証明書を印刷して、各ライセンスにリンクされたコンピューターを整理します。</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>PayPal メールで一致</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>マイデバイスとライセンス</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>まだ注文はありません</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>この注文にはメールアドレスが記録されていません。20 文字のアクティベーションコードを入力するか、請求サポートにお問い合わせください。</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>未有効</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>未開始</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>自分のものではありません — 消去</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>公式サポート</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>ログイン中に完了したオンライン購入はここに表示されます。手動で紐づけたゲスト購入やギフトは「マイライセンス」に表示されます。</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>請求・アカウントのチケットを作成</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>注文履歴</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>初回アクティベーションで開始</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>このブラウザーに最近の未紐付けゲスト注文が見つかりました</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>AnduinOS 2 Proのアクティベーションコードを引き換えて、最大7つのアクティブなデバイススロットをアンロックしてください。</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>デバイスの名前を変更</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>コードを再送信</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__ 秒後に再送信</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>サンドボックス</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>販売者</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6 桁のコードを送信</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>サーバー</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>コードの表示/非表示</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>問題が発生しました。もう一度お試しください。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>ステータス</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>このアクティベーションコードは、新しいアクティベーションにはもう使用できません。サポートによって置き換えられた場合は、上記の有効なコードを使用してください。</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>このブラウザーに最近のゲスト注文（__EMAIL__）が記録されています。購入時のメールに届く 6 桁のコードで確認するか、20 文字のアクティベーションコードを入力してください。</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>このライセンスは返金済みであり、新しいアクティベーションには使用できません。既存のローカルファイルには影響しません。</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>ギフトとして購入 — 無視</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>～まで</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>ライセンス保護のため、紐付け前に __EMAIL__ へ 6 桁の確認コードを送信します。</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>合計</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>取引</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>代わりに 20 文字のコードを使う</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>有効期限</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>確認して紐付ける</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>ゲスト注文の確認と紐付け</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>確認して注文を紐付ける</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>6 桁のコードでメールを確認すると、ライセンス、デバイス、公式サポートがこのアカウントに紐付けられます。</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Pro 特典を見る</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>仮想マシン</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>あなたのメールに一致する未紐付けのゲスト注文が見つかりました</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro のアクティベーションコードが発行され、__EMAIL__ 宛にメールで送信されました。再読み込み中...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro のアクティベーションコードが発行されました！リロード中...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>アクティブなデバイス __COUNT__ 台</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · メール記録なし</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>アクティブライセンス</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} アクティブ</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>アクティブなデバイス {0} 台</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0}スロット利用可能</value>
   </data>
-
 </root>

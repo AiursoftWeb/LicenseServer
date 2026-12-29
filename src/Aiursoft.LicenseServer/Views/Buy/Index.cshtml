@@ -112,6 +112,7 @@
          data-paddle-status-url="@Url.Action("OrderStatus", "Buy")"
          data-paddle-certificate-url="@Url.Action("Certificate", "Buy")"
          data-paddle-my-licenses-url="@Url.Action("Index", "MyLicenses")"
+         data-paddle-benefits-url="@Url.Action("Index", "Benefits")"
          data-paddle-auto-open="@(Model.AutoOpenCheckout ? "true" : "false")"
          data-i18n-polling-with-email="@Localizer["Payment received (__TX__). Issuing your activation code and emailing a copy to __EMAIL__. Refreshing or closing this page will not lose your code."]"
          data-i18n-polling-no-email="@Localizer["Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code."]"
@@ -121,16 +122,6 @@
          data-i18n-timeout-with-email="@Localizer["Payment (__TX__) completed, but confirmation is taking longer than expected. Once issued, your code will also be emailed to __EMAIL__, and refreshing will not lose it. You can retry checking now or contact support with this transaction ID."]"
          data-i18n-timeout-no-email="@Localizer["Payment (__TX__) completed, but confirmation is taking longer than expected. Please check your email inbox shortly, retry checking now, or contact support with this transaction ID."]"
          data-i18n-script-loading="@Localizer["Paddle checkout script is still loading. Please try again in a moment."]"
-         data-i18n-copy-code="@Localizer["Copy Code"]"
-         data-i18n-view-certificate="@Localizer["View Certificate"]"
-         data-i18n-copied="@Localizer["Copied!"]"
-         data-i18n-select-copy="@Localizer["Select & Ctrl+C"]"
-         data-i18n-email-sent="@Localizer["A copy has also been emailed to __EMAIL__."]"
-         data-i18n-email-recorded="@Localizer["Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above."]"
-         data-i18n-email-fallback="@Localizer["Please copy and save your activation code above."]"
-         data-i18n-bound-to-account="@Localizer["Linked to your Aiursoft account."]"
-         data-i18n-manage-guest="@Localizer["Link Code & Manage Devices"]"
-         data-i18n-manage-bound="@Localizer["Manage Devices & Support"]"
          data-i18n-retry-check="@Localizer["Check Again"]">
     </div>
 }
@@ -146,51 +137,6 @@
                 <button id="paddleFulfillmentRetryBtn" type="button" class="btn btn-sm btn-outline-dark d-none flex-shrink-0">
                     @Localizer["Check Again"]
                 </button>
-            </div>
-        </div>
-
-        <div id="paddleDeliveryResult" class="card border-success shadow-sm rounded-4 d-none mb-3 overflow-hidden">
-            <div class="card-header bg-success-subtle text-success py-3 px-4 d-flex align-items-center justify-content-between flex-wrap gap-2">
-                <div class="d-flex align-items-center gap-2">
-                    <i data-lucide="check-circle" style="width: 20px; height: 20px;"></i>
-                    <h4 class="mb-0 fw-semibold">@Localizer["Your AnduinOS 2 Pro Activation Code is Ready"]</h4>
-                </div>
-                <span id="paddleDeliveryTransactionBadge" class="badge bg-light text-dark border font-monospace" dir="ltr"></span>
-            </div>
-            <div class="card-body p-4">
-                <p class="text-muted mb-3">
-                    @Localizer["Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required."]
-                </p>
-                <div id="paddleDeliveryCodesList" class="d-flex flex-column gap-2 mb-3"></div>
-                <div class="alert alert-light border small mb-3">
-                    <div id="paddleDeliveryEmailStatus" class="alert-message"></div>
-                </div>
-                <div id="paddleDeliveryGuestNotice" class="alert alert-warning border-warning-subtle small d-none mb-3" role="status">
-                    <div class="alert-message d-flex align-items-start gap-2 mb-0">
-                        <i data-lucide="alert-triangle" class="flex-shrink-0 mt-1" style="width: 16px; height: 16px;"></i>
-                        <span>
-                            <strong>@Localizer["Save your activation code now."]</strong>
-                            @Localizer["Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets."]
-                        </span>
-                    </div>
-                </div>
-                <div class="d-flex flex-wrap gap-2">
-                    <a asp-controller="Benefits" asp-action="Index" class="btn btn-success rounded-3">
-                        <i class="align-middle me-1" data-lucide="sparkles"></i>
-                        @Localizer["Explore Your Pro Benefits"]
-                    </a>
-                    <a id="paddleDeliveryManageBtn" asp-controller="MyLicenses" asp-action="Index" asp-route-redeem="@(!Model.IsSignedIn ? "true" : null)" class="btn btn-primary rounded-3">
-                        <i class="align-middle me-1" data-lucide="laptop"></i>
-                        <span id="paddleDeliveryManageBtnLabel">@Localizer["Link Code & Manage Devices"]</span>
-                    </a>
-                    <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary rounded-3">
-                        <i class="align-middle me-1" data-lucide="download"></i>
-                        @Localizer["Download AnduinOS 2 ISO"]
-                    </a>
-                    <a href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary rounded-3">
-                        @Localizer["Installation Guide"]
-                    </a>
-                </div>
             </div>
         </div>
 

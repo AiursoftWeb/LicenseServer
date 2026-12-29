@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 yıllık süre ilk bilgisayarınızı etkinleştirdiğinizde başlar.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 Acil / yıl</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6 Haneli Doğrulama Kodu</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>İşlemler</value>
@@ -52,7 +55,7 @@
     <value>Bilgisayarınızda zaten etkinleştirdiniz mi veya misafir olarak mı satın aldınız? 20 karakterli etkinleştirme kodunuzu bu hesaba bağlamak için girin — cihaz hakkı tüketilmez ve etkin bilgisayarlarınız ile resmi destek hemen eşitlenir.</value>
   </data>
   <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>AnduinOS 2 Pro&apos;yu zaten satın aldınız veya bilgisayarınızda etkinleştirdiniz, ancak burada hiçbir şey görünmüyor mu?</value>
+    <value>AnduinOS 2 Pro'yu zaten satın aldınız veya bilgisayarınızda etkinleştirdiniz, ancak burada hiçbir şey görünmüyor mu?</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -67,9 +70,12 @@
     <value>Faturalama Ortağı</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
-    <value>AnduinOS 2 Pro&apos;yu Satın Al ($29)</value>
+    <value>AnduinOS 2 Pro'yu Satın Al ($29)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>O e-postaya artık erişemiyor musunuz?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>Etkinleştirme kodunuzu veya siparişinizi bulamıyor musunuz?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>Tekrar Kontrol Et</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Gelen kutunuzu (ve spam klasörünü) kontrol edin. Kod 10 dakika geçerlidir.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Tamamlandı</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bu misafir satın alımını, etkinleştirilen bilgisayarları ve resmi desteği hesabınıza bağlamak için aşağıdan onaylayın.</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>Faturalandırma desteğiyle iletişime geçin</value>
@@ -130,13 +145,16 @@
     <value>Süresi Doldu</value>
   </data>
   <data name="Explore AnduinOS 2 Pro" xml:space="preserve">
-    <value>AnduinOS 2 Pro&apos;yu Keşfet</value>
+    <value>AnduinOS 2 Pro'yu Keşfet</value>
   </data>
   <data name="Explore AnduinOS Pro" xml:space="preserve">
-    <value>AnduinOS Pro&apos;yu Keşfet</value>
+    <value>AnduinOS Pro'yu Keşfet</value>
   </data>
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>20 karakterli kodunuzu satın alma onay e-postanızda bulabilirsiniz.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Güvenlik için, sahipliği e-posta veya 20 karakterli etkinleştirme kodunuzla doğrulayana kadar yalnızca maskelenmiş ayrıntıları gösteririz.</value>
   </data>
   <data name="Get Help" xml:space="preserve">
     <value>Yardım Al</value>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Mevcut Etkinleştirme Kodunu Bağla</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Siparişi Hesabıma Bağla</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Misafir Siparişinizi Bağlayın</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodlarınızı yönetin, sertifikaları yazdırın ve her lisansa bağlı bilgisayarları düzenleyin.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>PayPal e-postasıyla eşleşti</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Cihazlarım ve Lisanslarım</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>Henüz Sipariş Yok</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Bu siparişte kayıtlı e-posta yok. Bağlamak için 20 karakterli kodunuzu girin veya fatura desteğiyle iletişime geçin.</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>Aktif Değil</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Henüz Aktif Değil</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Bana ait değil — tarayıcıdan temizle</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Resmî Destek</value>
@@ -211,10 +244,13 @@
     <value>Resmî Destek Planı</value>
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
-    <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox&apos;a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
+    <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox'a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Oturum açıkken yapılan çevrimiçi satın alımlar burada görünür. Elle bağlanan misafir alımları veya hediyeler Lisanslarım bölümünde yer alır.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Fatura ve Hesap talebi aç</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Sipariş Geçmişi</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>İlk Etkinleştirmede Başlar</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Bu tarayıcıda yakın tarihli bağlantısız bir misafir sipariş bulundu</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodu kullanarak en fazla 7 aktif cihaz yuvasını kilidini açın.</value>
   </data>
@@ -280,13 +319,19 @@
     <value>Cihazı Kaldır</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Bir cihazın kaldırılması, başka bir bilgisayar için 1 cihaz slotunu anında boşaltır. Kaldırılan PC&apos;deki dosyalarınız ve işletim sisteminiz asla kilitlenmez veya silinmez.</value>
+    <value>Bir cihazın kaldırılması, başka bir bilgisayar için 1 cihaz slotunu anında boşaltır. Kaldırılan PC'deki dosyalarınız ve işletim sisteminiz asla kilitlenmez veya silinmez.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Yeniden Adlandır</value>
   </data>
   <data name="Rename device" xml:space="preserve">
     <value>Cihazı Yeniden Adlandır</value>
+  </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Kodu Tekrar Gönder</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__ sn içinde tekrar gönder</value>
   </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Satıcı</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6 Haneli Kod Gönder</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Sunucu</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Tam kodu göster veya gizle</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Bir şeyler ters gitti. Lütfen tekrar deneyin.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Durum</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Bu etkinleştirme kodu artık yeni etkinleştirmeler için geçerli değildir. Destek tarafından değiştirildiyse, lütfen yukarıdaki etkin kodunuzu kullanın.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Bu tarayıcı yakın tarihli bir misafir siparişi (__EMAIL__) hatırlıyor. Bu satın alma e-postasına gönderilen 6 haneli kodla doğrulayın veya 20 karakterli etkinleştirme kodunuzu girin.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Bu lisans iade edilmiş olup yeni etkinleştirmeler için artık kullanılamaz. Mevcut yerel dosyalarınız asla etkilenmez.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Hediyeydi — yok say</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Bitiş</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Lisansınızı korumak için bu siparişi bağlamadan önce __EMAIL__ adresine 6 haneli bir doğrulama kodu göndereceğiz.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Toplam</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>İşlem</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Bunun Yerine 20 Karakterli Kod Kullan</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik süresi</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Doğrula ve Bağla</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Misafir Siparişi Doğrula ve Bağla</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Doğrula ve Siparişi Bağla</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Lisanslarınızı, etkinleştirilen bilgisayarlarınızı ve resmi desteğinizi bu hesaba bağlamak için e-postanızı 6 haneli kodla doğrulayın.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Pro Avantajlarını Gör</value>
@@ -346,16 +421,28 @@
     <value>Desteği Görüntüle</value>
   </data>
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>Resmî Orijinallik Sertifikası&apos;nı görüntüle veya yazdır</value>
+    <value>Resmî Orijinallik Sertifikası'nı görüntüle veya yazdır</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Sanal Makine</value>
+  </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>E-postanızla eşleşen bağlantısız misafir siparişler bulduk</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu ve __EMAIL__ adresine e-posta ile gönderildi! Yenileniyor...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro etkinleştirme kodunuz oluşturuldu! Yenileniyor...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ etkin cihaz</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Kayıtlı e-posta yok</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>aktif lisans(lar)</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} aktif</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} etkin cihaz</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slot kullanılabilir</value>
   </data>
-
 </root>

@@ -292,5 +292,31 @@ public class OrderEmailServiceTests
         Assert.AreEqual("Your AnduinOS 2 Pro Activation Code", enEmail.Subject);
         Assert.Contains("lang=\"en-US\" dir=\"ltr\"", enEmail.HtmlBody);
         Assert.Contains("Order Summary", enEmail.HtmlBody);
+
+        // 6. Guest order with signed emailClaimToken embeds ?emailClaim={orderId}.{token} and localized note
+        const string signedToken = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef";
+        var guestSignedEmail = OrderEmailService.BuildFulfillmentEmail(
+            MakeOrder("fr-FR"),
+            codes,
+            "https://licenses.anduinos.com",
+            localizer,
+            emailClaimToken: signedToken);
+        Assert.Contains($"https://licenses.anduinos.com/MyLicenses?emailClaim=99.{signedToken}", guestSignedEmail.HtmlBody);
+        Assert.Contains($"https://licenses.anduinos.com/MyLicenses?emailClaim=99.{signedToken}", guestSignedEmail.TextBody);
+        Assert.Contains("Acheté sans connexion", guestSignedEmail.TextBody);
+
+        // 7. Localized 6-digit OTP emails render cleanly (including ar-SA RTL with dir="ltr" code)
+        var zhOtp = OrderEmailService.BuildOrderClaimOtpEmail(
+            "buyer@example.com", "482910", "anduinos-pro-2", new DateTime(2026, 12, 24, 0, 0, 0, DateTimeKind.Utc), "zh-CN", isSandbox: false, localizer);
+        Assert.AreEqual("您的订单验证码", zhOtp.Subject);
+        Assert.Contains("482910", zhOtp.HtmlBody);
+        Assert.Contains("10 分钟", zhOtp.HtmlBody);
+
+        var arOtp = OrderEmailService.BuildOrderClaimOtpEmail(
+            "buyer@example.com", "739201", "anduinos-pro-2", new DateTime(2026, 12, 24, 0, 0, 0, DateTimeKind.Utc), "ar-SA", isSandbox: false, localizer);
+        Assert.Contains("lang=\"ar-SA\" dir=\"rtl\"", arOtp.HtmlBody);
+        Assert.Contains("border-right:4px solid #175cd3", arOtp.HtmlBody);
+        Assert.Contains("dir=\"ltr\"", arOtp.HtmlBody);
+        Assert.Contains("739201", arOtp.HtmlBody);
     }
 }

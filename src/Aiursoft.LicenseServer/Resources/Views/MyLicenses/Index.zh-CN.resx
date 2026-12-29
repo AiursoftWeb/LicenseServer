@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>365 天支持期将在您激活第一台电脑时才开始计时。</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 紧急 / 年</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6 位验证码</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>购买 AnduinOS 2 Pro（29 美元）</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>无法再访问该邮箱？</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>找不到激活码或订单？</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>立即重试查询</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>请查收收件箱（及垃圾邮件文件夹），验证码 10 分钟内有效。</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>已完成</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>请在下方确认，将此游客订单及其已激活电脑和官方支持关联至当前登录账号。</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>联系账单支持</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>你可以在购买确认邮件中找到 20 位激活码。</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>为保障安全，在通过邮箱或 20 位激活码完成所有权验证前，仅显示脱敏订单信息。</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>获取帮助</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>关联已有激活码</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>关联订单到我的账号</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>关联您的游客订单</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>管理您的 AnduinOS 2 Pro 激活码，打印证书，并整理与每个许可证关联的计算机。</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>通过 PayPal 邮箱匹配</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>我的设备与许可证</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>暂无订单</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>此订单未记录电子邮箱，请输入 20 位激活码或联系账单支持。</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>未激活</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>尚未激活</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>不是我的 — 清除本机记录</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>官方支持</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>登录后完成的线上订单会显示在这里。手动关联的免登录订单或获赠的许可证显示在「我的许可证」中。</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>提交账单与账户工单</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>订单历史</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次激活后自动生效</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>在此浏览器发现近期未关联的游客订单</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>兑换 AnduinOS 2 Pro 激活码，以解锁最多 7 个活动设备槽位。</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>重命名设备</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>重新发送验证码</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__ 秒后可重发</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>沙盒</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>卖家</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>发送 6 位验证码</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>服务器</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>显示或隐藏完整代码</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>操作失败，请稍后重试。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>该激活码已无法用于新的激活。如果它已被技术支持替换，请使用上方显示的当前有效激活码。</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>此浏览器记录了一笔近期未关联订单（__EMAIL__）。请向结账邮箱发送 6 位验证码完成验证，或直接输入 20 位激活码。</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>此许可证已退款，无法再用于新的激活。您现有的本地文件不会受到任何影响。</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>这是送给朋友的礼物，忽略</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>有效期至</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>为保护您的许可证，关联此订单前，我们将向 __EMAIL__ 发送 6 位验证码。</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>总计</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>交易</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>改用 20 位激活码关联</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>有效期至</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>验证并关联</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>验证并关联游客订单</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>验证并关联订单</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>通过 6 位邮箱验证码快速核验后，即可将许可证、已激活电脑和官方支持一键关联到当前账号。</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>查看专业版权益</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>虚拟机</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>发现与您邮箱匹配的未关联游客订单</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发并同步发送至 __EMAIL__！正在刷新页面…</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>您的 AnduinOS 2 Pro 激活码已签发！正在刷新页面…</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ 台已激活设备</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · 未记录邮箱</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>有效许可证</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} 个设备已激活</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>{0} 台已激活设备</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>剩余 {0} 个设备名额</value>
   </data>
-
 </root>

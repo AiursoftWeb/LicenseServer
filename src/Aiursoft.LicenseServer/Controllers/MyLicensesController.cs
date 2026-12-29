@@ -17,6 +17,32 @@ using Microsoft.Extensions.Options;
 
 namespace Aiursoft.LicenseServer.Controllers;
 
+public sealed class InspectLocalHintsRequest
+{
+    public LocalOrderHintInput[]? Hints { get; set; }
+}
+
+public sealed class SendClaimOtpRequest
+{
+    public int OrderId { get; set; }
+
+    public string? ClaimToken { get; set; }
+
+    public string? UiLocale { get; set; }
+}
+
+public sealed class VerifyClaimOtpRequest
+{
+    public int OrderId { get; set; }
+
+    public string? OtpCode { get; set; }
+}
+
+public sealed class DismissOrderClaimRequest
+{
+    public int OrderId { get; set; }
+}
+
 [Authorize]
 [LimitPerMin]
 public class MyLicensesController(
@@ -26,6 +52,7 @@ public class MyLicensesController(
     LicenseManagementService licenseService,
     IPaddleSettingsProvider paddleSettingsProvider,
     PaddleWebhookService paddleWebhookService,
+    GuestOrderClaimService guestOrderClaimService,
     IOptions<LicensePoolOptions> poolOptions,
     IStringLocalizer<MyLicensesController> localizer) : Controller
 {
@@ -37,7 +64,11 @@ public class MyLicensesController(
         CascadedLinksOrder = 2,
         LinkText = "My Devices & Licenses",
         LinkOrder = 1)]
-    public async Task<IActionResult> Index(bool buy = false, bool redeem = false, CancellationToken cancellationToken = default)
+    public async Task<IActionResult> Index(
+        bool buy = false,
+        bool redeem = false,
+        string? emailClaim = null,
+        CancellationToken cancellationToken = default)
     {
         var user = await userManager.GetUserAsync(User);
         if (user == null)
@@ -67,6 +98,41 @@ public class MyLicensesController(
             ? PaddleWebhookService.ComputeUserBindToken(user.Id, paddle.WebhookSecret)
             : null;
 
+        var statusMessage = TempData["StatusMessage"] as string;
+        var errorMessage = TempData["ErrorMessage"] as string;
+
+        // Strictly read-only on GET: never bind on GET to prevent email link-scanner / CSRF consumption.
+        PendingEmailClaimInfo? pendingEmailClaim = null;
+        if (!string.IsNullOrWhiteSpace(emailClaim))
+        {
+            var inspectResult = await guestOrderClaimService.InspectEmailClaimLinkAsync(
+                user, emailClaim, canUseSandboxCheckout, cancellationToken);
+            if (inspectResult.Status == EmailClaimInspectStatus.Valid)
+            {
+                pendingEmailClaim = inspectResult.Claim;
+            }
+            else if (inspectResult.Status == EmailClaimInspectStatus.AlreadyBoundToCurrentUser)
+            {
+                statusMessage ??= localizer["This order is already linked to your account."].Value;
+            }
+            else
+            {
+                errorMessage ??= localizer["This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support."].Value;
+            }
+        }
+
+        var emailMatchedClaims = await guestOrderClaimService.FindEmailMatchedUnclaimedOrdersAsync(
+            user, canUseSandboxCheckout, cancellationToken);
+        var autoOpenCheckout = buy && checkoutEnabled;
+        var autoOpenRedeem = redeem && !buy && pendingEmailClaim == null && statusMessage == null && errorMessage == null;
+        var autoOpenClaimModal = emailMatchedClaims.Count > 0 &&
+                                 licenses.Count == 0 &&
+                                 pendingEmailClaim == null &&
+                                 !autoOpenCheckout &&
+                                 !autoOpenRedeem &&
+                                 string.IsNullOrWhiteSpace(statusMessage) &&
+                                 string.IsNullOrWhiteSpace(errorMessage);
+
         var model = new IndexViewModel
         {
             Licenses = licenses,
@@ -81,12 +147,214 @@ public class MyLicensesController(
             CurrentUserId = checkoutEnabled ? user.Id : null,
             CurrentUserBindToken = bindToken,
             CurrentUserEmail = user.Email,
-            AutoOpenCheckout = buy && checkoutEnabled,
-            AutoOpenRedeem = redeem && !buy && TempData["StatusMessage"] == null && TempData["ErrorMessage"] == null,
-            StatusMessage = TempData["StatusMessage"] as string,
-            ErrorMessage = TempData["ErrorMessage"] as string
+            AutoOpenCheckout = autoOpenCheckout,
+            AutoOpenRedeem = autoOpenRedeem,
+            EmailMatchedClaims = emailMatchedClaims,
+            PendingEmailClaim = pendingEmailClaim,
+            AutoOpenClaimModal = autoOpenClaimModal,
+            StatusMessage = statusMessage,
+            ErrorMessage = errorMessage
         };
         return this.StackView(model);
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> InspectLocalHints(
+        [FromBody] InspectLocalHintsRequest? request,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Unauthorized();
+        }
+
+        var includeSandbox = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var result = await guestOrderClaimService.InspectLocalHintsAsync(
+            user, request?.Hints, includeSandbox, cancellationToken);
+
+        return Json(new
+        {
+            hints = result.Hints.Select(h => new
+            {
+                orderId = h.OrderId,
+                transactionId = h.TransactionId,
+                productName = DevicePresentationHelper.GetEditionDisplayName(h.ProductEdition),
+                quantity = h.Quantity,
+                orderDate = h.CreatedAtUtc.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture),
+                maskedEmail = h.MaskedEmail,
+                hasCheckoutEmail = h.HasCheckoutEmail,
+                isSandbox = h.IsSandbox,
+                activeDeviceCount = h.ActiveDeviceCount,
+                alreadyMatchedByUserEmail = h.AlreadyMatchedByUserEmail
+            }),
+            staleTransactionIds = result.StaleTransactionIds
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> SendClaimOtp(
+        [FromBody] SendClaimOtpRequest? request,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Unauthorized();
+        }
+
+        if (request == null || request.OrderId <= 0)
+        {
+            return BadRequest(new { success = false, message = localizer["We couldn't find that unlinked order."].Value });
+        }
+
+        var includeSandbox = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var effectiveLocale = !string.IsNullOrWhiteSpace(request.UiLocale)
+            ? request.UiLocale
+            : CultureInfo.CurrentUICulture.Name;
+        var result = await guestOrderClaimService.SendClaimOtpAsync(
+            user: user,
+            orderId: request.OrderId,
+            claimToken: request.ClaimToken,
+            uiLocale: effectiveLocale,
+            includeSandbox: includeSandbox,
+            cancellationToken: cancellationToken);
+
+        var message = result.Status switch
+        {
+            ClaimOperationStatus.OtpSent => localizer["A 6-digit verification code has been sent to {0}. Enter it below to link this order.", result.MaskedEmail ?? string.Empty].Value,
+            ClaimOperationStatus.CooldownActive => localizer["Please wait {0} seconds before requesting another verification code.", result.RetryAfterSeconds ?? 60].Value,
+            ClaimOperationStatus.RateLimitExceeded => localizer["Too many verification code requests. Please try again later or enter your 20-character activation code."].Value,
+            ClaimOperationStatus.NoEmailAvailable => localizer["No email address is recorded on this order. Please enter your 20-character activation code or contact billing support."].Value,
+            ClaimOperationStatus.EmailDeliveryFailed => localizer["We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support."].Value,
+            _ => localizer["We couldn't find that unlinked order."].Value
+        };
+
+        return Json(new
+        {
+            success = result.Success,
+            status = result.Status.ToString(),
+            maskedEmail = result.MaskedEmail,
+            retryAfterSeconds = result.RetryAfterSeconds,
+            message
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> VerifyClaimOtp(
+        [FromBody] VerifyClaimOtpRequest? request,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Unauthorized();
+        }
+
+        if (request == null || request.OrderId <= 0)
+        {
+            return BadRequest(new { success = false, message = localizer["We couldn't find that unlinked order."].Value });
+        }
+
+        var includeSandbox = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var result = await guestOrderClaimService.VerifyClaimOtpAndBindAsync(
+            user: user,
+            orderId: request.OrderId,
+            rawOtpCode: request.OtpCode,
+            ipAddress: ip,
+            includeSandbox: includeSandbox,
+            cancellationToken: cancellationToken);
+
+        var message = result.Status switch
+        {
+            ClaimOperationStatus.Bound => localizer["Order linked to your account. Your licenses, activated computers, and official support are now synced."].Value,
+            ClaimOperationStatus.AlreadyBoundToCurrentUser => localizer["This order is already linked to your account."].Value,
+            ClaimOperationStatus.AlreadyBoundToAnotherAccount => localizer["This order is already linked to another account."].Value,
+            ClaimOperationStatus.InvalidOtpFormat => localizer["Please enter the 6-digit verification code from your email."].Value,
+            ClaimOperationStatus.NoActiveChallenge => localizer["Please request a verification code first."].Value,
+            ClaimOperationStatus.OtpExpired => localizer["This verification code has expired. Please request a new code."].Value,
+            ClaimOperationStatus.OtpLocked => localizer["Too many incorrect attempts. Please request a new verification code."].Value,
+            ClaimOperationStatus.InvalidOtp => localizer["Incorrect verification code. You have {0} attempts remaining.", result.AttemptsRemaining ?? 0].Value,
+            _ => localizer["We couldn't find that unlinked order."].Value
+        };
+
+        if (result.Success)
+        {
+            TempData["StatusMessage"] = message;
+        }
+
+        return Json(new
+        {
+            success = result.Success,
+            status = result.Status.ToString(),
+            attemptsRemaining = result.AttemptsRemaining,
+            message
+        });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> DismissOrderClaim(
+        [FromBody] DismissOrderClaimRequest? request,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Unauthorized();
+        }
+
+        if (request == null || request.OrderId <= 0)
+        {
+            return BadRequest(new { success = false });
+        }
+
+        var includeSandbox = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var result = await guestOrderClaimService.DismissOrderClaimAsync(user, request.OrderId, includeSandbox, cancellationToken);
+        return Json(new { success = result.Success });
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> ClaimByEmailToken(
+        int orderId,
+        string? token,
+        CancellationToken cancellationToken)
+    {
+        var user = await userManager.GetUserAsync(User);
+        if (user == null)
+        {
+            return Challenge();
+        }
+
+        var includeSandbox = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanIssueLicenses)).Succeeded;
+        var ip = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+        var result = await guestOrderClaimService.ClaimByEmailTokenAsync(
+            user: user,
+            orderId: orderId,
+            rawToken: token,
+            ipAddress: ip,
+            includeSandbox: includeSandbox,
+            cancellationToken: cancellationToken);
+
+        if (result.Success)
+        {
+            TempData["StatusMessage"] = result.Status == ClaimOperationStatus.AlreadyBoundToCurrentUser
+                ? localizer["This order is already linked to your account."].Value
+                : localizer["Order linked to your account. Your licenses, activated computers, and official support are now synced."].Value;
+        }
+        else
+        {
+            TempData["ErrorMessage"] = result.Status == ClaimOperationStatus.AlreadyBoundToAnotherAccount
+                ? localizer["This order is already linked to another account."].Value
+                : localizer["This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support."].Value;
+        }
+
+        return RedirectToAction(nameof(Index));
     }
 
     [HttpGet]

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>1 jaar vanaf aankoopdatum</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,8 +38,8 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>AnduinOS 2 ISO downloaden</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
-    <value>Voer deze code in tijdens de installatie of in de ingebouwde activatietool van AnduinOS. Geldig voor maximaal 7 actieve pc&apos;s voor één individuele gebruiker binnen de AnduinOS 2.x-reeks.</value>
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+    <value>Voer deze code in tijdens de installatie of in de ingebouwde activatietool van AnduinOS. Geldig voor maximaal 7 actieve pc's voor één individuele gebruiker binnen de AnduinOS 2.x-reeks.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
     <value>Ontdek uw Pro-voordelen</value>
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Sandbox-test] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Je verificatiecode voor de bestelling</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Verifieer je gastbestelling</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Voer deze 6-cijferige verificatiecode in bij AnduinOS License Center om je bestelling, geactiveerde computers en officiële ondersteuning aan je account te koppelen.</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Deze code verloopt over 10 minuten en kan slechts één keer worden gebruikt.</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Als je deze code niet hebt aangevraagd (bijvoorbeeld op een gedeelde of geleende computer), kun je deze e-mail veilig negeren — je licentie blijft beschermd.</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Besteldatum</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Gekocht zonder in te loggen? Klik na het inloggen in het licentieportaal op de link hierboven (of voer je activeringscode van 20 tekens in) om apparaten te beheren en officiële ondersteuning te gebruiken.</value>
+  </data>
 </root>

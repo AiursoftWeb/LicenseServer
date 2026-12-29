@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1 year from purchase" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1 year from purchase" xml:space="preserve">
     <value>खरीद से 1 वर्ष</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -39,7 +38,7 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>AnduinOS 2 ISO डाउनलोड करें</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>सेटअप के दौरान या AnduinOS के अंतर्निहित सक्रियण टूल में यह कोड दर्ज करें। यह AnduinOS 2.x श्रृंखला पर एक व्यक्तिगत उपयोगकर्ता के लिए अधिकतम 7 सक्रिय PC को कवर करता है।</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
@@ -129,5 +128,25 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[सैंडबॉक्स परीक्षण] {0}</value>
   </data>
-
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>आपका ऑर्डर सत्यापन कोड</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>अपना गेस्ट ऑर्डर सत्यापित करें</value>
+  </data>
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>अपने ऑर्डर, सक्रिय कंप्यूटर और आधिकारिक सहायता को अपने खाते से जोड़ने के लिए AnduinOS License Center में यह 6-अंकीय सत्यापन कोड दर्ज करें।</value>
+  </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>यह कोड 10 मिनट में समाप्त हो जाता है और केवल एक बार उपयोग किया जा सकता है।</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>यदि आपने यह कोड अनुरोधित नहीं किया है (उदाहरण के लिए किसी साझा या उधार के कंप्यूटर पर), तो आप इस ईमेल को सुरक्षित रूप से अनदेखा कर सकते हैं — आपका लाइसेंस सुरक्षित रहेगा।</value>
+  </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>ऑर्डर दिनांक</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>साइन इन किए बिना खरीदारी की? लाइसेंस पोर्टल में साइन इन करने के बाद ऊपर दिए लिंक पर क्लिक करें (या अपना 20-अक्षर का सक्रियण कोड दर्ज करें) ताकि आप डिवाइस प्रबंधन और आधिकारिक सहायता का उपयोग कर सकें।</value>
+  </data>
 </root>

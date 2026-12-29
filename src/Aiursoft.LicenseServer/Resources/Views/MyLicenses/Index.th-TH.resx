@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
+  <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>ระยะเวลา 1 ปีจะเริ่มนับเมื่อคุณเปิดใช้งานพีซีเครื่องแรก</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 ระดับด่วน / ปี</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>รหัสยืนยัน 6 หลัก</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>การดำเนินการ</value>
@@ -69,7 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>ซื้อ AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>ไม่สามารถเข้าถึงอีเมลนั้นได้แล้วหรือไม่?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
     <value>หารหัสเปิดใช้งานหรือคำสั่งซื้อไม่พบใช่ไหม?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -84,8 +90,17 @@
   <data name="Check Again" xml:space="preserve">
     <value>ตรวจสอบอีกครั้ง</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>ตรวจสอบกล่องจดหมาย (และโฟลเดอร์สแปม) รหัสหมดอายุใน 10 นาที</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>ปิด</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>เสร็จสิ้น</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>ยืนยันด้านล่างเพื่อผูกการสั่งซื้อนี้ คอมพิวเตอร์ที่เปิดใช้งาน และฝ่ายสนับสนุนอย่างเป็นทางการกับบัญชีของคุณ</value>
   </data>
   <data name="Contact billing support" xml:space="preserve">
     <value>ติดต่อฝ่ายสนับสนุนด้านการชำระเงิน</value>
@@ -138,6 +153,9 @@
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>ค้นหารหัส 20 ตัวอักษรได้ในอีเมลยืนยันการสั่งซื้อของคุณ</value>
   </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>เพื่อความปลอดภัย เราจะแสดงรายละเอียดแบบปิดบังจนกว่าคุณจะยืนยันความเป็นเจ้าของผ่านอีเมลหรือรหัสเปิดใช้งาน 20 หลัก</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>ขอความช่วยเหลือ</value>
   </data>
@@ -177,8 +195,17 @@
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
   </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>ผูกคำสั่งซื้อกับบัญชีของฉัน</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>ผูกคำสั่งซื้อแบบผู้เยี่ยมชมของคุณ</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>จัดการรหัสการเปิดใช้งาน AnduinOS 2 Pro พิมพ์ใบรับรอง และจัดระเบียบคอมพิวเตอร์ที่เชื่อมโยงกับแต่ละใบอนุญาต</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>ตรงกับอีเมล PayPal</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>อุปกรณ์และใบอนุญาตของฉัน</value>
@@ -198,11 +225,17 @@
   <data name="No Orders Yet" xml:space="preserve">
     <value>ยังไม่มีคำสั่งซื้อ</value>
   </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>ไม่มีอีเมลที่บันทึกไว้ในคำสั่งซื้อนี้ กรอกรหัส 20 หลักหรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงินเพื่อผูกบัญชี</value>
+  </data>
   <data name="Not Active" xml:space="preserve">
     <value>ไม่ได้เปิดใช้งาน</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>ยังไม่ได้เปิดใช้งาน</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>ไม่ใช่ของฉัน — ล้างออกจากเบราว์เซอร์นี้</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>การสนับสนุนอย่างเป็นทางการ</value>
@@ -215,6 +248,9 @@
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>คำสั่งซื้อออนไลน์ที่ทำขณะเข้าสู่ระบบจะแสดงที่นี่ คำสั่งซื้อแบบผู้เยี่ยมชมที่เชื่อมโยงด้วยตนเองหรือได้รับเป็นของขวัญจะอยู่ในสิทธิ์การใช้งานของฉัน</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>เปิดตั๋วการเรียกเก็บเงินและบัญชี</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>ประวัติการสั่งซื้อ</value>
@@ -267,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>พร้อมเมื่อเปิดใช้งานครั้งแรก</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>พบคำสั่งซื้อแบบผู้เยี่ยมชมล่าสุดที่ยังไม่ได้ผูกในเบราว์เซอร์นี้</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>ใช้รหัสเปิดใช้งาน AnduinOS 2 Pro เพื่อปลดล็อกช่องอุปกรณ์ที่ใช้งานอยู่ได้สูงสุด 7 เครื่อง</value>
   </data>
@@ -288,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>เปลี่ยนชื่ออุปกรณ์</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>ส่งรหัสอีกครั้ง</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>ส่งอีกครั้งใน __SECONDS__ วิ</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>แซนด์บ็อกซ์</value>
   </data>
@@ -303,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>ผู้ขาย</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>ส่งรหัส 6 หลัก</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>เซิร์ฟเวอร์</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>แสดงหรือซ่อนโค้ดเต็ม</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
@@ -324,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>รหัสเปิดใช้งานนี้ไม่สามารถใช้เปิดใช้งานใหม่ได้อีกต่อไป หากฝ่ายสนับสนุนได้เปลี่ยนรหัสให้แล้ว กรุณาใช้รหัสที่ใช้งานอยู่ด้านบน</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>เบราว์เซอร์นี้จำคำสั่งซื้อแบบผู้เยี่ยมชมล่าสุด (__EMAIL__) กรุณายืนยันความเป็นเจ้าของด้วยรหัส 6 หลักที่ส่งไปยังอีเมลสั่งซื้อนั้น หรือกรอกรหัส 20 หลัก</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>ไลเซนส์นี้ได้รับเงินคืนแล้วและไม่สามารถใช้สำหรับการเปิดใช้งานใหม่ได้อีกต่อไป ไฟล์ในเครื่องของคุณที่มีอยู่เดิมจะไม่ได้รับผลกระทบอย่างแน่นอน</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>นี่เป็นของขวัญ — ละเว้น</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>ถึง</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>เพื่อความปลอดภัยของไลเซนส์ เราจะส่งรหัสยืนยัน 6 หลักไปยัง __EMAIL__ ก่อนผูกคำสั่งซื้อนี้</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>รวม</value>
@@ -336,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>ธุรกรรม</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>ใช้รหัส 20 หลักแทน</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>ใช้ได้ถึง</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>ยืนยันและผูก</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>ยืนยันและผูกคำสั่งซื้อแบบผู้เยี่ยมชม</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>ยืนยันและผูกคำสั่งซื้อ</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>ยืนยันอีเมลด้วยรหัส 6 หลักเพื่อผูกไลเซนส์ คอมพิวเตอร์ที่เปิดใช้งาน และฝ่ายสนับสนุนอย่างเป็นทางการกับบัญชีนี้</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>ดูสิทธิประโยชน์ Pro</value>
@@ -351,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>เครื่องเสมือน</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>เราพบคำสั่งซื้อแบบผู้เยี่ยมชมที่ตรงกับอีเมลของคุณ</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณออกแล้วและถูกส่งไปที่ __EMAIL__! กำลังโหลดใหม่...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>รหัสเปิดใช้งาน AnduinOS 2 Pro ของคุณได้ถูกออกแล้ว! กำลังโหลดใหม่...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>อุปกรณ์ที่ใช้งานอยู่ __COUNT__ เครื่อง</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · ไม่มีอีเมลที่บันทึกไว้</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>ใบอนุญาตใช้งาน (s)</value>
@@ -381,8 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} ใช้งานอยู่</value>
   </data>
+  <data name="{0} active device(s)" xml:space="preserve">
+    <value>อุปกรณ์ที่ใช้งานอยู่ {0} เครื่อง</value>
+  </data>
   <data name="{0} slots available" xml:space="preserve">
     <value>มี {0} ช่องว่างพร้อมใช้งาน</value>
   </data>
-
 </root>

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>En 6-cifret bekræftelseskode er sendt til {0}. Indtast den nedenfor for at tilknytte ordren.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>Aktiveringskoden er knyttet til din konto. Dine enheder og officielle support er nu synkroniseret.</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Enhed fjernet. Der er nu et ledigt slot til en anden computer.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Forkert bekræftelseskode. Du har {0} forsøg tilbage.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Der er ikke registreret nogen e-mailadresse på denne ordre. Indtast din aktiveringskode på 20 tegn, eller kontakt faktureringssupport.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Ordren er tilknyttet din konto. Dine licenser, aktiverede computere og officielle support er nu synkroniseret.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Indtast en gyldig aktiveringskode på 20 tegn (for eksempel XXXXX-XXXXX-XXXXX-XXXXX).</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Indtast den 6-cifrede bekræftelseskode fra din e-mail.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Anmod om en bekræftelseskode først.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Vent venligst {0} sekunder, før du anmoder om en ny bekræftelseskode.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Preview-koder kan kun indtastes direkte under AnduinOS-installationen eller i Om AnduinOS, og kan ikke knyttes til en konto.</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Denne aktiveringskode er ikke længere gyldig.</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Denne ordre er allerede tilknyttet en anden konto.</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>Denne ordre er allerede tilknyttet din konto.</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Dette ordrelink er ugyldigt, udløbet eller allerede brugt. Du kan stadig tilknytte din aktiveringskode på 20 tegn eller kontakte faktureringssupport.</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>Denne bekræftelseskode er udløbet. Anmod om en ny kode.</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>For mange forkerte forsøg. Anmod om en ny bekræftelseskode.</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>For mange anmodninger om bekræftelseskoder. Prøv igen senere, eller indtast din aktiveringskode på 20 tegn.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Vi kunne ikke finde den aktiveringskode. Tjek venligst for stavefejl og prøv igen.</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>Vi kunne ikke finde den utilknyttede ordre.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>Vi kunne ikke tilknytte den aktiveringskode. Prøv igen.</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>Vi kunne ikke fjerne den enhed. Den er muligvis allerede blevet fjernet.</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Vi kunne ikke sende bekræftelsesmailen lige nu. Prøv igen om lidt, indtast din aktiveringskode på 20 tegn, eller kontakt faktureringssupport.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>Vi kunne ikke opdatere enhedens navn. Prøv venligst igen.</value>
   </data>
-
 </root>

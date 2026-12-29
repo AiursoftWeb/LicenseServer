@@ -154,6 +154,29 @@ public class OidcAccountSynchronizerTests : TestBase
         Assert.IsTrue(result.Succeeded);
     }
 
+    [TestMethod]
+    public async Task UnverifiedOidcEmailSetsEmailConfirmedFalse()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var userManager = scope.ServiceProvider.GetRequiredService<UserManager<User>>();
+        var synchronizer = scope.ServiceProvider.GetRequiredService<OidcAccountSynchronizer>();
+        var suffix = Guid.NewGuid().ToString("N");
+
+        var result = await synchronizer.SynchronizeAsync(new OidcUserProfile(
+            LoginProvider: "OpenIdConnect",
+            ProviderKey: $"unverified-sub-{suffix}",
+            UserName: $"unverified-{suffix}",
+            DisplayName: "Unverified User",
+            Email: $"unverified-{suffix}@example.com",
+            Roles: new HashSet<string>(),
+            EmailVerified: false));
+
+        Assert.IsTrue(result.Succeeded);
+        var created = await userManager.FindByLoginAsync("OpenIdConnect", $"unverified-sub-{suffix}");
+        Assert.IsNotNull(created);
+        Assert.IsFalse(created.EmailConfirmed);
+    }
+
     private static User CreateUser(string userName, string displayName, string email)
     {
         var user = Activator.CreateInstance<User>();

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>6 桁の確認コードを {0} に送信しました。下に入力して注文を紐付けてください。</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
     <value>アクティベーションコードをアカウントに紐づけました。デバイスと公式サポートが同期されました。</value>
   </data>
   <data name="Device name updated." xml:space="preserve">
@@ -27,8 +30,26 @@
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>デバイスを削除しました。別のコンピューター用の1つのスロットが利用可能になりました。</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>確認コードが正しくありません。残り {0} 回お試しいただけます。</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>この注文にはメールアドレスが記録されていません。20 文字のアクティベーションコードを入力するか、請求サポートにお問い合わせください。</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>注文がアカウントに紐付けられました。ライセンス、デバイス、公式サポートが同期されました。</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>有効な20文字のアクティベーションコードを入力してください（例：XXXXX-XXXXX-XXXXX-XXXXX）。</value>
+  </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>メールで届いた 6 桁の確認コードを入力してください。</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>先に確認コードをリクエストしてください。</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>新しい確認コードをリクエストする前に {0} 秒お待ちください。</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>プレビューコードは、AnduinOS のセットアップ中または「AnduinOS について」画面で直接入力するだけで、アカウントに紐付けられません。</value>
@@ -48,17 +69,40 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>このアクティベーションコードはもう有効ではありません。</value>
   </data>
-  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>この注文はすでに別のアカウントに紐付けられています。</value>
+  </data>
+  <data name="This order is already linked to your account." xml:space="preserve">
+    <value>この注文はすでにあなたのアカウントに紐付けられています。</value>
+  </data>
+  <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>この注文リンクは無効、期限切れ、または使用済みです。20 文字のアクティベーションコードで紐付けるか、請求サポートにお問い合わせください。</value>
+  </data>
+  <data name="This verification code has expired. Please request a new code." xml:space="preserve">
+    <value>この確認コードは有効期限が切れています。新しいコードをリクエストしてください。</value>
+  </data>
+  <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
+    <value>入力ミスが上限を超えました。新しい確認コードをリクエストしてください。</value>
+  </data>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>確認コードのリクエスト回数が多すぎます。しばらくしてから再試行するか、20 文字のアクティベーションコードを入力してください。</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>そのアクティベーションコードが見つかりませんでした。タイプミスを確認して、もう一度お試しください。</value>
   </data>
-  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>該当する未紐付けの注文が見つかりませんでした。</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
     <value>そのアクティベーションコードを紐づけられませんでした。もう一度お試しください。</value>
   </data>
-  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
     <value>そのデバイスを削除できませんでした。すでに削除されている可能性があります。</value>
   </data>
-  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>現在、確認メールを送信できませんでした。しばらくしてから再試行するか、20 文字のアクティベーションコードを入力、または請求サポートにお問い合わせください。</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
     <value>デバイス名を更新できませんでした。もう一度お試しください。</value>
   </data>
-
 </root>
