@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+      <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
     <value>Un codice di verifica a 6 cifre è stato inviato a {0}. Inseriscilo qui sotto per collegare questo ordine.</value>
   </data>
   <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
@@ -58,7 +58,7 @@
     <value>Questo codice di attivazione è stato rimborsato e non può più essere collegato.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
-    <value>Questo codice di attivazione non è ancora stato attivato per la vendita. Verifica il codice o contatta l'assistenza.</value>
+    <value>Questo codice di attivazione non è ancora stato attivato per la vendita. Verifica il codice o contatta l&apos;assistenza.</value>
   </data>
   <data name="This activation code is already linked to another account." xml:space="preserve">
     <value>Questo codice di attivazione è già associato a un altro account.</value>
@@ -87,22 +87,23 @@
   <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
     <value>Troppe richieste di codice di verifica. Riprova più tardi o inserisci il codice di attivazione di 20 caratteri.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Non siamo riusciti a trovare quel codice di attivazione. Controlla eventuali errori di digitazione e riprova.</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
-    <value>Non abbiamo trovato quell'ordine non collegato.</value>
+  <data name="We couldn&apos;t find that unlinked order." xml:space="preserve">
+    <value>Non abbiamo trovato quell&apos;ordine non collegato.</value>
   </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>Impossibile collegare questo codice di attivazione. Riprova.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
     <value>Non è stato possibile rimuovere quel dispositivo. Potrebbe essere stato già rimosso.</value>
   </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
-    <value>Non riusciamo a inviare l'email di verifica in questo momento. Riprova tra poco, inserisci il codice di 20 caratteri o contatta il supporto fatturazione.</value>
+  <data name="We couldn&apos;t send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>Non riusciamo a inviare l&apos;email di verifica in questo momento. Riprova tra poco, inserisci il codice di 20 caratteri o contatta il supporto fatturazione.</value>
   </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
     <value>Non è stato possibile aggiornare il nome del dispositivo. Riprova.</value>
   </data>
+
 </root>

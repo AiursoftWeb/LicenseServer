@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 yıllık süre ilk bilgisayarınızı etkinleştirdiğinizde başlar.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -55,7 +55,7 @@
     <value>Bilgisayarınızda zaten etkinleştirdiniz mi veya misafir olarak mı satın aldınız? 20 karakterli etkinleştirme kodunuzu bu hesaba bağlamak için girin — cihaz hakkı tüketilmez ve etkin bilgisayarlarınız ile resmi destek hemen eşitlenir.</value>
   </data>
   <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>AnduinOS 2 Pro'yu zaten satın aldınız veya bilgisayarınızda etkinleştirdiniz, ancak burada hiçbir şey görünmüyor mu?</value>
+    <value>AnduinOS 2 Pro&apos;yu zaten satın aldınız veya bilgisayarınızda etkinleştirdiniz, ancak burada hiçbir şey görünmüyor mu?</value>
   </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
@@ -70,12 +70,12 @@
     <value>Faturalama Ortağı</value>
   </data>
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
-    <value>AnduinOS 2 Pro'yu Satın Al ($29)</value>
+    <value>AnduinOS 2 Pro&apos;yu Satın Al ($29)</value>
   </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
+  <data name="Can&apos;t access that email anymore?" xml:space="preserve">
     <value>O e-postaya artık erişemiyor musunuz?</value>
   </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
     <value>Etkinleştirme kodunuzu veya siparişinizi bulamıyor musunuz?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -145,10 +145,10 @@
     <value>Süresi Doldu</value>
   </data>
   <data name="Explore AnduinOS 2 Pro" xml:space="preserve">
-    <value>AnduinOS 2 Pro'yu Keşfet</value>
+    <value>AnduinOS 2 Pro&apos;yu Keşfet</value>
   </data>
   <data name="Explore AnduinOS Pro" xml:space="preserve">
-    <value>AnduinOS Pro'yu Keşfet</value>
+    <value>AnduinOS Pro&apos;yu Keşfet</value>
   </data>
   <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
     <value>20 karakterli kodunuzu satın alma onay e-postanızda bulabilirsiniz.</value>
@@ -244,7 +244,7 @@
     <value>Resmî Destek Planı</value>
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
-    <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox'a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
+    <value>Çevrimiçi ödeme şu anda uçtan uca test için Paddle Sandbox&apos;a bağlıdır. Gerçek para tahsil edilmez ve test siparişleri, üretim faturalama kayıtlarından ayrı tutulur.</value>
   </data>
   <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
     <value>Oturum açıkken yapılan çevrimiçi satın alımlar burada görünür. Elle bağlanan misafir alımları veya hediyeler Lisanslarım bölümünde yer alır.</value>
@@ -319,7 +319,7 @@
     <value>Cihazı Kaldır</value>
   </data>
   <data name="Removing a device immediately frees 1 device slot for another computer. Your files and operating system on the removed PC will never be locked or erased." xml:space="preserve">
-    <value>Bir cihazın kaldırılması, başka bir bilgisayar için 1 cihaz slotunu anında boşaltır. Kaldırılan PC'deki dosyalarınız ve işletim sisteminiz asla kilitlenmez veya silinmez.</value>
+    <value>Bir cihazın kaldırılması, başka bir bilgisayar için 1 cihaz slotunu anında boşaltır. Kaldırılan PC&apos;deki dosyalarınız ve işletim sisteminiz asla kilitlenmez veya silinmez.</value>
   </data>
   <data name="Rename" xml:space="preserve">
     <value>Yeniden Adlandır</value>
@@ -421,7 +421,7 @@
     <value>Desteği Görüntüle</value>
   </data>
   <data name="View or print official Certificate of Authenticity" xml:space="preserve">
-    <value>Resmî Orijinallik Sertifikası'nı görüntüle veya yazdır</value>
+    <value>Resmî Orijinallik Sertifikası&apos;nı görüntüle veya yazdır</value>
   </data>
   <data name="Virtual Machine" xml:space="preserve">
     <value>Sanal Makine</value>
@@ -474,4 +474,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0} slot kullanılabilir</value>
   </data>
+
 </root>

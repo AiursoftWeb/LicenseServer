@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Το 1 έτος ξεκινά όταν ενεργοποιήσετε τον πρώτο σας υπολογιστή.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -72,10 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Αγορά AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
+  <data name="Can&apos;t access that email anymore?" xml:space="preserve">
     <value>Δεν έχετε πλέον πρόσβαση σε αυτό το email;</value>
   </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
     <value>Δεν βρίσκετε τον κωδικό ενεργοποίησης ή την παραγγελία σας;</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -397,7 +397,7 @@
     <value>Συναλλαγή</value>
   </data>
   <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Χρήση 20ψήφιου κωδικού αντ' αυτού</value>
+    <value>Χρήση 20ψήφιου κωδικού αντ&apos; αυτού</value>
   </data>
   <data name="Valid through" xml:space="preserve">
     <value>Έγκυρο έως</value>
@@ -474,4 +474,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>Διαθέσιμες θέσεις: {0}</value>
   </data>
+
 </root>

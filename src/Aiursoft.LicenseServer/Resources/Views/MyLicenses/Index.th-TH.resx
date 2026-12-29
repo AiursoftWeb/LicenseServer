@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1 year starts when you activate your first PC." xml:space="preserve">
+      <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>ระยะเวลา 1 ปีจะเริ่มนับเมื่อคุณเปิดใช้งานพีซีเครื่องแรก</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
@@ -72,10 +72,10 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>ซื้อ AnduinOS 2 Pro ($29)</value>
   </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
+  <data name="Can&apos;t access that email anymore?" xml:space="preserve">
     <value>ไม่สามารถเข้าถึงอีเมลนั้นได้แล้วหรือไม่?</value>
   </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
     <value>หารหัสเปิดใช้งานหรือคำสั่งซื้อไม่พบใช่ไหม?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
@@ -474,4 +474,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>มี {0} ช่องว่างพร้อมใช้งาน</value>
   </data>
+
 </root>

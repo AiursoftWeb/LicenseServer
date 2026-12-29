@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+      <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
     <value>Mã xác minh 6 chữ số đã được gửi tới {0}. Nhập bên dưới để liên kết đơn hàng này.</value>
   </data>
   <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
@@ -87,22 +87,23 @@
   <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
     <value>Quá nhiều yêu cầu mã xác minh. Vui lòng thử lại sau hoặc nhập mã kích hoạt 20 ký tự.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>Chúng tôi không tìm thấy mã kích hoạt đó. Vui lòng kiểm tra lỗi chính tả và thử lại.</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
+  <data name="We couldn&apos;t find that unlinked order." xml:space="preserve">
     <value>Không tìm thấy đơn hàng chưa liên kết đó.</value>
   </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>Không thể liên kết mã kích hoạt đó. Vui lòng thử lại.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
     <value>Chúng tôi không thể xóa thiết bị đó. Nó có thể đã được xóa trước đó.</value>
   </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+  <data name="We couldn&apos;t send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
     <value>Hiện không thể gửi email xác minh. Vui lòng thử lại sau giây lát, nhập mã 20 ký tự hoặc liên hệ hỗ trợ thanh toán.</value>
   </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
     <value>Chúng tôi không thể cập nhật tên thiết bị. Vui lòng thử lại.</value>
   </data>
+
 </root>

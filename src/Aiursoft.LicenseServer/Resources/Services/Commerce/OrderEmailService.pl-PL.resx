@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="1 year from purchase" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1 year from purchase" xml:space="preserve">
     <value>1 rok od zakupu</value>
   </data>
   <data name="Account" xml:space="preserve">
@@ -38,11 +39,17 @@
   <data name="Download AnduinOS 2 ISO" xml:space="preserve">
     <value>Pobierz ISO AnduinOS 2</value>
   </data>
-  <data name="Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
+  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
+    <value>Wprowadź ten 6-cyfrowy kod weryfikacyjny w AnduinOS License Center, aby przypisać zamówienie, aktywowane komputery i oficjalne wsparcie do swojego konta.</value>
+  </data>
+  <data name="Enter this code during setup or in AnduinOS&apos;s built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series." xml:space="preserve">
     <value>Wprowadź ten kod podczas konfiguracji lub we wbudowanym narzędziu aktywacji AnduinOS. Obejmuje do 7 aktywnych komputerów dla jednego użytkownika indywidualnego w serii AnduinOS 2.x.</value>
   </data>
   <data name="Explore Your Pro Benefits" xml:space="preserve">
     <value>Poznaj swoje korzyści Pro</value>
+  </data>
+  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
+    <value>Jeśli nie prosiłeś o ten kod (np. na współdzielonym lub pożyczonym komputerze), zignoruj tę wiadomość — Twoja licencja pozostaje bezpieczna.</value>
   </data>
   <data name="Installation Guide" xml:space="preserve">
     <value>Instrukcja instalacji</value>
@@ -71,6 +78,9 @@
   <data name="Open your license portal to view or print anytime" xml:space="preserve">
     <value>Otwórz portal licencji, aby wyświetlić lub wydrukować w dowolnym momencie</value>
   </data>
+  <data name="Order Date" xml:space="preserve">
+    <value>Data zamówienia</value>
+  </data>
   <data name="Order Summary" xml:space="preserve">
     <value>Podsumowanie zamówienia</value>
   </data>
@@ -82,6 +92,9 @@
   </data>
   <data name="Product" xml:space="preserve">
     <value>Produkt</value>
+  </data>
+  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
+    <value>Kupione bez logowania? Po zalogowaniu do portalu licencji kliknij powyższy link (lub wpisz 20-znakowy kod aktywacyjny), aby zarządzać urządzeniami i korzystać z oficjalnego wsparcia.</value>
   </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Polityka zwrotów</value>
@@ -98,8 +111,14 @@
   <data name="Terms" xml:space="preserve">
     <value>Regulamin</value>
   </data>
+  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
+    <value>Ten kod wygasa za 10 minut i można go użyć tylko raz.</value>
+  </data>
   <data name="Transaction ID" xml:space="preserve">
     <value>ID transakcji</value>
+  </data>
+  <data name="Verify your guest order" xml:space="preserve">
+    <value>Zweryfikuj zamówienie gościa</value>
   </data>
   <data name="Want to print your official Certificate of Authenticity &amp; 70×21mm case label?" xml:space="preserve">
     <value>Chcesz wydrukować oficjalny Certyfikat autentyczności i etykietę 70×21mm na obudowę?</value>
@@ -116,6 +135,9 @@
   <data name="Your AnduinOS 2 Pro activation codes:" xml:space="preserve">
     <value>Twoje kody aktywacyjne AnduinOS 2 Pro:</value>
   </data>
+  <data name="Your Order Verification Code" xml:space="preserve">
+    <value>Twój kod weryfikacyjny zamówienia</value>
+  </data>
   <data name="Your activation code" xml:space="preserve">
     <value>Twój kod aktywacyjny</value>
   </data>
@@ -128,25 +150,5 @@
   <data name="[Sandbox Test] {0}" xml:space="preserve">
     <value>[Test Sandbox] {0}</value>
   </data>
-  <data name="Your Order Verification Code" xml:space="preserve">
-    <value>Twój kod weryfikacyjny zamówienia</value>
-  </data>
-  <data name="Verify your guest order" xml:space="preserve">
-    <value>Zweryfikuj zamówienie gościa</value>
-  </data>
-  <data name="Enter this 6-digit verification code in the AnduinOS License Center to link your order, activated computers, and official support to your account." xml:space="preserve">
-    <value>Wprowadź ten 6-cyfrowy kod weryfikacyjny w AnduinOS License Center, aby przypisać zamówienie, aktywowane komputery i oficjalne wsparcie do swojego konta.</value>
-  </data>
-  <data name="This code expires in 10 minutes and can only be used once." xml:space="preserve">
-    <value>Ten kod wygasa za 10 minut i można go użyć tylko raz.</value>
-  </data>
-  <data name="If you did not request this code (for example, on a shared or borrowed computer), you can safely ignore this email — your license will remain unchanged and protected." xml:space="preserve">
-    <value>Jeśli nie prosiłeś o ten kod (np. na współdzielonym lub pożyczonym komputerze), zignoruj tę wiadomość — Twoja licencja pozostaje bezpieczna.</value>
-  </data>
-  <data name="Order Date" xml:space="preserve">
-    <value>Data zamówienia</value>
-  </data>
-  <data name="Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support." xml:space="preserve">
-    <value>Kupione bez logowania? Po zalogowaniu do portalu licencji kliknij powyższy link (lub wpisz 20-znakowy kod aktywacyjny), aby zarządzać urządzeniami i korzystać z oficjalnego wsparcia.</value>
-  </data>
+
 </root>

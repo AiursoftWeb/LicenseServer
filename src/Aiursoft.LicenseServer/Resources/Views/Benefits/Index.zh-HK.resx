@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 年官方團隊支援</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -84,7 +84,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>下載離線更新套件</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>下載最新的 .atgz 離線套件並複製至 USB 隨身碟，然後在 AnduinOS 內建的離線更新器中匯入即可。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>個可用裝置名額</value>
   </data>
+
 </root>

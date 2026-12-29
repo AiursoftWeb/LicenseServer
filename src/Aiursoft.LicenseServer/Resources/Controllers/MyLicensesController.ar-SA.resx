@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+      <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
     <value>تم إرسال رمز تحقق من 6 أرقام إلى {0}. أدخله أدناه لربط هذا الطلب.</value>
   </data>
   <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
@@ -52,7 +52,7 @@
     <value>يرجى الانتظار {0} ثانية قبل طلب رمز تحقق جديد.</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
-    <value>يمكن إدخال أكواد المعاينة مباشرةً فقط أثناء إعداد AnduinOS أو في قسم "حول AnduinOS"، ولا يمكن ربطها بحساب.</value>
+    <value>يمكن إدخال أكواد المعاينة مباشرةً فقط أثناء إعداد AnduinOS أو في قسم &quot;حول AnduinOS&quot;، ولا يمكن ربطها بحساب.</value>
   </data>
   <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
     <value>تم استرداد قيمة رمز التفعيل هذا ولا يمكن ربطه بعد الآن.</value>
@@ -87,22 +87,23 @@
   <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
     <value>طلبات رمز التحقق كثيرة جدًا. يرجى المحاولة لاحقًا أو إدخال رمز التفعيل المكون من 20 حرفًا.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>لم نتمكن من العثور على رمز التفعيل ذلك. يرجى التحقق من وجود أخطاء مطبعية والمحاولة مرة أخرى.</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
+  <data name="We couldn&apos;t find that unlinked order." xml:space="preserve">
     <value>تعذر العثور على هذا الطلب غير المرتبط.</value>
   </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>تعذر ربط رمز التفعيل هذا. يُرجى المحاولة مرة أخرى.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
     <value>تعذر علينا إزالة ذلك الجهاز. قد يكون قد تم إزالته بالفعل.</value>
   </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+  <data name="We couldn&apos;t send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
     <value>تعذر إرسال رسالة التحقق حاليًا. يرجى المحاولة بعد قليل أو إدخال رمز التفعيل المكون من 20 حرفًا أو التواصل مع دعم الفوترة.</value>
   </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
     <value>تعذّر تحديث اسم الجهاز. يرجى المحاولة مرة أخرى.</value>
   </data>
+
 </root>

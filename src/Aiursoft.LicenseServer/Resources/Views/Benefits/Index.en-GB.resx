@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="1-Year Official Team Support" xml:space="preserve">
+      <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1-Year Official Team Support</value>
   </data>
   <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Download Offline Update Packages</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
-    <value>Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
+    <value>Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required.</value>
@@ -240,4 +240,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>device slots available</value>
   </data>
+
 </root>
