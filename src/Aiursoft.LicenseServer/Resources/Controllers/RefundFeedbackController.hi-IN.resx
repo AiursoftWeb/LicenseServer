@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="Contact email address is too long." xml:space="preserve">
+      <data name="Contact email address is too long." xml:space="preserve">
     <value>संपर्क ईमेल पता बहुत लंबा है।</value>
   </data>
   <data name="Please enter a valid email address, or leave the contact field blank to stay completely anonymous." xml:space="preserve">
@@ -30,4 +30,5 @@
   <data name="Your feedback cannot exceed 5,000 characters." xml:space="preserve">
     <value>आपकी प्रतिक्रिया 5,000 अक्षरों से अधिक नहीं हो सकती।</value>
   </data>
+
 </root>

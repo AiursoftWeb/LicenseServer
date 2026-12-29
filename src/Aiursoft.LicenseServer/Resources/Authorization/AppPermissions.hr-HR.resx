@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Omogućuje pregled povijesnih anonimnih povratnih informacija koje su korisnici poslali nakon povrata novca.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Omogućuje pregled informacija i postavki na razini sustava.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Čitanje dopuštenja</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Pregled povratnih informacija o povratu novca</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Čitanje uloga</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Pregled konteksta sustava</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Pregled povratnih informacija o povratu novca</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Omogućuje pregled povijesnih anonimnih povratnih informacija koje su korisnici poslali nakon povrata novca.</value>
-  </data>
 </root>

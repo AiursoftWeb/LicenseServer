@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>सभी अनुप्रयोग सेटिंग्स को देखने और संशोधित करने की अनुमति देता है।</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>ग्राहकों द्वारा रिफंड के बाद भेजे गए ऐतिहासिक गुमनाम फीडबैक को देखने की अनुमति देता है।</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>सिस्टम-स्तरीय जानकारी और सेटिंग्स देखने की अनुमति देता है।</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>अनुमतियाँ पढ़ें</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>रिफंड फीडबैक देखें</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>भूमिकाएँ पढ़ें</value>
   </data>
@@ -133,10 +139,4 @@
     <value>सिस्टम संदर्भ देखें</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>रिफंड फीडबैक देखें</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>ग्राहकों द्वारा रिफंड के बाद भेजे गए ऐतिहासिक गुमनाम फीडबैक को देखने की अनुमति देता है।</value>
-  </data>
 </root>

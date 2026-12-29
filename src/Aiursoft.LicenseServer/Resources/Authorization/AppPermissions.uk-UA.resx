@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Дозволяє переглядати та змінювати глобальні налаштування додатку.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Дозволяє переглядати історію анонімних відгуків, надісланих клієнтами після повернення коштів.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Дозволяє перегляд системної інформації та налаштувань.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Читати дозволи</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Перегляд відгуків щодо повернень</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Перегляд ролей</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Перегляд системного контексту</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Перегляд відгуків щодо повернень</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Дозволяє переглядати історію анонімних відгуків, надісланих клієнтами після повернення коштів.</value>
-  </data>
 </root>

@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Permite vizualizarea și modificarea setărilor globale ale aplicației.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Permite vizualizarea istoricului de feedback anonim trimis de clienți după o rambursare.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Permite vizualizarea informațiilor și setărilor la nivel de sistem.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Citește Permisiuni</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Vizualizare feedback rambursări</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Citește Roluri</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Vizualizare Context Sistem</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Vizualizare feedback rambursări</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Permite vizualizarea istoricului de feedback anonim trimis de clienți după o rambursare.</value>
-  </data>
 </root>
