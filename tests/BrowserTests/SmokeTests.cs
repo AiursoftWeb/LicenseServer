@@ -26,6 +26,41 @@ public class SmokeTests : BrowserTestBase
     }
 
     [TestMethod]
+    public async Task MarketingNavbarIsSingleRowHamburgerOnMobileAndExpandsOnClick()
+    {
+        foreach (var path in new[] { "/", "/Buy" })
+        {
+            await Page.SetViewportSizeAsync(390, 844);
+            await NavigateAsync(path);
+
+            var nav = Page.Locator("nav.landing-navbar");
+            var toggler = nav.Locator(".navbar-toggler");
+            var collapse = nav.Locator("#marketingNavbarCollapse");
+            var actions = nav.Locator(".lp-navbar-actions");
+
+            await Expect(toggler).ToBeVisibleAsync();
+            await Expect(actions).ToBeHiddenAsync();
+
+            var navBox = await nav.BoundingBoxAsync();
+            Assert.IsNotNull(navBox);
+            Assert.IsLessThan(80, navBox.Height, $"Expected single-row collapsed mobile navbar on {path}, got {navBox.Height}px.");
+
+            var overflow = await Page.EvaluateAsync<int>("() => document.documentElement.scrollWidth - document.documentElement.clientWidth");
+            Assert.IsLessThanOrEqualTo(0, overflow, $"Unexpected horizontal overflow on mobile {path}: {overflow}px.");
+
+            await toggler.ClickAsync();
+            await Expect(collapse).ToHaveClassAsync(new Regex(@"\bshow\b"));
+            await Expect(actions).ToBeVisibleAsync();
+            await Expect(nav.Locator(".lp-navbar-nav .nav-link").First).ToBeVisibleAsync();
+
+            await Page.SetViewportSizeAsync(1280, 800);
+            await Expect(toggler).ToBeHiddenAsync();
+            await Expect(actions).ToBeVisibleAsync();
+            await Expect(nav.Locator(".lp-navbar-nav .nav-link").First).ToBeVisibleAsync();
+        }
+    }
+
+    [TestMethod]
     public async Task LocalLoginGrantsAccessToProtectedPage()
     {
         await SignInThroughBrowserAsync();
