@@ -79,7 +79,7 @@ else if (Model.Quota.BillingOpenCount >= Model.Quota.BillingOpenLimit)
                             </div>
                             <div class="col-12">
                                 <label asp-for="DeviceOrCodeHint" class="form-label small fw-medium"></label>
-                                <input asp-for="DeviceOrCodeHint" dir="ltr" class="form-control font-monospace" maxlength="64" placeholder="@Localizer["e.g., last 4 characters like 6T0E7 or device hostname"]" />
+                                <input asp-for="DeviceOrCodeHint" dir="ltr" class="form-control font-monospace" maxlength="64" placeholder="@Localizer["e.g., last 5 characters like 6T0E7 or device hostname"]" />
                                 <span asp-validation-for="DeviceOrCodeHint" class="text-danger small"></span>
                             </div>
                         </div>
