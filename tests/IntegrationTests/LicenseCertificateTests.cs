@@ -21,8 +21,9 @@ public class CertificateGraphicsTests
         Assert.Contains("viewBox=", barcode);
         Assert.Contains("<path fill=\"currentColor\" d=\"M", barcode);
 
-        var qr = CertificateGraphicsService.GenerateQrCodeSvg("https://licenses.anduinos.com/MyLicenses?redeem=true");
+        var qr = CertificateGraphicsService.GenerateQrCodeSvg("https://licenses.anduinos.com/Benefits");
         Assert.Contains("<svg", qr);
+        Assert.Contains("viewBox=\"0 0 33 33\"", qr); // Version 3 (29x29) + 2-module quiet zone on each side
         Assert.Contains("shape-rendering=\"crispEdges\"", qr);
         Assert.Contains("<path fill=\"currentColor\" d=\"M", qr);
     }
@@ -174,7 +175,10 @@ public class LicenseCertificateTests : TestBase
         Assert.Contains("coa-barcode-svg", certHtml);
         Assert.Contains("coa-qr-svg", certHtml);
         Assert.Contains("https://www.anduinos.com/#download-links", certHtml);
-        Assert.Contains("https://licenses.anduinos.com/MyLicenses?redeem=true", certHtml);
+        Assert.Contains("https://licenses.anduinos.com/Benefits", certHtml);
+        Assert.Contains("licenses.anduinos.com/Benefits", certHtml);
+        Assert.Contains("Pro Benefits & Portal", certHtml);
+        Assert.DoesNotContain("https://licenses.anduinos.com/MyLicenses?redeem=true", certHtml);
         Assert.Contains("70mm", certHtml);
         Assert.Contains("not a tax invoice", certHtml);
         Assert.Contains("GPLv3", certHtml);
