@@ -602,11 +602,11 @@ public class PaddleLiveCheckoutTests : TestBase
         var buyHtml = await buyResp.Content.ReadAsStringAsync();
         Assert.Contains(LiveClientToken, buyHtml);
         Assert.Contains(LiveProPriceId, buyHtml);
-        Assert.Contains("No account required", buyHtml);
+        Assert.Contains("buy without an account", buyHtml);
         Assert.Contains("mailto:leadership@aiursoft.com", buyHtml);
         Assert.Contains("Sign in first", buyHtml);
         Assert.Contains("returnUrl=%2FBuy", buyHtml);
-        Assert.Contains("separate from PayPal email", buyHtml);
+        Assert.Contains("https://www.anduinos.com/pro", buyHtml);
         Assert.Contains("Already have a code? Sign in & Link", buyHtml);
         Assert.Contains("/MyLicenses?redeem=true", buyHtml);
         Assert.Contains("data-paddle-benefits-url=\"/Benefits\"", buyHtml);

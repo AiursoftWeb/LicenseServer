@@ -1,31 +1,44 @@
 @model Aiursoft.LicenseServer.Views.Shared.Components.MarketingNavbar.MarketingNavbarViewModel
 
-<nav class="navbar navbar-expand-xl navbar-dark bg-dark landing-navbar">
+<nav class="navbar navbar-expand-xl navbar-dark bg-dark landing-navbar"
+     aria-label="@Localizer["Main navigation"]"
+     style="--bs-navbar-color: rgba(255, 255, 255, 0.84); --bs-navbar-hover-color: #ffffff; --bs-navbar-active-color: #ffffff; --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.25);">
     <div class="container lp-navbar-inner">
         <a class="navbar-brand landing-brand text-white d-flex align-items-center gap-2 me-0" href="/">
             <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" />
-            <span>@Model.ProjectName</span>
+            <span class="text-truncate">@Model.ProjectName</span>
         </a>
-        <ul class="navbar-nav lp-navbar-nav d-none d-xl-flex">
-            <li class="nav-item">
-                <a class="nav-link active text-lg px-lg-3" href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS"]</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link active text-lg px-lg-3" href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS Pro"]</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link active text-lg px-lg-3" href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["Documentation"]</a>
-            </li>
-        </ul>
-        <div class="lp-navbar-actions">
-            <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-pill lp-navbar-btn">
-                <i class="align-middle" data-lucide="shopping-cart"></i>
-                <span>@Localizer["Buy Pro"]</span>
-            </a>
-            <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-light btn-pill lp-navbar-btn">
-                <i class="align-middle" data-lucide="laptop"></i>
-                <span>@Localizer["My Devices"]</span>
-            </a>
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#marketingNavbarCollapse"
+                aria-controls="marketingNavbarCollapse"
+                aria-expanded="false"
+                aria-label="@Localizer["Toggle navigation"]">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="marketingNavbarCollapse">
+            <ul class="navbar-nav lp-navbar-nav pt-2 pt-xl-0">
+                <li class="nav-item">
+                    <a class="nav-link active text-lg px-xl-3" href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS"]</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active text-lg px-xl-3" href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer">@Localizer["AnduinOS Pro"]</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active text-lg px-xl-3" href="https://docs.anduinos.com" target="_blank" rel="noopener noreferrer">@Localizer["Documentation"]</a>
+                </li>
+            </ul>
+            <div class="lp-navbar-actions">
+                <a asp-controller="Buy" asp-action="Index" class="btn btn-success btn-pill lp-navbar-btn">
+                    <i class="align-middle" data-lucide="shopping-cart"></i>
+                    <span>@Localizer["Buy Pro"]</span>
+                </a>
+                <a asp-controller="MyLicenses" asp-action="Index" class="btn btn-outline-light btn-pill lp-navbar-btn">
+                    <i class="align-middle" data-lucide="laptop"></i>
+                    <span>@Localizer["My Devices"]</span>
+                </a>
+            </div>
         </div>
     </div>
 </nav>
