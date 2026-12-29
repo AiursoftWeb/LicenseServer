@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Unduh Paket Pembaruan Offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Unduh paket .atgz terbaru, salin ke flashdisk USB, lalu impor melalui Offline Updater bawaan AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Kedaluwarsa</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Jelajahi semua manfaat Pro di bawah. Tautkan kode aktivasi yang ada kapan saja untuk pelacakan perangkat, tiket dukungan resmi, dan cetak sertifikat sekali klik.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Enkripsi Disk Penuh &amp; Pemulihan</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Seumur hidup untuk AnduinOS 2.x</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Tautkan Kode untuk Mencetak</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tautkan Kode Aktivasi yang Ada</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Tautkan kode aktivasi Anda di portal ini kapan saja untuk mengirim dan melacak tiket dukungan resmi.</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Panduan Rescue Center</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Masuk &amp; Tautkan Kode</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Masuk &amp; Tautkan untuk Mencetak</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Masuk dan tautkan kode Anda kapan saja untuk melihat, menyimpan sebagai PDF, atau mencetak sertifikat Anda.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Dimulai otomatis saat Anda mengaktifkan PC pertama Anda.</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>slot perangkat tersedia</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tautkan Kode Aktivasi yang Ada</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Jelajahi semua manfaat Pro di bawah. Tautkan kode aktivasi yang ada kapan saja untuk pelacakan perangkat, tiket dukungan resmi, dan cetak sertifikat sekali klik.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Tautkan Kode untuk Mencetak</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Masuk &amp; Tautkan Kode</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Masuk &amp; Tautkan untuk Mencetak</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Masuk dan tautkan kode Anda kapan saja untuk melihat, menyimpan sebagai PDF, atau mencetak sertifikat Anda.</value>
-  </data>
+
 </root>

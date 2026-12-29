@@ -1,27 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="Add a Reply" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Add a Reply" xml:space="preserve">
     <value>Añadir una respuesta</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
     <value>Volver a los tickets</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Facturación y cuenta</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Categoría</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>Correo de compra</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Cerrado</value>
@@ -31,6 +41,9 @@
   </data>
   <data name="Device" xml:space="preserve">
     <value>Dispositivo</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>Pista de dispositivo / código</value>
   </data>
   <data name="Download Attachment" xml:space="preserve">
     <value>Descargar adjunto</value>
@@ -50,6 +63,9 @@
   <data name="Open (Awaiting Support)" xml:space="preserve">
     <value>Abierto (Esperando soporte)</value>
   </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>ID de pedido / transacción</value>
+  </data>
   <data name="Resolved" xml:space="preserve">
     <value>Resuelto</value>
   </data>
@@ -64,6 +80,9 @@
   </data>
   <data name="System Version" xml:space="preserve">
     <value>Versión del sistema</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Técnico</value>
   </data>
   <data name="This ticket has been closed. If you need further assistance, please open a new support ticket." xml:space="preserve">
     <value>Este ticket ha sido cerrado. Si necesitas más ayuda, abre un nuevo ticket de soporte.</value>
@@ -83,22 +102,5 @@
   <data name="You" xml:space="preserve">
     <value>Tú</value>
   </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Facturación y cuenta</value>
-  </data>
-  <data name="Category" xml:space="preserve">
-    <value>Categoría</value>
-  </data>
-  <data name="Checkout Email" xml:space="preserve">
-    <value>Correo de compra</value>
-  </data>
-  <data name="Device / Code Hint" xml:space="preserve">
-    <value>Pista de dispositivo / código</value>
-  </data>
-  <data name="Order / Transaction ID" xml:space="preserve">
-    <value>ID de pedido / transacción</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Técnico</value>
-  </data>
+
 </root>

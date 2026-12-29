@@ -1,33 +1,55 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="Action" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
     <value>Handling</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>Aktiv</value>
+  </data>
+  <data name="Already purchased AnduinOS 2 Pro or can&apos;t find your order?" xml:space="preserve">
+    <value>Har du allerede købt AnduinOS 2 Pro, eller kan du ikke finde din ordre?</value>
   </data>
   <data name="Auto-escalates if unanswered for" xml:space="preserve">
     <value>Auto-eskalerer, hvis ikke besvaret inden for</value>
   </data>
   <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
     <value>Auto-escaleres til højeste prioritet, hvis den ikke besvares inden for</value>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Tilgængelig</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Fakturering og konto</value>
+  </data>
+  <data name="Billing &amp; Account Support" xml:space="preserve">
+    <value>Support til fakturering og konto</value>
+  </data>
+  <data name="Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Fakturering- og kontobillet</value>
+  </data>
+  <data name="Billing &amp; Account Tickets" xml:space="preserve">
+    <value>Fakturering- og kontobilletter</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategori</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Lukket</value>
@@ -38,6 +60,12 @@
   <data name="Device" xml:space="preserve">
     <value>Enhed</value>
   </data>
+  <data name="Device / Reference" xml:space="preserve">
+    <value>Enhed / reference</value>
+  </data>
+  <data name="Expired on" xml:space="preserve">
+    <value>Udløb den</value>
+  </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
     <value>Til blokerende problemer. Automatisk prioriteret, hvis der ikke er svaret efter {0} timer.</value>
   </data>
@@ -47,11 +75,29 @@
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Gå til Mine licenser</value>
   </data>
+  <data name="How can we help you today?" xml:space="preserve">
+    <value>Hvordan kan vi hjælpe dig i dag?</value>
+  </data>
   <data name="In Progress" xml:space="preserve">
     <value>I gang</value>
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Sidst opdateret</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tilknyt eksisterende aktiveringskode</value>
+  </data>
+  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
+    <value>Tilknyt en AnduinOS 2 Pro-aktiveringskode for at få officiel support.</value>
+  </data>
+  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
+    <value>Tilknyt din aktiveringskode på 20 tegn for at låse op for teknisk Pro-support — eller opret en billet om fakturering og konto, hvis du har mistet koden, tastet din e-mail forkert eller har brug for hjælp med en faktura.</value>
+  </data>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Tilknyt din AnduinOS 2 Pro-aktiveringskode for at låse op for 4 haste- og 25 almindelige officielle supportsager pr. supportår.</value>
+  </data>
+  <data name="Monthly allowance" xml:space="preserve">
+    <value>Månedlig kvote</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Mine licenser</value>
@@ -62,8 +108,14 @@
   <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
     <value>Har du brug for hjælp til installation, aktivering, hardwarekompatibilitet eller fejlfinding af AnduinOS 2 Pro? Opret en ticket når som helst.</value>
   </data>
+  <data name="New Billing / Account Ticket" xml:space="preserve">
+    <value>Ny billet om fakturering/konto</value>
+  </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Ny supportticket</value>
+  </data>
+  <data name="New Technical Ticket" xml:space="preserve">
+    <value>Ny teknisk billet</value>
   </data>
   <data name="No Support Tickets Yet" xml:space="preserve">
     <value>Ingen supporttickets endnu</value>
@@ -77,11 +129,23 @@
   <data name="Official Support Status" xml:space="preserve">
     <value>Officiel supportstatus</value>
   </data>
+  <data name="Official Technical Support" xml:space="preserve">
+    <value>Officiel teknisk support</value>
+  </data>
   <data name="Open (Awaiting Support)" xml:space="preserve">
     <value>Åben (Afventer support)</value>
   </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Opret billet om fakturering og konto</value>
+  </data>
+  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
+    <value>Åbne: {0} / {1} maks. · Nulstilles månedligt.</value>
+  </data>
   <data name="Priority" xml:space="preserve">
     <value>Prioritet</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Nulstilles</value>
   </data>
   <data name="Resolved" xml:space="preserve">
     <value>Løst</value>
@@ -91,6 +155,9 @@
   </data>
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Standardkvota (aktuelle år)</value>
+  </data>
+  <data name="Standard Technical Left" xml:space="preserve">
+    <value>Standard teknisk tilbage</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
     <value>Standardtickets tilbage</value>
@@ -104,6 +171,12 @@
   <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
     <value>Indsend officielle AnduinOS 2 Pro-supportanmodninger, upload diagnostiske logfiler og følg svar fra vores ingeniørteam.</value>
   </data>
+  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
+    <value>Send tekniske supportanmodninger til AnduinOS 2 Pro, eller opret en billet om fakturering og konto vedrørende ordrer, aktiveringskoder og fakturaer.</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Teknisk</value>
+  </data>
   <data name="Ticket" xml:space="preserve">
     <value>Ticket</value>
   </data>
@@ -113,11 +186,17 @@
   <data name="Ticket allowance renews" xml:space="preserve">
     <value>Ticketkvoten fornyes</value>
   </data>
+  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Op til {0} åbne billetter ad gangen · Gratis til ordrer, manglende koder og fakturaer.</value>
+  </data>
   <data name="Urgent" xml:space="preserve">
     <value>Haster</value>
   </data>
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Akut kvote (aktuelle år)</value>
+  </data>
+  <data name="Urgent Technical Left" xml:space="preserve">
+    <value>Akut teknisk tilbage</value>
   </data>
   <data name="Urgent Tickets Left" xml:space="preserve">
     <value>Kritiske tickets tilbage</value>
@@ -134,85 +213,8 @@
   <data name="left" xml:space="preserve">
     <value>tilbage</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
-    <value>Tilknyt en AnduinOS 2 Pro-aktiveringskode for at få officiel support.</value>
-  </data>
-  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
-    <value>Tilknyt din AnduinOS 2 Pro-aktiveringskode for at låse op for 4 haste- og 25 almindelige officielle supportsager pr. supportår.</value>
-  </data>
-  <data name="Already purchased AnduinOS 2 Pro or can't find your order?" xml:space="preserve">
-    <value>Har du allerede købt AnduinOS 2 Pro, eller kan du ikke finde din ordre?</value>
-  </data>
-  <data name="Available" xml:space="preserve">
-    <value>Tilgængelig</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Fakturering og konto</value>
-  </data>
-  <data name="Billing &amp; Account Support" xml:space="preserve">
-    <value>Support til fakturering og konto</value>
-  </data>
-  <data name="Billing &amp; Account Tickets" xml:space="preserve">
-    <value>Fakturering- og kontobilletter</value>
-  </data>
-  <data name="Category" xml:space="preserve">
-    <value>Kategori</value>
-  </data>
-  <data name="Device / Reference" xml:space="preserve">
-    <value>Enhed / reference</value>
-  </data>
-  <data name="Expired on" xml:space="preserve">
-    <value>Udløb den</value>
-  </data>
-  <data name="How can we help you today?" xml:space="preserve">
-    <value>Hvordan kan vi hjælpe dig i dag?</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tilknyt eksisterende aktiveringskode</value>
-  </data>
-  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
-    <value>Tilknyt din aktiveringskode på 20 tegn for at låse op for teknisk Pro-support — eller opret en billet om fakturering og konto, hvis du har mistet koden, tastet din e-mail forkert eller har brug for hjælp med en faktura.</value>
-  </data>
-  <data name="Monthly allowance" xml:space="preserve">
-    <value>Månedlig kvote</value>
-  </data>
-  <data name="New Billing / Account Ticket" xml:space="preserve">
-    <value>Ny billet om fakturering/konto</value>
-  </data>
-  <data name="Official Technical Support" xml:space="preserve">
-    <value>Officiel teknisk support</value>
-  </data>
-  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Opret billet om fakturering og konto</value>
-  </data>
-  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
-    <value>Åbne: {0} / {1} maks. · Nulstilles månedligt.</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Nulstilles</value>
-  </data>
-  <data name="Standard Technical Left" xml:space="preserve">
-    <value>Standard teknisk tilbage</value>
-  </data>
-  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
-    <value>Send tekniske supportanmodninger til AnduinOS 2 Pro, eller opret en billet om fakturering og konto vedrørende ordrer, aktiveringskoder og fakturaer.</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Teknisk</value>
-  </data>
-  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Op til {0} åbne billetter ad gangen · Gratis til ordrer, manglende koder og fakturaer.</value>
-  </data>
-  <data name="Urgent Technical Left" xml:space="preserve">
-    <value>Akut teknisk tilbage</value>
-  </data>
   <data name="left this month" xml:space="preserve">
     <value>tilbage denne måned</value>
   </data>
-  <data name="Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Fakturering- og kontobillet</value>
-  </data>
-  <data name="New Technical Ticket" xml:space="preserve">
-    <value>Ny teknisk billet</value>
-  </data>
+
 </root>

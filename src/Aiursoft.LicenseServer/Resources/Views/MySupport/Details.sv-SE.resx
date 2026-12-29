@@ -1,27 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="Add a Reply" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Add a Reply" xml:space="preserve">
     <value>Lägg till ett svar</value>
   </data>
   <data name="Back to Tickets" xml:space="preserve">
     <value>Tillbaka till ärenden</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Fakturering och konto</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>Kassa-e-post</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Stängd</value>
@@ -31,6 +41,9 @@
   </data>
   <data name="Device" xml:space="preserve">
     <value>Enhet</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>Enhets- / kodtips</value>
   </data>
   <data name="Download Attachment" xml:space="preserve">
     <value>Ladda ner bilaga</value>
@@ -50,6 +63,9 @@
   <data name="Open (Awaiting Support)" xml:space="preserve">
     <value>Öppen (Väntar på support)</value>
   </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>Order- / transaktions-ID</value>
+  </data>
   <data name="Resolved" xml:space="preserve">
     <value>Löst</value>
   </data>
@@ -64,6 +80,9 @@
   </data>
   <data name="System Version" xml:space="preserve">
     <value>Systemversion</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Tekniskt</value>
   </data>
   <data name="This ticket has been closed. If you need further assistance, please open a new support ticket." xml:space="preserve">
     <value>Detta ärende har stängts. Om du behöver ytterligare hjälp, öppna ett nytt supportärende.</value>
@@ -83,22 +102,5 @@
   <data name="You" xml:space="preserve">
     <value>Du</value>
   </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Fakturering och konto</value>
-  </data>
-  <data name="Category" xml:space="preserve">
-    <value>Kategori</value>
-  </data>
-  <data name="Checkout Email" xml:space="preserve">
-    <value>Kassa-e-post</value>
-  </data>
-  <data name="Device / Code Hint" xml:space="preserve">
-    <value>Enhets- / kodtips</value>
-  </data>
-  <data name="Order / Transaction ID" xml:space="preserve">
-    <value>Order- / transaktions-ID</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Tekniskt</value>
-  </data>
+
 </root>

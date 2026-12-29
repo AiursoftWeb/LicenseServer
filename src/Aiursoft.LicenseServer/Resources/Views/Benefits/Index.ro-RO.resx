@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Descarcă pachetele de actualizare offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Descarcă cel mai recent pachet .atgz, copiază-l pe un stick USB și importă-l în instrumentul integrat Offline Updater din AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Expirat</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Descoperă toate beneficiile Pro mai jos. Asociază oricând un cod de activare existent pentru gestionarea dispozitivelor, tichete de suport oficial și tipărirea certificatului.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Criptare completă a discului și recuperare</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Pe viață pentru AnduinOS 2.x</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Asociază codul de activare</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Asociază codul pentru a tipări</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Asociază un cod de activare existent</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Asociază codul tău de activare în acest portal oricând pentru a trimite și urmări tichete de suport oficial.</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Ghid Rescue Center</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Conectează-te și asociază codul</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Conectează-te și asociază pentru a tipări</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Conectează-te și asociază codul oricând pentru a vedea, salva ca PDF sau tipări certificatul.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Începe automat când activezi primul tău PC.</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>locuri de dispozitiv disponibile</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Asociază codul de activare</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Asociază un cod de activare existent</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Descoperă toate beneficiile Pro mai jos. Asociază oricând un cod de activare existent pentru gestionarea dispozitivelor, tichete de suport oficial și tipărirea certificatului.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Asociază codul pentru a tipări</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Conectează-te și asociază codul</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Conectează-te și asociază pentru a tipări</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Conectează-te și asociază codul oricând pentru a vedea, salva ca PDF sau tipări certificatul.</value>
-  </data>
+
 </root>

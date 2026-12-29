@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>อุปกรณ์ทั้งหมด</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>เปิดใช้งานบนคอมพิวเตอร์แล้วหรือซื้อแบบไม่เข้าสู่ระบบใช่ไหม? กรอกรหัสเปิดใช้งาน 20 ตัวอักษรเพื่อเชื่อมโยงกับบัญชีนี้ — ไม่เสียสิทธิ์จำนวนเครื่อง และจะซิงค์คอมพิวเตอร์ที่เปิดใช้งานพร้อมการสนับสนุนอย่างเป็นทางการทันที</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>ซื้อ AnduinOS 2 Pro แล้วหรือเปิดใช้งานบนพีซีแล้ว แต่ไม่พบรายการที่นี่ใช่ไหม?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>ซื้อ AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>หารหัสเปิดใช้งานหรือคำสั่งซื้อไม่พบใช่ไหม?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>เสร็จสิ้น</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>ติดต่อฝ่ายสนับสนุนด้านการชำระเงิน</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>คัดลอกแล้ว</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>สำรวจ AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>ค้นหารหัส 20 ตัวอักษรได้ในอีเมลยืนยันการสั่งซื้อของคุณ</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>ขอความช่วยเหลือ</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>ตั้งชื่อที่เข้าใจง่ายสำหรับคอมพิวเตอร์เครื่องนี้ เพื่อให้คุณจดจำได้สะดวก</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>การสั่งซื้อแบบผู้เยี่ยมชมจะไม่ถูกเชื่อมโยงโดยอัตโนมัติ กรอกรหัสเปิดใช้งาน 20 ตัวอักษรจากอีเมลสั่งซื้อเพื่อซิงค์สิทธิ์การใช้งาน คอมพิวเตอร์ที่เปิดใช้งาน และการสนับสนุนอย่างเป็นทางการได้ทันที</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>ฮาร์ดแวร์</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>ใบอนุญาต</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งาน</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>จัดการรหัสการเปิดใช้งาน AnduinOS 2 Pro พิมพ์ใบรับรอง และจัดระเบียบคอมพิวเตอร์ที่เชื่อมโยงกับแต่ละใบอนุญาต</value>
   </data>
@@ -167,6 +191,9 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>ยังไม่มีคอมพิวเตอร์ที่เปิดใช้งาน</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>ยังไม่มีสิทธิ์การใช้งานที่เชื่อมโยงกับบัญชีนี้</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>ยังไม่มีคำสั่งซื้อ</value>
@@ -185,6 +212,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>ระบบชำระเงินออนไลน์ปัจจุบันเชื่อมต่อกับ Paddle Sandbox เพื่อการทดสอบแบบครบวงจร ไม่มีการเรียกเก็บเงินจริง และคำสั่งซื้อสำหรับการทดสอบจะถูกแยกออกจากบันทึกการเรียกเก็บเงินในระบบผลิต</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>คำสั่งซื้อออนไลน์ที่ทำขณะเข้าสู่ระบบจะแสดงที่นี่ คำสั่งซื้อแบบผู้เยี่ยมชมที่เชื่อมโยงด้วยตนเองหรือได้รับเป็นของขวัญจะอยู่ในสิทธิ์การใช้งานของฉัน</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>ประวัติการสั่งซื้อ</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>มี {0} ช่องว่างพร้อมใช้งาน</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>เปิดใช้งานบนคอมพิวเตอร์แล้วหรือซื้อแบบไม่เข้าสู่ระบบใช่ไหม? กรอกรหัสเปิดใช้งาน 20 ตัวอักษรเพื่อเชื่อมโยงกับบัญชีนี้ — ไม่เสียสิทธิ์จำนวนเครื่อง และจะซิงค์คอมพิวเตอร์ที่เปิดใช้งานพร้อมการสนับสนุนอย่างเป็นทางการทันที</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>ซื้อ AnduinOS 2 Pro แล้วหรือเปิดใช้งานบนพีซีแล้ว แต่ไม่พบรายการที่นี่ใช่ไหม?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>หารหัสเปิดใช้งานหรือคำสั่งซื้อไม่พบใช่ไหม?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>ติดต่อฝ่ายสนับสนุนด้านการชำระเงิน</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>ค้นหารหัส 20 ตัวอักษรได้ในอีเมลยืนยันการสั่งซื้อของคุณ</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>การสั่งซื้อแบบผู้เยี่ยมชมจะไม่ถูกเชื่อมโยงโดยอัตโนมัติ กรอกรหัสเปิดใช้งาน 20 ตัวอักษรจากอีเมลสั่งซื้อเพื่อซิงค์สิทธิ์การใช้งาน คอมพิวเตอร์ที่เปิดใช้งาน และการสนับสนุนอย่างเป็นทางการได้ทันที</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>เชื่อมโยงรหัสเปิดใช้งาน</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>ยังไม่มีสิทธิ์การใช้งานที่เชื่อมโยงกับบัญชีนี้</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>คำสั่งซื้อออนไลน์ที่ทำขณะเข้าสู่ระบบจะแสดงที่นี่ คำสั่งซื้อแบบผู้เยี่ยมชมที่เชื่อมโยงด้วยตนเองหรือได้รับเป็นของขวัญจะอยู่ในสิทธิ์การใช้งานของฉัน</value>
-  </data>
+
 </root>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>"Fire-and-forget" podrška za duge zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
+    <value>&quot;Fire-and-forget&quot; podrška za duge zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 hitna · 25 standardnih / god.</value>
@@ -120,7 +120,7 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Obrada poslova u pozadini</value>
   </data>
-  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
     <value>Osnovni okvirni sustavi nude čekić i čavle, dok Aiursoft Template isporučuje dovršenu kuću spremnu za useljenje. Poštujemo odlične okvirne sustave poput ASP.NET-a, Spring Boota ili Djanga, ali znamo da u {0}. godini ne biste trebali provoditi tjedan pišući sustave za prijavu, konfigurirajući CI/CD ili se baveći OIDC-om.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
@@ -179,6 +179,9 @@
   </data>
   <data name="Buy AnduinOS 2 Pro directly online to receive your 20-character activation code on-screen and by email immediately." xml:space="preserve">
     <value>Kupite AnduinOS 2 Pro izravno putem interneta i odmah primite svoj aktivacijski kod od 20 znakova na ekranu i e-poštom.</value>
+  </data>
+  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
+    <value>Kupite AnduinOS 2 Pro odmah s računom ili bez njega ili povežite svoj postojeći aktivacijski kod za upravljanje svim povezanim računalima.</value>
   </data>
   <data name="Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan." xml:space="preserve">
     <value>Kupite izravno kao gost u nekoliko sekundi ili se prijavite kako biste upravljali svojim postojećim uređajima i službenim planom podrške.</value>
@@ -258,7 +261,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps nativno</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Razvijajte isključivo u UTC, dok sustav automatski pretvara i prikazuje datume u lokalnom vremenskom pojasu korisnika.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -294,7 +297,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS—za aktivaciju nije potreban Aiursoft račun, a možete ostati trajno offline.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u ugrađeno alato za aktivaciju AnduinOS-a—nije potreban Aiursoft račun za aktivaciju ili za ostajanje trajno izvan mreže.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
@@ -435,7 +438,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Kako da implementiram svoju aplikaciju?</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Izradio sam Aiursoft Template jer me umorilo postavljanje istih Auth, Log i CI/CD pipelineova za svaki novi poslovni projekt. Ovo nije samo predložak; to su kristalizirane najbolje prakse iz godina rada u produkcijskim okruženjima s visokom konkurentnošću. Omogućuje mom timu da preskoči dosadno postavljanje i odmah prijeđe na poslovnu logiku.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -588,6 +591,9 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimizirana Docker i K8s konfiguracija</value>
   </data>
+  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
+    <value>Opcionalno: poveži kod i dobij podršku</value>
+  </data>
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>Organizirajte i dobijte službenu podršku</value>
   </data>
@@ -669,6 +675,9 @@
   <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
     <value>Prijavite se i dodajte svoj aktivacijski kod od 20 znakova kako biste ga sigurno povezali s vašim računom.</value>
   </data>
+  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
+    <value>Prijavite se bilo kada kako biste povezali kod, imenovali računala, oslobodili mjesta pri zamjeni hardvera i otvorili službene zahtjeve podrške.</value>
+  </data>
   <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
     <value>Prijavite se za pregled svojih računala, otkup novog koda i provjeru statusa službene podrške.</value>
   </data>
@@ -684,7 +693,7 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Pametna zamjena postavki</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Pametni tamni način rada koji se prilagođava postavkama sustava korisnika.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -699,8 +708,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Pokreni novi projekt</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Pokrenite s jednom 'docker run' naredbom.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Pokrenite s jednom &apos;docker run&apos; naredbom.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Pokreće se bez ikakve konfiguracije</value>
@@ -753,7 +762,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Filozofija</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>Definitivna, u praksi ispitana .NET podloga za poduzeća. Od autentifikacije do umjetne inteligencije, riješili smo najteže dijelove kako vi to ne biste morali.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -765,7 +774,7 @@
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>Dostupan TimeZoneInfo API</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Pouzdan od aplikacija proizvodne razine, uključujući AnduinOS, StatHub i Warp. Ne dijelimo samo ovaj kod; na njemu pokrećemo svoj cijeli posao.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -816,7 +825,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Možete dobiti podršku zajednice putem GitHub rasprava. Posjetite našu</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Trebat će vam .NET 10 SDK, npm i vaš omiljeni IDE, poput Visual Studia ili JetBrains Ridera. Cjeloviti vodič za postavljanje možete pronaći u našoj dokumentaciji.</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
@@ -825,7 +834,7 @@
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>Vaše datoteke uvijek ostaju vaše</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Vaši poduzetnički korisnici ne moraju se ponovno registrirati.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -849,13 +858,5 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API dostupan</value>
   </data>
-  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
-    <value>Kupite AnduinOS 2 Pro odmah s računom ili bez njega ili povežite svoj postojeći aktivacijski kod za upravljanje svim povezanim računalima.</value>
-  </data>
-  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
-    <value>Opcionalno: poveži kod i dobij podršku</value>
-  </data>
-  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
-    <value>Prijavite se bilo kada kako biste povezali kod, imenovali računala, oslobodili mjesta pri zamjeni hardvera i otvorili službene zahtjeve podrške.</value>
-  </data>
+
 </root>

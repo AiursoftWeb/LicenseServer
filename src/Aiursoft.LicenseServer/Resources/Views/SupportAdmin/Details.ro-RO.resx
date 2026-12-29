@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="AlertCenter Incident" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="AlertCenter Incident" xml:space="preserve">
     <value>Incident AlertCenter</value>
   </data>
   <data name="Assign" xml:space="preserve">
@@ -32,6 +33,21 @@
   <data name="Back to Queue" xml:space="preserve">
     <value>Înapoi la coadă</value>
   </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Facturare și cont</value>
+  </data>
+  <data name="Billing &amp; Order Details" xml:space="preserve">
+    <value>Detalii facturare și comandă</value>
+  </data>
+  <data name="Billing Monthly Used" xml:space="preserve">
+    <value>Facturare folosite lunar</value>
+  </data>
+  <data name="Billing Open" xml:space="preserve">
+    <value>Deschise (facturare)</value>
+  </data>
+  <data name="Checkout Email" xml:space="preserve">
+    <value>E-mail plată</value>
+  </data>
   <data name="Closed" xml:space="preserve">
     <value>Închis</value>
   </data>
@@ -43,6 +59,9 @@
   </data>
   <data name="Customer &amp; Device" xml:space="preserve">
     <value>Client și dispozitiv</value>
+  </data>
+  <data name="Device / Code Hint" xml:space="preserve">
+    <value>Indiciu dispozitiv / cod</value>
   </data>
   <data name="Download Attachment" xml:space="preserve">
     <value>Descarcă atașamentul</value>
@@ -59,6 +78,9 @@
   <data name="First Staff Reply" xml:space="preserve">
     <value>Prima răspuns de la personal</value>
   </data>
+  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
+    <value>Fix sev3 (fără escaladare automată)</value>
+  </data>
   <data name="In Progress" xml:space="preserve">
     <value>În curs</value>
   </data>
@@ -74,8 +96,14 @@
   <data name="Last Synced" xml:space="preserve">
     <value>Ultima sincronizare</value>
   </data>
+  <data name="Look up in Commerce Admin" xml:space="preserve">
+    <value>Caută în Commerce Admin</value>
+  </data>
   <data name="Not synced" xml:space="preserve">
     <value>Nesincronizat</value>
+  </data>
+  <data name="Order / Transaction ID" xml:space="preserve">
+    <value>ID comandă / tranzacție</value>
   </data>
   <data name="Post Message" xml:space="preserve">
     <value>Publicare mesaj</value>
@@ -110,6 +138,9 @@
   <data name="System Version" xml:space="preserve">
     <value>Versiunea sistemului</value>
   </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Tehnic</value>
+  </data>
   <data name="Unassigned" xml:space="preserve">
     <value>Neatribuit</value>
   </data>
@@ -131,34 +162,5 @@
   <data name="Write your response to the customer or an internal staff note..." xml:space="preserve">
     <value>Scrieți răspunsul către client sau o notă internă pentru personal...</value>
   </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Facturare și cont</value>
-  </data>
-  <data name="Billing &amp; Order Details" xml:space="preserve">
-    <value>Detalii facturare și comandă</value>
-  </data>
-  <data name="Billing Monthly Used" xml:space="preserve">
-    <value>Facturare folosite lunar</value>
-  </data>
-  <data name="Billing Open" xml:space="preserve">
-    <value>Deschise (facturare)</value>
-  </data>
-  <data name="Checkout Email" xml:space="preserve">
-    <value>E-mail plată</value>
-  </data>
-  <data name="Device / Code Hint" xml:space="preserve">
-    <value>Indiciu dispozitiv / cod</value>
-  </data>
-  <data name="Fixed sev3 (No auto-escalation)" xml:space="preserve">
-    <value>Fix sev3 (fără escaladare automată)</value>
-  </data>
-  <data name="Look up in Commerce Admin" xml:space="preserve">
-    <value>Caută în Commerce Admin</value>
-  </data>
-  <data name="Order / Transaction ID" xml:space="preserve">
-    <value>ID comandă / tranzacție</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Tehnic</value>
-  </data>
+
 </root>

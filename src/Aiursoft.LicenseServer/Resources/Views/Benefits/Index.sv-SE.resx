@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Ladda ner offline-uppdateringspaket</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Ladda ner det senaste .atgz-paketet, kopiera det till en USB-enhet och importera det i AnduinOS inbyggda Offline Updater.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Utgången</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Utforska alla Pro-förmåner nedan. Koppla en befintlig aktiveringskod när som helst för enhetsspårning, officiella supportärenden och certifikatutskrift.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Heldiskkryptering och återställning</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Livstid för AnduinOS 2.x</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Koppla aktiveringskod</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Koppla kod för att skriva ut</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Koppla befintlig aktiveringskod</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Koppla din aktiveringskod i den här portalen när som helst för att skicka och följa officiella supportärenden.</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide för Rescue Center</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Logga in och koppla kod</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Logga in och koppla för att skriva ut</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Logga in och koppla din kod när som helst för att visa, spara som PDF eller skriva ut ditt certifikat.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Startar automatiskt när du aktiverar din första dator.</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>enhetsplatser tillgängliga</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Koppla aktiveringskod</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Koppla befintlig aktiveringskod</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Utforska alla Pro-förmåner nedan. Koppla en befintlig aktiveringskod när som helst för enhetsspårning, officiella supportärenden och certifikatutskrift.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Koppla kod för att skriva ut</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Logga in och koppla kod</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Logga in och koppla för att skriva ut</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Logga in och koppla din kod när som helst för att visa, spara som PDF eller skriva ut ditt certifikat.</value>
-  </data>
+
 </root>

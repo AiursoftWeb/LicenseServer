@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Υποστήριξη "Fire-and-forget" για μακροχρόνιες εργασίες (όπως email ή ΤΝ), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως email ή ΤΝ), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Επείγοντα · 25 Στάνταρντ / έτος</value>
@@ -83,6 +84,9 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Επεξεργασία εργασιών στο παρασκήνιο</value>
   </data>
+  <data name="Billing &amp; Account Help" xml:space="preserve">
+    <value>Βοήθεια χρέωσης &amp; λογαριασμού</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
   </data>
@@ -107,7 +111,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Επιτραπέζιος</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει και εμφανίζει αυτόματα τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -176,8 +180,17 @@
   <data name="License Pool" xml:space="preserve">
     <value>Πιστοποιητικά (Pool)</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Σύνδεση κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
+  </data>
   <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
     <value>Συνδέστε έναν νέο κωδικό AnduinOS 2 Pro με τον λογαριασμό σας</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Συνδέστε έναν υπάρχοντα κωδικό ενεργοποίησης για συγχρονισμό των υπολογιστών σας.</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Διαχείριση</value>
@@ -254,16 +267,19 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Συνδεθείτε για να Συνεχίσετε</value>
   </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Συνδεθείτε για να δείτε τους υπολογιστές AnduinOS 2 Pro, να συνδέσετε υπάρχοντες κωδικούς ενεργοποίησης και να ελέγξετε το πλάνο επίσημης υποστήριξης.</value>
+  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Συνδεθείτε με τον λογαριασμό σας για να συνδέσετε τον κωδικό ενεργοποίησης, να δείτε όλους τους ενεργοποιημένους επιτραπέζιους ή φορητούς υπολογιστές με μια ματιά, να δώσετε φιλικές ονομασίες στις συσκευές σας και να απελευθερώσετε θέσεις όποτε αναβαθμίζετε.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Αντικαταστάσεις Ρυθμίσεων</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Έξυπνη σκοτεινή λειτουργία που προσαρμόζεται στις ρυθμίσεις του συστήματος του χρήστη.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Έξυπνη λειτουργία σκούρου θέματος που προσαρμόζεται αυτόματα στις ρυθμίσεις του συστήματος του χρήστη.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -323,19 +339,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Σύνδεση κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
-    <value>Συνδέστε έναν υπάρχοντα κωδικό ενεργοποίησης για συγχρονισμό των υπολογιστών σας.</value>
-  </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
-    <value>Συνδεθείτε για να δείτε τους υπολογιστές AnduinOS 2 Pro, να συνδέσετε υπάρχοντες κωδικούς ενεργοποίησης και να ελέγξετε το πλάνο επίσημης υποστήριξης.</value>
-  </data>
-  <data name="Billing &amp; Account Help" xml:space="preserve">
-    <value>Βοήθεια χρέωσης &amp; λογαριασμού</value>
-  </data>
+
 </root>

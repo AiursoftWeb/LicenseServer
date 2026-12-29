@@ -48,6 +48,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>すべてのデバイス</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>すでに PC でアクティベーション済み、またはゲストとして購入されましたか？20 文字のアクティベーションコードを入力してこのアカウントに紐づけてください。デバイス枠は消費せず、有効化済みの PC と公式サポートがすぐに同期されます。</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>AnduinOS 2 Pro を購入済み、または PC で有効化済みなのに、ここに何も表示されませんか？</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -63,6 +69,9 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入（$29）</value>
   </data>
+  <data name="Can&apos;t find your activation code or order?" xml:space="preserve">
+    <value>アクティベーションコードや注文が見つかりませんか？</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>キャンセル</value>
   </data>
@@ -77,6 +86,9 @@
   </data>
   <data name="Completed" xml:space="preserve">
     <value>完了</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>請求サポートに問い合わせる</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>コピーしました</value>
@@ -123,11 +135,17 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>AnduinOS Pro を詳しく見る</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>20 文字のコードは購入確認メールに記載されています。</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>ヘルプを取得</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>このコンピューターに覚えやすい名前を付けると、簡単に識別できます。</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>ゲスト購入は自動でアカウントに紐づけられません。購入時のメールに記載された 20 文字のアクティベーションコードを入力すると、ライセンス・有効化済み PC・公式サポートがすぐに同期されます。</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>ハードウェア</value>
@@ -153,6 +171,12 @@
   <data name="License" xml:space="preserve">
     <value>ライセンス</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>アクティベーションコードを紐づける</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>既存のアクティベーションコードを紐づける</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>AnduinOS 2 Proのアクティベーションコードを管理し、証明書を印刷して、各ライセンスにリンクされたコンピューターを整理します。</value>
   </data>
@@ -167,6 +191,9 @@
   </data>
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>まだアクティベーションされたコンピューターはありません</value>
+  </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>このアカウントに紐づけられたライセンスはまだありません</value>
   </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>まだ注文はありません</value>
@@ -185,6 +212,9 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>オンライン決済は現在、エンドツーエンドのテスト用にPaddle Sandboxに接続されています。実際の請求は行われず、テスト注文は本番環境の請求記録から分離されています。</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>ログイン中に完了したオンライン購入はここに表示されます。手動で紐づけたゲスト購入やギフトは「マイライセンス」に表示されます。</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>注文履歴</value>
@@ -354,34 +384,5 @@
   <data name="{0} slots available" xml:space="preserve">
     <value>{0}スロット利用可能</value>
   </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>すでに PC でアクティベーション済み、またはゲストとして購入されましたか？20 文字のアクティベーションコードを入力してこのアカウントに紐づけてください。デバイス枠は消費せず、有効化済みの PC と公式サポートがすぐに同期されます。</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>AnduinOS 2 Pro を購入済み、または PC で有効化済みなのに、ここに何も表示されませんか？</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>アクティベーションコードや注文が見つかりませんか？</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>請求サポートに問い合わせる</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>20 文字のコードは購入確認メールに記載されています。</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>ゲスト購入は自動でアカウントに紐づけられません。購入時のメールに記載された 20 文字のアクティベーションコードを入力すると、ライセンス・有効化済み PC・公式サポートがすぐに同期されます。</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>アクティベーションコードを紐づける</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>既存のアクティベーションコードを紐づける</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>このアカウントに紐づけられたライセンスはまだありません</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>ログイン中に完了したオンライン購入はここに表示されます。手動で紐づけたゲスト購入やギフトは「マイライセンス」に表示されます。</value>
-  </data>
+
 </root>

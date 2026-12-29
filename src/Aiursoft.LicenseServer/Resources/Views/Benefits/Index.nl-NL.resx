@@ -75,7 +75,7 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Offline updatepakketten downloaden</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
     <value>Download het nieuwste .atgz-pakket, kopieer het naar een USB-stick en importeer het in de ingebouwde Offline Updater van AnduinOS.</value>
   </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Verlopen</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Ontdek alle Pro-voordelen hieronder. Koppel wanneer je wilt een bestaande activeringscode voor live apparaatbeheer, officiële supporttickets en direct printen van je certificaat.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Volledige schijfversleuteling en herstel</value>
@@ -107,6 +110,15 @@
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Levenslang voor AnduinOS 2.x</value>
+  </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Activeringscode koppelen</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Code koppelen om te printen</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Bestaande activeringscode koppelen</value>
   </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Koppel uw activeringscode op elk moment in dit portaal om officiële supporttickets in te dienen en te volgen.</value>
@@ -156,6 +168,15 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center-gids</value>
   </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Inloggen en code koppelen</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Inloggen en koppelen om te printen</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Log in en koppel je code wanneer je wilt om je certificaat te bekijken, als PDF op te slaan of te printen.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Start automatisch zodra u uw eerste pc activeert.</value>
   </data>
@@ -183,25 +204,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>apparaatslots beschikbaar</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Activeringscode koppelen</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Bestaande activeringscode koppelen</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Ontdek alle Pro-voordelen hieronder. Koppel wanneer je wilt een bestaande activeringscode voor live apparaatbeheer, officiële supporttickets en direct printen van je certificaat.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Code koppelen om te printen</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Inloggen en code koppelen</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Inloggen en koppelen om te printen</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Log in en koppel je code wanneer je wilt om je certificaat te bekijken, als PDF op te slaan of te printen.</value>
-  </data>
+
 </root>

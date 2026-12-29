@@ -101,6 +101,7 @@ public class ViewModelArgsInjector(
         _ = localizer["Buy AnduinOS 2 Pro"];
         _ = localizer["Commerce & Orders"];
         _ = localizer["Preview Activations"];
+        _ = localizer["New Billing & Account Ticket"];
     }
 
     public static string ResolveLocalizedProjectName(string? projectName, IStringLocalizer localizer)

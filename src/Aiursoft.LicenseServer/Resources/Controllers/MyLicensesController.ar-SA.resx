@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Device name updated." xml:space="preserve">
+      <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>تم ربط رمز التفعيل بحسابك. أصبحت أجهزتك والدعم الرسمي متزامنة الآن.</value>
+  </data>
+  <data name="Device name updated." xml:space="preserve">
     <value>تم تحديث اسم الجهاز.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
@@ -28,7 +31,10 @@
     <value>يرجى إدخال رمز تفعيل صالح مكوّن من 20 حرفًا (على سبيل المثال، XXXXX-XXXXX-XXXXX-XXXXX).</value>
   </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
-    <value>يمكن إدخال أكواد المعاينة مباشرةً فقط أثناء إعداد AnduinOS أو في قسم "حول AnduinOS"، ولا يمكن ربطها بحساب.</value>
+    <value>يمكن إدخال أكواد المعاينة مباشرةً فقط أثناء إعداد AnduinOS أو في قسم &quot;حول AnduinOS&quot;، ولا يمكن ربطها بحساب.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>تم استرداد قيمة رمز التفعيل هذا ولا يمكن ربطه بعد الآن.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>لم يتم تفعيل رمز التفعيل هذا للبيع بعد. يرجى التحقق من رمزك مرة أخرى أو التواصل مع الدعم.</value>
@@ -42,22 +48,17 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>هذا رمز التفعيل لم يعد صالحًا.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+  <data name="We couldn&apos;t find that activation code. Please check for typos and try again." xml:space="preserve">
     <value>لم نتمكن من العثور على رمز التفعيل ذلك. يرجى التحقق من وجود أخطاء مطبعية والمحاولة مرة أخرى.</value>
   </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
-    <value>تعذر علينا إزالة ذلك الجهاز. قد يكون قد تم إزالته بالفعل.</value>
-  </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
-    <value>تعذّر تحديث اسم الجهاز. يرجى المحاولة مرة أخرى.</value>
-  </data>
-  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
-    <value>تم ربط رمز التفعيل بحسابك. أصبحت أجهزتك والدعم الرسمي متزامنة الآن.</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
-    <value>تم استرداد قيمة رمز التفعيل هذا ولا يمكن ربطه بعد الآن.</value>
-  </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+  <data name="We couldn&apos;t link that activation code. Please try again." xml:space="preserve">
     <value>تعذر ربط رمز التفعيل هذا. يُرجى المحاولة مرة أخرى.</value>
   </data>
+  <data name="We couldn&apos;t remove that device. It may have already been removed." xml:space="preserve">
+    <value>تعذر علينا إزالة ذلك الجهاز. قد يكون قد تم إزالته بالفعل.</value>
+  </data>
+  <data name="We couldn&apos;t update the device name. Please try again." xml:space="preserve">
+    <value>تعذّر تحديث اسم الجهاز. يرجى المحاولة مرة أخرى.</value>
+  </data>
+
 </root>

@@ -1,24 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
+    <value>คำขอฝ่ายเทคนิคต้องมีแผนการสนับสนุน AnduinOS 2 Pro ที่ใช้งานอยู่ คุณยังสามารถส่งคำขอการชำระเงินและบัญชีได้</value>
+  </data>
+  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
+    <value>อีเมลสำหรับชำระเงินต้องไม่เกิน 256 ตัวอักษร</value>
+  </data>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>คำอธิบายไม่สามารถเกิน 8000 ตัวอักษรได้</value>
+  </data>
+  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
+    <value>รหัสอุปกรณ์หรือคำใบ้รหัสเปิดใช้งานต้องไม่เกิน 64 ตัวอักษร</value>
+  </data>
+  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
+    <value>รหัสคำสั่งซื้อหรือธุรกรรมต้องไม่เกิน 128 ตัวอักษร</value>
   </data>
   <data name="Please describe the issue you are experiencing." xml:space="preserve">
     <value>กรุณาระบุปัญหาที่คุณกำลังประสบอยู่</value>
@@ -28,6 +41,12 @@
   </data>
   <data name="Please enter a subject for your request." xml:space="preserve">
     <value>กรุณากรอกหัวข้อสำหรับคำขอของคุณ</value>
+  </data>
+  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
+    <value>กรุณากรอกอีเมลสำหรับชำระเงินหรือ PayPal ที่ถูกต้อง</value>
+  </data>
+  <data name="Please select a valid ticket category." xml:space="preserve">
+    <value>กรุณาเลือกประเภทคำขอที่ถูกต้อง</value>
   </data>
   <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
     <value>ข้อความตอบกลับต้องไม่เกิน 8000 ตัวอักษร</value>
@@ -56,8 +75,14 @@
   <data name="Ticket marked as resolved." xml:space="preserve">
     <value>ใบงานถูกทำเครื่องหมายว่าแก้ไขแล้ว</value>
   </data>
-  <data name="We couldn't find your uploaded attachment. Please upload it again." xml:space="preserve">
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
     <value>ไม่พบไฟล์แนบที่คุณอัปโหลด กรุณาอัปโหลดอีกครั้ง</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>คุณมีคำขอการชำระเงินและบัญชีที่เปิดอยู่แล้ว {0} รายการ กรุณาตอบกลับคำขอเดิมหรือรอให้รายการหนึ่งได้รับการแก้ไข</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>คุณใช้สิทธิ์คำขอการชำระเงินและบัญชีครบ {0} รายการสำหรับเดือนนี้แล้ว สิทธิ์จะรีเซ็ตในวันที่ 1 ของเดือนถัดไป</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
     <value>คุณได้ใช้ตั๋วสนับสนุนมาตรฐาน {0} ใบทั้งหมดสำหรับปีสนับสนุนปัจจุบันของคุณแล้ว</value>
@@ -71,28 +96,5 @@
   <data name="Your request has been completed." xml:space="preserve">
     <value>คำขอของคุณดำเนินการเสร็จสิ้นแล้ว</value>
   </data>
-  <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
-    <value>คำขอฝ่ายเทคนิคต้องมีแผนการสนับสนุน AnduinOS 2 Pro ที่ใช้งานอยู่ คุณยังสามารถส่งคำขอการชำระเงินและบัญชีได้</value>
-  </data>
-  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
-    <value>อีเมลสำหรับชำระเงินต้องไม่เกิน 256 ตัวอักษร</value>
-  </data>
-  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
-    <value>รหัสอุปกรณ์หรือคำใบ้รหัสเปิดใช้งานต้องไม่เกิน 64 ตัวอักษร</value>
-  </data>
-  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
-    <value>รหัสคำสั่งซื้อหรือธุรกรรมต้องไม่เกิน 128 ตัวอักษร</value>
-  </data>
-  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
-    <value>กรุณากรอกอีเมลสำหรับชำระเงินหรือ PayPal ที่ถูกต้อง</value>
-  </data>
-  <data name="Please select a valid ticket category." xml:space="preserve">
-    <value>กรุณาเลือกประเภทคำขอที่ถูกต้อง</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>คุณมีคำขอการชำระเงินและบัญชีที่เปิดอยู่แล้ว {0} รายการ กรุณาตอบกลับคำขอเดิมหรือรอให้รายการหนึ่งได้รับการแก้ไข</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>คุณใช้สิทธิ์คำขอการชำระเงินและบัญชีครบ {0} รายการสำหรับเดือนนี้แล้ว สิทธิ์จะรีเซ็ตในวันที่ 1 ของเดือนถัดไป</value>
-  </data>
+
 </root>

@@ -1,23 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
     <value>Aktivirajte jednom. Radi offline zauvijek. Nula telemetrije, nula vodotisa.</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
@@ -41,17 +42,26 @@
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
     <value>Aktivirajte jednom. Radi offline zauvijek. Nula telemetrije, nula vodenih žigova.</value>
   </data>
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>Već imate kod? Prijavite se i povežite</value>
+  </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Pregled radne površine AnduinOS 2 Pro</value>
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS centar za licence</value>
   </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>Sigurnosni kod šaljemo na e-poštu unesenu pri plaćanju — provjerite pravopis (odvojeno od PayPal e-pošte)</value>
+  </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Prije kupnje</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Kupi AnduinOS 2 Pro</value>
+  </data>
+  <data name="Can&apos;t sign in or can&apos;t find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
+    <value>Ne možete se prijaviti ili pronaći narudžbu? {0} ili pišite na {1} uz ID transakcije.</value>
   </data>
   <data name="Check Again" xml:space="preserve">
     <value>Provjeri ponovno</value>
@@ -89,7 +99,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u — nije potreban Aiursoft račun.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u ugrađeno alat za aktivaciju u AnduinOS-u — Aiursoft račun nije potreban.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -98,7 +108,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u radi jednokratne online aktivacije; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi postojeće mjesto, a ako promijenite računalo, možete ukloniti povučene uređaje u odjeljku Moji uređaji.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Unesite svoj kod tijekom postavljanja AnduinOS 2 Pro ili unutar ugrađenog alata za aktivaciju u AnduinOS-u za jednokratnu online aktivaciju; nakon toga, vaš sustav ostaje aktiviran offline bez ikakvog pozadinskog telemetrijskog praćenja. Ponovna instalacija na istom računalu ponovno koristi njegov postojeći slot, a ako promijenite računalo, možete ukloniti povučene uređaje u Mojim uređajima.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -121,6 +131,12 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
     <value>Globalnu naplatu, primjenjive lokalne poreze i PDF račune obrađuje Paddle (službeni prodavatelj) te ih šalje uz e-poštu s potvrdom kupnje. Za uvjete povrata, zakonsko pravo na odustajanje i zahtjeve (putem paddle.net) pogledajte stranicu {0}.</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>Narudžbe gostiju ne prikazuju se automatski na računu — prijavite se i povežite ovaj kod bilo kada za upravljanje uređajima ili otvaranje zahtjeva podrške.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Imate Aiursoft račun? {0} kako biste automatski povezali narudžbu i službenu podršku — ili kupite bez računa i povežite kod kasnije.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Kako se obrađuju računi, porezi i povrati?</value>
@@ -149,14 +165,26 @@
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Zadržite svoje osobne datoteke privatnima čak i ako vam se prijenosnik izgubi.</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Poveži kod i upravljaj uređajima</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>Poveži postojeći kod</value>
+  </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Povezano s vašim Aiursoft računom.</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Upravljaj uređajima i podrškom</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Više mogućnosti. Ista sloboda. Dodatna zaštita i službena podrška za vašu svakodnevnu radnu površinu.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>Moji uređaji</value>
+  </data>
+  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
+    <value>Trebate pomoć oko narudžbe, računa ili aktivacijskog koda?</value>
   </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Nije potreban račun.</value>
@@ -190,6 +218,9 @@
   </data>
   <data name="Only" xml:space="preserve">
     <value>Samo</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Otvorite zahtjev za naplatu i račun</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Paddle Sandbox testni način</value>
@@ -242,11 +273,23 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>Spremite svoj aktivacijski kod odmah.</value>
+  </data>
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Pogledajte što je uključeno u Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Odaberite i Ctrl+C</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>Prvo se prijavite</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>Prijavite se ili povežite kod</value>
+  </data>
+  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Prijavite se za otvaranje zahtjeva za naplatu i račun</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>Prijavljeni kao</value>
@@ -296,46 +339,5 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
-    <value>Već imate kod? Prijavite se i povežite</value>
-  </data>
-  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
-    <value>Sigurnosni kod šaljemo na e-poštu unesenu pri plaćanju — provjerite pravopis (odvojeno od PayPal e-pošte)</value>
-  </data>
-  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
-    <value>Narudžbe gostiju ne prikazuju se automatski na računu — prijavite se i povežite ovaj kod bilo kada za upravljanje uređajima ili otvaranje zahtjeva podrške.</value>
-  </data>
-  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
-    <value>Imate Aiursoft račun? {0} kako biste automatski povezali narudžbu i službenu podršku — ili kupite bez računa i povežite kod kasnije.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Poveži kod i upravljaj uređajima</value>
-  </data>
-  <data name="Link an existing code" xml:space="preserve">
-    <value>Poveži postojeći kod</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Upravljaj uređajima i podrškom</value>
-  </data>
-  <data name="Save your activation code now." xml:space="preserve">
-    <value>Spremite svoj aktivacijski kod odmah.</value>
-  </data>
-  <data name="Sign in first" xml:space="preserve">
-    <value>Prvo se prijavite</value>
-  </data>
-  <data name="Sign in or Link Code" xml:space="preserve">
-    <value>Prijavite se ili povežite kod</value>
-  </data>
-  <data name="Can't sign in or can't find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
-    <value>Ne možete se prijaviti ili pronaći narudžbu? {0} ili pišite na {1} uz ID transakcije.</value>
-  </data>
-  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
-    <value>Trebate pomoć oko narudžbe, računa ili aktivacijskog koda?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Otvorite zahtjev za naplatu i račun</value>
-  </data>
-  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Prijavite se za otvaranje zahtjeva za naplatu i račun</value>
-  </data>
+
 </root>
