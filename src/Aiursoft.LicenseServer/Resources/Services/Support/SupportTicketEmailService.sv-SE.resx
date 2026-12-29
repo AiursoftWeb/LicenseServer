@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS licenscentrum</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>AnduinOS Support</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>Bilaga</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Fakturering &amp; konto</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Stängt</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>Förväntat svar</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>Om knappen inte fungerar kan du öppna den här länken:</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Pågår</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>Behöver du mer hjälp? Öppna ärendet i AnduinOS licenscentrum och skicka ett svar för att öppna det igen.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Öppet</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>Använd knappen ovan för att svara i AnduinOS licenscentrum. Direkta svar på detta automatiska mejl övervakas inte.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Löst</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>Logga in på supportportalen för att ladda ner denna bilaga.</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>Standardkö · Support för fakturering &amp; konto</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>Standardkö · Officiell Pro-support</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>Status uppdaterad till {0}</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>Skickat</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>Supportteam</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Teknisk support</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>Detta ärende är nu stängt. Om du behöver ytterligare hjälp kan du öppna ett nytt ärende i AnduinOS licenscentrum.</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>Ärende-ID</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>Ärende {0} mottaget — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Uppdaterat</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Brådskande</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>Hög prioritet · Eskaleras automatiskt efter {0} tim utan svar</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>Visa ärende</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>Visa ärende &amp; svara</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Väntar på kund</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>Vi har tagit emot din supportförfrågan. Vårt team granskar den och svarar i AnduinOS licenscentrum.</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>Ditt meddelande</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>Ditt supportärende har stängts av vårt supportteam.</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>Ditt supportärende har markerats som löst av vårt supportteam.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>{0} från AnduinOS Support svarade och markerade ditt ärende som {1}.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>{0} från AnduinOS Support svarade på ditt ärende.</value>
+  </data>
+</root>

@@ -74,6 +74,9 @@ public class SupportTicket
     [MaxLength(64)]
     public string? DeviceOrCodeHint { get; set; }
 
+    [MaxLength(16)]
+    public string? CustomerLocale { get; set; }
+
     [MaxLength(450)]
     public string? AssignedToUserId { get; set; }
 

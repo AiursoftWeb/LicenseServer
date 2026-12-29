@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS 라이선스 센터</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>AnduinOS 지원</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>첨부 파일</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>결제 및 계정</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>분류</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>종료됨</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>예상 응답</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>버튼이 작동하지 않으면 다음 링크를 열어주세요:</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>처리 중</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>추가 도움이 필요하신가요? AnduinOS 라이선스 센터에서 티켓을 열고 답글을 남기면 다시 열 수 있습니다.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>열림</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>위 버튼을 눌러 AnduinOS 라이선스 센터에서 답장해 주세요. 이 자동 발송 이메일에 직접 회신하셔도 확인되지 않습니다.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>해결됨</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>이 첨부 파일을 다운로드하려면 지원 포털에 로그인하세요.</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>일반 대기열 · 결제 및 계정 지원</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>일반 대기열 · 공식 Pro 지원</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>상태가 {0}(으)로 업데이트됨</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>제출 일시</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>지원팀</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>기술 지원</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>이 티켓은 이제 종료되었습니다. 추가 도움이 필요하면 AnduinOS 라이선스 센터에서 새 티켓을 열어주세요.</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>티켓 번호</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>티켓 {0} 접수됨 — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>업데이트 일시</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>긴급</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>긴급 우선순위 · {0}시간 동안 응답이 없으면 자동 에스컬레이션</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>티켓 보기</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>티켓 보기 및 답장</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>고객 응답 대기 중</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>지원 요청이 정상적으로 접수되었습니다. 담당 팀이 검토한 후 AnduinOS 라이선스 센터에서 답변드리겠습니다.</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>문의 내용</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>지원팀에서 귀하의 지원 티켓을 종료했습니다.</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>지원팀에서 귀하의 지원 티켓을 해결됨으로 표시했습니다.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>AnduinOS 지원팀의 {0} 님이 답장하고 티켓 상태를 {1}(으)로 변경했습니다.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>AnduinOS 지원팀의 {0} 님이 티켓에 답장했습니다.</value>
+  </data>
+</root>

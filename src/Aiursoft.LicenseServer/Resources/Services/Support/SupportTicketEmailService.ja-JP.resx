@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS ライセンスセンター</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>AnduinOS サポート</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>添付ファイル</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>請求・アカウント</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>カテゴリ</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>クローズ済み</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>対応目安</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>ボタンが機能しない場合は、次のリンクを開いてください：</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>対応中</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>さらにサポートが必要な場合は、AnduinOS ライセンスセンターでチケットを開いて返信すると再開できます。</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>受付中</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>ご返信は上のボタンから AnduinOS ライセンスセンターにて行ってください。この自動送信メールへの直接の返信は確認されません。</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>解決済み</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>この添付ファイルをダウンロードするには、サポートポータルにサインインしてください。</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>通常キュー · 請求・アカウントサポート</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>通常キュー · 公式 Pro サポート</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>ステータスが「{0}」に更新されました</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>送信日時</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>サポートチーム</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>テクニカルサポート</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>このチケットはクローズされました。さらにサポートが必要な場合は、AnduinOS ライセンスセンターで新しいチケットを作成してください。</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>チケット番号</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>チケット {0} を受け付けました — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>緊急優先度 · {0} 時間返信がない場合は自動エスカレーション</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>チケットを表示</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>チケットを表示して返信</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>お客様からの返信待ち</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>サポートリクエストを受け付けました。担当チームが確認のうえ、AnduinOS ライセンスセンターにて返信いたします。</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>お問い合わせ内容</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>サポートチームがお客様のサポートチケットをクローズしました。</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>サポートチームがお客様のサポートチケットを解決済みにしました。</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>AnduinOS サポートの {0} が返信し、チケットのステータスを「{1}」に変更しました。</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>AnduinOS サポートの {0} がチケットに返信しました。</value>
+  </data>
+</root>
