@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Cho phép xem và chỉnh sửa cài đặt toàn cục của ứng dụng.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Cho phép xem lịch sử phản hồi ẩn danh do khách hàng gửi sau khi hoàn tiền.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Cho phép xem thông tin và cài đặt ở cấp hệ thống.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Xem Quyền</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Xem phản hồi hoàn tiền</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Xem Vai trò</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Xem Ngữ cảnh Hệ thống</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Xem phản hồi hoàn tiền</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Cho phép xem lịch sử phản hồi ẩn danh do khách hàng gửi sau khi hoàn tiền.</value>
-  </data>
 </root>

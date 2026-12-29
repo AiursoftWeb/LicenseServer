@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="(Completely optional)" xml:space="preserve">
+      <data name="(Completely optional)" xml:space="preserve">
     <value>(완전 선택 사항)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
@@ -105,4 +105,5 @@
   <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
     <value>응답은 완전히 익명으로 처리되며 주문, 계정 또는 결제 이메일과 절대 연결되지 않습니다. 개선할 수 있도록 불편했던 점을 솔직히 알려주세요.</value>
   </data>
+
 </root>

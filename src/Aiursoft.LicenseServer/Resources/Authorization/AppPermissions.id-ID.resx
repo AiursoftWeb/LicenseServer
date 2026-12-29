@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Memungkinkan melihat dan mengubah pengaturan aplikasi global.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Mengizinkan melihat riwayat masukan anonim pasca-pengembalian dana yang dikirimkan oleh pelanggan.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Memungkinkan melihat informasi dan pengaturan tingkat sistem.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Baca Izin</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Lihat Masukan Pengembalian Dana</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Lihat Peran</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Lihat Konteks Sistem</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Lihat Masukan Pengembalian Dana</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Mengizinkan melihat riwayat masukan anonim pasca-pengembalian dana yang dikirimkan oleh pelanggan.</value>
-  </data>
 </root>

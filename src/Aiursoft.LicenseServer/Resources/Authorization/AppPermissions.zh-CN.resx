@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>允许查看和修改全局应用设置。</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>允许查看客户在退款后提交的历史匿名反馈。</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>允许查看系统级信息和设置。</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>读取权限</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>查看历史退款反馈</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>查看角色</value>
   </data>
@@ -133,10 +139,4 @@
     <value>查看系统上下文</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>查看历史退款反馈</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>允许查看客户在退款后提交的历史匿名反馈。</value>
-  </data>
 </root>

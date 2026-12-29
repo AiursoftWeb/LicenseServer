@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Tillader visning og ændring af globale applikationsindstillinger.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Giver adgang til at se historisk anonym feedback efter refusion indsendt af kunder.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Giver mulighed for at se systemniveauoplysninger og -indstillinger.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Læs tilladelser</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Læs refusionsfeedback</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Læs Roller</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Se Systemkontekst</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Læs refusionsfeedback</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Giver adgang til at se historisk anonym feedback efter refusion indsendt af kunder.</value>
-  </data>
 </root>

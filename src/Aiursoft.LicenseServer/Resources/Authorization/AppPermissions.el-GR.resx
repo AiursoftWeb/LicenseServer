@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Επιτρέπει την προβολή και την τροποποίηση των γενικών ρυθμίσεων της εφαρμογής.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Επιτρέπει την προβολή ιστορικών ανώνυμων σχολίων που υπέβαλαν πελάτες μετά από επιστροφή χρημάτων.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Επιτρέπει την προβολή πληροφοριών και ρυθμίσεων σε επίπεδο συστήματος.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Ανάγνωση Δικαιωμάτων</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Προβολή σχολίων επιστροφής χρημάτων</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Προβολή Πλαισίου Συστήματος</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Προβολή σχολίων επιστροφής χρημάτων</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Επιτρέπει την προβολή ιστορικών ανώνυμων σχολίων που υπέβαλαν πελάτες μετά από επιστροφή χρημάτων.</value>
-  </data>
 </root>

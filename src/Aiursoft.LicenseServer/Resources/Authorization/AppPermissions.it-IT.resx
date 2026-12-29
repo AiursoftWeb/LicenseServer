@@ -57,6 +57,9 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Consente di visualizzare e modificare le impostazioni globali dell&apos;applicazione.</value>
   </data>
+  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Consente di visualizzare lo storico dei feedback anonimi inviati dai clienti dopo un rimborso.</value>
+  </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Consente di visualizzare informazioni e impostazioni a livello di sistema.</value>
   </data>
@@ -114,6 +117,9 @@
   <data name="Read Permissions" xml:space="preserve">
     <value>Leggere Permessi</value>
   </data>
+  <data name="Read Refund Feedback" xml:space="preserve">
+    <value>Leggi i feedback sui rimborsi</value>
+  </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Leggere i ruoli</value>
   </data>
@@ -133,10 +139,4 @@
     <value>Visualizza Contesto di Sistema</value>
   </data>
 
-  <data name="Read Refund Feedback" xml:space="preserve">
-    <value>Leggi i feedback sui rimborsi</value>
-  </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Consente di visualizzare lo storico dei feedback anonimi inviati dai clienti dopo un rimborso.</value>
-  </data>
 </root>
