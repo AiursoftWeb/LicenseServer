@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS-lisenssikeskus</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>AnduinOS-tuki</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>Liite</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Laskutus ja tili</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Luokka</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Suljettu</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>Arvioitu vasteaika</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>Jos painike ei toimi, avaa tämä linkki:</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Käsittelyssä</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>Tarvitsetko lisää apua? Avaa tukipyyntö AnduinOS-lisenssikeskuksessa ja lähetä vastaus avataksesi sen uudelleen.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Avoin</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>Vastaa AnduinOS-lisenssikeskuksessa yllä olevan painikkeen kautta. Tähän automaattiseen sähköpostiin lähetettyjä suoria vastauksia ei seurata.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Ratkaistu</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>Kirjaudu tukiportaaliin ladataksesi tämän liitteen.</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>Normaali jono · Laskutus- ja tilituki</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>Normaali jono · Virallinen Pro-tuki</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>Tila päivitetty: {0}</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>Lähetetty</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>Tukitiimi</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Tekninen tuki</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>Tämä tukipyyntö on nyt suljettu. Jos tarvitset lisäapua, voit avata uuden tukipyynnön AnduinOS-lisenssikeskuksessa.</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>Tukipyynnön tunnus</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>Tukipyyntö {0} vastaanotettu — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Päivitetty</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Kiireellinen</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>Kiireellinen prioriteetti · Eskoituu automaattisesti {0} tunnin kuluttua ilman vastausta</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>Näytä tukipyyntö</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>Näytä tukipyyntö ja vastaa</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>Odottaa asiakasta</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>Olemme vastaanottaneet tukipyyntösi. Tiimimme tarkistaa sen ja vastaa AnduinOS-lisenssikeskuksessa.</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>Viestisi</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>Tukitiimimme on sulkenut tukipyyntösi.</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>Tukitiimimme on merkinnyt tukipyyntösi ratkaistuksi.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>{0} AnduinOS-tuesta vastasi ja merkitsi tukipyyntösi tilaksi {1}.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>{0} AnduinOS-tuesta vastasi tukipyyntöösi.</value>
+  </data>
+</root>

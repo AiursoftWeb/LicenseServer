@@ -678,6 +678,10 @@ namespace Aiursoft.LicenseServer.MySql.Migrations
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("datetime(6)");
 
+                    b.Property<string>("CustomerLocale")
+                        .HasMaxLength(16)
+                        .HasColumnType("varchar(16)");
+
                     b.Property<string>("DeviceOrCodeHint")
                         .HasMaxLength(64)
                         .HasColumnType("varchar(64)");

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>مركز تراخيص AnduinOS</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>دعم AnduinOS</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>مرفق</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>الفوترة والحساب</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>الفئة</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>مغلقة</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>الاستجابة المتوقعة</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>إذا لم يعمل الزر، افتح هذا الرابط:</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>قيد المعالجة</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>هل تحتاج إلى مزيد من المساعدة؟ افتح التذكرة في مركز تراخيص AnduinOS وأرسل ردًا لإعادة فتحها.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>مفتوحة</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>يرجى استخدام الزر أعلاه للرد عبر مركز تراخيص AnduinOS. لا تتم مراقبة الردود المباشرة على هذا البريد الإلكتروني التلقائي.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>تم الحل</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>سجّل الدخول إلى بوابة الدعم لتنزيل هذا المرفق.</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>قائمة الانتظار القياسية · دعم الفوترة والحساب</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>قائمة الانتظار القياسية · دعم Pro الرسمي</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>تم تحديث الحالة إلى {0}</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>تاريخ الإرسال</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>فريق الدعم</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>الدعم الفني</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>أصبحت هذه التذكرة مغلقة الآن. إذا كنت بحاجة إلى مزيد من المساعدة، يمكنك فتح تذكرة جديدة في مركز تراخيص AnduinOS.</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>رقم التذكرة</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>تم استلام التذكرة {0} — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>تاريخ التحديث</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>عاجل</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>أولوية عاجلة · تصعيد تلقائي بعد {0} ساعات دون رد</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>عرض التذكرة</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>عرض التذكرة والرد</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>بانتظار رد العميل</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>لقد استلمنا طلب الدعم الخاص بك. سيقوم فريقنا بمراجعته والرد عليك في مركز تراخيص AnduinOS.</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>رسالتك</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>أغلق فريق الدعم تذكرة الدعم الخاصة بك.</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>قام فريق الدعم بتحديد تذكرة الدعم الخاصة بك على أنها محلولة.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>ردّ {0} من دعم AnduinOS وحدّد حالة تذكرتك إلى {1}.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>ردّ {0} من دعم AnduinOS على تذكرتك.</value>
+  </data>
+</root>

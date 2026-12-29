@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>Centro de Licenças do AnduinOS</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>Suporte AnduinOS</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>Anexo</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Faturação e Conta</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Categoria</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>Fechado</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>Resposta prevista</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>Se o botão não funcionar, abra esta ligação:</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>Em curso</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>Precisa de mais ajuda? Abra o pedido de suporte no Centro de Licenças do AnduinOS e publique uma resposta para o reabrir.</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Aberto</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>Utilize o botão acima para responder no Centro de Licenças do AnduinOS. As respostas diretas a este e-mail automático não são monitorizadas.</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>Resolvido</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>Inicie sessão no portal de suporte para transferir este anexo.</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>Fila padrão · Suporte de faturação e conta</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>Fila padrão · Suporte oficial Pro</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>Estado atualizado para {0}</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>Submetido</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>Equipa de suporte</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>Suporte técnico</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>Este pedido de suporte está agora fechado. Se precisar de mais ajuda, pode abrir um novo pedido no Centro de Licenças do AnduinOS.</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>ID do pedido</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>Pedido {0} recebido — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Atualizado</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>Urgente</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>Prioridade urgente · Escalonamento automático após {0} h sem resposta</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>Ver pedido</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>Ver pedido e responder</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>A aguardar cliente</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>Recebemos o seu pedido de suporte. A nossa equipa irá analisá-lo e responder no Centro de Licenças do AnduinOS.</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>A sua mensagem</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>O seu pedido de suporte foi fechado pela nossa equipa de suporte.</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>O seu pedido de suporte foi marcado como resolvido pela nossa equipa de suporte.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>{0} do Suporte AnduinOS respondeu e marcou o seu pedido como {1}.</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>{0} do Suporte AnduinOS respondeu ao seu pedido.</value>
+  </data>
+</root>

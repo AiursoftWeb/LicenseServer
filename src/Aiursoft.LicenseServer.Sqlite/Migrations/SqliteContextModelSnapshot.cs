@@ -655,6 +655,10 @@ namespace Aiursoft.LicenseServer.Sqlite.Migrations
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("CustomerLocale")
+                        .HasMaxLength(16)
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("DeviceOrCodeHint")
                         .HasMaxLength(64)
                         .HasColumnType("TEXT");

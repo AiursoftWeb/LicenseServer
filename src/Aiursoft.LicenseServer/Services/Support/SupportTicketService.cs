@@ -2,8 +2,10 @@ using System.Globalization;
 using System.Net.Mail;
 using System.Security.Cryptography;
 using Aiursoft.AlertCenter.SDK.Models;
+using Aiursoft.Canon.TaskQueue;
 using Aiursoft.LicenseServer.Configuration;
 using Aiursoft.LicenseServer.Entities;
+using Aiursoft.LicenseServer.Services.Commerce;
 using Aiursoft.LicenseServer.Services.FileStorage;
 using Aiursoft.LicenseServer.Services.Licensing;
 using Aiursoft.Scanner.Abstractions;
@@ -80,8 +82,10 @@ public class SupportTicketService(
     StorageService storageService,
     IAlertCenterSettingsProvider settingsProvider,
     ISupportAlertCenterClient alertCenter,
-    ILogger<SupportTicketService> logger) : IScopedDependency
+    ILogger<SupportTicketService> logger,
+    ServiceTaskQueue? taskQueue = null) : IScopedDependency
 {
+    public const string SupportEmailQueueName = "Support Ticket Emails";
     public const string AttachmentSubfolder = "support-attachments";
     public const string AllowedAttachmentExtensions = "png jpg jpeg webp gif txt log pdf zip tar gz xz json";
     public const int MaxAttachmentSizeInMb = 25;
@@ -310,7 +314,8 @@ public class SupportTicketService(
         SupportTicketCategory category = SupportTicketCategory.Technical,
         string? orderTransactionId = null,
         string? checkoutEmail = null,
-        string? deviceOrCodeHint = null)
+        string? deviceOrCodeHint = null,
+        string? customerLocale = null)
     {
         if (!Enum.IsDefined(category))
         {
@@ -474,6 +479,8 @@ public class SupportTicketService(
         var ticketNumber = await GenerateUniqueTicketNumberAsync(now, cancellationToken);
         var displayName = ResolveDisplayName(customer);
 
+        var normalizedLocale = OrderEmailService.NormalizeLocale(customerLocale ?? CultureInfo.CurrentUICulture.Name);
+
         var ticket = new SupportTicket
         {
             TicketNumber = ticketNumber,
@@ -487,6 +494,7 @@ public class SupportTicketService(
             OrderTransactionId = cleanOrderTxId,
             CheckoutEmail = cleanCheckoutEmail,
             DeviceOrCodeHint = cleanDeviceOrCodeHint,
+            CustomerLocale = normalizedLocale,
             SupportYearStartUtc = supportYearStart,
             CreatedAtUtc = now,
             UpdatedAtUtc = now,
@@ -513,6 +521,7 @@ public class SupportTicketService(
         db.SupportTicketMessages.Add(initialMessage);
         await db.SaveChangesAsync(cancellationToken);
 
+        EnqueueTicketCreatedEmail(ticket, initialMessage.Id);
         await TryCreateAlertCenterIncidentAsync(ticket, trimmedContent, customer, relatedDevice, now, cancellationToken);
 
         return new SupportOperationResult(true, $"Support ticket {ticket.TicketNumber} has been created.", ticket, SupportOperationCode.TicketCreated);
@@ -524,7 +533,8 @@ public class SupportTicketService(
         string content,
         string? attachmentPath = null,
         DateTime? nowUtc = null,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default,
+        string? customerLocale = null)
     {
         var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedContent))
@@ -578,6 +588,11 @@ public class SupportTicketService(
         ticket.AwaitingSupportSinceUtc ??= now;
         ticket.ResolvedAtUtc = null;
         ticket.UpdatedAtUtc = now;
+        var refreshedLocale = OrderEmailService.NormalizeLocale(customerLocale ?? CultureInfo.CurrentUICulture.Name);
+        if (!string.IsNullOrWhiteSpace(refreshedLocale))
+        {
+            ticket.CustomerLocale = refreshedLocale;
+        }
 
         await db.SaveChangesAsync(cancellationToken);
 
@@ -631,7 +646,8 @@ public class SupportTicketService(
         SupportTicketStatus? targetStatus = null,
         string? attachmentPath = null,
         DateTime? nowUtc = null,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default,
+        string? customerLocale = null)
     {
         var trimmedContent = content.Trim();
         if (string.IsNullOrWhiteSpace(trimmedContent))
@@ -663,7 +679,7 @@ public class SupportTicketService(
         var now = nowUtc ?? DateTime.UtcNow;
         var staffDisplayName = ResolveDisplayName(staffUser);
 
-        db.SupportTicketMessages.Add(new SupportTicketMessage
+        var staffMessage = new SupportTicketMessage
         {
             SupportTicketId = ticket.Id,
             AuthorUserId = staffUser.Id,
@@ -674,7 +690,8 @@ public class SupportTicketService(
             AttachmentPath = attachmentCheck.NormalizedPath,
             AttachmentFileName = attachmentCheck.FileName,
             CreatedAtUtc = now
-        });
+        };
+        db.SupportTicketMessages.Add(staffMessage);
 
         ticket.UpdatedAtUtc = now;
 
@@ -688,6 +705,11 @@ public class SupportTicketService(
         }
 
         await db.SaveChangesAsync(cancellationToken);
+
+        if (!isInternalNote)
+        {
+            EnqueueStaffReplyEmail(ticket, staffMessage.Id);
+        }
 
         await TrySyncStaffReplyToAlertCenterAsync(
             ticket,
@@ -721,11 +743,18 @@ public class SupportTicketService(
             return new SupportOperationResult(false, "Support ticket not found.");
         }
 
+        var previousStatus = ticket.Status;
         var now = nowUtc ?? DateTime.UtcNow;
         ApplyStatusTransition(ticket, newStatus, now);
         ticket.UpdatedAtUtc = now;
 
         await db.SaveChangesAsync(cancellationToken);
+
+        if (previousStatus != newStatus &&
+            newStatus is SupportTicketStatus.Resolved or SupportTicketStatus.Closed)
+        {
+            EnqueueTicketStatusUpdatedEmail(ticket, newStatus, now);
+        }
 
         await TrySyncStatusToAlertCenterAsync(
             ticket,
@@ -1379,6 +1408,72 @@ public class SupportTicketService(
         }
 
         return user.UserName ?? user.Id;
+    }
+
+    private void EnqueueTicketCreatedEmail(SupportTicket ticket, int initialMessageId)
+    {
+        if (taskQueue == null)
+        {
+            return;
+        }
+
+        var ticketId = ticket.Id;
+        var ticketNumber = ticket.TicketNumber;
+        try
+        {
+            taskQueue.QueueWithDependency<SupportTicketEmailService>(
+                queueName: SupportEmailQueueName,
+                taskName: $"Send ticket created email for {ticketNumber}",
+                task: service => service.SendTicketCreatedEmailAsync(ticketId, initialMessageId));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to enqueue ticket created email for {TicketNumber}.", ticketNumber);
+        }
+    }
+
+    private void EnqueueStaffReplyEmail(SupportTicket ticket, int messageId)
+    {
+        if (taskQueue == null)
+        {
+            return;
+        }
+
+        var ticketId = ticket.Id;
+        var ticketNumber = ticket.TicketNumber;
+        try
+        {
+            taskQueue.QueueWithDependency<SupportTicketEmailService>(
+                queueName: SupportEmailQueueName,
+                taskName: $"Send staff reply email for {ticketNumber}",
+                task: service => service.SendStaffReplyEmailAsync(ticketId, messageId));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to enqueue staff reply email for {TicketNumber}.", ticketNumber);
+        }
+    }
+
+    private void EnqueueTicketStatusUpdatedEmail(SupportTicket ticket, SupportTicketStatus newStatus, DateTime updatedAtUtc)
+    {
+        if (taskQueue == null)
+        {
+            return;
+        }
+
+        var ticketId = ticket.Id;
+        var ticketNumber = ticket.TicketNumber;
+        try
+        {
+            taskQueue.QueueWithDependency<SupportTicketEmailService>(
+                queueName: SupportEmailQueueName,
+                taskName: $"Send ticket {newStatus} email for {ticketNumber}",
+                task: service => service.SendTicketStatusUpdatedEmailAsync(ticketId, newStatus, updatedAtUtc));
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(ex, "Failed to enqueue ticket status email for {TicketNumber}.", ticketNumber);
+        }
     }
 
     private static string Truncate(string value, int maxLength) =>

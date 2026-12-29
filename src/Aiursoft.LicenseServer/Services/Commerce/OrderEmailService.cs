@@ -20,7 +20,10 @@ public sealed record EmailMessagePayload(
     string TextBody,
     string HtmlBody,
     string CultureName = "en-US",
-    string? FromDisplayName = null);
+    string? FromDisplayName = null,
+    string? MessageId = null,
+    string? InReplyTo = null,
+    string? References = null);
 
 public interface ISmtpEmailTransport
 {
@@ -46,6 +49,21 @@ public sealed class SmtpEmailTransport : ISmtpEmailTransport, IScopedDependency
         if (!string.IsNullOrWhiteSpace(payload.CultureName))
         {
             message.Headers.Add("Content-Language", payload.CultureName);
+        }
+
+        if (!string.IsNullOrWhiteSpace(payload.MessageId))
+        {
+            message.Headers.Add("Message-ID", payload.MessageId);
+        }
+
+        if (!string.IsNullOrWhiteSpace(payload.InReplyTo))
+        {
+            message.Headers.Add("In-Reply-To", payload.InReplyTo);
+        }
+
+        if (!string.IsNullOrWhiteSpace(payload.References))
+        {
+            message.Headers.Add("References", payload.References);
         }
 
         var htmlView = AlternateView.CreateAlternateViewFromString(

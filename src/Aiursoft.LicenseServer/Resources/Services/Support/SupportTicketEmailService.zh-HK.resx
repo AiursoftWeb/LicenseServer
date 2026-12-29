@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="AnduinOS License Center" xml:space="preserve">
+    <value>AnduinOS 授權中心</value>
+  </data>
+  <data name="AnduinOS Support" xml:space="preserve">
+    <value>AnduinOS 官方支援</value>
+  </data>
+  <data name="Attachment" xml:space="preserve">
+    <value>附件</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>帳單與帳戶</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>分類</value>
+  </data>
+  <data name="Closed" xml:space="preserve">
+    <value>已關閉</value>
+  </data>
+  <data name="Expected Response" xml:space="preserve">
+    <value>預期回覆</value>
+  </data>
+  <data name="If the button does not work, open this link:" xml:space="preserve">
+    <value>如按鈕無法開啟，請瀏覽以下連結：</value>
+  </data>
+  <data name="In Progress" xml:space="preserve">
+    <value>處理中</value>
+  </data>
+  <data name="Need more help? Open the ticket in the AnduinOS License Center and post a reply to reopen it." xml:space="preserve">
+    <value>仍需進一步協助？請前往 AnduinOS 授權中心開啟此支援工單並回覆，即可重新開啟。</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>待處理</value>
+  </data>
+  <data name="Please use the button above to reply in the AnduinOS License Center. Direct replies to this automated email are not monitored." xml:space="preserve">
+    <value>請點擊上方按鈕前往 AnduinOS 授權中心回覆。直接回覆此系統自動電郵將不會被查閱。</value>
+  </data>
+  <data name="Resolved" xml:space="preserve">
+    <value>已解決</value>
+  </data>
+  <data name="Sign in to the support portal to download this attachment." xml:space="preserve">
+    <value>請登入支援頁面以下載此附件。</value>
+  </data>
+  <data name="Standard queue · Billing &amp; Account support" xml:space="preserve">
+    <value>標準佇列 · 帳單與帳戶支援</value>
+  </data>
+  <data name="Standard queue · Official Pro support" xml:space="preserve">
+    <value>標準佇列 · 官方 Pro 技術支援</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Status updated to {0}" xml:space="preserve">
+    <value>工單狀態已更新為「{0}」</value>
+  </data>
+  <data name="Submitted" xml:space="preserve">
+    <value>提交時間</value>
+  </data>
+  <data name="Support Team" xml:space="preserve">
+    <value>支援團隊</value>
+  </data>
+  <data name="Technical Support" xml:space="preserve">
+    <value>技術支援</value>
+  </data>
+  <data name="This ticket is now closed. If you need further assistance, you can open a new ticket in the AnduinOS License Center." xml:space="preserve">
+    <value>此支援工單現已關閉。如您需要進一步協助，隨時可於 AnduinOS 授權中心提交新工單。</value>
+  </data>
+  <data name="Ticket ID" xml:space="preserve">
+    <value>工單編號</value>
+  </data>
+  <data name="Ticket {0} received — {1}" xml:space="preserve">
+    <value>已收到工單 {0} — {1}</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>更新時間</value>
+  </data>
+  <data name="Urgent" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Urgent priority · Auto-escalates after {0}h without reply" xml:space="preserve">
+    <value>緊急優先 · 如 {0} 小時未獲回覆將自動升級處理</value>
+  </data>
+  <data name="View Ticket" xml:space="preserve">
+    <value>查看工單</value>
+  </data>
+  <data name="View Ticket &amp; Reply" xml:space="preserve">
+    <value>查看工單並回覆</value>
+  </data>
+  <data name="Waiting for Customer" xml:space="preserve">
+    <value>等待客戶回覆</value>
+  </data>
+  <data name="We have received your support request. Our team will review it and reply in the AnduinOS License Center." xml:space="preserve">
+    <value>我們已收到您的支援請求。團隊將盡快審閱並於 AnduinOS 授權中心回覆您。</value>
+  </data>
+  <data name="Your Message" xml:space="preserve">
+    <value>您的問題摘要</value>
+  </data>
+  <data name="Your support ticket has been closed by our support team." xml:space="preserve">
+    <value>我們的支援團隊已關閉您的支援工單。</value>
+  </data>
+  <data name="Your support ticket has been marked as resolved by our support team." xml:space="preserve">
+    <value>我們的支援團隊已將您的支援工單標記為已解決。</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied and marked your ticket as {1}." xml:space="preserve">
+    <value>AnduinOS 官方支援的 {0} 已回覆您的工單，並將狀態更新為「{1}」。</value>
+  </data>
+  <data name="{0} from AnduinOS Support replied to your ticket." xml:space="preserve">
+    <value>AnduinOS 官方支援的 {0} 已回覆您的工單。</value>
+  </data>
+</root>
