@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 рік офіційної підтримки команди</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Копію також надіслано на __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Активуйте до 7 особистих настільних ПК, ноутбуків або робочих станцій одним кодом. Перевстановлення на тому самому ПК автоматично використовує той самий слот, а звільнити слот можна будь-коли без очікування.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Сертифікат автентичності та наліпка на корпус</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Скопійовано!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Копіювати код</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Добірка шпалер високої роздільної здатності ексклюзивно для AnduinOS 2 Pro (anduinos-wallpapers-pro), ліцензованих для особистого використання.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Завантажте останній пакет .atgz, скопіюйте його на USB-накопичувач та імпортуйте у вбудованому Offline Updater в AnduinOS.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Введіть цей код під час встановлення AnduinOS 2 Pro або в розділі «Про AnduinOS» — акаунт Aiursoft не потрібен.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Введіть свій 20-символьний код активації AnduinOS 2 Pro, щоб прив'язати його до облікового запису та відкрити перегляд переваг учасника.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Термін дії минув</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Ознайомтеся з усіма перевагами Pro нижче. Прив’яжіть наявний код активації будь-коли, щоб відкрити керування пристроями, офіційну підтримку та друк сертифіката.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Повне шифрування диска та відновлення</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Безстроково для AnduinOS 2.x</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Прив’язати код активації</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Прив’язати код і керувати пристроями</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Прив’язати код для друку</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Прив’язати наявний код активації</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Прив'яжіть код активації на цьому порталі будь-коли, щоб надсилати та відстежувати офіційні звернення до підтримки.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Пов'язано з вашим обліковим записом Aiursoft.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Керувати пристроями</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Керування пристроями та підтримкою</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Керувати моїми пристроями</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Відкрити центр підтримки</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Будь ласка, скопіюйте та збережіть ваш код активації вище.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Практичні посібники та прямі посилання, щоб отримати максимум від AnduinOS 2 Pro.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Посібник Rescue Center</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Виділіть та натисніть Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Увійти та прив’язати код</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Увійти та прив’язати для друку</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Увійдіть і прив’яжіть код будь-коли, щоб переглянути, зберегти у PDF або роздрукувати сертифікат.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Починається автоматично після активації першого ПК.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Діє до</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Переглянути сертифікат</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>З поверненням, {0}. Усі ваші переваги Pro розблоковано у вашому обліковому записі.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Ваш код активації AnduinOS 2 Pro готовий</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Ваші переваги AnduinOS 2 Pro</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Вашу електронну адресу замовлення (__EMAIL__) було записано. Доставка листа може зайняти деякий час — будь ласка, скопіюйте та збережіть ваш код вище.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Нуль телеметрії, робота офлайн назавжди — ваш зашифрований диск ніколи не блокується жодною онлайн-перевіркою.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>вільних слотів пристроїв</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Прив’язати код активації</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Прив’язати наявний код активації</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Ознайомтеся з усіма перевагами Pro нижче. Прив’яжіть наявний код активації будь-коли, щоб відкрити керування пристроями, офіційну підтримку та друк сертифіката.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Прив’язати код для друку</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Увійти та прив’язати код</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Увійти та прив’язати для друку</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Увійдіть і прив’яжіть код будь-коли, щоб переглянути, зберегти у PDF або роздрукувати сертифікат.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Ваш код активації AnduinOS 2 Pro готовий</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Введіть цей код під час встановлення AnduinOS 2 Pro або в розділі «Про AnduinOS» — акаунт Aiursoft не потрібен.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>Копіювати код</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>Скопійовано!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>Виділіть та натисніть Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>Переглянути сертифікат</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>Копію також надіслано на __EMAIL__.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Вашу електронну адресу замовлення (__EMAIL__) було записано. Доставка листа може зайняти деякий час — будь ласка, скопіюйте та збережіть ваш код вище.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Будь ласка, скопіюйте та збережіть ваш код активації вище.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Пов'язано з вашим обліковим записом Aiursoft.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Прив’язати код і керувати пристроями</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Керування пристроями та підтримкою</value>
   </data>
 </root>

@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 år starter, når du aktiverer din første pc.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 hastede / år</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-cifret bekræftelseskode</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Handlinger</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Alle enheder</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Allerede aktiveret på din computer eller købt som gæst? Indtast din aktiveringskode på 20 tegn for at knytte den til denne konto — det bruger ingen enhedsplads og synkroniserer straks dine aktiverede computere og officiel support.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Har du allerede købt AnduinOS 2 Pro eller aktiveret det på din pc, men intet vises her?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Køb AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Har du ikke længere adgang til den e-mail?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Kan du ikke finde din aktiveringskode eller ordre?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuller</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>Tjek igen</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Tjek din indbakke (og spammappe). Koden udløber om 10 minutter.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Fuldført</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bekræft nedenfor for at tilknytte dette gæstekøb, dets aktiverede computere og officielle support til din konto.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Kontakt faktureringssupport</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Kopieret</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Udforsk AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Du finder din kode på 20 tegn i din ordrebekræftelse på e-mail.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Af sikkerhedshensyn viser vi kun maskerede ordredetaljer, indtil du bekræfter ejerskab via e-mail eller din aktiveringskode på 20 tegn.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Få hjælp</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Giv denne computer et genkendeligt navn, så du nemt kan kende den.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Gæstekøb knyttes ikke automatisk. Indtast din aktiveringskode på 20 tegn fra din købs-e-mail for straks at synkronisere licens, aktiverede computere og officiel support.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>Licens</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Tilknyt aktiveringskode</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tilknyt eksisterende aktiveringskode</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Tilknyt ordre til min konto</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Tilknyt din gæsteordre</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Administrer dine AnduinOS 2 Pro-aktiveringskoder, udskriv certifikater og organisér de computere, der er knyttet til hver licens.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Matchet via PayPal-e-mail</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Mine enheder og licenser</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Ingen computere aktiveret endnu</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Ingen licenser tilknyttet denne konto endnu</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Ingen ordrer endnu</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Der er ikke registreret nogen e-mailadresse på denne ordre. Indtast din aktiveringskode på 20 tegn, eller kontakt faktureringssupport.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>Ikke aktiv</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Ikke aktiv endnu</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Ikke min — ryd fra denne browser</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Officiel support</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Online checkout er i øjeblikket tilsluttet Paddle Sandbox til end-to-end-testning. Der debiteres ikke rigtige penge, og testordrer er adskilt fra produktionsfakturaer.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Onlinekøb foretaget mens du er logget ind vises her. Gæstekøb der tilknyttes manuelt eller modtages som gaver vises under Mine licenser.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Åbn en fakturerings- og kontosag</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Ordrehistorik</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Klar ved første aktivering</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Seneste utilknyttede gæsteordre fundet i denne browser</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Indløs en AnduinOS 2 Pro-aktiveringskode for at låse op til 7 aktive enhedspladser.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Omdøb enhed</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Send kode igen</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Send igen om __SECONDS__s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandkasse</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Sælger</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Send 6-cifret kode</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Server</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Vis eller skjul fuldkode</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Noget gik galt. Prøv igen.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Denne aktiveringskode er ikke længere aktiv til nye aktiveringer. Hvis den blev erstattet af support, skal du venligst bruge din aktive kode ovenfor.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Denne browser husker en nylig gæsteordre (__EMAIL__). Bekræft ejerskab med en 6-cifret kode sendt til denne kasse-e-mail — eller indtast din aktiveringskode på 20 tegn.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Denne licens er blevet refunderet og kan ikke længere bruges til nye aktiveringer. Dine eksisterende lokale filer påvirkes aldrig.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Det var en gave — ignorér</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Indtil</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>For at beskytte din licens sender vi en 6-cifret bekræftelseskode til __EMAIL__, før ordren tilknyttes.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>I alt</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Transaktion</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Brug kode på 20 tegn i stedet</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Gyldig til</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Bekræft og tilknyt</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Bekræft og tilknyt gæsteordre</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Bekræft og tilknyt ordre</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Bekræft din e-mail med en hurtig 6-cifret kode for at tilknytte dine licenser, aktiverede computere og officielle support til denne konto.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Se Pro-fordele</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtual maskine</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Vi fandt utilknyttede gæsteordrer, der matcher din e-mail</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Din AnduinOS 2 Pro-aktiveringskode er udstedt og sendt pr. e-mail til __EMAIL__! Genindlæser...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Din AnduinOS 2 Pro-aktiveringskode er udstedt! Genindlæser...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ aktiv(e) enhed(er)</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Ingen e-mail registreret</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>aktive licens(er)</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} aktive</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} ledige pladser</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Allerede aktiveret på din computer eller købt som gæst? Indtast din aktiveringskode på 20 tegn for at knytte den til denne konto — det bruger ingen enhedsplads og synkroniserer straks dine aktiverede computere og officiel support.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Har du allerede købt AnduinOS 2 Pro eller aktiveret det på din pc, men intet vises her?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Kan du ikke finde din aktiveringskode eller ordre?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Kontakt faktureringssupport</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Du finder din kode på 20 tegn i din ordrebekræftelse på e-mail.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Gæstekøb knyttes ikke automatisk. Indtast din aktiveringskode på 20 tegn fra din købs-e-mail for straks at synkronisere licens, aktiverede computere og officiel support.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Tilknyt aktiveringskode</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tilknyt eksisterende aktiveringskode</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Ingen licenser tilknyttet denne konto endnu</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Onlinekøb foretaget mens du er logget ind vises her. Gæstekøb der tilknyttes manuelt eller modtages som gaver vises under Mine licenser.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>Seneste utilknyttede gæsteordre fundet i denne browser</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>Af sikkerhedshensyn viser vi kun maskerede ordredetaljer, indtil du bekræfter ejerskab via e-mail eller din aktiveringskode på 20 tegn.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>Bekræft og tilknyt ordre</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>Ikke min — ryd fra denne browser</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>Send 6-cifret kode</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>Send kode igen</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>Send igen om __SECONDS__s</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>__COUNT__ aktiv(e) enhed(er)</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · Ingen e-mail registreret</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>For at beskytte din licens sender vi en 6-cifret bekræftelseskode til __EMAIL__, før ordren tilknyttes.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>Denne browser husker en nylig gæsteordre (__EMAIL__). Bekræft ejerskab med en 6-cifret kode sendt til denne kasse-e-mail — eller indtast din aktiveringskode på 20 tegn.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>Der er ikke registreret nogen e-mailadresse på denne ordre. Indtast din aktiveringskode på 20 tegn, eller kontakt faktureringssupport.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>Noget gik galt. Prøv igen.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>Vi fandt utilknyttede gæsteordrer, der matcher din e-mail</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>Bekræft din e-mail med en hurtig 6-cifret kode for at tilknytte dine licenser, aktiverede computere og officielle support til denne konto.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>Matchet via PayPal-e-mail</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>{0} aktiv(e) enhed(er)</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>Det var en gave — ignorér</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>Bekræft og tilknyt gæsteordre</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Brug kode på 20 tegn i stedet</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>6-cifret bekræftelseskode</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>Tjek din indbakke (og spammappe). Koden udløber om 10 minutter.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>Bekræft og tilknyt</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>Har du ikke længere adgang til den e-mail?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Åbn en fakturerings- og kontosag</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>Luk</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>Tilknyt din gæsteordre</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>Bekræft nedenfor for at tilknytte dette gæstekøb, dets aktiverede computere og officielle support til din konto.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>Tilknyt ordre til min konto</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} ledige pladser</value>
   </data>
 </root>

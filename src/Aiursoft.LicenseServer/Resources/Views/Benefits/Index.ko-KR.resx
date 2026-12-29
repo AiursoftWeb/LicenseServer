@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1년 공식 팀 지원</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>사본이 __EMAIL__ 주소로도 이메일로 전송되었습니다.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>하나의 코드로 개인용 데스크톱, 노트북, 워크스테이션을 최대 7대까지 활성화할 수 있습니다. 같은 PC에 재설치하면 슬롯이 자동 재사용되며 대기 시간 없이 언제든 슬롯을 비울 수 있습니다.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>정품 인증서 및 케이스 스티커</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>복사됨!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>코드 복사</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>AnduinOS 2 Pro 전용 고해상도 데스크톱 배경화면 컬렉션(anduinos-wallpapers-pro)으로, 개인 데스크톱 사용을 위해 제공됩니다.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>최신 .atgz 패키지를 다운로드하여 USB 드라이브에 복사한 뒤, AnduinOS 내장 오프라인 업데이터에서 불러오세요.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>AnduinOS 2 Pro 설치 과정 또는 AnduinOS 정보에서 이 코드를 입력하세요 — Aiursoft 계정이 필요하지 않습니다.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>20자리 AnduinOS 2 Pro 활성화 코드를 입력하여 계정에 연결하고 멤버 혜택 화면을 활성화하세요.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>만료됨</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>아래에서 모든 Pro 혜택을 확인해 보세요. 언제든 기존 활성화 코드를 연결해 기기 관리, 공식 지원 티켓, 인증서 인쇄를 이용할 수 있습니다.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>전체 디스크 암호화 및 독립 복구</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x 평생 사용</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>활성화 코드 연결</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>코드 연결 및 기기 관리</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>코드 연결 후 인쇄</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>기존 활성화 코드 연결</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>이 포털에 활성화 코드를 연결하면 언제든지 공식 지원 요청을 제출하고 진행 상황을 확인할 수 있습니다.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Aiursoft 계정에 연결되었습니다.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>기기 관리</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>기기 및 지원 관리</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>내 기기 관리</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>지원 센터 열기</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>위 활성화 코드를 복사하여 저장해 주세요.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro를 최대한 활용할 수 있는 실용 가이드와 바로가기입니다.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center 가이드</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>선택 후 Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>로그인 및 코드 연결</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>로그인 후 연결하여 인쇄</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>언제든 로그인하여 코드를 연결하면 인증서를 보거나 PDF로 저장하고 인쇄할 수 있습니다.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>첫 번째 PC를 활성화하면 자동으로 시작됩니다.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>유효 기간</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>인증서 보기</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>다시 오신 것을 환영합니다, {0}님. 계정의 모든 Pro 혜택이 활성화되었습니다.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>AnduinOS 2 Pro 활성화 코드가 준비되었습니다</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>나의 AnduinOS 2 Pro 혜택</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>주문 이메일(__EMAIL__)이 기록되었습니다. 이메일 전송에 시간이 걸릴 수 있으니, 위의 코드를 복사하여 저장해 주세요.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>원격 측정 없음, 영구 오프라인 지원 — 암호화된 디스크는 온라인 확인으로 잠기는 일이 절대 없습니다.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>개 기기 슬롯 남음</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>활성화 코드 연결</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>기존 활성화 코드 연결</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>아래에서 모든 Pro 혜택을 확인해 보세요. 언제든 기존 활성화 코드를 연결해 기기 관리, 공식 지원 티켓, 인증서 인쇄를 이용할 수 있습니다.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>코드 연결 후 인쇄</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>로그인 및 코드 연결</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>로그인 후 연결하여 인쇄</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>언제든 로그인하여 코드를 연결하면 인증서를 보거나 PDF로 저장하고 인쇄할 수 있습니다.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>AnduinOS 2 Pro 활성화 코드가 준비되었습니다</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>AnduinOS 2 Pro 설치 과정 또는 AnduinOS 정보에서 이 코드를 입력하세요 — Aiursoft 계정이 필요하지 않습니다.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>코드 복사</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>복사됨!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>선택 후 Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>인증서 보기</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>사본이 __EMAIL__ 주소로도 이메일로 전송되었습니다.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>주문 이메일(__EMAIL__)이 기록되었습니다. 이메일 전송에 시간이 걸릴 수 있으니, 위의 코드를 복사하여 저장해 주세요.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>위 활성화 코드를 복사하여 저장해 주세요.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Aiursoft 계정에 연결되었습니다.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>코드 연결 및 기기 관리</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>기기 및 지원 관리</value>
   </data>
 </root>

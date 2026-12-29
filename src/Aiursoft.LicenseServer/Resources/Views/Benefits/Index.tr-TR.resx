@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 Yıllık Resmi Ekip Desteği</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>__EMAIL__ adresine de bir kopya e-posta ile gönderildi.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Tek bir kodla 7 adede kadar kişisel masaüstü, dizüstü veya iş istasyonunu etkinleştirin. Aynı bilgisayara yeniden kurulum yuvasını otomatik olarak yeniden kullanır ve bekleme süresi olmadan istediğiniz zaman yuva boşaltabilirsiniz.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Orijinallik Sertifikası ve Kasa Etiketi</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopyalandı!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Kodu Kopyala</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>AnduinOS 2 Pro'ya özel seçilmiş yüksek çözünürlüklü masaüstü duvar kağıtları (anduinos-wallpapers-pro), kişisel masaüstü kullanımınız için lisanslanmıştır.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>En son .atgz paketini indirin, bir USB sürücüye kopyalayın ve AnduinOS'in yerleşik Offline Updater aracına aktarın.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Hesabınıza bağlamak ve üye avantajları görünümünü açmak için 20 karakterli AnduinOS 2 Pro etkinleştirme kodunuzu girin.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Süresi Doldu</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Aşağıdaki tüm Pro avantajlarını keşfedin. Cihaz takibi, resmi destek talepleri ve tek tıkla sertifika yazdırmak için mevcut etkinleştirme kodunuzu dilediğiniz zaman bağlayın.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Tam Disk Şifreleme ve Kurtarma</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x için ömür boyu</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Etkinleştirme Kodunu Bağla</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Kodu Bağla ve Cihazları Yönet</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Yazdırmak için Kodu Bağla</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Mevcut Etkinleştirme Kodunu Bağla</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Resmi destek talepleri göndermek ve takip etmek için etkinleştirme kodunuzu bu portalda istediğiniz zaman bağlayın.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Aiursoft hesabınıza bağlıdır.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Cihazları Yönet</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Cihazları ve Desteği Yönet</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Cihazlarımı Yönet</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Destek Merkezini Aç</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Lütfen yukarıdaki aktivasyon kodunuzu kopyalayın ve kaydedin.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro'dan en iyi şekilde yararlanmak için pratik rehberler ve doğrudan kısayollar.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center Rehberi</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Seç &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Giriş Yap ve Kodu Bağla</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Yazdırmak için Giriş Yap ve Bağla</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Sertifikanızı görüntülemek, PDF olarak kaydetmek veya yazdırmak için dilediğiniz zaman giriş yapıp kodunuzu bağlayın.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>İlk bilgisayarınızı etkinleştirdiğinizde otomatik olarak başlar.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Geçerlilik tarihi</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Sertifikayı Görüntüle</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Tekrar hoş geldiniz, {0}. Tüm Pro avantajlarınız hesabınızda etkinleştirildi.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>AnduinOS 2 Pro Etkinleştirme Kodunuz Hazır</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>AnduinOS 2 Pro Avantajlarınız</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Sıfır telemetri, sonsuza dek çevrimdışı — şifreli diskiniz hiçbir çevrimiçi kontrol tarafından kilitlenmez.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>cihaz yuvası kullanılabilir</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Etkinleştirme Kodunu Bağla</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Mevcut Etkinleştirme Kodunu Bağla</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Aşağıdaki tüm Pro avantajlarını keşfedin. Cihaz takibi, resmi destek talepleri ve tek tıkla sertifika yazdırmak için mevcut etkinleştirme kodunuzu dilediğiniz zaman bağlayın.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Yazdırmak için Kodu Bağla</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Giriş Yap ve Kodu Bağla</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Yazdırmak için Giriş Yap ve Bağla</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Sertifikanızı görüntülemek, PDF olarak kaydetmek veya yazdırmak için dilediğiniz zaman giriş yapıp kodunuzu bağlayın.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>AnduinOS 2 Pro Etkinleştirme Kodunuz Hazır</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>Kodu Kopyala</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>Kopyalandı!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>Seç &amp; Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>Sertifikayı Görüntüle</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>__EMAIL__ adresine de bir kopya e-posta ile gönderildi.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Lütfen yukarıdaki aktivasyon kodunuzu kopyalayın ve kaydedin.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Aiursoft hesabınıza bağlıdır.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Kodu Bağla ve Cihazları Yönet</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Cihazları ve Desteği Yönet</value>
   </data>
 </root>

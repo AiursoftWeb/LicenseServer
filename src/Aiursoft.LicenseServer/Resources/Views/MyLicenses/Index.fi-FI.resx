@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>1 vuosi alkaa, kun aktivoit ensimmäisen tietokoneesi.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 kiireellistä / v</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-numeroinen vahvistuskoodi</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Toiminnot</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Kaikki laitteet</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Oletko jo aktivoinut tietokoneesi tai ostanut vieraana? Syötä 20-merkkinen aktivointikoodisi liittääksesi sen tähän tiliin — tämä ei kuluta laitepaikkaa ja synkronoi aktivoidut tietokoneesi ja virallisen tuen heti.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Ostitko jo AnduinOS 2 Pron tai aktivoitko sen tietokoneellasi, mutta täällä ei näy mitään?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Osta AnduinOS 2 Pro (29 $)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Etkö pääse enää kyseiseen sähköpostiin?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Etkö löydä aktivointikoodiasi tai tilaustasi?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Peruuta</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>Tarkista uudelleen</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Tarkista saapuneet (ja roskaposti). Koodi vanhenee 10 minuutissa.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sulje</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Valmis</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Vahvista alla liittääksesi tämän vierasoston, sen aktivoidut tietokoneet ja virallisen tuen kirjautuneeseen tiliisi.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Ota yhteyttä laskutustukeen</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Kopioitu</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Tutustu AnduinOS Pro -tuotteeseen</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Löydät 20-merkkisen koodisi ostovahvistussähköpostista.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Turvallisuussyistä näytämme vain peitetyt tilaustiedot, kunnes vahvistat omistajuuden sähköpostitse tai 20 merkin aktivointikoodilla.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Hae apua</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Anna tälle tietokoneelle tuttu nimi, jotta tunnistat sen helposti.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Vieraana tehtyjä ostoksia ei liitetä automaattisesti. Syötä 20-merkkinen aktivointikoodi tilaussähköpostistasi synkronoidaksesi lisenssin, aktivoidut tietokoneet ja virallisen tuen heti.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Laitteisto</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>Lisenssi</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liitä aktivointikoodi</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liitä olemassa oleva aktivointikoodi</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Liitä tilaus tiliini</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Liitä vierastilauksesi</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Hallitse AnduinOS 2 Pro -aktivointikoodejasi, tulosta todistukset ja järjestä lisensseihin liitetyt tietokoneet.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Osui PayPal-sähköpostin perusteella</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Laitteeni ja lisenssini</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Ei aktivoituja tietokoneita vielä</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Tähän tiliin ei ole vielä liitetty lisenssejä</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Ei tilauksia vielä</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Tälle tilaukselle ei ole tallennettu sähköpostiosoitetta. Syötä 20 merkin aktivointikoodisi tai ota yhteyttä laskutustukeen.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>Ei aktiivinen</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Ei vielä aktiivinen</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Ei minun — tyhjennä tästä selaimesta</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Virallinen tuki</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Verkkokassa on tällä hetkellä yhdistetty Paddle Sandbox -ympäristöön päästä päähän -testaukseen. Todellista rahaa ei veloiteta, ja testaukset ovat erillisiä tuotannon laskutustiedoista.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Kirjautuneena tehdyt verkko-ostokset näkyvät täällä. Käsin liitetyt vierasostokset tai lahjat näkyvät kohdassa Omat lisenssit.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Avaa laskutus- ja tilitukipyyntö</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Tilaushistoria</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Valmiina ensimmäisestä aktivoinnista</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Tästä selaimesta löytyi äskettäinen liittämätön vierastilaus</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Lunasta AnduinOS 2 Pro -aktivoimiskoodi avataksesi enintään 7 aktiivista laitelupa-aikaa.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Nimeä laite</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Lähetä koodi uudelleen</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Lähetä uudelleen __SECONDS__ s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Hiekkalaatikko</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Myyjä</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Lähetä 6-numeroinen koodi</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Palvelin</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Näytä tai piilota koko koodi</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Jokin meni pieleen. Yritä uudelleen.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Tila</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Tämä aktivoimiskoodi ei enää ole voimassa uusille aktivoinneille. Jos tuki on korvannut sen, käytä yllä olevaa voimassa olevaa koodiasi.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Tämä selain muistaa äskettäisen vierastilauksen (__EMAIL__). Vahvista omistajuus kassalla käytettyyn sähköpostiin lähetettävällä koodilla tai syötä 20 merkin aktivointikoodisi.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Tämä lisenssi on palautettu ja sitä ei voi enää käyttää uusien aktivointien kanssa. Olemassa olevat paikalliset tiedostosi eivät koskaan muutu.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Tämä oli lahja — ohita</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Voimassa</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Lisenssisi suojaamiseksi lähetämme 6-numeroisen vahvistuskoodin osoitteeseen __EMAIL__ ennen tilauksen liittämistä.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Yhteensä</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Tapahtuma</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Käytä 20 merkin koodia sen sijaan</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Voimassa</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Vahvista ja liitä</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Vahvista ja liitä vierastilaus</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Vahvista ja liitä tilaus</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Vahvista sähköpostisi nopealla 6-numeroisella koodilla liittääksesi lisenssisi, aktivoidut tietokoneesi ja virallisen tuen tähän tiliin.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Näytä Pro-edut</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtuaalikone</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Löysimme sähköpostiisi sopivia liittämättömiä vierastilauksia</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro -aktivoimiskoodi on myönnetty ja lähetetty sähköpostitse osoitteeseen __EMAIL__! Päivitetään...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro -aktivoimiskoodisi on myönnetty! Lataa uudelleen...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ aktiivista laitetta</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Ei tallennettua sähköpostia</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>aktiivinen lisenssi(t)</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} käytössä</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} paikkaa käytettävissä</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Oletko jo aktivoinut tietokoneesi tai ostanut vieraana? Syötä 20-merkkinen aktivointikoodisi liittääksesi sen tähän tiliin — tämä ei kuluta laitepaikkaa ja synkronoi aktivoidut tietokoneesi ja virallisen tuen heti.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Ostitko jo AnduinOS 2 Pron tai aktivoitko sen tietokoneellasi, mutta täällä ei näy mitään?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Etkö löydä aktivointikoodiasi tai tilaustasi?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Ota yhteyttä laskutustukeen</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Löydät 20-merkkisen koodisi ostovahvistussähköpostista.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Vieraana tehtyjä ostoksia ei liitetä automaattisesti. Syötä 20-merkkinen aktivointikoodi tilaussähköpostistasi synkronoidaksesi lisenssin, aktivoidut tietokoneet ja virallisen tuen heti.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Liitä aktivointikoodi</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Liitä olemassa oleva aktivointikoodi</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Tähän tiliin ei ole vielä liitetty lisenssejä</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Kirjautuneena tehdyt verkko-ostokset näkyvät täällä. Käsin liitetyt vierasostokset tai lahjat näkyvät kohdassa Omat lisenssit.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>Tästä selaimesta löytyi äskettäinen liittämätön vierastilaus</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>Turvallisuussyistä näytämme vain peitetyt tilaustiedot, kunnes vahvistat omistajuuden sähköpostitse tai 20 merkin aktivointikoodilla.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>Vahvista ja liitä tilaus</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>Ei minun — tyhjennä tästä selaimesta</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>Lähetä 6-numeroinen koodi</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>Lähetä koodi uudelleen</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>Lähetä uudelleen __SECONDS__ s</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>__COUNT__ aktiivista laitetta</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · Ei tallennettua sähköpostia</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>Lisenssisi suojaamiseksi lähetämme 6-numeroisen vahvistuskoodin osoitteeseen __EMAIL__ ennen tilauksen liittämistä.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>Tämä selain muistaa äskettäisen vierastilauksen (__EMAIL__). Vahvista omistajuus kassalla käytettyyn sähköpostiin lähetettävällä koodilla tai syötä 20 merkin aktivointikoodisi.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>Tälle tilaukselle ei ole tallennettu sähköpostiosoitetta. Syötä 20 merkin aktivointikoodisi tai ota yhteyttä laskutustukeen.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>Jokin meni pieleen. Yritä uudelleen.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>Löysimme sähköpostiisi sopivia liittämättömiä vierastilauksia</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>Vahvista sähköpostisi nopealla 6-numeroisella koodilla liittääksesi lisenssisi, aktivoidut tietokoneesi ja virallisen tuen tähän tiliin.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>Osui PayPal-sähköpostin perusteella</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>{0} aktiivista laitetta</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>Tämä oli lahja — ohita</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>Vahvista ja liitä vierastilaus</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Käytä 20 merkin koodia sen sijaan</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>6-numeroinen vahvistuskoodi</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>Tarkista saapuneet (ja roskaposti). Koodi vanhenee 10 minuutissa.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>Vahvista ja liitä</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>Etkö pääse enää kyseiseen sähköpostiin?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Avaa laskutus- ja tilitukipyyntö</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>Sulje</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>Liitä vierastilauksesi</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>Vahvista alla liittääksesi tämän vierasoston, sen aktivoidut tietokoneet ja virallisen tuen kirjautuneeseen tiliisi.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>Liitä tilaus tiliini</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} paikkaa käytettävissä</value>
   </data>
 </root>

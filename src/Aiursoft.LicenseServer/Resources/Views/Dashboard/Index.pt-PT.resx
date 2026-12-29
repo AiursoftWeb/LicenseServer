@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Suporte "fire-and-forget" para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gestão de fila, processamento paralelo e cancelamento.</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Suporte &quot;fire-and-forget&quot; para tarefas de longa duração (como e-mails ou IA), com uma interface gráfica para gestão de fila, processamento paralelo e cancelamento.</value>
   </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Urgentes · 25 Padrão / ano</value>
@@ -83,6 +84,9 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Processamento de Tarefas em Segundo Plano</value>
   </data>
+  <data name="Billing &amp; Account Help" xml:space="preserve">
+    <value>Ajuda de faturação e conta</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Gestão de Utilizadores Integrada</value>
   </data>
@@ -107,7 +111,7 @@
   <data name="Desktop" xml:space="preserve">
     <value>Computador de secretária</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Desenvolva exclusivamente em UTC, enquanto o sistema converte e exibe automaticamente as datas na zona horária local do utilizador.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -176,8 +180,17 @@
   <data name="License Pool" xml:space="preserve">
     <value>Conjunto de Licenças</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Associar código de ativação</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Associar código de ativação existente</value>
+  </data>
   <data name="Link a new AnduinOS 2 Pro code to your account" xml:space="preserve">
     <value>Ligue um novo código AnduinOS 2 Pro à sua conta</value>
+  </data>
+  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
+    <value>Associe um código de ativação existente para sincronizar os seus PC.</value>
   </data>
   <data name="Manage" xml:space="preserve">
     <value>Gerir</value>
@@ -254,16 +267,19 @@
   <data name="Sign In to Continue" xml:space="preserve">
     <value>Iniciar Sessão para Continuar</value>
   </data>
+  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
+    <value>Inicie sessão para ver os seus computadores AnduinOS 2 Pro, associar códigos de ativação existentes e consultar o seu plano de apoio oficial.</value>
+  </data>
   <data name="Sign in with your account to link your activation code, see every activated desktop or laptop at a glance, give your machines friendly names, and free slots whenever you upgrade." xml:space="preserve">
     <value>Inicie sessão com a sua conta para associar o seu código de ativação, ver todos os computadores portáteis ou de secretária ativados de relance, atribuir nomes amigáveis às suas máquinas e libertar espaços sempre que atualizar.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Substituições Inteligentes de Configuração</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Modo escuro inteligente que se adapta às configurações do sistema do utilizador.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Modo escuro inteligente que se adapta automaticamente às definições do sistema do utilizador.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
@@ -323,19 +339,5 @@
   <data name="device slots available" xml:space="preserve">
     <value>slots de dispositivos disponíveis</value>
   </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Associar código de ativação</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Associar código de ativação existente</value>
-  </data>
-  <data name="Link an existing activation code to sync your PCs." xml:space="preserve">
-    <value>Associe um código de ativação existente para sincronizar os seus PC.</value>
-  </data>
-  <data name="Sign in to view your AnduinOS 2 Pro computers, link existing activation codes, and check your official support plan." xml:space="preserve">
-    <value>Inicie sessão para ver os seus computadores AnduinOS 2 Pro, associar códigos de ativação existentes e consultar o seu plano de apoio oficial.</value>
-  </data>
-  <data name="Billing &amp; Account Help" xml:space="preserve">
-    <value>Ajuda de faturação e conta</value>
-  </data>
+
 </root>

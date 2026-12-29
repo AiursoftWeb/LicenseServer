@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Thời hạn 1 năm bắt đầu khi bạn kích hoạt máy tính đầu tiên.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 Cấp bách / năm</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>Mã xác minh 6 chữ số</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Thao tác</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Tất cả thiết bị</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Bạn đã kích hoạt trên máy tính hoặc mua với tư cách khách? Hãy nhập mã kích hoạt 20 ký tự để liên kết với tài khoản này — thao tác này không tốn slot thiết bị và sẽ đồng bộ ngay các máy đã kích hoạt cùng hỗ trợ chính thức.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Bạn đã mua AnduinOS 2 Pro hoặc đã kích hoạt trên PC nhưng không thấy gì hiển thị ở đây?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Mua AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Không còn truy cập được email đó?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Không tìm thấy mã kích hoạt hoặc đơn hàng của bạn?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>Kiểm tra lại</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Kiểm tra hộp thư đến (và thư rác). Mã hết hạn sau 10 phút.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Hoàn thành</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Xác nhận bên dưới để liên kết giao dịch mua khách này, máy tính đã kích hoạt và hỗ trợ chính thức vào tài khoản của bạn.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Liên hệ hỗ trợ thanh toán</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Đã sao chép</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Khám phá AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Tìm mã 20 ký tự trong email xác nhận mua hàng của bạn.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Để bảo mật, chúng tôi chỉ hiển thị thông tin đã che cho đến khi bạn xác minh quyền sở hữu qua email hoặc mã kích hoạt 20 ký tự.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Nhận Hỗ Trợ</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Đặt cho máy tính này một tên dễ nhận biết để bạn có thể dễ dàng nhận ra nó.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Đơn hàng mua với tư cách khách không tự động liên kết. Hãy nhập mã kích hoạt 20 ký tự trong email thanh toán để đồng bộ ngay giấy phép, các máy đã kích hoạt và hỗ trợ chính thức.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Phần cứng</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>Giấy phép</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Liên kết đơn hàng vào tài khoản</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Liên kết đơn hàng khách của bạn</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Quản lý mã kích hoạt AnduinOS 2 Pro của bạn, in chứng chỉ và tổ chức các máy tính liên kết với mỗi giấy phép.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Khớp qua email PayPal</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Thiết bị &amp; Giấy phép của tôi</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Chưa có máy tính nào được kích hoạt</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Chưa có giấy phép nào được liên kết với tài khoản này</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Chưa có đơn hàng nào</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Đơn hàng này không có email. Nhập mã kích hoạt 20 ký tự hoặc liên hệ hỗ trợ thanh toán để liên kết.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>Chưa kích hoạt</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Chưa hoạt động</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Không phải của tôi — xóa khỏi trình duyệt</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Hỗ trợ chính thức</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>Thanh toán trực tuyến hiện đang được kết nối với Paddle Sandbox để kiểm thử toàn diện. Không có khoản tiền thật nào bị trừ và các đơn hàng kiểm thử được tách biệt hoàn toàn khỏi dữ liệu thanh toán thực tế.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Các đơn mua trực tuyến khi đã đăng nhập sẽ hiển thị ở đây. Đơn khách được liên kết thủ công hoặc quà tặng nằm trong Giấy phép của tôi.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Mở yêu cầu thanh toán &amp; tài khoản</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Lịch sử đơn hàng</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Tìm thấy đơn hàng khách gần đây chưa liên kết trên trình duyệt này</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Đổi mã kích hoạt AnduinOS 2 Pro để mở khóa tối đa 7 ổ thiết bị hoạt động.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Đổi tên thiết bị</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Gửi lại mã</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Gửi lại sau __SECONDS__ giây</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Người bán</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Gửi mã 6 chữ số</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Máy chủ</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Hiển thị hoặc ẩn mã đầy đủ</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Đã xảy ra lỗi. Vui lòng thử lại.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Mã kích hoạt này không còn hoạt động cho các lần kích hoạt mới. Nếu mã đã được thay thế bởi bộ phận hỗ trợ, vui lòng sử dụng mã hoạt động của bạn ở trên.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Trình duyệt này lưu một đơn hàng khách gần đây (__EMAIL__). Xác minh quyền sở hữu bằng mã 6 chữ số gửi tới email thanh toán đó hoặc nhập mã kích hoạt 20 ký tự.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Giấy phép này đã được hoàn tiền và không thể được sử dụng cho các kích hoạt mới. Các tệp cục bộ hiện có của bạn sẽ không bao giờ bị ảnh hưởng.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Đây là quà tặng — bỏ qua</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Đến</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Để bảo vệ giấy phép, chúng tôi sẽ gửi mã xác minh 6 chữ số đến __EMAIL__ trước khi liên kết đơn hàng này.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Tổng cộng</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Giao dịch</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Dùng mã 20 ký tự thay thế</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Hiệu lực đến</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Xác minh &amp; Liên kết</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Xác minh &amp; Liên kết đơn hàng khách</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Xác minh &amp; Liên kết đơn hàng</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Xác minh email bằng mã 6 chữ số nhanh để liên kết giấy phép, máy tính đã kích hoạt và hỗ trợ chính thức vào tài khoản này.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Xem quyền lợi Pro</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Máy ảo</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Chúng tôi tìm thấy đơn hàng khách chưa liên kết khớp với email của bạn</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành và gửi qua email đến __EMAIL__! Đang tải lại...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã được phát hành! Đang tải lại...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ thiết bị đang hoạt động</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Không có email</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>giấy phép (s) đang hoạt động</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} đang hoạt động</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>Còn {0} slot khả dụng</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Bạn đã kích hoạt trên máy tính hoặc mua với tư cách khách? Hãy nhập mã kích hoạt 20 ký tự để liên kết với tài khoản này — thao tác này không tốn slot thiết bị và sẽ đồng bộ ngay các máy đã kích hoạt cùng hỗ trợ chính thức.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Bạn đã mua AnduinOS 2 Pro hoặc đã kích hoạt trên PC nhưng không thấy gì hiển thị ở đây?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Không tìm thấy mã kích hoạt hoặc đơn hàng của bạn?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Liên hệ hỗ trợ thanh toán</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Tìm mã 20 ký tự trong email xác nhận mua hàng của bạn.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Đơn hàng mua với tư cách khách không tự động liên kết. Hãy nhập mã kích hoạt 20 ký tự trong email thanh toán để đồng bộ ngay giấy phép, các máy đã kích hoạt và hỗ trợ chính thức.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Liên kết mã kích hoạt</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Liên kết mã kích hoạt hiện có</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Chưa có giấy phép nào được liên kết với tài khoản này</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Các đơn mua trực tuyến khi đã đăng nhập sẽ hiển thị ở đây. Đơn khách được liên kết thủ công hoặc quà tặng nằm trong Giấy phép của tôi.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>Tìm thấy đơn hàng khách gần đây chưa liên kết trên trình duyệt này</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>Để bảo mật, chúng tôi chỉ hiển thị thông tin đã che cho đến khi bạn xác minh quyền sở hữu qua email hoặc mã kích hoạt 20 ký tự.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>Xác minh &amp; Liên kết đơn hàng</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>Không phải của tôi — xóa khỏi trình duyệt</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>Gửi mã 6 chữ số</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>Gửi lại mã</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>Gửi lại sau __SECONDS__ giây</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>__COUNT__ thiết bị đang hoạt động</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · Không có email</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>Để bảo vệ giấy phép, chúng tôi sẽ gửi mã xác minh 6 chữ số đến __EMAIL__ trước khi liên kết đơn hàng này.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>Trình duyệt này lưu một đơn hàng khách gần đây (__EMAIL__). Xác minh quyền sở hữu bằng mã 6 chữ số gửi tới email thanh toán đó hoặc nhập mã kích hoạt 20 ký tự.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>Đơn hàng này không có email. Nhập mã kích hoạt 20 ký tự hoặc liên hệ hỗ trợ thanh toán để liên kết.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>Đã xảy ra lỗi. Vui lòng thử lại.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>Chúng tôi tìm thấy đơn hàng khách chưa liên kết khớp với email của bạn</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>Xác minh email bằng mã 6 chữ số nhanh để liên kết giấy phép, máy tính đã kích hoạt và hỗ trợ chính thức vào tài khoản này.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>Khớp qua email PayPal</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>{0} thiết bị đang hoạt động</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>Đây là quà tặng — bỏ qua</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>Xác minh &amp; Liên kết đơn hàng khách</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Dùng mã 20 ký tự thay thế</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>Mã xác minh 6 chữ số</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>Kiểm tra hộp thư đến (và thư rác). Mã hết hạn sau 10 phút.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>Xác minh &amp; Liên kết</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>Không còn truy cập được email đó?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Mở yêu cầu thanh toán &amp; tài khoản</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>Đóng</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>Liên kết đơn hàng khách của bạn</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>Xác nhận bên dưới để liên kết giao dịch mua khách này, máy tính đã kích hoạt và hỗ trợ chính thức vào tài khoản của bạn.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>Liên kết đơn hàng vào tài khoản</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>Còn {0} slot khả dụng</value>
   </data>
 </root>

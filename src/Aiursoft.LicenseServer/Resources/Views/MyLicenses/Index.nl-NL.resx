@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>Het jaar start zodra u uw eerste pc activeert.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 urgent / jr</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6-cijferige verificatiecode</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Acties</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Alle apparaten</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>Al geactiveerd op je computer of als gast gekocht? Vul je activeringscode van 20 tekens in om deze aan dit account te koppelen — dit kost geen apparaatplek en synchroniseert direct je geactiveerde computers en officiële ondersteuning.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>Heb je AnduinOS 2 Pro al gekocht of op je pc geactiveerd, maar zie je hier niets staan?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro kopen ($29)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>Geen toegang meer tot dat e-mailadres?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>Kun je je activeringscode of bestelling niet vinden?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Annuleren</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>Opnieuw controleren</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Controleer je inbox (en spammap). De code verloopt over 10 minuten.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Voltooid</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Bevestig hieronder om deze gastaankoop, de geactiveerde computers en officiële ondersteuning aan je account te koppelen.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contact opnemen met facturatie-support</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Gekopieerd</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Ontdek AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Je vindt je code van 20 tekens in je aankoopbevestiging per e-mail.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Voor de veiligheid tonen we alleen gemaskeerde details totdat je eigendom bevestigt via e-mail of je activeringscode van 20 tekens.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Hulp krijgen</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Geef deze computer een herkenbare naam, zodat u hem makkelijk kunt herkennen.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Gastaankopen worden niet automatisch gekoppeld. Vul je activeringscode van 20 tekens uit je bestel-e-mail in om je licentie, geactiveerde computers en officiële ondersteuning direct te synchroniseren.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>Licentie</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Activeringscode koppelen</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Bestaande activeringscode koppelen</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Bestelling aan mijn account koppelen</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Koppel je gastbestelling</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Beheer uw AnduinOS 2 Pro-activeringscodes, druk certificaten af en organiseer de computers die aan elke licentie zijn gekoppeld.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Gekoppeld via PayPal-e-mail</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Mijn apparaten &amp; licenties</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Nog geen computers geactiveerd</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Nog geen licenties aan dit account gekoppeld</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Nog geen bestellingen</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>Er staat geen e-mailadres bij deze bestelling. Voer je activeringscode van 20 tekens in of neem contact op met facturatieondersteuning.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>Niet actief</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Nog niet actief</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>Niet van mij — wissen uit browser</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Officiële ondersteuning</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>De online checkout is momenteel verbonden met Paddle Sandbox voor end-to-end testing. Er wordt geen echt geld in rekening gebracht en testbestellingen zijn gescheiden van de productiefactureringsgegevens.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Online aankopen die je ingelogd hebt gedaan verschijnen hier. Handmatig gekoppelde gastaankopen of geschenken staan onder Mijn licenties.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Open een facturerings- en accountticket</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Bestelgeschiedenis</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Klaar bij eerste activering</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Recente niet-gekoppelde gastbestelling gevonden in deze browser</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Los een AnduinOS 2 Pro-activatiecode in om tot 7 actieve apparaatslots te ontgrendelen.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Apparaat hernoemen</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Code opnieuw verzenden</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Opnieuw verzenden over __SECONDS__s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Verkoper</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6-cijferige code verzenden</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Server</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Volledige code tonen of verbergen</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Er is iets misgegaan. Probeer het opnieuw.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Deze activatiecode is niet langer actief voor nieuwe activeringen. Als deze door ondersteuning is vervangen, gebruik dan uw actieve code hierboven.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Deze browser onthoudt een recente gastbestelling (__EMAIL__). Verifieer eigendom met een 6-cijferige code naar dat betaale-mailadres of voer je code van 20 tekens in.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Deze licentie is gerestitueerd en kan niet meer worden gebruikt voor nieuwe activeringen. Uw bestaande lokale bestanden worden nooit beïnvloed.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Dit was een cadeau — negeren</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Tot</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Om je licentie te beschermen sturen we een 6-cijferige verificatiecode naar __EMAIL__ voordat we deze bestelling koppelen.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Totaal</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Transactie</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Gebruik in plaats daarvan code van 20 tekens</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Geldig tot</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verifiëren en koppelen</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Gastbestelling verifiëren en koppelen</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verifiëren en koppelen</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifieer je e-mail met een snelle 6-cijferige code om licenties, geactiveerde computers en officiële ondersteuning aan dit account te koppelen.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Pro-voordelen bekijken</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Virtuele machine</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>We hebben niet-gekoppelde gastbestellingen gevonden die overeenkomen met je e-mail</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-activeringscode is uitgegeven en per e-mail verstuurd naar __EMAIL__! Vernieuwen...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>Uw AnduinOS 2 Pro-activatiecode is uitgegeven! Herladen...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ actief apparaat/apparaten</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Geen e-mail bekend</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>actieve licentie(s)</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} actief</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} beschikbare slots</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>Al geactiveerd op je computer of als gast gekocht? Vul je activeringscode van 20 tekens in om deze aan dit account te koppelen — dit kost geen apparaatplek en synchroniseert direct je geactiveerde computers en officiële ondersteuning.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>Heb je AnduinOS 2 Pro al gekocht of op je pc geactiveerd, maar zie je hier niets staan?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>Kun je je activeringscode of bestelling niet vinden?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Contact opnemen met facturatie-support</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Je vindt je code van 20 tekens in je aankoopbevestiging per e-mail.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Gastaankopen worden niet automatisch gekoppeld. Vul je activeringscode van 20 tekens uit je bestel-e-mail in om je licentie, geactiveerde computers en officiële ondersteuning direct te synchroniseren.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Activeringscode koppelen</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Bestaande activeringscode koppelen</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Nog geen licenties aan dit account gekoppeld</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Online aankopen die je ingelogd hebt gedaan verschijnen hier. Handmatig gekoppelde gastaankopen of geschenken staan onder Mijn licenties.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>Recente niet-gekoppelde gastbestelling gevonden in deze browser</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>Voor de veiligheid tonen we alleen gemaskeerde details totdat je eigendom bevestigt via e-mail of je activeringscode van 20 tekens.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>Verifiëren en koppelen</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>Niet van mij — wissen uit browser</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>6-cijferige code verzenden</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>Code opnieuw verzenden</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>Opnieuw verzenden over __SECONDS__s</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>__COUNT__ actief apparaat/apparaten</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · Geen e-mail bekend</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>Om je licentie te beschermen sturen we een 6-cijferige verificatiecode naar __EMAIL__ voordat we deze bestelling koppelen.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>Deze browser onthoudt een recente gastbestelling (__EMAIL__). Verifieer eigendom met een 6-cijferige code naar dat betaale-mailadres of voer je code van 20 tekens in.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>Er staat geen e-mailadres bij deze bestelling. Voer je activeringscode van 20 tekens in of neem contact op met facturatieondersteuning.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>Er is iets misgegaan. Probeer het opnieuw.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>We hebben niet-gekoppelde gastbestellingen gevonden die overeenkomen met je e-mail</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>Verifieer je e-mail met een snelle 6-cijferige code om licenties, geactiveerde computers en officiële ondersteuning aan dit account te koppelen.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>Gekoppeld via PayPal-e-mail</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>{0} actief apparaat/apparaten</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>Dit was een cadeau — negeren</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>Gastbestelling verifiëren en koppelen</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Gebruik in plaats daarvan code van 20 tekens</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>6-cijferige verificatiecode</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>Controleer je inbox (en spammap). De code verloopt over 10 minuten.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>Verifiëren en koppelen</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>Geen toegang meer tot dat e-mailadres?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Open een facturerings- en accountticket</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>Sluiten</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>Koppel je gastbestelling</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>Bevestig hieronder om deze gastaankoop, de geactiveerde computers en officiële ondersteuning aan je account te koppelen.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>Bestelling aan mijn account koppelen</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} beschikbare slots</value>
   </data>
 </root>

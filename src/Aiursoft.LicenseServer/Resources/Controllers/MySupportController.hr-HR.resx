@@ -1,24 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
+    <value>Za tehničke zahtjeve za podršku potreban je aktivan AnduinOS 2 Pro plan podrške. I dalje možete poslati zahtjev za naplatu i račun.</value>
+  </data>
+  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
+    <value>E-pošta s naplate ne može imati više od 256 znakova.</value>
+  </data>
   <data name="Description cannot exceed 8000 characters." xml:space="preserve">
     <value>Opis ne smije premašiti 8000 znakova.</value>
+  </data>
+  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
+    <value>ID uređaja ili naznaka koda ne može imati više od 64 znaka.</value>
+  </data>
+  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
+    <value>ID narudžbe ili transakcije ne može imati više od 128 znakova.</value>
   </data>
   <data name="Please describe the issue you are experiencing." xml:space="preserve">
     <value>Molimo opišite problem s kojim se susrećete.</value>
@@ -28,6 +41,12 @@
   </data>
   <data name="Please enter a subject for your request." xml:space="preserve">
     <value>Unesite predmet za svoj zahtjev.</value>
+  </data>
+  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
+    <value>Unesite valjanu adresu e-pošte s naplate ili PayPal adresu.</value>
+  </data>
+  <data name="Please select a valid ticket category." xml:space="preserve">
+    <value>Odaberite valjanu kategoriju zahtjeva.</value>
   </data>
   <data name="Reply message cannot exceed 8000 characters." xml:space="preserve">
     <value>Poruka odgovora ne smije premašiti 8000 znakova.</value>
@@ -56,8 +75,14 @@
   <data name="Ticket marked as resolved." xml:space="preserve">
     <value>Tiket je označen kao riješen.</value>
   </data>
-  <data name="We couldn't find your uploaded attachment. Please upload it again." xml:space="preserve">
+  <data name="We couldn&apos;t find your uploaded attachment. Please upload it again." xml:space="preserve">
     <value>Nismo pronašli vašu otpremenu prilogu. Molimo vas da ga ponovno otpremite.</value>
+  </data>
+  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
+    <value>Već imate {0} otvorenih zahtjeva za naplatu i račun. Odgovorite na postojeći zahtjev ili pričekajte da se jedan riješi.</value>
+  </data>
+  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
+    <value>Iskoristili ste svih {0} zahtjeva za naplatu i račun ovaj mjesec. Kvota se obnavlja 1. sljedećeg mjeseca.</value>
   </data>
   <data name="You have used all {0} standard support tickets for your current support year." xml:space="preserve">
     <value>Iskoristili ste svih {0} standardnih podržavajućih naloga za tekuću godinu podrške.</value>
@@ -71,28 +96,5 @@
   <data name="Your request has been completed." xml:space="preserve">
     <value>Vaša zahtjev je dovršen.</value>
   </data>
-  <data name="An active AnduinOS 2 Pro support plan is required for technical support tickets. You can still submit a Billing &amp; Account ticket." xml:space="preserve">
-    <value>Za tehničke zahtjeve za podršku potreban je aktivan AnduinOS 2 Pro plan podrške. I dalje možete poslati zahtjev za naplatu i račun.</value>
-  </data>
-  <data name="Checkout email cannot exceed 256 characters." xml:space="preserve">
-    <value>E-pošta s naplate ne može imati više od 256 znakova.</value>
-  </data>
-  <data name="Device ID or activation code hint cannot exceed 64 characters." xml:space="preserve">
-    <value>ID uređaja ili naznaka koda ne može imati više od 64 znaka.</value>
-  </data>
-  <data name="Order or transaction ID cannot exceed 128 characters." xml:space="preserve">
-    <value>ID narudžbe ili transakcije ne može imati više od 128 znakova.</value>
-  </data>
-  <data name="Please enter a valid checkout or PayPal email address." xml:space="preserve">
-    <value>Unesite valjanu adresu e-pošte s naplate ili PayPal adresu.</value>
-  </data>
-  <data name="Please select a valid ticket category." xml:space="preserve">
-    <value>Odaberite valjanu kategoriju zahtjeva.</value>
-  </data>
-  <data name="You already have {0} open billing and account tickets. Please reply to an existing ticket or wait until one is resolved." xml:space="preserve">
-    <value>Već imate {0} otvorenih zahtjeva za naplatu i račun. Odgovorite na postojeći zahtjev ili pričekajte da se jedan riješi.</value>
-  </data>
-  <data name="You have used all {0} billing and account tickets for this month. Your allowance resets on the 1st of next month." xml:space="preserve">
-    <value>Iskoristili ste svih {0} zahtjeva za naplatu i račun ovaj mjesec. Kvota se obnavlja 1. sljedećeg mjeseca.</value>
-  </data>
+
 </root>

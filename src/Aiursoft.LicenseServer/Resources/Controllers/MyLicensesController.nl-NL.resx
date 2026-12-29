@@ -1,33 +1,61 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>Er is een 6-cijferige verificatiecode verzonden naar {0}. Voer deze hieronder in om de bestelling te koppelen.</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>Activeringscode gekoppeld aan je account. Je apparaten en officiële ondersteuning zijn nu gesynchroniseerd.</value>
+  </data>
   <data name="Device name updated." xml:space="preserve">
     <value>Apparaatnaam bijgewerkt.</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>Apparaat verwijderd. Er is nu één slot beschikbaar voor een andere computer.</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>Onjuiste verificatiecode. Je hebt nog {0} poging(en) over.</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>Er staat geen e-mailadres bij deze bestelling. Voer je activeringscode van 20 tekens in of neem contact op met facturatieondersteuning.</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>Bestelling gekoppeld aan je account. Je licenties, geactiveerde computers en officiële ondersteuning zijn nu gesynchroniseerd.</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>Voer een geldige activeringscode van 20 tekens in (bijvoorbeeld XXXXX-XXXXX-XXXXX-XXXXX).</value>
   </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>Voer de 6-cijferige verificatiecode uit je e-mail in.</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>Vraag eerst een verificatiecode aan.</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>Wacht {0} seconden voordat je een nieuwe verificatiecode aanvraagt.</value>
+  </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>Previewcodes kunnen alleen rechtstreeks worden ingevoerd tijdens de AnduinOS-installatie of in Over AnduinOS, en kunnen niet aan een account worden gekoppeld.</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>Deze activeringscode is terugbetaald en kan niet meer worden gekoppeld.</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>Deze activeringscode is nog niet geactiveerd voor verkoop. Controleer uw code nogmaals of neem contact op met de ondersteuning.</value>
@@ -41,23 +69,8 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>Deze activatiecode is niet langer geldig.</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
-    <value>We konden die activatiecode niet vinden. Controleer op typefouten en probeer het opnieuw.</value>
-  </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
-    <value>We konden dat apparaat niet verwijderen. Het is mogelijk al verwijderd.</value>
-  </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
-    <value>We konden de apparaatnaam niet bijwerken. Probeer het opnieuw.</value>
-  </data>
-  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
-    <value>Activeringscode gekoppeld aan je account. Je apparaten en officiële ondersteuning zijn nu gesynchroniseerd.</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
-    <value>Deze activeringscode is terugbetaald en kan niet meer worden gekoppeld.</value>
-  </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
-    <value>We konden die activeringscode niet koppelen. Probeer het opnieuw.</value>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>Deze bestelling is al aan een ander account gekoppeld.</value>
   </data>
   <data name="This order is already linked to your account." xml:space="preserve">
     <value>Deze bestelling is al aan je account gekoppeld.</value>
@@ -65,43 +78,31 @@
   <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
     <value>Deze bestellink is ongeldig, verlopen of al gebruikt. Je kunt nog steeds je activeringscode van 20 tekens koppelen of contact opnemen met facturatieondersteuning.</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
-    <value>We konden die niet-gekoppelde bestelling niet vinden.</value>
-  </data>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
-    <value>Er is een 6-cijferige verificatiecode verzonden naar {0}. Voer deze hieronder in om de bestelling te koppelen.</value>
-  </data>
-  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
-    <value>Wacht {0} seconden voordat je een nieuwe verificatiecode aanvraagt.</value>
-  </data>
-  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
-    <value>Te veel aanvragen voor verificatiecodes. Probeer het later opnieuw of voer je activeringscode van 20 tekens in.</value>
-  </data>
-  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
-    <value>Er staat geen e-mailadres bij deze bestelling. Voer je activeringscode van 20 tekens in of neem contact op met facturatieondersteuning.</value>
-  </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
-    <value>De verificatie-e-mail kon nu niet worden verzonden. Probeer het zo opnieuw, voer je code van 20 tekens in of neem contact op met facturatieondersteuning.</value>
-  </data>
-  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
-    <value>Bestelling gekoppeld aan je account. Je licenties, geactiveerde computers en officiële ondersteuning zijn nu gesynchroniseerd.</value>
-  </data>
-  <data name="This order is already linked to another account." xml:space="preserve">
-    <value>Deze bestelling is al aan een ander account gekoppeld.</value>
-  </data>
-  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
-    <value>Voer de 6-cijferige verificatiecode uit je e-mail in.</value>
-  </data>
-  <data name="Please request a verification code first." xml:space="preserve">
-    <value>Vraag eerst een verificatiecode aan.</value>
-  </data>
   <data name="This verification code has expired. Please request a new code." xml:space="preserve">
     <value>Deze verificatiecode is verlopen. Vraag een nieuwe code aan.</value>
   </data>
   <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
     <value>Te veel onjuiste pogingen. Vraag een nieuwe verificatiecode aan.</value>
   </data>
-  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
-    <value>Onjuiste verificatiecode. Je hebt nog {0} poging(en) over.</value>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>Te veel aanvragen voor verificatiecodes. Probeer het later opnieuw of voer je activeringscode van 20 tekens in.</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>We konden die activatiecode niet vinden. Controleer op typefouten en probeer het opnieuw.</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>We konden die niet-gekoppelde bestelling niet vinden.</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+    <value>We konden die activeringscode niet koppelen. Probeer het opnieuw.</value>
+  </data>
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+    <value>We konden dat apparaat niet verwijderen. Het is mogelijk al verwijderd.</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>De verificatie-e-mail kon nu niet worden verzonden. Probeer het zo opnieuw, voer je code van 20 tekens in of neem contact op met facturatieondersteuning.</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+    <value>We konden de apparaatnaam niet bijwerken. Probeer het opnieuw.</value>
   </data>
 </root>

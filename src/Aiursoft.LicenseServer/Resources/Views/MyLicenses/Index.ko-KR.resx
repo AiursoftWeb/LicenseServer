@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>첫 번째 PC를 활성화하는 시점부터 1년이 시작됩니다.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>긴급 4건 / 년</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>6자리 인증 코드</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>작업</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>모든 장치</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>이미 PC에서 활성화했거나 비회원으로 구매하셨나요? 20자리 활성화 코드를 입력해 이 계정에 연결하세요 — 기기 슬롯을 사용하지 않으며, 활성화된 PC와 공식 지원이 즉시 동기화됩니다.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>이미 AnduinOS 2 Pro를 구매했거나 PC에서 활성화했는데 여기에 아무것도 표시되지 않나요?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro 구매 ($29)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>더 이상 해당 이메일에 접근할 수 없나요?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>활성화 코드나 주문을 찾을 수 없나요?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>취소</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>다시 확인</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>받은편지함(및 스팸함)을 확인하세요. 코드는 10분간 유효합니다.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>완료됨</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>아래에서 확인하면 이 게스트 구매, 활성화된 컴퓨터 및 공식 지원이 로그인한 계정에 연결됩니다.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>결제 지원에 문의</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>복사됨</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>AnduinOS Pro 살펴보기</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>20자리 코드는 구매 확인 이메일에서 확인할 수 있습니다.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>보안을 위해 이메일 또는 20자리 활성화 코드로 소유권을 확인하기 전까지는 가려진 주문 정보만 표시합니다.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>도움 받기</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>이 컴퓨터에 쉽게 식별할 수 있는 이름을 지정하세요.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>비회원 구매는 자동으로 계정에 연결되지 않습니다. 결제 이메일에 있는 20자리 활성화 코드를 입력하면 라이선스, 활성화된 PC, 공식 지원이 즉시 동기화됩니다.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>하드웨어</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>라이선스</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>활성화 코드 연결</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>기존 활성화 코드 연결</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>내 계정에 주문 연결</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>게스트 주문 연결</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드를 관리하고, 인증서를 인쇄하며, 각 라이선스에 연결된 컴퓨터를 정리하세요.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>PayPal 이메일로 일치</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>내 장치 및 라이선스</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>아직 활성화된 컴퓨터가 없습니다</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>아직 이 계정에 연결된 라이선스가 없습니다</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>아직 주문이 없습니다</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>이 주문에 기록된 이메일 주소가 없습니다. 20자리 활성화 코드를 입력하거나 결제 지원에 문의하세요.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>비활성</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>아직 활성화되지 않음</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>내 주문 아님 — 브라우저에서 지우기</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>공식 지원</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>온라인 체크아웃은 현재 종단 간(end-to-end) 테스트를 위해 Paddle Sandbox에 연결되어 있습니다. 실제 금액은 청구되지 않으며, 테스트 주문은 프로덕션 청구 기록과 분리됩니다.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>로그인 상태에서 완료한 온라인 구매가 여기에 표시됩니다. 직접 연결한 비회원 구매나 선물은 내 라이선스에 표시됩니다.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>결제 및 계정 티켓 열기</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>주문 내역</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>첫 활성화 시 자동 시작</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>이 브라우저에서 최근 미연결 게스트 주문이 발견되었습니다</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드를 등록하여 최대 7개의 활성 장치 슬롯을 잠금 해제하세요.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>기기 이름 변경</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>코드 다시 보내기</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>__SECONDS__초 후 다시 보내기</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>샌드박스</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>판매자</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>6자리 코드 보내기</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>서버</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>전체 코드 표시 또는 숨기기</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>문제가 발생했습니다. 다시 시도해 주세요.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>이 활성화 코드는 더 이상 새로운 활성화에 사용할 수 없습니다. 지원팀에서 코드를 교체해 드린 경우, 위의 활성 코드를 사용해 주세요.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>이 브라우저에 최근 게스트 주문(__EMAIL__)이 기억되어 있습니다. 해당 결제 이메일로 받은 6자리 코드로 확인하거나 20자리 활성화 코드를 입력하세요.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>이 라이선스는 환불 처리되어 더 이상 새 활성화에 사용할 수 없습니다. 기존 로컬 파일에는 어떠한 영향도 없습니다.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>선물이었습니다 — 무시</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>~까지</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>라이선스 보호를 위해 주문을 연결하기 전에 __EMAIL__(으)로 6자리 인증 코드를 보내드립니다.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>총계</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>거래</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>대신 20자리 코드 사용</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>유효 기간</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>인증 및 연결</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>게스트 주문 인증 및 연결</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>인증하고 주문 연결</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>간단한 6자리 코드로 이메일을 인증하여 라이선스, 활성화된 컴퓨터 및 공식 지원을 이 계정에 연결하세요.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Pro 혜택 보기</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>가상 머신</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>이메일과 일치하는 미연결 게스트 주문을 찾았습니다</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드가 발급되어 __EMAIL__으로 이메일이 전송되었습니다! 새로고침 중...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>AnduinOS 2 Pro 활성화 코드가 발급되었습니다! 새로고침 중...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>활성 기기 __COUNT__대</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · 기록된 이메일 없음</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>활성 라이선스</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} 활성</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0}개 슬롯 사용 가능</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>이미 PC에서 활성화했거나 비회원으로 구매하셨나요? 20자리 활성화 코드를 입력해 이 계정에 연결하세요 — 기기 슬롯을 사용하지 않으며, 활성화된 PC와 공식 지원이 즉시 동기화됩니다.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>이미 AnduinOS 2 Pro를 구매했거나 PC에서 활성화했는데 여기에 아무것도 표시되지 않나요?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>활성화 코드나 주문을 찾을 수 없나요?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>결제 지원에 문의</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>20자리 코드는 구매 확인 이메일에서 확인할 수 있습니다.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>비회원 구매는 자동으로 계정에 연결되지 않습니다. 결제 이메일에 있는 20자리 활성화 코드를 입력하면 라이선스, 활성화된 PC, 공식 지원이 즉시 동기화됩니다.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>활성화 코드 연결</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>기존 활성화 코드 연결</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>아직 이 계정에 연결된 라이선스가 없습니다</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>로그인 상태에서 완료한 온라인 구매가 여기에 표시됩니다. 직접 연결한 비회원 구매나 선물은 내 라이선스에 표시됩니다.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>이 브라우저에서 최근 미연결 게스트 주문이 발견되었습니다</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>보안을 위해 이메일 또는 20자리 활성화 코드로 소유권을 확인하기 전까지는 가려진 주문 정보만 표시합니다.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>인증하고 주문 연결</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>내 주문 아님 — 브라우저에서 지우기</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>6자리 코드 보내기</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>코드 다시 보내기</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>__SECONDS__초 후 다시 보내기</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>활성 기기 __COUNT__대</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · 기록된 이메일 없음</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>라이선스 보호를 위해 주문을 연결하기 전에 __EMAIL__(으)로 6자리 인증 코드를 보내드립니다.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>이 브라우저에 최근 게스트 주문(__EMAIL__)이 기억되어 있습니다. 해당 결제 이메일로 받은 6자리 코드로 확인하거나 20자리 활성화 코드를 입력하세요.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>이 주문에 기록된 이메일 주소가 없습니다. 20자리 활성화 코드를 입력하거나 결제 지원에 문의하세요.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>문제가 발생했습니다. 다시 시도해 주세요.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>이메일과 일치하는 미연결 게스트 주문을 찾았습니다</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>간단한 6자리 코드로 이메일을 인증하여 라이선스, 활성화된 컴퓨터 및 공식 지원을 이 계정에 연결하세요.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>PayPal 이메일로 일치</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>활성 기기 {0}대</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>선물이었습니다 — 무시</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>게스트 주문 인증 및 연결</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>대신 20자리 코드 사용</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>6자리 인증 코드</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>받은편지함(및 스팸함)을 확인하세요. 코드는 10분간 유효합니다.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>인증 및 연결</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>더 이상 해당 이메일에 접근할 수 없나요?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>결제 및 계정 티켓 열기</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>닫기</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>게스트 주문 연결</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>아래에서 확인하면 이 게스트 구매, 활성화된 컴퓨터 및 공식 지원이 로그인한 계정에 연결됩니다.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>내 계정에 주문 연결</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0}개 슬롯 사용 가능</value>
   </data>
 </root>

@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
-    <value>"Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d'água."</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Activate once. Works offline forever. Zero telemetry, zero watermarks.&quot;" xml:space="preserve">
+    <value>&quot;Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d&apos;água.&quot;</value>
   </data>
   <data name="+ applicable taxes" xml:space="preserve">
     <value>+ impostos aplicáveis</value>
@@ -39,7 +40,10 @@
     <value>Uma cópia também foi enviada por e-mail para __EMAIL__.</value>
   </data>
   <data name="Activate once. Works offline forever. Zero telemetry, zero watermarks." xml:space="preserve">
-    <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d'água.</value>
+    <value>Ative uma vez. Funciona offline para sempre. Zero telemetria, zero marcas d&apos;água.</value>
+  </data>
+  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
+    <value>Já tem um código? Entre e vincule</value>
   </data>
   <data name="AnduinOS 2 Pro desktop preview" xml:space="preserve">
     <value>Pré-visualização da área de trabalho do AnduinOS 2 Pro</value>
@@ -47,11 +51,17 @@
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>Central de Licenças do AnduinOS</value>
   </data>
+  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
+    <value>Código de backup enviado ao e-mail informado no checkout — confira a ortografia (separado do e-mail do PayPal)</value>
+  </data>
   <data name="Before you buy" xml:space="preserve">
     <value>Antes de comprar</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro</value>
+  </data>
+  <data name="Can&apos;t sign in or can&apos;t find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
+    <value>Não consegue entrar ou encontrar seu pedido? {0} ou envie um e-mail para {1} com o ID da transação.</value>
   </data>
   <data name="Check Again" xml:space="preserve">
     <value>Verificar novamente</value>
@@ -89,7 +99,7 @@
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Insira este código durante a configuração do AnduinOS 2 Pro ou em Sobre o AnduinOS — nenhuma conta Aiursoft é necessária.</value>
   </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool — no Aiursoft account required." xml:space="preserve">
+  <data name="Enter this code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool — no Aiursoft account required." xml:space="preserve">
     <value>Insira este código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS — não é necessária uma conta da Aiursoft.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or inside aosver — no Aiursoft account required." xml:space="preserve">
@@ -98,7 +108,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Digite seu código durante a instalação do AnduinOS 2 Pro ou em Sobre o AnduinOS para uma ativação única online; depois disso, seu sistema permanece ativado offline, sem telemetria em segundo plano. Reinstalar na mesma máquina reutiliza o espaço existente e, se você trocar de computador, poderá remover dispositivos antigos em Meus Dispositivos.</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS's built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or inside AnduinOS&apos;s built-in activation tool for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
     <value>Insira seu código durante a configuração do AnduinOS 2 Pro ou na ferramenta de ativação integrada do AnduinOS para uma ativação online única; depois disso, seu sistema permanece ativado offline, sem nenhuma telemetria em segundo plano. Reinstalar no mesmo computador reutiliza seu slot existente, e se você trocar de computador, pode remover dispositivos desativados em Meus Dispositivos.</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or inside aosver for a one-time online activation; after that, your system stays activated offline with zero background telemetry. Reinstalling on the same machine reuses its existing slot, and if you switch computers you can remove retired devices in My Devices." xml:space="preserve">
@@ -121,6 +131,12 @@
   </data>
   <data name="Global billing, applicable local taxes, and PDF invoices are handled by Paddle (Merchant of Record) and sent with your receipt email. For refund eligibility, statutory withdrawal rights, and requests (via paddle.net), please review our {0}." xml:space="preserve">
     <value>O faturamento global, os impostos locais aplicáveis e as faturas em PDF são gerenciados pela Paddle (Merchant of Record) e enviados com o e-mail do recibo. Para elegibilidade de reembolso, direito legal de arrependimento e solicitações (via paddle.net), consulte nossa {0}.</value>
+  </data>
+  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
+    <value>Pedidos como convidado não aparecem automaticamente em uma conta — entre e vincule este código quando quiser para gerenciar dispositivos ou abrir tickets de suporte.</value>
+  </data>
+  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
+    <value>Tem uma conta Aiursoft? {0} para vincular automaticamente seu pedido e o suporte oficial — ou compre sem conta e vincule seu código quando quiser.</value>
   </data>
   <data name="How are invoices, taxes, and refunds handled?" xml:space="preserve">
     <value>Como faturas, impostos e reembolsos são processados?</value>
@@ -149,14 +165,26 @@
   <data name="Keep your personal files private even if your laptop is lost." xml:space="preserve">
     <value>Mantenha seus arquivos pessoais privados, mesmo que seu laptop seja perdido.</value>
   </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Vincular código e gerenciar dispositivos</value>
+  </data>
+  <data name="Link an existing code" xml:space="preserve">
+    <value>Vincular um código existente</value>
+  </data>
   <data name="Linked to your Aiursoft account." xml:space="preserve">
     <value>Vinculado à sua conta Aiursoft.</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Gerenciar dispositivos e suporte</value>
   </data>
   <data name="More possibilities. Same freedom. Extra protection and official support for your everyday desktop." xml:space="preserve">
     <value>Mais possibilidades. A mesma liberdade. Proteção extra e suporte oficial para seu desktop do dia a dia.</value>
   </data>
   <data name="My Devices" xml:space="preserve">
     <value>Meus Dispositivos</value>
+  </data>
+  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
+    <value>Precisa de ajuda com um pedido, fatura ou código de ativação?</value>
   </data>
   <data name="No Account Required." xml:space="preserve">
     <value>Nenhuma conta necessária.</value>
@@ -190,6 +218,9 @@
   </data>
   <data name="Only" xml:space="preserve">
     <value>Apenas</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Abrir chamado de faturamento e conta</value>
   </data>
   <data name="Paddle Sandbox Test Mode" xml:space="preserve">
     <value>Modo de Teste do Sandbox do Paddle</value>
@@ -242,11 +273,23 @@
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
-  <data name="See what's included in Pro" xml:space="preserve">
+  <data name="Save your activation code now." xml:space="preserve">
+    <value>Salve seu código de ativação agora.</value>
+  </data>
+  <data name="See what&apos;s included in Pro" xml:space="preserve">
     <value>Veja o que está incluído no Pro</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Selecione &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign in first" xml:space="preserve">
+    <value>Entre primeiro</value>
+  </data>
+  <data name="Sign in or Link Code" xml:space="preserve">
+    <value>Entrar ou vincular código</value>
+  </data>
+  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Entre para abrir um chamado de faturamento e conta</value>
   </data>
   <data name="Signed in as" xml:space="preserve">
     <value>Conectado como</value>
@@ -296,46 +339,5 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Seu e-mail de pedido (__EMAIL__) foi registrado. A entrega do e-mail pode levar um momento — por favor, copie e salve seu código acima.</value>
   </data>
-  <data name="Already have a code? Sign in &amp; Link" xml:space="preserve">
-    <value>Já tem um código? Entre e vincule</value>
-  </data>
-  <data name="Backup code sent to the email you enter at checkout — double-check spelling (separate from PayPal email)" xml:space="preserve">
-    <value>Código de backup enviado ao e-mail informado no checkout — confira a ortografia (separado do e-mail do PayPal)</value>
-  </data>
-  <data name="Guest orders do not appear in an account automatically — sign in and link this code anytime to manage devices or open support tickets." xml:space="preserve">
-    <value>Pedidos como convidado não aparecem automaticamente em uma conta — entre e vincule este código quando quiser para gerenciar dispositivos ou abrir tickets de suporte.</value>
-  </data>
-  <data name="Have an Aiursoft account? {0} to auto-link your order and official support — or buy without an account and link your code anytime." xml:space="preserve">
-    <value>Tem uma conta Aiursoft? {0} para vincular automaticamente seu pedido e o suporte oficial — ou compre sem conta e vincule seu código quando quiser.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Vincular código e gerenciar dispositivos</value>
-  </data>
-  <data name="Link an existing code" xml:space="preserve">
-    <value>Vincular um código existente</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Gerenciar dispositivos e suporte</value>
-  </data>
-  <data name="Save your activation code now." xml:space="preserve">
-    <value>Salve seu código de ativação agora.</value>
-  </data>
-  <data name="Sign in first" xml:space="preserve">
-    <value>Entre primeiro</value>
-  </data>
-  <data name="Sign in or Link Code" xml:space="preserve">
-    <value>Entrar ou vincular código</value>
-  </data>
-  <data name="Can't sign in or can't find your order? {0} or email {1} with your transaction ID." xml:space="preserve">
-    <value>Não consegue entrar ou encontrar seu pedido? {0} ou envie um e-mail para {1} com o ID da transação.</value>
-  </data>
-  <data name="Need help with an order, invoice, or activation code?" xml:space="preserve">
-    <value>Precisa de ajuda com um pedido, fatura ou código de ativação?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Abrir chamado de faturamento e conta</value>
-  </data>
-  <data name="Sign in to open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Entre para abrir um chamado de faturamento e conta</value>
-  </data>
+
 </root>

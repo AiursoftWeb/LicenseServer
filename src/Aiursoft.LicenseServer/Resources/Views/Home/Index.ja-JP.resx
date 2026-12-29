@@ -72,7 +72,7 @@
   <data name="Aiursoft Template" xml:space="preserve">
     <value>Aiursoft Template</value>
   </data>
-  <data name="Aiursoft Template is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Templateは、エンタープライズプロジェクトにおける私たちの確固たる選択です！開発者のために構築されており、軽量でありながら強力です。認証やユーザー管理に関する定型コードをすべて省略できます。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
@@ -147,7 +147,7 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
   </data>
-  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn't spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
     <value>ネイティブのフレームワークはハンマーと釘を提供しますが、Aiursoft Templateは完成した、すぐに引っ越せる家を提供します。ASP.NET、Spring Boot、Djangoといった優れたフレームワークを尊重していますが、{0}年において、ログインシステムの作成、CI/CDの構成、OIDCの処理に1週間も費やすべきではないことは承知しています。</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
@@ -212,6 +212,9 @@
   </data>
   <data name="Buy AnduinOS 2 Pro directly online to receive your 20-character activation code on-screen and by email immediately." xml:space="preserve">
     <value>オンラインで AnduinOS 2 Pro を直接ご購入いただくと、20文字のアクティベーションコードが画面に即時表示され、メールでもすぐにお届けします。</value>
+  </data>
+  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
+    <value>アカウントの有無にかかわらず AnduinOS 2 Pro をすぐに購入でき、既存のアクティベーションコードを紐づけて全 PC を一括管理できます。</value>
   </data>
   <data name="Buy directly as a guest in seconds, or sign in to manage your existing devices and official support plan." xml:space="preserve">
     <value>ゲストとして数秒で直接購入するか、ログインして既存のデバイスと公式サポートプランを管理してください。</value>
@@ -300,7 +303,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOpsネイティブ</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>開発はUTCで行うだけで、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -342,7 +345,7 @@
   <data name="Enter your code during AnduinOS 2 Pro setup or in About AnduinOS—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>AnduinOS 2 Proのセットアップ中または「AnduinOSについて」でコードを入力してください。アクティベーションやオフラインでの使用には、Aiursoftアカウントは不要です。</value>
   </data>
-  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS's built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
+  <data name="Enter your code during AnduinOS 2 Pro setup or in AnduinOS&apos;s built-in activation tool—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時、または AnduinOS 組み込みのアクティベーションツールでコードを入力してください。アクティベーションやオフラインでの使用に Aiursoft アカウントは不要です。</value>
   </data>
   <data name="Enter your code during AnduinOS 2 Pro setup or in aosver—no Aiursoft account required to activate or stay offline forever." xml:space="preserve">
@@ -480,7 +483,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>以下に、お探しの回答の一部をご紹介します。</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>コミュニティの開発者からの声をご紹介します。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -501,7 +504,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>アプリケーションをデプロイするにはどうすればよいですか？</value>
   </data>
-  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>私は、毎回新しいエンタープライズプロジェクトで同じAuth、Log、およびCI/CDパイプラインを設定するのにうんざりしていたため、Aiursoft Templateを作成しました。これは単なるテンプレートではなく、高並行性の本番環境で数年間積み重ねてきたベストプラクティスの結晶です。これにより、私のチームは退屈な設定作業をスキップして、いきなりビジネスロジックに集中できます。</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -672,6 +675,9 @@
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>最適化された Docker &amp; K8s 設定</value>
   </data>
+  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
+    <value>任意：コードを紐づけてサポートを利用</value>
+  </data>
   <data name="Organize &amp; Get Official Support" xml:space="preserve">
     <value>整理整頓と公式サポート</value>
   </data>
@@ -762,6 +768,9 @@
   <data name="Sign in and add your 20-character activation code to link it safely to your account." xml:space="preserve">
     <value>サインインし、20文字のアクティベーションコードを追加して、アカウントに安全にリンクしてください。</value>
   </data>
+  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
+    <value>いつでもログインしてコードを紐づけ、PC の名前変更、買い替え時の枠解放、公式サポートチケットの作成ができます。</value>
+  </data>
   <data name="Sign in to view your computers, redeem a new code, and check your official support status." xml:space="preserve">
     <value>サインインして、お使いのコンピューターを確認し、新しいコードを登録し、公式サポートの状況を確認してください。</value>
   </data>
@@ -777,10 +786,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>スマートな設定オーバーライド</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に合わせて調整されるスマートなダークモード</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>ユーザーのシステム設定に自動的に適応するスマートダークモード。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -795,8 +804,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>1つの 'docker run' コマンドで開始します。</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>1つの &apos;docker run&apos; コマンドで開始します。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>設定不要で起動します</value>
@@ -852,7 +861,7 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>哲学</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>実戦で検証された決定版の .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、煩わしい作業は不要です。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
@@ -873,7 +882,7 @@
   <data name="Timezone-aware fields" xml:space="preserve">
     <value>タイムゾーン対応フィールド</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>AnduinOS、StatHub、Warpを含むプロダクショングレードのアプリケーションに信頼されています。このコードを単に共有するだけでなく、私たちのビジネス全体をこのコードで運用しています。</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -936,7 +945,7 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>GitHub Discussionsでコミュニティサポートを受けることができます。当社の</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>.NET 10 SDK、npm、そしてVisual StudioやJetBrains Riderのようなお好みのIDEが必要です。完全なセットアップガイドはドキュメントでご覧いただけます。</value>
   </data>
   <data name="Your AnduinOS Devices," xml:space="preserve">
@@ -945,7 +954,7 @@
   <data name="Your Files Always Stay Yours" xml:space="preserve">
     <value>あなたのファイルは、常にあなたのもの</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>企業ユーザーは繰り返し登録する必要がありません。</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -972,13 +981,5 @@
   <data name="java.time API available" xml:space="preserve">
     <value>java.time API 利用可能</value>
   </data>
-  <data name="Buy AnduinOS 2 Pro instantly with or without an account, or link your existing activation code to manage every computer tied to your account." xml:space="preserve">
-    <value>アカウントの有無にかかわらず AnduinOS 2 Pro をすぐに購入でき、既存のアクティベーションコードを紐づけて全 PC を一括管理できます。</value>
-  </data>
-  <data name="Optionally Link Code &amp; Get Support" xml:space="preserve">
-    <value>任意：コードを紐づけてサポートを利用</value>
-  </data>
-  <data name="Sign in anytime to link your code, label PCs, free slots when switching hardware, and open official support tickets." xml:space="preserve">
-    <value>いつでもログインしてコードを紐づけ、PC の名前変更、買い替え時の枠解放、公式サポートチケットの作成ができます。</value>
-  </data>
+
 </root>

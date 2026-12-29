@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 an de suport oficial din partea echipei</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>O copie a fost trimisă și pe e-mail la __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Activează până la 7 desktopuri, laptopuri sau stații de lucru personale cu un singur cod. Reinstalarea pe același PC reutilizează automat locul său, iar un loc poate fi eliberat oricând fără perioadă de așteptare.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Certificat de autenticitate și etichetă de carcasă</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Copiat!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Copiază codul</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Imagini de fundal de înaltă rezoluție exclusive pentru AnduinOS 2 Pro (anduinos-wallpapers-pro), licențiate pentru utilizarea ta personală.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Descarcă cel mai recent pachet .atgz, copiază-l pe un stick USB și importă-l în instrumentul integrat Offline Updater din AnduinOS.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Introduceți acest cod în timpul configurării AnduinOS 2 Pro sau în Despre AnduinOS — nu este necesar un cont Aiursoft.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Introdu codul tău de activare AnduinOS 2 Pro de 20 de caractere pentru a-l asocia contului și a debloca vizualizarea beneficiilor de membru.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Expirat</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Descoperă toate beneficiile Pro mai jos. Asociază oricând un cod de activare existent pentru gestionarea dispozitivelor, tichete de suport oficial și tipărirea certificatului.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Criptare completă a discului și recuperare</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Pe viață pentru AnduinOS 2.x</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Asociază codul de activare</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Asociază codul și gestionează dispozitivele</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Asociază codul pentru a tipări</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Asociază un cod de activare existent</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Asociază codul tău de activare în acest portal oricând pentru a trimite și urmări tichete de suport oficial.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Legat de contul dvs. Aiursoft.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Gestionează dispozitivele</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Gestionează dispozitivele și suportul</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Gestionează dispozitivele mele</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Deschide centrul de suport</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Vă rugăm să copiați și să salvați codul de activare de mai sus.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Ghiduri practice și comenzi rapide directe pentru a profita la maximum de AnduinOS 2 Pro.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Ghid Rescue Center</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Selectați și apăsați Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Conectează-te și asociază codul</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Conectează-te și asociază pentru a tipări</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Conectează-te și asociază codul oricând pentru a vedea, salva ca PDF sau tipări certificatul.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Începe automat când activezi primul tău PC.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Valabil până la</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Vizualizați certificatul</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Bine ai revenit, {0}. Toate beneficiile tale Pro sunt deblocate în contul tău.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Codul dvs. de activare pentru AnduinOS 2 Pro este gata</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Beneficiile tale AnduinOS 2 Pro</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Zero telemetrie, offline pentru totdeauna — discul tău criptat nu este blocat niciodată de nicio verificare online.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>locuri de dispozitiv disponibile</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Asociază codul de activare</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Asociază un cod de activare existent</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Descoperă toate beneficiile Pro mai jos. Asociază oricând un cod de activare existent pentru gestionarea dispozitivelor, tichete de suport oficial și tipărirea certificatului.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Asociază codul pentru a tipări</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Conectează-te și asociază codul</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Conectează-te și asociază pentru a tipări</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Conectează-te și asociază codul oricând pentru a vedea, salva ca PDF sau tipări certificatul.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Codul dvs. de activare pentru AnduinOS 2 Pro este gata</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Introduceți acest cod în timpul configurării AnduinOS 2 Pro sau în Despre AnduinOS — nu este necesar un cont Aiursoft.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>Copiază codul</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>Copiat!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>Selectați și apăsați Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>Vizualizați certificatul</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>O copie a fost trimisă și pe e-mail la __EMAIL__.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Vă rugăm să copiați și să salvați codul de activare de mai sus.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Legat de contul dvs. Aiursoft.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Asociază codul și gestionează dispozitivele</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Gestionează dispozitivele și suportul</value>
   </data>
 </root>

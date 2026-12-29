@@ -1,33 +1,61 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
+    <value>ส่งรหัสยืนยัน 6 หลักไปยัง {0} แล้ว กรุณากรอกด้านล่างเพื่อผูกคำสั่งซื้อนี้</value>
+  </data>
+  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
+    <value>เชื่อมโยงรหัสเปิดใช้งานกับบัญชีของคุณแล้ว อุปกรณ์และการสนับสนุนอย่างเป็นทางการซิงค์เรียบร้อย</value>
+  </data>
   <data name="Device name updated." xml:space="preserve">
     <value>อัปเดตชื่ออุปกรณ์แล้ว</value>
   </data>
   <data name="Device removed. One slot is now available for another computer." xml:space="preserve">
     <value>ลบอุปกรณ์แล้ว มีช่องว่างพร้อมใช้งานสำหรับคอมพิวเตอร์อีกเครื่องหนึ่ง</value>
   </data>
+  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
+    <value>รหัสยืนยันไม่ถูกต้อง เหลือโอกาสอีก {0} ครั้ง</value>
+  </data>
+  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
+    <value>ไม่มีอีเมลที่บันทึกไว้ในคำสั่งซื้อนี้ กรุณากรอกรหัสเปิดใช้งาน 20 หลักหรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงิน</value>
+  </data>
+  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
+    <value>ผูกคำสั่งซื้อกับบัญชีของคุณแล้ว ไลเซนส์ คอมพิวเตอร์ที่เปิดใช้งาน และฝ่ายสนับสนุนอย่างเป็นทางการซิงค์เรียบร้อย</value>
+  </data>
   <data name="Please enter a valid 20-character activation code (for example, XXXXX-XXXXX-XXXXX-XXXXX)." xml:space="preserve">
     <value>กรุณากรอกรหัสเปิดใช้งาน 20 ตัวอักษรที่ถูกต้อง (ตัวอย่าง: XXXXX-XXXXX-XXXXX-XXXXX)</value>
   </data>
+  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
+    <value>กรุณากรอกรหัสยืนยัน 6 หลักจากอีเมลของคุณ</value>
+  </data>
+  <data name="Please request a verification code first." xml:space="preserve">
+    <value>กรุณาขอรหัสยืนยันก่อน</value>
+  </data>
+  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
+    <value>กรุณารอ {0} วินาทีก่อนขอรหัสยืนยันใหม่อีกครั้ง</value>
+  </data>
   <data name="Preview codes can only be entered directly during AnduinOS setup or in About AnduinOS, and cannot be linked to an account." xml:space="preserve">
     <value>รหัสตัวอย่างสามารถกรอกได้โดยตรงเฉพาะระหว่างติดตั้ง AnduinOS หรือในหน้าเกี่ยวกับ AnduinOS เท่านั้น และไม่สามารถเชื่อมโยงกับบัญชีได้</value>
+  </data>
+  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
+    <value>รหัสเปิดใช้งานนี้ได้รับการคืนเงินแล้วและไม่สามารถเชื่อมโยงได้อีก</value>
   </data>
   <data name="This activation code has not been activated for sale yet. Please double-check your code or contact support." xml:space="preserve">
     <value>รหัสเปิดใช้งานนี้ยังไม่ได้รับการเปิดให้ใช้งานเพื่อขาย กรุณาตรวจสอบรหัสของคุณอีกครั้งหรือติดต่อฝ่ายสนับสนุน</value>
@@ -41,23 +69,8 @@
   <data name="This activation code is no longer valid." xml:space="preserve">
     <value>รหัสเปิดใช้งานนี้ไม่ถูกต้องอีกต่อไป</value>
   </data>
-  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
-    <value>ไม่พบรหัสการเปิดใช้งานนั้น กรุณาตรวจสอบตัวสะกดและลองอีกครั้ง</value>
-  </data>
-  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
-    <value>ไม่สามารถลบอุปกรณ์นั้นได้ อาจถูกลบออกไปแล้ว</value>
-  </data>
-  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
-    <value>ไม่สามารถอัปเดตชื่ออุปกรณ์ได้ กรุณาลองใหม่อีกครั้ง</value>
-  </data>
-  <data name="Activation code linked to your account. Your devices and official support are now synced." xml:space="preserve">
-    <value>เชื่อมโยงรหัสเปิดใช้งานกับบัญชีของคุณแล้ว อุปกรณ์และการสนับสนุนอย่างเป็นทางการซิงค์เรียบร้อย</value>
-  </data>
-  <data name="This activation code has been refunded and can no longer be linked." xml:space="preserve">
-    <value>รหัสเปิดใช้งานนี้ได้รับการคืนเงินแล้วและไม่สามารถเชื่อมโยงได้อีก</value>
-  </data>
-  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
-    <value>ไม่สามารถเชื่อมโยงรหัสเปิดใช้งานนั้นได้ โปรดลองอีกครั้ง</value>
+  <data name="This order is already linked to another account." xml:space="preserve">
+    <value>คำสั่งซื้อนี้ถูกผูกไว้กับบัญชีอื่นแล้ว</value>
   </data>
   <data name="This order is already linked to your account." xml:space="preserve">
     <value>คำสั่งซื้อนี้ถูกผูกไว้กับบัญชีของคุณแล้ว</value>
@@ -65,43 +78,31 @@
   <data name="This order link is invalid, expired, or has already been used. You can still link your 20-character activation code or contact billing support." xml:space="preserve">
     <value>ลิงก์คำสั่งซื้อนี้ไม่ถูกต้อง หมดอายุ หรือถูกใช้งานแล้ว คุณยังสามารถผูกรหัสเปิดใช้งาน 20 หลัก หรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงินได้</value>
   </data>
-  <data name="We couldn't find that unlinked order." xml:space="preserve">
-    <value>ไม่พบคำสั่งซื้อที่ยังไม่ได้ผูกบัญชีดังกล่าว</value>
-  </data>
-  <data name="A 6-digit verification code has been sent to {0}. Enter it below to link this order." xml:space="preserve">
-    <value>ส่งรหัสยืนยัน 6 หลักไปยัง {0} แล้ว กรุณากรอกด้านล่างเพื่อผูกคำสั่งซื้อนี้</value>
-  </data>
-  <data name="Please wait {0} seconds before requesting another verification code." xml:space="preserve">
-    <value>กรุณารอ {0} วินาทีก่อนขอรหัสยืนยันใหม่อีกครั้ง</value>
-  </data>
-  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
-    <value>มีการขอรหัสยืนยันบ่อยเกินไป กรุณาลองใหม่ภายหลังหรือกรอกรหัสเปิดใช้งาน 20 หลัก</value>
-  </data>
-  <data name="No email address is recorded on this order. Please enter your 20-character activation code or contact billing support." xml:space="preserve">
-    <value>ไม่มีอีเมลที่บันทึกไว้ในคำสั่งซื้อนี้ กรุณากรอกรหัสเปิดใช้งาน 20 หลักหรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงิน</value>
-  </data>
-  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
-    <value>ไม่สามารถส่งอีเมลยืนยันได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง กรอกรหัส 20 หลัก หรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงิน</value>
-  </data>
-  <data name="Order linked to your account. Your licenses, activated computers, and official support are now synced." xml:space="preserve">
-    <value>ผูกคำสั่งซื้อกับบัญชีของคุณแล้ว ไลเซนส์ คอมพิวเตอร์ที่เปิดใช้งาน และฝ่ายสนับสนุนอย่างเป็นทางการซิงค์เรียบร้อย</value>
-  </data>
-  <data name="This order is already linked to another account." xml:space="preserve">
-    <value>คำสั่งซื้อนี้ถูกผูกไว้กับบัญชีอื่นแล้ว</value>
-  </data>
-  <data name="Please enter the 6-digit verification code from your email." xml:space="preserve">
-    <value>กรุณากรอกรหัสยืนยัน 6 หลักจากอีเมลของคุณ</value>
-  </data>
-  <data name="Please request a verification code first." xml:space="preserve">
-    <value>กรุณาขอรหัสยืนยันก่อน</value>
-  </data>
   <data name="This verification code has expired. Please request a new code." xml:space="preserve">
     <value>รหัสยืนยันนี้หมดอายุแล้ว กรุณาขอรหัสใหม่</value>
   </data>
   <data name="Too many incorrect attempts. Please request a new verification code." xml:space="preserve">
     <value>กรอกรหัสผิดเกินจำนวนครั้ง กรุณาขอรหัสยืนยันใหม่</value>
   </data>
-  <data name="Incorrect verification code. You have {0} attempts remaining." xml:space="preserve">
-    <value>รหัสยืนยันไม่ถูกต้อง เหลือโอกาสอีก {0} ครั้ง</value>
+  <data name="Too many verification code requests. Please try again later or enter your 20-character activation code." xml:space="preserve">
+    <value>มีการขอรหัสยืนยันบ่อยเกินไป กรุณาลองใหม่ภายหลังหรือกรอกรหัสเปิดใช้งาน 20 หลัก</value>
+  </data>
+  <data name="We couldn't find that activation code. Please check for typos and try again." xml:space="preserve">
+    <value>ไม่พบรหัสการเปิดใช้งานนั้น กรุณาตรวจสอบตัวสะกดและลองอีกครั้ง</value>
+  </data>
+  <data name="We couldn't find that unlinked order." xml:space="preserve">
+    <value>ไม่พบคำสั่งซื้อที่ยังไม่ได้ผูกบัญชีดังกล่าว</value>
+  </data>
+  <data name="We couldn't link that activation code. Please try again." xml:space="preserve">
+    <value>ไม่สามารถเชื่อมโยงรหัสเปิดใช้งานนั้นได้ โปรดลองอีกครั้ง</value>
+  </data>
+  <data name="We couldn't remove that device. It may have already been removed." xml:space="preserve">
+    <value>ไม่สามารถลบอุปกรณ์นั้นได้ อาจถูกลบออกไปแล้ว</value>
+  </data>
+  <data name="We couldn't send the verification email right now. Please try again shortly, enter your 20-character activation code, or contact billing support." xml:space="preserve">
+    <value>ไม่สามารถส่งอีเมลยืนยันได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง กรอกรหัส 20 หลัก หรือติดต่อฝ่ายสนับสนุนการเรียกเก็บเงิน</value>
+  </data>
+  <data name="We couldn't update the device name. Please try again." xml:space="preserve">
+    <value>ไม่สามารถอัปเดตชื่ออุปกรณ์ได้ กรุณาลองใหม่อีกครั้ง</value>
   </data>
 </root>

@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 năm hỗ trợ chính thức từ đội ngũ</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>Một bản sao cũng đã được gửi qua email đến __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Kích hoạt tối đa 7 máy tính để bàn, laptop hoặc máy trạm cá nhân bằng một mã duy nhất. Cài đặt lại trên cùng máy sẽ tự động dùng lại vị trí cũ và bạn có thể giải phóng vị trí bất cứ lúc nào không cần chờ.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Chứng chỉ chính hãng &amp; Tem dán vỏ máy</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Đã sao chép!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Sao chép mã</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Bộ hình nền độ phân giải cao tuyển chọn độc quyền cho AnduinOS 2 Pro (anduinos-wallpapers-pro), cấp phép cho nhu cầu sử dụng cá nhân của bạn.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Tải gói .atgz mới nhất, chép vào USB và nhập vào trình Offline Updater tích hợp sẵn trong AnduinOS.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong mục Giới thiệu AnduinOS — không cần tài khoản Aiursoft.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Nhập mã kích hoạt AnduinOS 2 Pro gồm 20 ký tự để liên kết với tài khoản và mở khóa giao diện quyền lợi thành viên.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Đã hết hạn</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Khám phá mọi quyền lợi Pro bên dưới. Liên kết mã kích hoạt hiện có bất cứ lúc nào để quản lý thiết bị, gửi yêu cầu hỗ trợ chính thức và in chứng nhận.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Mã hóa toàn bộ ổ đĩa &amp; Khôi phục</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Trọn đời cho AnduinOS 2.x</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Liên kết mã &amp; Quản lý thiết bị</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Liên kết mã để in</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Liên kết mã kích hoạt hiện có</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Liên kết mã kích hoạt của bạn tại cổng này bất cứ lúc nào để gửi và theo dõi phiếu hỗ trợ chính thức.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Đã liên kết với tài khoản Aiursoft của bạn.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Quản lý thiết bị</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Quản lý thiết bị &amp; Hỗ trợ</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Quản lý thiết bị của tôi</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Mở trung tâm hỗ trợ</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Vui lòng sao chép và lưu mã kích hoạt ở trên.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Hướng dẫn thực tế và lối tắt trực tiếp giúp bạn khai thác tối đa AnduinOS 2 Pro.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Hướng dẫn Rescue Center</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Chọn &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Đăng nhập &amp; Liên kết mã</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Đăng nhập &amp; Liên kết để in</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Đăng nhập và liên kết mã bất cứ lúc nào để xem, lưu dưới dạng PDF hoặc in chứng nhận của bạn.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Tự động bắt đầu khi bạn kích hoạt máy tính đầu tiên.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Có hiệu lực đến</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Xem Giấy chứng nhận</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Chào mừng trở lại, {0}. Mọi quyền lợi Pro đều đã được mở khóa trên tài khoản của bạn.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã sẵn sàng</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Quyền lợi AnduinOS 2 Pro của bạn</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Không thu thập dữ liệu từ xa, hoạt động ngoại tuyến mãi mãi — ổ đĩa mã hóa của bạn không bao giờ bị khóa bởi bất kỳ kiểm tra trực tuyến nào.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>vị trí thiết bị còn trống</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Liên kết mã kích hoạt</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Liên kết mã kích hoạt hiện có</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Khám phá mọi quyền lợi Pro bên dưới. Liên kết mã kích hoạt hiện có bất cứ lúc nào để quản lý thiết bị, gửi yêu cầu hỗ trợ chính thức và in chứng nhận.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Liên kết mã để in</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Đăng nhập &amp; Liên kết mã</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Đăng nhập &amp; Liên kết để in</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Đăng nhập và liên kết mã bất cứ lúc nào để xem, lưu dưới dạng PDF hoặc in chứng nhận của bạn.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Mã kích hoạt AnduinOS 2 Pro của bạn đã sẵn sàng</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong mục Giới thiệu AnduinOS — không cần tài khoản Aiursoft.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>Sao chép mã</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>Đã sao chép!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>Chọn &amp; Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>Xem Giấy chứng nhận</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>Một bản sao cũng đã được gửi qua email đến __EMAIL__.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Vui lòng sao chép và lưu mã kích hoạt ở trên.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Đã liên kết với tài khoản Aiursoft của bạn.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Liên kết mã &amp; Quản lý thiết bị</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Quản lý thiết bị &amp; Hỗ trợ</value>
   </data>
 </root>

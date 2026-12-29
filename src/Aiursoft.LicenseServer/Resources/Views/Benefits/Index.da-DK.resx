@@ -18,8 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1-Year Official Team Support" xml:space="preserve">
+  <data name="1-Year Official Team Support" xml:space="preserve">
     <value>1 års officiel teamsupport</value>
+  </data>
+  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
+    <value>En kopi er også blevet sendt pr. e-mail til __EMAIL__.</value>
   </data>
   <data name="Activate up to 7 personal desktops, laptops, or workstations with one code. Reinstalling on the same PC reuses its slot automatically, and you can free a slot anytime with zero cooldown." xml:space="preserve">
     <value>Aktiver op til 7 personlige stationære, bærbare eller arbejdsstationer med én kode. Geninstallation på samme pc genbruger automatisk pladsen, og du kan frigøre en plads når som helst uden ventetid.</value>
@@ -63,6 +66,12 @@
   <data name="Certificate of Authenticity &amp; Case Sticker" xml:space="preserve">
     <value>Ægthedscertifikat og kabinetmærkat</value>
   </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopieret!</value>
+  </data>
+  <data name="Copy Code" xml:space="preserve">
+    <value>Kopiér kode</value>
+  </data>
   <data name="Curated high-resolution desktop wallpapers exclusive to AnduinOS 2 Pro (anduinos-wallpapers-pro), licensed for your personal desktop use." xml:space="preserve">
     <value>Kuraterede højopløselige skrivebordsbaggrunde eksklusivt til AnduinOS 2 Pro (anduinos-wallpapers-pro), licenseret til personlig brug.</value>
   </data>
@@ -78,6 +87,9 @@
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater." xml:space="preserve">
     <value>Download den nyeste .atgz-pakke, kopier den til et USB-drev, og importer den i AnduinOS' indbyggede Offline Updater.</value>
   </data>
+  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
+    <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
+  </data>
   <data name="Enter your 20-character AnduinOS 2 Pro activation code to link it to your account and unlock your member benefits view." xml:space="preserve">
     <value>Indtast din 20-tegns AnduinOS 2 Pro-aktiveringskode for at tilknytte den til din konto og låse op for medlemsfordelene.</value>
   </data>
@@ -89,6 +101,9 @@
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Udløbet</value>
+  </data>
+  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
+    <value>Udforsk alle Pro-fordelene herunder. Tilknyt en eksisterende aktiveringskode når som helst for enhedsoversigt, officielle supportsager og udskrivning af certifikat.</value>
   </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Fuld diskkryptering og gendannelse</value>
@@ -108,11 +123,29 @@
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Livstid til AnduinOS 2.x</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Tilknyt aktiveringskode</value>
+  </data>
+  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
+    <value>Tilknyt kode og administrer enheder</value>
+  </data>
+  <data name="Link Code to Print" xml:space="preserve">
+    <value>Tilknyt kode for at udskrive</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Tilknyt eksisterende aktiveringskode</value>
+  </data>
   <data name="Link your activation code in this portal anytime to submit and track official support tickets." xml:space="preserve">
     <value>Tilknyt din aktiveringskode i denne portal når som helst for at oprette og følge officielle supportsager.</value>
   </data>
+  <data name="Linked to your Aiursoft account." xml:space="preserve">
+    <value>Koblet til din Aiursoft-konto.</value>
+  </data>
   <data name="Manage Devices" xml:space="preserve">
     <value>Administrer enheder</value>
+  </data>
+  <data name="Manage Devices &amp; Support" xml:space="preserve">
+    <value>Administrer enheder og support</value>
   </data>
   <data name="Manage My Devices" xml:space="preserve">
     <value>Administrer mine enheder</value>
@@ -131,6 +164,9 @@
   </data>
   <data name="Open Support Center" xml:space="preserve">
     <value>Åbn supportcenter</value>
+  </data>
+  <data name="Please copy and save your activation code above." xml:space="preserve">
+    <value>Kopiér og gem din aktiveringskode ovenfor.</value>
   </data>
   <data name="Practical guides and direct shortcuts to get the most out of AnduinOS 2 Pro." xml:space="preserve">
     <value>Praktiske guides og direkte genveje til at få mest muligt ud af AnduinOS 2 Pro.</value>
@@ -156,6 +192,18 @@
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide til Rescue Center</value>
   </data>
+  <data name="Select &amp; Ctrl+C" xml:space="preserve">
+    <value>Markér &amp; Ctrl+C</value>
+  </data>
+  <data name="Sign In &amp; Link Code" xml:space="preserve">
+    <value>Log ind og tilknyt kode</value>
+  </data>
+  <data name="Sign In &amp; Link to Print" xml:space="preserve">
+    <value>Log ind og tilknyt for at udskrive</value>
+  </data>
+  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
+    <value>Log ind og tilknyt din kode når som helst for at se, gemme som PDF eller udskrive dit certifikat.</value>
+  </data>
   <data name="Starts automatically when you activate your first PC." xml:space="preserve">
     <value>Starter automatisk, når du aktiverer din første pc.</value>
   </data>
@@ -168,11 +216,20 @@
   <data name="Valid through" xml:space="preserve">
     <value>Gyldig til</value>
   </data>
+  <data name="View Certificate" xml:space="preserve">
+    <value>Se certifikat</value>
+  </data>
   <data name="Welcome back, {0}. All your Pro benefits are unlocked on your account." xml:space="preserve">
     <value>Velkommen tilbage, {0}. Alle dine Pro-fordele er låst op på din konto.</value>
   </data>
+  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
+    <value>Din AnduinOS 2 Pro-aktiveringskode er klar</value>
+  </data>
   <data name="Your AnduinOS 2 Pro Benefits" xml:space="preserve">
     <value>Dine AnduinOS 2 Pro-fordele</value>
+  </data>
+  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
+    <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
   </data>
   <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
     <value>Ingen telemetri, offline for altid — din krypterede disk låses aldrig af noget onlinetjek.</value>
@@ -182,62 +239,5 @@
   </data>
   <data name="device slots available" xml:space="preserve">
     <value>enhedspladser tilgængelige</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Tilknyt aktiveringskode</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Tilknyt eksisterende aktiveringskode</value>
-  </data>
-  <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
-    <value>Udforsk alle Pro-fordelene herunder. Tilknyt en eksisterende aktiveringskode når som helst for enhedsoversigt, officielle supportsager og udskrivning af certifikat.</value>
-  </data>
-  <data name="Link Code to Print" xml:space="preserve">
-    <value>Tilknyt kode for at udskrive</value>
-  </data>
-  <data name="Sign In &amp; Link Code" xml:space="preserve">
-    <value>Log ind og tilknyt kode</value>
-  </data>
-  <data name="Sign In &amp; Link to Print" xml:space="preserve">
-    <value>Log ind og tilknyt for at udskrive</value>
-  </data>
-  <data name="Sign in and link your code anytime to view, save as PDF, or print your certificate." xml:space="preserve">
-    <value>Log ind og tilknyt din kode når som helst for at se, gemme som PDF eller udskrive dit certifikat.</value>
-  </data>
-  <data name="Your AnduinOS 2 Pro Activation Code is Ready" xml:space="preserve">
-    <value>Din AnduinOS 2 Pro-aktiveringskode er klar</value>
-  </data>
-  <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
-    <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
-  </data>
-  <data name="Copy Code" xml:space="preserve">
-    <value>Kopiér kode</value>
-  </data>
-  <data name="Copied!" xml:space="preserve">
-    <value>Kopieret!</value>
-  </data>
-  <data name="Select &amp; Ctrl+C" xml:space="preserve">
-    <value>Markér &amp; Ctrl+C</value>
-  </data>
-  <data name="View Certificate" xml:space="preserve">
-    <value>Se certifikat</value>
-  </data>
-  <data name="A copy has also been emailed to __EMAIL__." xml:space="preserve">
-    <value>En kopi er også blevet sendt pr. e-mail til __EMAIL__.</value>
-  </data>
-  <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
-    <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
-  </data>
-  <data name="Please copy and save your activation code above." xml:space="preserve">
-    <value>Kopiér og gem din aktiveringskode ovenfor.</value>
-  </data>
-  <data name="Linked to your Aiursoft account." xml:space="preserve">
-    <value>Koblet til din Aiursoft-konto.</value>
-  </data>
-  <data name="Link Code &amp; Manage Devices" xml:space="preserve">
-    <value>Tilknyt kode og administrer enheder</value>
-  </data>
-  <data name="Manage Devices &amp; Support" xml:space="preserve">
-    <value>Administrer enheder og support</value>
   </data>
 </root>

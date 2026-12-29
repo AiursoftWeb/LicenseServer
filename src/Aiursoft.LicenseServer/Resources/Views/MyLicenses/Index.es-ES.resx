@@ -1,22 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
   <data name="1 year starts when you activate your first PC." xml:space="preserve">
     <value>El año comienza cuando activas tu primer PC.</value>
   </data>
@@ -25,6 +26,9 @@
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
     <value>4 urgentes / año</value>
+  </data>
+  <data name="6-Digit Verification Code" xml:space="preserve">
+    <value>Código de verificación de 6 dígitos</value>
   </data>
   <data name="Actions" xml:space="preserve">
     <value>Acciones</value>
@@ -47,6 +51,12 @@
   <data name="All Devices" xml:space="preserve">
     <value>Todos los dispositivos</value>
   </data>
+  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
+    <value>¿Ya lo activaste en tu ordenador o compraste como invitado? Introduce tu código de activación de 20 caracteres para vincularlo a esta cuenta: no consumirá ninguna ranura de dispositivo y sincronizará al instante tus ordenadores activados y el soporte oficial.</value>
+  </data>
+  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
+    <value>¿Ya compraste AnduinOS 2 Pro o lo activaste en tu PC, pero no aparece nada aquí?</value>
+  </data>
   <data name="AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro</value>
   </data>
@@ -62,6 +72,12 @@
   <data name="Buy AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="Can't access that email anymore?" xml:space="preserve">
+    <value>¿Ya no tienes acceso a ese correo?</value>
+  </data>
+  <data name="Can't find your activation code or order?" xml:space="preserve">
+    <value>¿No encuentras tu código de activación o tu pedido?</value>
+  </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
@@ -74,8 +90,20 @@
   <data name="Check Again" xml:space="preserve">
     <value>Comprobar de nuevo</value>
   </data>
+  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
+    <value>Revisa tu bandeja de entrada (y spam). El código caduca en 10 minutos.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
   <data name="Completed" xml:space="preserve">
     <value>Completado</value>
+  </data>
+  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
+    <value>Confirma abajo para vincular esta compra de invitado, sus equipos activados y el soporte oficial a tu cuenta.</value>
+  </data>
+  <data name="Contact billing support" xml:space="preserve">
+    <value>Contactar con soporte de facturación</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Copiado</value>
@@ -122,11 +150,20 @@
   <data name="Explore AnduinOS Pro" xml:space="preserve">
     <value>Explorar AnduinOS Pro</value>
   </data>
+  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
+    <value>Encontrarás tu código de 20 caracteres en el correo de confirmación de compra.</value>
+  </data>
+  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
+    <value>Por seguridad, solo mostramos datos ocultos del pedido hasta que verifiques la propiedad por correo electrónico o con tu código de activación de 20 caracteres.</value>
+  </data>
   <data name="Get Help" xml:space="preserve">
     <value>Obtener ayuda</value>
   </data>
   <data name="Give this computer a friendly name so you can recognize it easily." xml:space="preserve">
     <value>Asigna a este equipo un nombre descriptivo para que puedas identificarlo fácilmente.</value>
+  </data>
+  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
+    <value>Las compras como invitado no se vinculan automáticamente. Introduce el código de activación de 20 caracteres del correo de compra para sincronizar al instante tu licencia, tus ordenadores activados y el soporte oficial.</value>
   </data>
   <data name="Hardware" xml:space="preserve">
     <value>Hardware</value>
@@ -152,8 +189,23 @@
   <data name="License" xml:space="preserve">
     <value>Licencia</value>
   </data>
+  <data name="Link Activation Code" xml:space="preserve">
+    <value>Vincular código de activación</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Vincular un código de activación existente</value>
+  </data>
+  <data name="Link Order to My Account" xml:space="preserve">
+    <value>Vincular pedido a mi cuenta</value>
+  </data>
+  <data name="Link Your Guest Order" xml:space="preserve">
+    <value>Vincula tu pedido de invitado</value>
+  </data>
   <data name="Manage your AnduinOS 2 Pro activation codes, print certificates, and organize the computers linked to each license." xml:space="preserve">
     <value>Gestiona tus códigos de activación de AnduinOS 2 Pro, imprime certificados y organiza los ordenadores vinculados a cada licencia.</value>
+  </data>
+  <data name="Matched via PayPal email" xml:space="preserve">
+    <value>Coincide con tu correo de PayPal</value>
   </data>
   <data name="My Devices &amp; Licenses" xml:space="preserve">
     <value>Mis dispositivos y licencias</value>
@@ -167,14 +219,23 @@
   <data name="No Computers Activated Yet" xml:space="preserve">
     <value>Aún no hay ordenadores activados</value>
   </data>
+  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
+    <value>Aún no hay licencias vinculadas a esta cuenta</value>
+  </data>
   <data name="No Orders Yet" xml:space="preserve">
     <value>Aún no hay pedidos</value>
+  </data>
+  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
+    <value>No hay ningún correo electrónico registrado en este pedido. Introduce tu código de activación de 20 caracteres o contacta con soporte de facturación para vincularlo.</value>
   </data>
   <data name="Not Active" xml:space="preserve">
     <value>No activo</value>
   </data>
   <data name="Not Active Yet" xml:space="preserve">
     <value>Aún no activo</value>
+  </data>
+  <data name="Not mine — clear from this browser" xml:space="preserve">
+    <value>No es mío — borrar de este navegador</value>
   </data>
   <data name="Official Support" xml:space="preserve">
     <value>Soporte oficial</value>
@@ -184,6 +245,12 @@
   </data>
   <data name="Online checkout is currently connected to Paddle Sandbox for end-to-end testing. No real money is charged, and test orders are isolated from production billing records." xml:space="preserve">
     <value>El pago en línea está actualmente conectado a Paddle Sandbox para pruebas de extremo a extremo. No se realiza ningún cargo real y los pedidos de prueba están aislados de los registros de facturación de producción.</value>
+  </data>
+  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
+    <value>Las compras en línea realizadas con sesión iniciada aparecen aquí. Las compras como invitado vinculadas manualmente o recibidas como regalo aparecen en Mis licencias.</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Abrir ticket de facturación y cuenta</value>
   </data>
   <data name="Order History" xml:space="preserve">
     <value>Historial de pedidos</value>
@@ -236,6 +303,9 @@
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Listo en la primera activación</value>
   </data>
+  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
+    <value>Se encontró un pedido de invitado reciente sin vincular en este navegador</value>
+  </data>
   <data name="Redeem an AnduinOS 2 Pro activation code to unlock up to 7 active device slots." xml:space="preserve">
     <value>Canjee un código de activación de AnduinOS 2 Pro para desbloquear hasta 7 huecos de dispositivos activos.</value>
   </data>
@@ -257,6 +327,12 @@
   <data name="Rename device" xml:space="preserve">
     <value>Renombrar dispositivo</value>
   </data>
+  <data name="Resend Code" xml:space="preserve">
+    <value>Reenviar código</value>
+  </data>
+  <data name="Resend in __SECONDS__s" xml:space="preserve">
+    <value>Reenviar en __SECONDS__ s</value>
+  </data>
   <data name="Sandbox" xml:space="preserve">
     <value>Sandbox</value>
   </data>
@@ -272,11 +348,17 @@
   <data name="Seller" xml:space="preserve">
     <value>Vendedor</value>
   </data>
+  <data name="Send 6-Digit Code" xml:space="preserve">
+    <value>Enviar código de 6 dígitos</value>
+  </data>
   <data name="Server" xml:space="preserve">
     <value>Servidor</value>
   </data>
   <data name="Show or hide full code" xml:space="preserve">
     <value>Mostrar u ocultar el código completo</value>
+  </data>
+  <data name="Something went wrong. Please try again." xml:space="preserve">
+    <value>Algo salió mal. Vuelve a intentarlo.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Estado</value>
@@ -293,11 +375,20 @@
   <data name="This activation code is no longer active for new activations. If it was replaced by support, please use your active code above." xml:space="preserve">
     <value>Este código de activación ya no está activo para nuevas activaciones. Si el equipo de soporte te lo reemplazó, utiliza tu código activo de arriba.</value>
   </data>
+  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
+    <value>Este navegador recuerda un pedido de invitado reciente (__EMAIL__). Verifica la propiedad con un código de 6 dígitos enviado a ese correo de compra o introduce tu código de activación de 20 caracteres.</value>
+  </data>
   <data name="This license has been refunded and can no longer be used for new activations. Your existing local files are never affected." xml:space="preserve">
     <value>Esta licencia ha sido reembolsada y ya no puede utilizarse para nuevas activaciones. Tus archivos locales existentes nunca se ven afectados.</value>
   </data>
+  <data name="This was a gift — ignore" xml:space="preserve">
+    <value>Fue un regalo — ignorar</value>
+  </data>
   <data name="Through" xml:space="preserve">
     <value>Hasta</value>
+  </data>
+  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
+    <value>Para proteger tu licencia, enviaremos un código de verificación de 6 dígitos a __EMAIL__ antes de vincular este pedido.</value>
   </data>
   <data name="Total" xml:space="preserve">
     <value>Total</value>
@@ -305,8 +396,23 @@
   <data name="Transaction" xml:space="preserve">
     <value>Transacción</value>
   </data>
+  <data name="Use 20-Character Code Instead" xml:space="preserve">
+    <value>Usar código de 20 caracteres en su lugar</value>
+  </data>
   <data name="Valid through" xml:space="preserve">
     <value>Válido hasta</value>
+  </data>
+  <data name="Verify &amp; Link" xml:space="preserve">
+    <value>Verificar y vincular</value>
+  </data>
+  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
+    <value>Verificar y vincular pedido de invitado</value>
+  </data>
+  <data name="Verify &amp; Link Order" xml:space="preserve">
+    <value>Verificar y vincular pedido</value>
+  </data>
+  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
+    <value>Verifica tu correo con un código rápido de 6 dígitos para vincular tus licencias, equipos activados y soporte oficial a esta cuenta.</value>
   </data>
   <data name="View Pro Benefits" xml:space="preserve">
     <value>Ver beneficios Pro</value>
@@ -320,11 +426,23 @@
   <data name="Virtual Machine" xml:space="preserve">
     <value>Máquina virtual</value>
   </data>
+  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
+    <value>Encontramos pedidos de invitado sin vincular que coinciden con tu correo</value>
+  </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued and emailed to __EMAIL__! Reloading..." xml:space="preserve">
     <value>¡Tu código de activación de AnduinOS 2 Pro ha sido emitido y enviado por correo electrónico a __EMAIL__! Recargando...</value>
   </data>
   <data name="Your AnduinOS 2 Pro activation code has been issued! Reloading..." xml:space="preserve">
     <value>¡Tu código de activación de AnduinOS 2 Pro ha sido emitido! Recargando...</value>
+  </data>
+  <data name="__COUNT__ active device(s)" xml:space="preserve">
+    <value>__COUNT__ dispositivo(s) activo(s)</value>
+  </data>
+  <data name="__DATE__ · No email on record" xml:space="preserve">
+    <value>__DATE__ · Sin correo registrado</value>
+  </data>
+  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
+    <value>__DATE__ · __EMAIL__</value>
   </data>
   <data name="active license(s)" xml:space="preserve">
     <value>licencia(s) activa(s)</value>
@@ -350,127 +468,10 @@
   <data name="{0} / {1} active" xml:space="preserve">
     <value>{0} / {1} activos</value>
   </data>
-  <data name="{0} slots available" xml:space="preserve">
-    <value>{0} espacios disponibles</value>
-  </data>
-  <data name="Already activated on your computer or purchased as a guest? Enter your 20-character activation code to link it to this account — this will not consume a device slot and will sync your activated computers and official support right away." xml:space="preserve">
-    <value>¿Ya lo activaste en tu ordenador o compraste como invitado? Introduce tu código de activación de 20 caracteres para vincularlo a esta cuenta: no consumirá ninguna ranura de dispositivo y sincronizará al instante tus ordenadores activados y el soporte oficial.</value>
-  </data>
-  <data name="Already bought AnduinOS 2 Pro or activated it on your PC, but nothing shows up here?" xml:space="preserve">
-    <value>¿Ya compraste AnduinOS 2 Pro o lo activaste en tu PC, pero no aparece nada aquí?</value>
-  </data>
-  <data name="Can't find your activation code or order?" xml:space="preserve">
-    <value>¿No encuentras tu código de activación o tu pedido?</value>
-  </data>
-  <data name="Contact billing support" xml:space="preserve">
-    <value>Contactar con soporte de facturación</value>
-  </data>
-  <data name="Find your 20-character code in your purchase confirmation email." xml:space="preserve">
-    <value>Encontrarás tu código de 20 caracteres en el correo de confirmación de compra.</value>
-  </data>
-  <data name="Guest purchases are not linked automatically. Enter your 20-character activation code from your checkout email to sync your license, activated computers, and official support right away." xml:space="preserve">
-    <value>Las compras como invitado no se vinculan automáticamente. Introduce el código de activación de 20 caracteres del correo de compra para sincronizar al instante tu licencia, tus ordenadores activados y el soporte oficial.</value>
-  </data>
-  <data name="Link Activation Code" xml:space="preserve">
-    <value>Vincular código de activación</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Vincular un código de activación existente</value>
-  </data>
-  <data name="No Licenses Linked to This Account Yet" xml:space="preserve">
-    <value>Aún no hay licencias vinculadas a esta cuenta</value>
-  </data>
-  <data name="Online purchases completed while signed in appear here. Guest purchases linked manually or received as gifts appear under My Licenses." xml:space="preserve">
-    <value>Las compras en línea realizadas con sesión iniciada aparecen aquí. Las compras como invitado vinculadas manualmente o recibidas como regalo aparecen en Mis licencias.</value>
-  </data>
-  <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
-    <value>Se encontró un pedido de invitado reciente sin vincular en este navegador</value>
-  </data>
-  <data name="For security, we only show masked order details until you verify ownership via email or your 20-character activation code." xml:space="preserve">
-    <value>Por seguridad, solo mostramos datos ocultos del pedido hasta que verifiques la propiedad por correo electrónico o con tu código de activación de 20 caracteres.</value>
-  </data>
-  <data name="Verify &amp; Link Order" xml:space="preserve">
-    <value>Verificar y vincular pedido</value>
-  </data>
-  <data name="Not mine — clear from this browser" xml:space="preserve">
-    <value>No es mío — borrar de este navegador</value>
-  </data>
-  <data name="Send 6-Digit Code" xml:space="preserve">
-    <value>Enviar código de 6 dígitos</value>
-  </data>
-  <data name="Resend Code" xml:space="preserve">
-    <value>Reenviar código</value>
-  </data>
-  <data name="Resend in __SECONDS__s" xml:space="preserve">
-    <value>Reenviar en __SECONDS__ s</value>
-  </data>
-  <data name="__COUNT__ active device(s)" xml:space="preserve">
-    <value>__COUNT__ dispositivo(s) activo(s)</value>
-  </data>
-  <data name="__DATE__ · __EMAIL__" xml:space="preserve">
-    <value>__DATE__ · __EMAIL__</value>
-  </data>
-  <data name="__DATE__ · No email on record" xml:space="preserve">
-    <value>__DATE__ · Sin correo registrado</value>
-  </data>
-  <data name="To keep your license safe, we will send a 6-digit verification code to __EMAIL__ before linking this order." xml:space="preserve">
-    <value>Para proteger tu licencia, enviaremos un código de verificación de 6 dígitos a __EMAIL__ antes de vincular este pedido.</value>
-  </data>
-  <data name="This browser remembers a recent guest order (__EMAIL__). Verify ownership with a 6-digit code sent to that checkout email — or enter your 20-character activation code." xml:space="preserve">
-    <value>Este navegador recuerda un pedido de invitado reciente (__EMAIL__). Verifica la propiedad con un código de 6 dígitos enviado a ese correo de compra o introduce tu código de activación de 20 caracteres.</value>
-  </data>
-  <data name="No email address is recorded on this order. Enter your 20-character activation code or contact billing support to link it." xml:space="preserve">
-    <value>No hay ningún correo electrónico registrado en este pedido. Introduce tu código de activación de 20 caracteres o contacta con soporte de facturación para vincularlo.</value>
-  </data>
-  <data name="Something went wrong. Please try again." xml:space="preserve">
-    <value>Algo salió mal. Vuelve a intentarlo.</value>
-  </data>
-  <data name="We found unlinked guest orders matching your email" xml:space="preserve">
-    <value>Encontramos pedidos de invitado sin vincular que coinciden con tu correo</value>
-  </data>
-  <data name="Verify your email with a quick 6-digit code to link your licenses, activated computers, and official support to this account." xml:space="preserve">
-    <value>Verifica tu correo con un código rápido de 6 dígitos para vincular tus licencias, equipos activados y soporte oficial a esta cuenta.</value>
-  </data>
-  <data name="Matched via PayPal email" xml:space="preserve">
-    <value>Coincide con tu correo de PayPal</value>
-  </data>
   <data name="{0} active device(s)" xml:space="preserve">
     <value>{0} dispositivo(s) activo(s)</value>
   </data>
-  <data name="This was a gift — ignore" xml:space="preserve">
-    <value>Fue un regalo — ignorar</value>
-  </data>
-  <data name="Verify &amp; Link Guest Order" xml:space="preserve">
-    <value>Verificar y vincular pedido de invitado</value>
-  </data>
-  <data name="Use 20-Character Code Instead" xml:space="preserve">
-    <value>Usar código de 20 caracteres en su lugar</value>
-  </data>
-  <data name="6-Digit Verification Code" xml:space="preserve">
-    <value>Código de verificación de 6 dígitos</value>
-  </data>
-  <data name="Check your inbox (and spam folder). The code expires in 10 minutes." xml:space="preserve">
-    <value>Revisa tu bandeja de entrada (y spam). El código caduca en 10 minutos.</value>
-  </data>
-  <data name="Verify &amp; Link" xml:space="preserve">
-    <value>Verificar y vincular</value>
-  </data>
-  <data name="Can't access that email anymore?" xml:space="preserve">
-    <value>¿Ya no tienes acceso a ese correo?</value>
-  </data>
-  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
-    <value>Abrir ticket de facturación y cuenta</value>
-  </data>
-  <data name="Close" xml:space="preserve">
-    <value>Cerrar</value>
-  </data>
-  <data name="Link Your Guest Order" xml:space="preserve">
-    <value>Vincula tu pedido de invitado</value>
-  </data>
-  <data name="Confirm below to link this guest purchase, its activated computers, and official support to your signed-in account." xml:space="preserve">
-    <value>Confirma abajo para vincular esta compra de invitado, sus equipos activados y el soporte oficial a tu cuenta.</value>
-  </data>
-  <data name="Link Order to My Account" xml:space="preserve">
-    <value>Vincular pedido a mi cuenta</value>
+  <data name="{0} slots available" xml:space="preserve">
+    <value>{0} espacios disponibles</value>
   </data>
 </root>

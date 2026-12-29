@@ -1,33 +1,55 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="Action" xml:space="preserve">
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
     <value>Ενέργεια</value>
   </data>
   <data name="Active" xml:space="preserve">
     <value>Ενεργό</value>
+  </data>
+  <data name="Already purchased AnduinOS 2 Pro or can&apos;t find your order?" xml:space="preserve">
+    <value>Αγοράσατε ήδη το AnduinOS 2 Pro ή δεν βρίσκετε την παραγγελία σας;</value>
   </data>
   <data name="Auto-escalates if unanswered for" xml:space="preserve">
     <value>Αυτόματη αναβάθμιση αν δεν απαντηθεί εντός</value>
   </data>
   <data name="Auto-escalates to highest priority if unanswered for" xml:space="preserve">
     <value>Αυτοματισμός σε υψηλότερη προτεραιότητα αν δεν απαντηθεί εντός</value>
+  </data>
+  <data name="Available" xml:space="preserve">
+    <value>Διαθέσιμο</value>
+  </data>
+  <data name="Billing &amp; Account" xml:space="preserve">
+    <value>Χρέωση &amp; Λογαριασμός</value>
+  </data>
+  <data name="Billing &amp; Account Support" xml:space="preserve">
+    <value>Υποστήριξη χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Αίτημα χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Billing &amp; Account Tickets" xml:space="preserve">
+    <value>Αιτήματα χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Κατηγορία</value>
   </data>
   <data name="Closed" xml:space="preserve">
     <value>Κλειστό</value>
@@ -38,6 +60,12 @@
   <data name="Device" xml:space="preserve">
     <value>Συσκευή</value>
   </data>
+  <data name="Device / Reference" xml:space="preserve">
+    <value>Συσκευή / αναφορά</value>
+  </data>
+  <data name="Expired on" xml:space="preserve">
+    <value>Έληξε στις</value>
+  </data>
   <data name="For blocking issues. Automatically prioritized if unanswered after {0} hours." xml:space="preserve">
     <value>Για κρίσιμα ζητήματα. Αυτοματοποιημένη προτεραιότητα σε περίπτωση μη απάντησης μετά από {0} ώρες.</value>
   </data>
@@ -47,11 +75,29 @@
   <data name="Go to My Licenses" xml:space="preserve">
     <value>Μετάβαση στις Άδειές μου</value>
   </data>
+  <data name="How can we help you today?" xml:space="preserve">
+    <value>Πώς μπορούμε να σας βοηθήσουμε σήμερα;</value>
+  </data>
   <data name="In Progress" xml:space="preserve">
     <value>Σε Εξέλιξη</value>
   </data>
   <data name="Last Updated" xml:space="preserve">
     <value>Τελευταία Ενημέρωση</value>
+  </data>
+  <data name="Link Existing Activation Code" xml:space="preserve">
+    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
+  </data>
+  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
+    <value>Συνδέστε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro για πρόσβαση στην επίσημη υποστήριξη.</value>
+  </data>
+  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
+    <value>Συνδέστε τον κωδικό ενεργοποίησης 20 χαρακτήρων για τεχνική υποστήριξη Pro — ή ανοίξτε ένα αίτημα Χρέωσης &amp; Λογαριασμού αν χάσατε τον κωδικό, πληκτρολογήσατε λάθος email ή χρειάζεστε βοήθεια με τιμολόγιο.</value>
+  </data>
+  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
+    <value>Συνδέστε τον κωδικό ενεργοποίησης AnduinOS 2 Pro για να ξεκλειδώσετε 4 επείγοντα και 25 τυπικά αιτήματα επίσημης υποστήριξης ανά έτος.</value>
+  </data>
+  <data name="Monthly allowance" xml:space="preserve">
+    <value>Μηνιαίο όριο</value>
   </data>
   <data name="My Licenses" xml:space="preserve">
     <value>Οι Άδειές μου</value>
@@ -62,8 +108,14 @@
   <data name="Need help with AnduinOS 2 Pro installation, activation, hardware compatibility, or troubleshooting? Open a ticket anytime." xml:space="preserve">
     <value>Χρειάζεστε βοήθεια με την εγκατάσταση, την ενεργοποίηση, τη συμβατότητα υλικού ή την αποκατάσταση σφαλμάτων του AnduinOS 2 Pro; Ανοίξτε ένα ticket οποιαδήποτε στιγμή.</value>
   </data>
+  <data name="New Billing / Account Ticket" xml:space="preserve">
+    <value>Νέο αίτημα χρέωσης / λογαριασμού</value>
+  </data>
   <data name="New Support Ticket" xml:space="preserve">
     <value>Νέο αίτημα υποστήριξης</value>
+  </data>
+  <data name="New Technical Ticket" xml:space="preserve">
+    <value>Νέο τεχνικό αίτημα</value>
   </data>
   <data name="No Support Tickets Yet" xml:space="preserve">
     <value>Καμία Ειδοποίηση Υποστήριξης Ακόμα</value>
@@ -77,11 +129,23 @@
   <data name="Official Support Status" xml:space="preserve">
     <value>Κατάσταση Επίσημης Υποστήριξης</value>
   </data>
+  <data name="Official Technical Support" xml:space="preserve">
+    <value>Επίσημη τεχνική υποστήριξη</value>
+  </data>
   <data name="Open (Awaiting Support)" xml:space="preserve">
     <value>Ανοιχτό (Προσμονή Υποστήριξης)</value>
   </data>
+  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
+    <value>Άνοιγμα αιτήματος χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
+    <value>Ανοιχτά: {0} / {1} μέγ. · Επαναφορά κάθε μήνα.</value>
+  </data>
   <data name="Priority" xml:space="preserve">
     <value>Προτεραιότητα</value>
+  </data>
+  <data name="Resets" xml:space="preserve">
+    <value>Επαναφορά</value>
   </data>
   <data name="Resolved" xml:space="preserve">
     <value>Επιλύθηκε</value>
@@ -91,6 +155,9 @@
   </data>
   <data name="Standard Quota (Current Year)" xml:space="preserve">
     <value>Βασικό Όριο (Τρέχον Έτος)</value>
+  </data>
+  <data name="Standard Technical Left" xml:space="preserve">
+    <value>Τυπικά τεχνικά απομένουν</value>
   </data>
   <data name="Standard Tickets Left" xml:space="preserve">
     <value>Τυπικά αιτήματα που απομένουν</value>
@@ -104,6 +171,12 @@
   <data name="Submit official AnduinOS 2 Pro support requests, upload diagnostic logs, and track responses from our engineering team." xml:space="preserve">
     <value>Υποβάλετε επίσημα αιτήματα υποστήριξης AnduinOS 2 Pro, ανεβάστε αρχεία καταγραφής διαγνωστικών και παρακολουθήστε τις απαντήσεις από την ομάδα μηχανικών μας.</value>
   </data>
+  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
+    <value>Υποβάλετε τεχνικά αιτήματα για το AnduinOS 2 Pro ή ανοίξτε αίτημα Χρέωσης &amp; Λογαριασμού για παραγγελίες, κωδικούς ενεργοποίησης και τιμολόγια.</value>
+  </data>
+  <data name="Technical" xml:space="preserve">
+    <value>Τεχνικό</value>
+  </data>
   <data name="Ticket" xml:space="preserve">
     <value>Αίτημα</value>
   </data>
@@ -113,11 +186,17 @@
   <data name="Ticket allowance renews" xml:space="preserve">
     <value>Το όριο αιτημάτων ανανεώνεται</value>
   </data>
+  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
+    <value>Έως {0} ανοιχτά αιτήματα ταυτόχρονα · Δωρεάν για παραγγελίες, χαμένους κωδικούς και τιμολόγια.</value>
+  </data>
   <data name="Urgent" xml:space="preserve">
     <value>Επείγον</value>
   </data>
   <data name="Urgent Quota (Current Year)" xml:space="preserve">
     <value>Επείγον Όριο (Τρέχον Έτος)</value>
+  </data>
+  <data name="Urgent Technical Left" xml:space="preserve">
+    <value>Επείγοντα τεχνικά απομένουν</value>
   </data>
   <data name="Urgent Tickets Left" xml:space="preserve">
     <value>Επείγοντα αιτήματα που απομένουν</value>
@@ -134,85 +213,8 @@
   <data name="left" xml:space="preserve">
     <value>απομένουν</value>
   </data>
-  <data name="Link an AnduinOS 2 Pro activation code to unlock official support." xml:space="preserve">
-    <value>Συνδέστε έναν κωδικό ενεργοποίησης AnduinOS 2 Pro για πρόσβαση στην επίσημη υποστήριξη.</value>
-  </data>
-  <data name="Link your AnduinOS 2 Pro activation code to unlock 4 urgent and 25 standard official support tickets per support year." xml:space="preserve">
-    <value>Συνδέστε τον κωδικό ενεργοποίησης AnduinOS 2 Pro για να ξεκλειδώσετε 4 επείγοντα και 25 τυπικά αιτήματα επίσημης υποστήριξης ανά έτος.</value>
-  </data>
-  <data name="Already purchased AnduinOS 2 Pro or can't find your order?" xml:space="preserve">
-    <value>Αγοράσατε ήδη το AnduinOS 2 Pro ή δεν βρίσκετε την παραγγελία σας;</value>
-  </data>
-  <data name="Available" xml:space="preserve">
-    <value>Διαθέσιμο</value>
-  </data>
-  <data name="Billing &amp; Account" xml:space="preserve">
-    <value>Χρέωση &amp; Λογαριασμός</value>
-  </data>
-  <data name="Billing &amp; Account Support" xml:space="preserve">
-    <value>Υποστήριξη χρέωσης &amp; λογαριασμού</value>
-  </data>
-  <data name="Billing &amp; Account Tickets" xml:space="preserve">
-    <value>Αιτήματα χρέωσης &amp; λογαριασμού</value>
-  </data>
-  <data name="Category" xml:space="preserve">
-    <value>Κατηγορία</value>
-  </data>
-  <data name="Device / Reference" xml:space="preserve">
-    <value>Συσκευή / αναφορά</value>
-  </data>
-  <data name="Expired on" xml:space="preserve">
-    <value>Έληξε στις</value>
-  </data>
-  <data name="How can we help you today?" xml:space="preserve">
-    <value>Πώς μπορούμε να σας βοηθήσουμε σήμερα;</value>
-  </data>
-  <data name="Link Existing Activation Code" xml:space="preserve">
-    <value>Σύνδεση υπάρχοντος κωδικού ενεργοποίησης</value>
-  </data>
-  <data name="Link your 20-character activation code to unlock Pro technical support — or open a Billing &amp; Account ticket anytime if you lost your code, mistyped your checkout email, or need invoice help." xml:space="preserve">
-    <value>Συνδέστε τον κωδικό ενεργοποίησης 20 χαρακτήρων για τεχνική υποστήριξη Pro — ή ανοίξτε ένα αίτημα Χρέωσης &amp; Λογαριασμού αν χάσατε τον κωδικό, πληκτρολογήσατε λάθος email ή χρειάζεστε βοήθεια με τιμολόγιο.</value>
-  </data>
-  <data name="Monthly allowance" xml:space="preserve">
-    <value>Μηνιαίο όριο</value>
-  </data>
-  <data name="New Billing / Account Ticket" xml:space="preserve">
-    <value>Νέο αίτημα χρέωσης / λογαριασμού</value>
-  </data>
-  <data name="Official Technical Support" xml:space="preserve">
-    <value>Επίσημη τεχνική υποστήριξη</value>
-  </data>
-  <data name="Open Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Άνοιγμα αιτήματος χρέωσης &amp; λογαριασμού</value>
-  </data>
-  <data name="Open: {0} / {1} max · Resets monthly." xml:space="preserve">
-    <value>Ανοιχτά: {0} / {1} μέγ. · Επαναφορά κάθε μήνα.</value>
-  </data>
-  <data name="Resets" xml:space="preserve">
-    <value>Επαναφορά</value>
-  </data>
-  <data name="Standard Technical Left" xml:space="preserve">
-    <value>Τυπικά τεχνικά απομένουν</value>
-  </data>
-  <data name="Submit technical support requests for AnduinOS 2 Pro or open a Billing &amp; Account ticket for orders, activation codes, and invoices." xml:space="preserve">
-    <value>Υποβάλετε τεχνικά αιτήματα για το AnduinOS 2 Pro ή ανοίξτε αίτημα Χρέωσης &amp; Λογαριασμού για παραγγελίες, κωδικούς ενεργοποίησης και τιμολόγια.</value>
-  </data>
-  <data name="Technical" xml:space="preserve">
-    <value>Τεχνικό</value>
-  </data>
-  <data name="Up to {0} open tickets at a time · Free for orders, missing codes, and invoices." xml:space="preserve">
-    <value>Έως {0} ανοιχτά αιτήματα ταυτόχρονα · Δωρεάν για παραγγελίες, χαμένους κωδικούς και τιμολόγια.</value>
-  </data>
-  <data name="Urgent Technical Left" xml:space="preserve">
-    <value>Επείγοντα τεχνικά απομένουν</value>
-  </data>
   <data name="left this month" xml:space="preserve">
     <value>απομένουν αυτόν τον μήνα</value>
   </data>
-  <data name="Billing &amp; Account Ticket" xml:space="preserve">
-    <value>Αίτημα χρέωσης &amp; λογαριασμού</value>
-  </data>
-  <data name="New Technical Ticket" xml:space="preserve">
-    <value>Νέο τεχνικό αίτημα</value>
-  </data>
+
 </root>
