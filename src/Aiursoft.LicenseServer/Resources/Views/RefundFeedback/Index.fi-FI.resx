@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(Completely optional)" xml:space="preserve">
+    <value>(Täysin valinnainen)</value>
+  </data>
+  <data name="(Optional — select any that apply)" xml:space="preserve">
+    <value>(Valinnainen — valitse kaikki sopivat)</value>
+  </data>
+  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
+    <value>100 % anonyymi · Ei kirjautumista</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>Tilin rekisteröinti tai lisenssiportaali oli sekava</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>Aktivointi- tai asennusongelma</value>
+  </data>
+  <data name="Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..." xml:space="preserve">
+    <value>Kerro täysin suoraan — esim. mikä hajosi, mihin jäit jumiin tai mikä tuntui sekavalta...</value>
+  </data>
+  <data name="Contact email" xml:space="preserve">
+    <value>Yhteyssähköposti</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>Tukea ei löytynyt tarvittaessa</value>
+  </data>
+  <data name="Feedback already submitted" xml:space="preserve">
+    <value>Palaute on jo lähetetty</value>
+  </data>
+  <data name="Feedback link not recognized" xml:space="preserve">
+    <value>Palautelinkkiä ei tunnistettu</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>Laitteisto- tai ohjelmistoyhteensopivuus</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>Vain kokeilussa / ei enää tarvetta</value>
+  </data>
+  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Jätä tyhjäksi pysyäksesi 100 % anonyyminä. Täytä vain, jos haluat tiimimme ottavan sinuun yhteyttä.</value>
+  </data>
+  <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
+    <value>Kertaluonteinen lähetys · Ei markkinointiviestejä</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Avaa laskutus- ja tilipyyntö</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Muu</value>
+  </data>
+  <data name="Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing &amp; Account support ticket." xml:space="preserve">
+    <value>Avaa henkilökohtainen kertakäyttölinkki hyvityksen vahvistussähköpostistasi. Jos tarvitset apua tilauksen kanssa, voit avata laskutus- ja tilitukipyynnön.</value>
+  </data>
+  <data name="Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com." xml:space="preserve">
+    <value>Hyvityspalautelinkit ovat voimassa 30 päivää. Jos haluat silti jakaa jotain tiimillemme, voit aina lähettää sähköpostia osoitteeseen leadership@aiursoft.com.</value>
+  </data>
+  <data name="Return to AnduinOS" xml:space="preserve">
+    <value>Palaa AnduinOS:ään</value>
+  </data>
+  <data name="Submit Anonymous Feedback" xml:space="preserve">
+    <value>Lähetä anonyymi palaute</value>
+  </data>
+  <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
+    <value>Kerro meille, mikä turhautti sinua tai mitä voisimme tehdä paremmin</value>
+  </data>
+  <data name="Thank you for your honest feedback" xml:space="preserve">
+    <value>Kiitos rehellisestä palautteestasi</value>
+  </data>
+  <data name="This feedback link has expired" xml:space="preserve">
+    <value>Tämä palautelinkki on vanhentunut</value>
+  </data>
+  <data name="This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us." xml:space="preserve">
+    <value>Tämä kertakäyttöinen palautelinkki on jo käytetty. Kiitos vielä kerran, että jaoit ajatuksesi kanssamme.</value>
+  </data>
+  <data name="Up to 5,000 characters. Please do not include passwords or sensitive payment details." xml:space="preserve">
+    <value>Enintään 5 000 merkkiä. Älä sisällytä salasanoja tai arkaluonteisia maksutietoja.</value>
+  </data>
+  <data name="We&apos;re sorry we let you down" xml:space="preserve">
+    <value>Olemme pahoillamme, että petimme odotuksesi</value>
+  </data>
+  <data name="What made you decide to request a refund?" xml:space="preserve">
+    <value>Mikä sai sinut pyytämään hyvitystä?</value>
+  </data>
+  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Anonyymi vastauksesi on lähetetty suoraan AnduinOS-kehitystiimille. Jokainen rehellinen huomio auttaa tekemään AnduinOS:stä sujuvamman ja luotettavamman.</value>
+  </data>
+  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Vastauksesi on täysin anonyymi, eikä sitä koskaan yhdistetä tilaukseesi, tiliisi tai laskutussähköpostiisi. Kerro suoraan, mikä meni pieleen, jotta voimme korjata sen.</value>
+  </data>
+</root>

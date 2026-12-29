@@ -147,6 +147,50 @@ public class CommerceAdminController(
         return this.StackView(model);
     }
 
+    [Authorize(Policy = AppPermissionNames.CanReadRefundFeedback)]
+    [RenderInNavBar(
+        NavGroupName = "Administration",
+        NavGroupOrder = 9999,
+        CascadedLinksGroupName = "Licensing",
+        CascadedLinksIcon = "shield-check",
+        CascadedLinksOrder = 9997,
+        LinkText = "Refund Feedback",
+        LinkOrder = 4)]
+    public async Task<IActionResult> RefundFeedback(CancellationToken cancellationToken)
+    {
+        var totalCount = await db.RefundFeedbacks.CountAsync(cancellationToken);
+        var withContactCount = await db.RefundFeedbacks.CountAsync(
+            f => f.OptionalContactEmail != null && f.OptionalContactEmail != "",
+            cancellationToken);
+
+        var feedbacks = await db.RefundFeedbacks
+            .AsNoTracking()
+            .OrderByDescending(f => f.SubmittedAtUtc)
+            .Take(200)
+            .ToListAsync(cancellationToken);
+
+        var reasonCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        foreach (var fb in feedbacks)
+        {
+            foreach (var key in RefundFeedbackService.ParseReasonKeys(fb.ReasonTags))
+            {
+                reasonCounts[key] = reasonCounts.GetValueOrDefault(key) + 1;
+            }
+        }
+
+        var canReadAllLicenses = (await authorizationService.AuthorizeAsync(User, AppPermissionNames.CanReadAllLicenses)).Succeeded;
+
+        var model = new RefundFeedbackIndexViewModel
+        {
+            Feedbacks = feedbacks,
+            TotalCount = totalCount,
+            WithContactEmailCount = withContactCount,
+            ReasonCounts = reasonCounts,
+            CanReadAllLicenses = canReadAllLicenses
+        };
+        return this.StackView(model);
+    }
+
     [HttpPost]
     [ValidateAntiForgeryToken]
     [Authorize(Policy = AppPermissionNames.CanIssueLicenses)]

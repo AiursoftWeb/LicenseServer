@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="Contact email address is too long." xml:space="preserve">
+    <value>連絡先メールアドレスが長すぎます。</value>
+  </data>
+  <data name="Please enter a valid email address, or leave the contact field blank to stay completely anonymous." xml:space="preserve">
+    <value>有効なメールアドレスを入力するか、完全匿名のままにする場合は空欄にしてください。</value>
+  </data>
+  <data name="Please select at least one reason or write a brief comment before submitting." xml:space="preserve">
+    <value>送信前に、少なくとも 1 つの理由を選択するか、短いコメントをご記入ください。</value>
+  </data>
+  <data name="Your feedback cannot exceed 5,000 characters." xml:space="preserve">
+    <value>フィードバックは 5,000 文字以内でご記入ください。</value>
+  </data>
+</root>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(Completely optional)" xml:space="preserve">
+    <value>（完全選填）</value>
+  </data>
+  <data name="(Optional — select any that apply)" xml:space="preserve">
+    <value>（選填，可多選）</value>
+  </data>
+  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
+    <value>100% 匿名 · 無需登入</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>帳號註冊或授權中心流程令人困惑</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>啟用或安裝遇到困難</value>
+  </data>
+  <data name="Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..." xml:space="preserve">
+    <value>請儘管坦率反映——例如哪裡發生錯誤、卡在哪一步，或哪些地方讓人摸不著頭緒……</value>
+  </data>
+  <data name="Contact email" xml:space="preserve">
+    <value>聯絡電子郵件</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>需要協助時找不到支援管道</value>
+  </data>
+  <data name="Feedback already submitted" xml:space="preserve">
+    <value>回饋已提交</value>
+  </data>
+  <data name="Feedback link not recognized" xml:space="preserve">
+    <value>無法識別此回饋連結</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>硬體或軟體相容性問題</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>僅作試用 / 暫時不需要了</value>
+  </data>
+  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>留空即可保持 100% 匿名；僅在您希望團隊回信聯繫時再填寫。</value>
+  </data>
+  <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
+    <value>僅限提交一次 · 絕無行銷打擾</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>提交帳單與帳號工單</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>其他原因</value>
+  </data>
+  <data name="Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing &amp; Account support ticket." xml:space="preserve">
+    <value>請從退款確認電子郵件中開啟您專屬的一次性回饋連結。如需訂單協助，您隨時可提交帳單與帳戶支援工單。</value>
+  </data>
+  <data name="Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com." xml:space="preserve">
+    <value>退款回饋連結有效期為 30 天。若您仍願意與團隊分享想法，隨時歡迎寄信至 leadership@aiursoft.com。</value>
+  </data>
+  <data name="Return to AnduinOS" xml:space="preserve">
+    <value>返回 AnduinOS</value>
+  </data>
+  <data name="Submit Anonymous Feedback" xml:space="preserve">
+    <value>提交匿名回饋</value>
+  </data>
+  <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
+    <value>告訴我們哪裡讓您不滿意，或我們還能改進什麼</value>
+  </data>
+  <data name="Thank you for your honest feedback" xml:space="preserve">
+    <value>感謝您坦誠的回饋</value>
+  </data>
+  <data name="This feedback link has expired" xml:space="preserve">
+    <value>此回饋連結已過期</value>
+  </data>
+  <data name="This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us." xml:space="preserve">
+    <value>此一次性回饋連結已經使用過。再次感謝您抽空與我們分享寶貴意見。</value>
+  </data>
+  <data name="Up to 5,000 characters. Please do not include passwords or sensitive payment details." xml:space="preserve">
+    <value>最多 5,000 字元。請勿包含密碼或敏感付款資訊。</value>
+  </data>
+  <data name="We&apos;re sorry we let you down" xml:space="preserve">
+    <value>很抱歉讓您失望了</value>
+  </data>
+  <data name="What made you decide to request a refund?" xml:space="preserve">
+    <value>是什麼原因讓您決定申請退款？</value>
+  </data>
+  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>您的匿名回覆已直接送達 AnduinOS 工程團隊。每一則坦誠的建議都能幫助我們將系統打磨得更流暢、更可靠。</value>
+  </data>
+  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>此回饋完全匿名，絕不會與您的訂單編號、帳號或付款電子郵件關聯。請直接告訴我們問題所在，好讓我們儘快修正。</value>
+  </data>
+</root>

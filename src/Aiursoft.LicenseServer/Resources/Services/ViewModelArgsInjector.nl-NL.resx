@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+  <data name="Access Denied" xml:space="preserve">
     <value>Toegang geweigerd</value>
   </data>
   <data name="Admin" xml:space="preserve">
@@ -35,6 +35,9 @@
   </data>
   <data name="Anonymous" xml:space="preserve">
     <value>Anoniem</value>
+  </data>
+  <data name="Anonymous Refund Feedback" xml:space="preserve">
+    <value>Anonieme terugbetalingsfeedback</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
     <value>Achtergrondtaken</value>
@@ -183,6 +186,9 @@
   <data name="Profile Settings" xml:space="preserve">
     <value>Profielinstellingen</value>
   </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Terugbetalingsfeedback</value>
+  </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Terugbetalingsbeleid</value>
   </data>
@@ -237,5 +243,4 @@
   <data name="Verify Activation Code" xml:space="preserve">
     <value>Activeringscode verifiëren</value>
   </data>
-
 </root>

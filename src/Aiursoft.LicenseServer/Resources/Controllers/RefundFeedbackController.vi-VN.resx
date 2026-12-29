@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="Contact email address is too long." xml:space="preserve">
+    <value>Địa chỉ email liên hệ quá dài.</value>
+  </data>
+  <data name="Please enter a valid email address, or leave the contact field blank to stay completely anonymous." xml:space="preserve">
+    <value>Vui lòng nhập email hợp lệ hoặc để trống để giữ ẩn danh hoàn toàn.</value>
+  </data>
+  <data name="Please select at least one reason or write a brief comment before submitting." xml:space="preserve">
+    <value>Vui lòng chọn ít nhất một lý do hoặc viết nhận xét ngắn trước khi gửi.</value>
+  </data>
+  <data name="Your feedback cannot exceed 5,000 characters." xml:space="preserve">
+    <value>Phản hồi của bạn không được vượt quá 5.000 ký tự.</value>
+  </data>
+</root>

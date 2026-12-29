@@ -1,0 +1,120 @@
+@using Aiursoft.WebTools
+@using Aiursoft.LicenseServer.Services.Commerce
+@model Aiursoft.LicenseServer.Models.CommerceAdminViewModels.RefundFeedbackIndexViewModel
+@{
+    string LocalizeReason(string key) => key switch
+    {
+        "activation_or_install" => Localizer["Activation or installation issue"].Value,
+        "account_or_portal" => Localizer["Account registration or license portal was confusing"].Value,
+        "hardware_or_software_compat" => Localizer["Hardware or software compatibility"].Value,
+        "support_hard_to_find" => Localizer["Could not find support when needed"].Value,
+        "just_testing" => Localizer["Just testing / no longer needed"].Value,
+        _ => Localizer["Other"].Value
+    };
+}
+
+<div class="row mb-4 align-items-center g-3">
+    <div class="col">
+        <h3 class="mb-1 fw-semibold">@Localizer["Anonymous Refund Feedback"]</h3>
+        <p class="text-muted mb-0">
+            @Localizer["Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here."]
+        </p>
+    </div>
+    @if (Model.CanReadAllLicenses)
+    {
+        <div class="col-auto">
+            <a asp-controller="CommerceAdmin" asp-action="Index" class="btn btn-sm btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="arrow-left" style="width: 14px; height: 14px;"></i>
+                @Localizer["Back to Commerce & Orders"]
+            </a>
+        </div>
+    }
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Total Feedbacks"]</div>
+                <h3 class="mb-0 fw-semibold">@Model.TotalCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-xl-3">
+        <div class="card mb-0">
+            <div class="card-body">
+                <div class="text-muted small mb-1">@Localizer["Requested Follow-Up"]</div>
+                <h3 class="mb-0 fw-semibold">@Model.WithContactEmailCount</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-xl-6">
+        <div class="card mb-0 h-100">
+            <div class="card-body">
+                <div class="text-muted small mb-2">@Localizer["Top Reasons (Recent 200)"]</div>
+                <div class="d-flex flex-wrap gap-2">
+                    @foreach (var option in RefundFeedbackService.ReasonOptions)
+                    {
+                        var count = Model.ReasonCounts.GetValueOrDefault(option.Key);
+                        <span class="badge @(count > 0 ? "bg-secondary-subtle text-dark border" : "bg-light text-muted border") px-2 py-1">
+                            @LocalizeReason(option.Key): <strong>@count</strong>
+                        </span>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Feedbacks.Count == 0)
+{
+    <div class="card">
+        <div class="card-body text-center py-5 text-muted">
+            @Localizer["No refund feedback has been submitted yet."]
+        </div>
+    </div>
+}
+else
+{
+    <div class="d-flex flex-column gap-3">
+        @foreach (var fb in Model.Feedbacks)
+        {
+            var reasonKeys = RefundFeedbackService.ParseReasonKeys(fb.ReasonTags);
+            <div class="card mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                        <span class="fw-semibold">#@fb.Id</span>
+                        <span class="badge bg-light text-dark border" dir="ltr">@(string.IsNullOrWhiteSpace(fb.Locale) ? "en-US" : fb.Locale)</span>
+                        @foreach (var key in reasonKeys)
+                        {
+                            <span class="badge bg-warning-subtle text-dark border border-warning-subtle">
+                                @LocalizeReason(key)
+                            </span>
+                        }
+                    </div>
+                    <span class="text-muted small" dir="ltr">
+                        <label class="text-muted mb-0" data-utc-time="@fb.SubmittedAtUtc.ToHtmlDateTime()"></label>
+                    </span>
+                </div>
+                <div class="card-body">
+                    @if (!string.IsNullOrWhiteSpace(fb.Comment))
+                    {
+                        <div style="white-space: pre-wrap; overflow-wrap: anywhere;">@fb.Comment</div>
+                    }
+                    else
+                    {
+                        <div class="text-muted fst-italic">@Localizer["(No written comment provided — reason tags only.)"]</div>
+                    }
+
+                    @if (!string.IsNullOrWhiteSpace(fb.OptionalContactEmail))
+                    {
+                        <div class="mt-3 pt-2 border-top small">
+                            <span class="text-muted me-1">@Localizer["Optional contact email provided by customer:"]</span>
+                            <a href="mailto:@fb.OptionalContactEmail" dir="ltr" class="fw-medium">@fb.OptionalContactEmail</a>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+    <value>（未填写文字说明——仅选择了原因标签。）</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>账号注册或许可中心流程难用</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>激活或安装遇到困难</value>
+  </data>
+  <data name="Anonymous Refund Feedback" xml:space="preserve">
+    <value>匿名退款反馈</value>
+  </data>
+  <data name="Back to Commerce &amp; Orders" xml:space="preserve">
+    <value>返回商务与订单</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>需要帮助时找不到客服支持</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>硬件或软件兼容性问题</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>只是试用 / 暂时不需要了</value>
+  </data>
+  <data name="No refund feedback has been submitted yet." xml:space="preserve">
+    <value>目前尚未收到任何退款反馈。</value>
+  </data>
+  <data name="Optional contact email provided by customer:" xml:space="preserve">
+    <value>客户自愿留下的联系邮箱：</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>其他原因</value>
+  </data>
+  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
+    <value>客户在正式环境全额退款后提交的物理匿名反馈。此处不存储任何订单号、用户 ID 或付款邮箱。</value>
+  </data>
+  <data name="Requested Follow-Up" xml:space="preserve">
+    <value>希望回访</value>
+  </data>
+  <data name="Top Reasons (Recent 200)" xml:space="preserve">
+    <value>主要原因分布（最近 200 条）</value>
+  </data>
+  <data name="Total Feedbacks" xml:space="preserve">
+    <value>反馈总数</value>
+  </data>
+</root>

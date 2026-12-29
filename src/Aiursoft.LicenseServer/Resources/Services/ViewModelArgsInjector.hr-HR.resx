@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+  <data name="Access Denied" xml:space="preserve">
     <value>Pristup odbijen</value>
   </data>
   <data name="Administration" xml:space="preserve">
@@ -26,6 +26,9 @@
   </data>
   <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS centar za licence</value>
+  </data>
+  <data name="Anonymous Refund Feedback" xml:space="preserve">
+    <value>Anonimne povratne informacije o povratima</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
     <value>Pozadinski poslovi</value>
@@ -174,6 +177,9 @@
   <data name="Profile Settings" xml:space="preserve">
     <value>Postavke profila</value>
   </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Povratne informacije o povratima</value>
+  </data>
   <data name="Refund Policy" xml:space="preserve">
     <value>Politika povrata</value>
   </data>
@@ -225,5 +231,4 @@
   <data name="Verify Activation Code" xml:space="preserve">
     <value>Potvrdi aktivacijski kod</value>
   </data>
-
 </root>

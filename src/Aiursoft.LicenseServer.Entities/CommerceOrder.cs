@@ -109,6 +109,18 @@ public class CommerceOrder
     [MaxLength(64)]
     public string? EmailClaimTokenHash { get; set; }
 
+    [MaxLength(64)]
+    public string? RefundFeedbackTokenHash { get; set; }
+
+    public DateTime? RefundFeedbackTokenExpiresAtUtc { get; set; }
+
+    public DateTime? RefundFeedbackSubmittedAtUtc { get; set; }
+
+    public DateTime? RefundApologyEmailSentAtUtc { get; set; }
+
+    [MaxLength(500)]
+    public string? RefundApologyEmailError { get; set; }
+
     public DateTime? DeliveryEmailSentAtUtc { get; set; }
 
     [MaxLength(500)]

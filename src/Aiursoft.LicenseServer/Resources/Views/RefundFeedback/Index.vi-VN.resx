@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+  <data name="(Completely optional)" xml:space="preserve">
+    <value>(Hoàn toàn không bắt buộc)</value>
+  </data>
+  <data name="(Optional — select any that apply)" xml:space="preserve">
+    <value>(Tùy chọn — chọn mọi mục phù hợp)</value>
+  </data>
+  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
+    <value>Ẩn danh 100% · Không cần đăng nhập</value>
+  </data>
+  <data name="Account registration or license portal was confusing" xml:space="preserve">
+    <value>Đăng ký tài khoản hoặc cổng giấy phép khó hiểu</value>
+  </data>
+  <data name="Activation or installation issue" xml:space="preserve">
+    <value>Sự cố kích hoạt hoặc cài đặt</value>
+  </data>
+  <data name="Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..." xml:space="preserve">
+    <value>Hãy nói thẳng thắn nhất có thể — ví dụ điều gì bị lỗi, bạn bị kẹt ở đâu hoặc chỗ nào khó hiểu...</value>
+  </data>
+  <data name="Contact email" xml:space="preserve">
+    <value>Email liên hệ</value>
+  </data>
+  <data name="Could not find support when needed" xml:space="preserve">
+    <value>Không tìm thấy hỗ trợ khi cần</value>
+  </data>
+  <data name="Feedback already submitted" xml:space="preserve">
+    <value>Đã gửi phản hồi trước đó</value>
+  </data>
+  <data name="Feedback link not recognized" xml:space="preserve">
+    <value>Không nhận diện được liên kết phản hồi</value>
+  </data>
+  <data name="Hardware or software compatibility" xml:space="preserve">
+    <value>Tương thích phần cứng hoặc phần mềm</value>
+  </data>
+  <data name="Just testing / no longer needed" xml:space="preserve">
+    <value>Chỉ dùng thử / không còn nhu cầu</value>
+  </data>
+  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Để trống để giữ ẩn danh 100%. Chỉ điền nếu bạn muốn đội ngũ của chúng tôi liên hệ lại.</value>
+  </data>
+  <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
+    <value>Gửi một lần · Không liên hệ quảng cáo</value>
+  </data>
+  <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
+    <value>Mở phiếu Thanh toán &amp; Tài khoản</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing &amp; Account support ticket." xml:space="preserve">
+    <value>Vui lòng mở liên kết cá nhân dùng một lần từ email xác nhận hoàn tiền. Nếu bạn cần trợ giúp về đơn hàng, bạn có thể tạo phiếu hỗ trợ Thanh toán &amp; Tài khoản.</value>
+  </data>
+  <data name="Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com." xml:space="preserve">
+    <value>Liên kết phản hồi hoàn tiền có hiệu lực trong 30 ngày. Nếu bạn vẫn muốn chia sẻ điều gì với đội ngũ của chúng tôi, hãy gửi email tới leadership@aiursoft.com bất cứ lúc nào.</value>
+  </data>
+  <data name="Return to AnduinOS" xml:space="preserve">
+    <value>Quay lại AnduinOS</value>
+  </data>
+  <data name="Submit Anonymous Feedback" xml:space="preserve">
+    <value>Gửi phản hồi ẩn danh</value>
+  </data>
+  <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
+    <value>Cho chúng tôi biết điều gì khiến bạn khó chịu hoặc điều chúng tôi cần cải thiện</value>
+  </data>
+  <data name="Thank you for your honest feedback" xml:space="preserve">
+    <value>Cảm ơn phản hồi chân thành của bạn</value>
+  </data>
+  <data name="This feedback link has expired" xml:space="preserve">
+    <value>Liên kết phản hồi này đã hết hạn</value>
+  </data>
+  <data name="This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us." xml:space="preserve">
+    <value>Liên kết dùng một lần này đã được sử dụng. Một lần nữa cảm ơn bạn đã dành thời gian chia sẻ ý kiến.</value>
+  </data>
+  <data name="Up to 5,000 characters. Please do not include passwords or sensitive payment details." xml:space="preserve">
+    <value>Tối đa 5.000 ký tự. Vui lòng không nhập mật khẩu hoặc thông tin thanh toán nhạy cảm.</value>
+  </data>
+  <data name="We&apos;re sorry we let you down" xml:space="preserve">
+    <value>Chúng tôi xin lỗi vì đã làm bạn thất vọng</value>
+  </data>
+  <data name="What made you decide to request a refund?" xml:space="preserve">
+    <value>Điều gì khiến bạn quyết định yêu cầu hoàn tiền?</value>
+  </data>
+  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Phản hồi ẩn danh của bạn đã được gửi thẳng tới đội ngũ kỹ thuật AnduinOS. Mọi góp ý thẳng thắn đều giúp chúng tôi hoàn thiện AnduinOS mượt mà và đáng tin cậy hơn.</value>
+  </data>
+  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Phản hồi của bạn hoàn toàn ẩn danh và không bao giờ gắn với đơn hàng, tài khoản hay email thanh toán. Hãy cho chúng tôi biết rõ vấn đề để khắc phục.</value>
+  </data>
+</root>

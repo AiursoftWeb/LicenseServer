@@ -40,6 +40,7 @@ public class CommerceAlertService(
     public const string EmailDeliveryFailedKind = "email_delivery_failed";
     public const string ChargebackApprovedKind = "chargeback_approved";
     public const string RefundApprovedKind = "refund_approved";
+    public const string RefundFeedbackSubmittedKind = "refund_feedback_submitted";
 
     public static bool IsHighRiskRefundReason(string? reason)
     {
@@ -343,6 +344,113 @@ public class CommerceAlertService(
             content,
             metadata,
             context);
+    }
+
+    public async Task<string?> BuildRefundFeedbackAdminUrlAsync()
+    {
+        var settings = await settingsProvider.GetAsync();
+        if (string.IsNullOrWhiteSpace(settings.PublicBaseUrl))
+        {
+            return null;
+        }
+
+        var trimmed = settings.PublicBaseUrl.Trim().TrimEnd('/');
+        if (!Uri.TryCreate(trimmed, UriKind.Absolute, out var uri) ||
+            (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps))
+        {
+            return null;
+        }
+
+        return $"{trimmed}/CommerceAdmin/RefundFeedback";
+    }
+
+    /// <summary>
+    /// Reports a standalone Sev2 anonymous refund feedback alert to AlertCenter.
+    /// Security &amp; privacy invariant: intentionally omits any order ID, transaction ID, or billing email.
+    /// </summary>
+    public async Task TryNotifyRefundFeedbackSubmittedAsync(
+        int feedbackId,
+        DateTime submittedAtUtc,
+        string? locale,
+        IReadOnlyList<string> reasonLabels,
+        string comment,
+        string? optionalContactEmail)
+    {
+        try
+        {
+            if (!await alertCenter.IsConfiguredAsync())
+            {
+                return;
+            }
+
+            var investigateUrl = await BuildRefundFeedbackAdminUrlAsync();
+            var reportId = ComputeDeterministicReportId(feedbackId, RefundFeedbackSubmittedKind);
+            var occurredAtUtc = DateTime.SpecifyKind(submittedAtUtc, DateTimeKind.Utc);
+            var tagSummary = reasonLabels.Count > 0
+                ? string.Join(", ", reasonLabels)
+                : "Free-text comment";
+            var title = $"[Refund Feedback] Anonymous refund feedback #{feedbackId}: {tagSummary}";
+
+            var lines = new List<string>
+            {
+                "A customer submitted anonymous post-refund feedback after a full refund.",
+                string.Empty,
+                $"- Feedback ID: #{feedbackId}",
+                $"- Submitted (UTC): {occurredAtUtc:yyyy-MM-dd HH:mm} UTC",
+                $"- Locale: {(string.IsNullOrWhiteSpace(locale) ? "en-US" : locale)}",
+                $"- Selected Reasons: {tagSummary}",
+                $"- Optional Contact Email: {(string.IsNullOrWhiteSpace(optionalContactEmail) ? "(anonymous — none provided)" : optionalContactEmail.Trim())}"
+            };
+
+            if (!string.IsNullOrWhiteSpace(comment))
+            {
+                lines.Add(string.Empty);
+                lines.Add("**Customer Comment**:");
+                lines.Add(comment.Trim());
+            }
+
+            lines.Add(string.Empty);
+            lines.Add("Action: Review the feedback in Commerce Admin -> Refund Feedback and track product or onboarding fixes.");
+
+            var request = new CreateIncidentRequest
+            {
+                ReportId = reportId,
+                Title = Truncate(title, 200),
+                Content = Truncate(string.Join("\n", lines), 4000),
+                Level = SupportTicket.Sev2,
+                OccurredAtUtc = new DateTimeOffset(occurredAtUtc),
+                InvestigateUrl = investigateUrl,
+                Metadata = new JObject
+                {
+                    ["source"] = "licenseserver",
+                    ["subsystem"] = "commerce",
+                    ["alert_kind"] = RefundFeedbackSubmittedKind,
+                    ["feedback_id"] = feedbackId.ToString(),
+                    ["locale"] = string.IsNullOrWhiteSpace(locale) ? "en-US" : locale,
+                    ["has_contact_email"] = !string.IsNullOrWhiteSpace(optionalContactEmail)
+                },
+                Context = new JObject
+                {
+                    ["feedbackId"] = feedbackId,
+                    ["locale"] = string.IsNullOrWhiteSpace(locale) ? "en-US" : locale,
+                    ["reasons"] = tagSummary,
+                    ["hasContactEmail"] = !string.IsNullOrWhiteSpace(optionalContactEmail)
+                }
+            };
+
+            var response = await alertCenter.CreateIncidentAsync(request);
+            logger.LogInformation(
+                "Created AlertCenter Sev2 incident {IncidentId} for anonymous RefundFeedback #{FeedbackId}.",
+                response.IncidentId,
+                feedbackId);
+        }
+        catch (Exception ex)
+        {
+            logger.LogWarning(
+                ex,
+                "Failed to report AlertCenter Sev2 incident for anonymous RefundFeedback #{FeedbackId}.",
+                feedbackId);
+        }
     }
 
     private async Task TryCreateIncidentAsync(

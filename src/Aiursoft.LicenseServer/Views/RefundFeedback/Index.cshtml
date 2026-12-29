@@ -1,0 +1,193 @@
+@using Aiursoft.LicenseServer.Services.Commerce
+@model Aiursoft.LicenseServer.Models.RefundFeedbackViewModels.IndexViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles {
+    <link rel="stylesheet" href="~/styles/license-portal.css" asp-append-version="true" />
+}
+
+<div class="pro-buy-shell">
+<vc:marketing-navbar></vc:marketing-navbar>
+
+<section class="pro-buy-canvas py-5">
+    <div class="container" style="max-width: 680px;">
+        @if (Model.SubmittedSuccessfully)
+        {
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="p-4 p-md-5 text-center">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 56px; height: 56px; background-color: #dcfce7; color: #15803d;">
+                        <i data-lucide="check" style="width: 28px; height: 28px;"></i>
+                    </div>
+                    <h1 class="h3 fw-semibold mb-2">@Localizer["Thank you for your honest feedback"]</h1>
+                    <p class="text-muted mb-4" style="max-width: 500px; margin-inline: auto;">
+                        @Localizer["Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable."]
+                    </p>
+                    <a href="https://www.anduinos.com" class="btn btn-outline-secondary px-4">
+                        @Localizer["Return to AnduinOS"]
+                    </a>
+                </div>
+            </div>
+        }
+        else if (Model.TokenStatus == RefundFeedbackTokenStatus.AlreadySubmitted)
+        {
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="p-4 p-md-5 text-center">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 56px; height: 56px; background-color: #e2e8f0; color: #334155;">
+                        <i data-lucide="check-circle-2" style="width: 28px; height: 28px;"></i>
+                    </div>
+                    <h1 class="h4 fw-semibold mb-2">@Localizer["Feedback already submitted"]</h1>
+                    <p class="text-muted mb-4">
+                        @Localizer["This one-time feedback link has already been used. Thank you again for taking the time to share your thoughts with us."]
+                    </p>
+                    <a href="https://www.anduinos.com" class="btn btn-outline-secondary px-4">
+                        @Localizer["Return to AnduinOS"]
+                    </a>
+                </div>
+            </div>
+        }
+        else if (Model.TokenStatus == RefundFeedbackTokenStatus.Expired)
+        {
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="p-4 p-md-5 text-center">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 56px; height: 56px; background-color: #fef3c7; color: #92400e;">
+                        <i data-lucide="clock" style="width: 28px; height: 28px;"></i>
+                    </div>
+                    <h1 class="h4 fw-semibold mb-2">@Localizer["This feedback link has expired"]</h1>
+                    <p class="text-muted mb-4">
+                        @Localizer["Refund feedback links are valid for 30 days. If you still want to share anything with our team, you are always welcome to email leadership@aiursoft.com."]
+                    </p>
+                    <a href="https://www.anduinos.com" class="btn btn-outline-secondary px-4">
+                        @Localizer["Return to AnduinOS"]
+                    </a>
+                </div>
+            </div>
+        }
+        else if (Model.TokenStatus == RefundFeedbackTokenStatus.Invalid)
+        {
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="p-4 p-md-5 text-center">
+                    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width: 56px; height: 56px; background-color: #f1f5f9; color: #475569;">
+                        <i data-lucide="link-2-off" style="width: 28px; height: 28px;"></i>
+                    </div>
+                    <h1 class="h4 fw-semibold mb-2">@Localizer["Feedback link not recognized"]</h1>
+                    <p class="text-muted mb-4">
+                        @Localizer["Please open the personal one-time link from your refund confirmation email. If you need help with an order, you can open a Billing & Account support ticket."]
+                    </p>
+                    <a asp-controller="MySupport" asp-action="CreateBilling" class="btn btn-outline-primary px-4">
+                        @Localizer["Open a Billing & Account ticket"]
+                    </a>
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="px-4 py-4 px-md-5" style="background-color: #334155; color: #ffffff;">
+                    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap mb-2">
+                        <span class="badge rounded-pill px-3 py-2" style="background-color: rgba(255,255,255,0.14); color: #ffffff; font-weight: 600;">
+                            @Localizer["100% Anonymous · No Sign-In Required"]
+                        </span>
+                    </div>
+                    <h1 class="h3 fw-semibold mb-2 text-white">@Localizer["We're sorry we let you down"]</h1>
+                    <p class="mb-0" style="color: rgba(255,255,255,0.84); font-size: 0.95rem;">
+                        @Localizer["Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it."]
+                    </p>
+                </div>
+
+                <div class="card-body p-4 p-md-5">
+                    @if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+                    {
+                        <div class="alert alert-danger" role="alert">
+                            @Model.ErrorMessage
+                        </div>
+                    }
+
+                    <form method="post" asp-controller="RefundFeedback" asp-action="Index" asp-route-token="@Model.Token" novalidate>
+                        @Html.AntiForgeryToken()
+
+                        <div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                            <label for="rf-website">Website</label>
+                            <input type="text" id="rf-website" name="Website" value="@Model.Website" tabindex="-1" autocomplete="off" />
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-semibold mb-2">
+                                @Localizer["What made you decide to request a refund?"]
+                                <span class="text-muted fw-normal small ms-1">@Localizer["(Optional — select any that apply)"]</span>
+                            </label>
+                            <div class="d-flex flex-column gap-2">
+                                @foreach (var option in RefundFeedbackService.ReasonOptions)
+                                {
+                                    var isChecked = Model.SelectedReasons.Contains(option.Key, StringComparer.OrdinalIgnoreCase);
+                                    var checkboxId = $"reason-{option.Key}";
+                                    var localizedOptionLabel = option.Key switch
+                                    {
+                                        "activation_or_install" => Localizer["Activation or installation issue"].Value,
+                                        "account_or_portal" => Localizer["Account registration or license portal was confusing"].Value,
+                                        "hardware_or_software_compat" => Localizer["Hardware or software compatibility"].Value,
+                                        "support_hard_to_find" => Localizer["Could not find support when needed"].Value,
+                                        "just_testing" => Localizer["Just testing / no longer needed"].Value,
+                                        _ => Localizer["Other"].Value
+                                    };
+                                    <label class="d-flex align-items-center gap-3 p-3 rounded-3 border" for="@checkboxId" style="cursor: pointer;">
+                                        <input class="form-check-input m-0 flex-shrink-0"
+                                               type="checkbox"
+                                               id="@checkboxId"
+                                               name="SelectedReasons"
+                                               value="@option.Key"
+                                               checked="@isChecked" />
+                                        <span>@localizedOptionLabel</span>
+                                    </label>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="rf-comment" class="form-label fw-semibold">
+                                @Localizer["Tell us what frustrated you or what we could do better"]
+                            </label>
+                            <textarea id="rf-comment"
+                                      name="Comment"
+                                      rows="6"
+                                      maxlength="@RefundFeedbackService.MaxCommentLength"
+                                      class="form-control"
+                                      placeholder="@Localizer["Be as blunt as you like — e.g. what broke, where you got stuck, or what felt confusing..."]">@Model.Comment</textarea>
+                            <div class="form-text">
+                                @Localizer["Up to 5,000 characters. Please do not include passwords or sensitive payment details."]
+                            </div>
+                        </div>
+
+                        <div class="mb-4 p-3 rounded-3 bg-body-tertiary border">
+                            <label for="rf-contact-email" class="form-label fw-semibold mb-1">
+                                @Localizer["Contact email"]
+                                <span class="text-muted fw-normal small ms-1">@Localizer["(Completely optional)"]</span>
+                            </label>
+                            <input type="email"
+                                   id="rf-contact-email"
+                                   name="OptionalContactEmail"
+                                   value="@Model.OptionalContactEmail"
+                                   maxlength="@RefundFeedbackService.MaxContactEmailLength"
+                                   class="form-control"
+                                   dir="ltr"
+                                   placeholder="you@example.com" />
+                            <div class="form-text">
+                                @Localizer["Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out."]
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap pt-2">
+                            <span class="text-muted small">
+                                @Localizer["One-time submission · No promotional follow-ups"]
+                            </span>
+                            <button type="submit" class="btn btn-dark px-4 py-2 fw-semibold">
+                                @Localizer["Submit Anonymous Feedback"]
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        }
+    </div>
+</section>
+
+<vc:marketing-footer></vc:marketing-footer>
+</div>
