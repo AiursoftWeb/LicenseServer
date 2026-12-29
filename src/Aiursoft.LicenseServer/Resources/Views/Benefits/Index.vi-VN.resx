@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Hướng dẫn quyền lợi</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 và Pro dùng chung một tệp ISO. Đã cài đặt sẵn? Mở Giới thiệu về AnduinOS và nhập mã này để nâng cấp trong 30 giây mà không cần cài lại.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Cùng tệp ISO với AnduinOS 2 miễn phí — nhập mã này trong Giới thiệu AnduinOS để nâng cấp. Mã hóa ổ đĩa cần cài mới.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Mua AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Tải gói cập nhật ngoại tuyến</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Tải gói .atgz mới nhất, chép vào USB và nhập vào trình Offline Updater tích hợp sẵn trong AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Tải gói .atgz mới nhất, chép vào ổ USB và nhập vào công cụ Cập nhật ngoại tuyến của AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Nhập mã này trong quá trình cài đặt AnduinOS 2 Pro hoặc trong mục Giới thiệu AnduinOS — không cần tài khoản Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Hướng dẫn tính năng Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Bảo vệ dữ liệu bằng mã hóa toàn bộ ổ đĩa LUKS2 và khôi phục cấu hình hệ thống bị lỗi bất cứ lúc nào qua môi trường khôi phục độc lập (AOS_RECOVERY) từ GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Mã hóa toàn bộ ổ đĩa LUKS2 cùng môi trường khôi phục GRUB độc lập khi cấu hình lỗi.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Không thu thập dữ liệu từ xa, hoạt động ngoại tuyến mãi mãi — ổ đĩa mã hóa của bạn không bao giờ bị khóa bởi bất kỳ kiểm tra trực tuyến nào.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Ngoại tuyến vĩnh viễn — không bao giờ bị khóa bởi kiểm tra trực tuyến.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>ngày còn lại</value>
@@ -241,4 +241,7 @@
     <value>vị trí thiết bị còn trống</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Mã hóa cần cài mới; khôi phục cần phân vùng Btrfs mặc định.</value>
+  </data>
 </root>

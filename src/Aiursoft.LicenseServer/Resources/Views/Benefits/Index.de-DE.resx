@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Vorteilsübersicht</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 und Pro nutzen dieselbe ISO. Bereits installiert? Öffnen Sie „Über AnduinOS“ und geben Sie diesen Code ein, um in 30 Sekunden ohne Neuinstallation zu aktualisieren.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Dieselbe ISO wie beim kostenlosen AnduinOS 2 — Code in „Über AnduinOS“ eingeben zum Upgraden. Festplattenverschlüsselung erfordert Neuinstallation.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro kaufen</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Offline-Update-Pakete herunterladen</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Laden Sie das neueste .atgz-Paket herunter, kopieren Sie es auf einen USB-Stick und importieren Sie es im integrierten Offline Updater von AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Lade das neueste .atgz-Paket herunter, kopiere es auf einen USB-Stick und importiere es im Offline-Updater von AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Geben Sie diesen Code während der AnduinOS 2 Pro-Installation oder in „Über AnduinOS“ ein — kein Aiursoft-Konto erforderlich.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Leitfaden zu Pro-Funktionen</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Schützen Sie Ihre Daten mit LUKS2-Vollverschlüsselung und stellen Sie defekte Systemkonfigurationen jederzeit über die unabhängige Wiederherstellungsumgebung (AOS_RECOVERY) aus GRUB wieder her.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2-Vollverschlüsselung und eine unabhängige GRUB-Wiederherstellungsumgebung für defekte Konfigurationen.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Bereit ab der ersten Aktivierung</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Ihre Bestell-E-Mail (__EMAIL__) wurde erfasst. Die Zustellung der E-Mail kann einen Moment dauern – bitte kopieren und speichern Sie Ihren Code oben.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Keine Telemetrie, dauerhaft offline — Ihre verschlüsselte Festplatte wird niemals durch eine Online-Prüfung gesperrt.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Dauerhaft offline — wird niemals durch Online-Prüfungen gesperrt.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>Tage übrig</value>
@@ -241,4 +241,7 @@
     <value>Geräteplätze verfügbar</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Verschlüsselung erfordert Neuinstallation; Wiederherstellung erfordert Standard-Btrfs.</value>
+  </data>
 </root>

@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guia de benefícios</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 e Pro compartilham a mesma ISO. Já instalou? Abra Sobre o AnduinOS e digite este código para atualizar em 30 segundos sem reinstalar.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Mesma ISO do AnduinOS 2 grátis — insira este código em Sobre o AnduinOS para atualizar. Criptografia de disco exige instalação limpa.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Baixar pacotes de atualização offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Baixe o pacote .atgz mais recente, copie-o para um pen drive USB e importe-o no Offline Updater integrado do AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Baixe o pacote .atgz mais recente, copie-o para um pendrive e importe-o no Atualizador Offline do AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Insira este código durante a configuração do AnduinOS 2 Pro ou em Sobre o AnduinOS — nenhuma conta Aiursoft é necessária.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guia de recursos Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Proteja seus dados com criptografia completa de disco LUKS2 e recupere configurações de sistema corrompidas a qualquer momento usando o ambiente de recuperação independente (AOS_RECOVERY) pelo GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Criptografia completa LUKS2 e um ambiente de recuperação GRUB independente para configurações corrompidas.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pronto na primeira ativação</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Seu e-mail de pedido (__EMAIL__) foi registrado. A entrega do e-mail pode levar um momento — por favor, copie e salve seu código acima.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Zero telemetria, offline para sempre — seu disco criptografado nunca é bloqueado por nenhuma verificação online.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline para sempre — nunca bloqueado por verificações online.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>dias restantes</value>
@@ -241,4 +241,7 @@
     <value>vagas de dispositivo disponíveis</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Criptografia exige instalação limpa; recuperação requer Btrfs padrão.</value>
+  </data>
 </root>

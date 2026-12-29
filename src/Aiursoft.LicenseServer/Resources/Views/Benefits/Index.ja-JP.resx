@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · 特典ガイド</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 と Pro は同じ ISO を使用します。すでにインストール済みなら「AnduinOS について」を開いてコードを入力するだけで、再インストール不要・30秒でアップグレードできます。</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>無料版 AnduinOS 2 と同じ ISO です。「AnduinOS について」にこのコードを入力してアップグレードできます（ディスク暗号化は新規インストール時）。</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>オフライン更新パッケージをダウンロード</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>最新の .atgz パッケージをダウンロードして USB ドライブにコピーし、AnduinOS 標準搭載のオフラインアップデータに読み込んでください。</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>最新の .atgz パッケージをダウンロードして USB ドライブにコピーし、AnduinOS のオフラインアップデーターでインポートしてください。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro のセットアップ時または「AnduinOS について」でこのコードを入力してください。Aiursoft アカウントは不要です。</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro 機能ガイド</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>LUKS2 フルディスク暗号化でデータを保護し、設定破損時も GRUB から独立リカバリ環境（AOS_RECOVERY）を起動していつでも復旧できます。</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 フルディスク暗号化と、設定破損時に復旧できる独立した GRUB リカバリ環境。</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>初回アクティベーションで開始</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>テレメトリゼロ・永久オフライン動作。暗号化されたディスクがオンライン認証でロックされることは決してありません。</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>永久オフライン — オンライン認証でロックされることはありません。</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>日残り</value>
@@ -241,4 +241,7 @@
     <value>台の空きスロット</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>暗号化は新規インストール、リカバリ環境は標準 Btrfs 構成が必要です。</value>
+  </data>
 </root>

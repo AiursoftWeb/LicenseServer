@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · دليل المزايا</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>يتشارك AnduinOS 2 وPro نفس ملف ISO. هل هو مثبّت لديك بالفعل؟ افتح «حول AnduinOS» وأدخل هذا الرمز للترقية خلال 30 ثانية دون إعادة تثبيت.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>نفس ملف ISO الخاص بـ AnduinOS 2 المجاني — أدخل هذا الرمز في «حول AnduinOS» للترقية. تشفير القرص يتطلب تثبيتاً جديداً.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>شراء AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>تنزيل حزم التحديث دون اتصال</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>نزّل أحدث حزمة .atgz وانسخها إلى وحدة USB، ثم استوردها عبر أداة التحديث دون اتصال المدمجة في AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>نزّل أحدث حزمة .atgz وانسخها إلى قرص USB ثم استوردها عبر أداة التحديث دون اتصال في AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>أدخل هذا الرمز أثناء إعداد AnduinOS 2 Pro أو في «حول AnduinOS» — لا يلزم وجود حساب Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>دليل ميزات Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>احمِ بياناتك بتشفير القرص الكامل LUKS2 واستعد النظام من إعدادات تالفة في أي وقت عبر بيئة الاسترداد المستقلة (AOS_RECOVERY) من قائمة GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>تشفير القرص الكامل LUKS2 وبيئة استرداد GRUB مستقلة لإصلاح الإعدادات المعطوبة.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>جاهز عند أول تفعيل</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>دون أي قياس عن بُعد ويعمل دون اتصال للأبد — لن يُقفل قرصك المشفر أبدًا بأي فحص عبر الإنترنت.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>يعمل دون اتصال للأبد — لن يُقفل القرص بأي تحقق عبر الإنترنت.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>يوم متبقي</value>
@@ -241,4 +241,7 @@
     <value>مقاعد أجهزة متاحة</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>التشفير يتطلب تثبيتاً جديداً؛ والاسترداد يتطلب تقسيم Btrfs الافتراضي.</value>
+  </data>
 </root>

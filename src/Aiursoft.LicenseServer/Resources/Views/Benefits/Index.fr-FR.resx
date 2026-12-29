@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guide des avantages</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 et Pro partagent la même image ISO. Déjà installé ? Ouvrez À propos d&apos;AnduinOS et saisissez ce code pour passer en Pro en 30 secondes, sans réinstaller.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Même ISO qu'AnduinOS 2 gratuit — saisissez ce code dans À propos d'AnduinOS pour passer à Pro. Chiffrement complet sur nouvelle installation.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Acheter AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Télécharger les paquets hors ligne</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Téléchargez le dernier paquet .atgz, copiez-le sur une clé USB et importez-le dans l&apos;outil de mise à jour hors ligne intégré d&apos;AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Téléchargez le dernier paquet .atgz, copiez-le sur une clé USB et importez-le dans le programme de mise à jour hors ligne d'AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Saisissez ce code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans À propos d&apos;AnduinOS — aucun compte Aiursoft requis.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide des fonctionnalités Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Protégez vos données avec le chiffrement complet LUKS2 et restaurez une configuration endommagée à tout moment grâce à l&apos;environnement de récupération indépendant (AOS_RECOVERY) depuis GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Chiffrement complet LUKS2 et environnement de récupération GRUB indépendant en cas de configuration cassée.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Prêt dès la première activation</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Votre e-mail de commande (__EMAIL__) a été enregistré. La livraison de l&apos;e-mail peut prendre un instant — veuillez copier et enregistrer votre code ci-dessus.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Zéro télémétrie, hors ligne pour toujours : votre disque chiffré n&apos;est jamais verrouillé par une vérification en ligne.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Hors ligne pour toujours — jamais verrouillé par une vérification en ligne.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>jours restants</value>
@@ -241,4 +241,7 @@
     <value>emplacements d&apos;appareils disponibles</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Chiffrement sur nouvelle installation ; récupération avec Btrfs par défaut.</value>
+  </data>
 </root>

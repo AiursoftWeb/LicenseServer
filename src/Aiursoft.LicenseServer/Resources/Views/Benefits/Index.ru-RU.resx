@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Гид по преимуществам</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 и Pro используют один и тот же ISO-образ. Система уже установлена? Откройте «О системе AnduinOS» и введите код для обновления за 30 секунд без переустановки.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Тот же ISO, что и у бесплатного AnduinOS 2 — введите этот код в «О системе AnduinOS» для обновления. Для шифрования диска нужна чистая установка.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Купить AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Скачать пакеты офлайн-обновлений</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Скачайте последний пакет .atgz, скопируйте его на USB-накопитель и импортируйте во встроенном средстве офлайн-обновления AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Скачайте последний пакет .atgz, скопируйте его на USB-накопитель и импортируйте в Offline Updater AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Введите этот код при установке AnduinOS 2 Pro или в разделе «Об AnduinOS» — аккаунт Aiursoft не требуется.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Руководство по функциям Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Защитите данные с помощью полного шифрования диска LUKS2 и восстанавливайте повреждённые настройки системы в любой момент через независимую среду восстановления (AOS_RECOVERY) из GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Полное шифрование диска LUKS2 и независимая среда восстановления GRUB на случай сбоя настроек.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово к первой активации</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Ваш email для заказа (__EMAIL__) зафиксирован. Доставка письма может занять некоторое время — пожалуйста, скопируйте и сохраните ваш код выше.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Ноль телеметрии, работа офлайн навсегда — ваш зашифрованный диск никогда не блокируется онлайн-проверками.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Полностью офлайн навсегда — диск не блокируется онлайн-проверками.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>дн. осталось</value>
@@ -241,4 +241,7 @@
     <value>слотов устройств доступно</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Для шифрования нужна чистая установка; для восстановления — стандартный Btrfs.</value>
+  </data>
 </root>

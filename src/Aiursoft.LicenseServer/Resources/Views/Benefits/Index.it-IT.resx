@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guida ai vantaggi</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 e Pro condividono la stessa ISO. Già installato? Apri Informazioni su AnduinOS e inserisci questo codice per passare a Pro in 30 secondi senza reinstallare.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Stessa ISO di AnduinOS 2 gratuito — inserisci questo codice in Informazioni su AnduinOS per aggiornare. La crittografia disco richiede installazione pulita.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Acquista AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Scarica pacchetti offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Scarica il pacchetto .atgz più recente, copialo su una chiavetta USB e importalo nell&apos;Offline Updater integrato in AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Scarica l'ultimo pacchetto .atgz, copialo su un'unità USB e importalo nell'Offline Updater di AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Inserisci questo codice durante la configurazione di AnduinOS 2 Pro o in Informazioni su AnduinOS — non è richiesto un account Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guida alle funzioni Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Proteggi i tuoi dati con la crittografia completa LUKS2 e ripristina configurazioni di sistema danneggiate in qualsiasi momento tramite l&apos;ambiente di ripristino indipendente (AOS_RECOVERY) da GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Crittografia completa LUKS2 e ambiente di ripristino GRUB indipendente per configurazioni danneggiate.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pronto alla prima attivazione</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>La tua email dell&apos;ordine (__EMAIL__) è stata registrata. La consegna dell&apos;email potrebbe richiedere un momento: copia e salva il tuo codice qui sopra.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Zero telemetria, offline per sempre: il tuo disco crittografato non viene mai bloccato da controlli online.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline per sempre — mai bloccato da controlli online.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>giorni rimanenti</value>
@@ -241,4 +241,7 @@
     <value>slot dispositivo disponibili</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Crittografia su installazione pulita; ripristino con Btrfs predefinito.</value>
+  </data>
 </root>

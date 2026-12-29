@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guía de beneficios</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 y Pro comparten la misma ISO. ¿Ya lo tienes instalado? Abre Acerca de AnduinOS e introduce este código para actualizar en 30 segundos sin reinstalar.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>La misma ISO que AnduinOS 2 gratis — introduce este código en Acerca de AnduinOS para actualizar. El cifrado de disco requiere instalación limpia.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Descargar paquetes sin conexión</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Descarga el paquete .atgz más reciente, cópialo en una unidad USB e impórtalo en el actualizador sin conexión integrado de AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Descarga el último paquete .atgz, cópialo en una unidad USB e impórtalo en el Actualizador sin conexión de AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Introduce este código durante la configuración de AnduinOS 2 Pro o en Acerca de AnduinOS — no se requiere cuenta de Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guía de funciones Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Protege tus datos con cifrado de disco completo LUKS2 y recupérate de configuraciones dañadas en cualquier momento mediante el entorno de recuperación independiente (AOS_RECOVERY) desde GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Cifrado de disco completo LUKS2 y un entorno de recuperación GRUB independiente ante fallos de configuración.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Listo en la primera activación</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Se ha registrado tu correo electrónico de pedido (__EMAIL__). El envío del correo puede tardar un momento — copia y guarda el código que aparece arriba.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Cero telemetría, sin conexión para siempre: tu disco cifrado nunca quedará bloqueado por comprobaciones en línea.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Sin conexión para siempre — nunca se bloquea por comprobaciones en línea.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>días restantes</value>
@@ -241,4 +241,7 @@
     <value>espacios de dispositivo disponibles</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>El cifrado requiere instalación limpia; la recuperación requiere Btrfs predeterminado.</value>
+  </data>
 </root>

@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Vodič pogodnosti</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 i Pro dijele isti ISO. Već je instaliran? Otvorite O sustavu AnduinOS i unesite ovaj kod za nadogradnju u 30 sekundi bez ponovne instalacije.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Ista ISO slika kao besplatni AnduinOS 2 — unesite ovaj kod u O sustavu AnduinOS za nadogradnju. Šifriranje diska zahtijeva novu instalaciju.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Kupi AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Preuzmi izvanmrežne pakete ažuriranja</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Preuzmite najnoviji .atgz paket, kopirajte ga na USB pogon i uvezite ga u ugrađeni Offline Updater sustava AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Preuzmite najnoviji .atgz paket, kopirajte ga na USB pogon i uvezite u AnduinOS Offline Updater.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Unesite ovaj kod tijekom postavljanja AnduinOS 2 Pro ili u odjeljku O AnduinOS-u — nije potreban Aiursoft račun.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Vodič za Pro značajke</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Zaštitite podatke LUKS2 potpunom enkripcijom diska i u svakom trenutku oporavite oštećene postavke sustava pomoću neovisnog okruženja za oporavak (AOS_RECOVERY) iz GRUB-a.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 potpuno šifriranje diska i neovisno GRUB okruženje za oporavak pokvarenih postavki.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Spremno pri prvoj aktivaciji</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Bez telemetrije, zauvijek izvan mreže — vaš šifrirani disk nikada neće biti zaključan internetskom provjerom.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Zauvijek izvan mreže — nikada zaključan internetskim provjerama.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>dana preostalo</value>
@@ -241,4 +241,7 @@
     <value>slobodnih mjesta za uređaje</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Šifriranje zahtijeva novu instalaciju; oporavak zahtijeva zadani Btrfs.</value>
+  </data>
 </root>
