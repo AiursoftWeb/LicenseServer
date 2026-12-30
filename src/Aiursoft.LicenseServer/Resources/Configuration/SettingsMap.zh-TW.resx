@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>品牌首頁的連結。</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>測試用的虛擬選項。</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>測試用的虛擬數字。</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter API 金鑰</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>顯示在寄件者電子郵件地址旁邊的顯示名稱。</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>測試選項</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>測試用數字</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>啟用 Paddle Billing（Merchant of Record）的結帳與 Webhook 履約功能，適用於 AnduinOS 2 Pro。</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>公開的 Paddle.js 客戶端令牌（在 Sandbox 環境中以 test_ 開頭，或在 Live 環境中以 live_ 開頭）。</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>此授權伺服器的公開基礎 URL（例如：https://license.anduinos.com），用於在 AlertCenter 事件中產生直接工單連結。</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>此授權伺服器的公開基礎 URL（例如：https://licenses.anduinos.com），用於在 AlertCenter 事件中產生直接工單連結。</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP 電子郵件傳送已啟用</value>

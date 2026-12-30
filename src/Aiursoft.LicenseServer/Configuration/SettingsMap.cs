@@ -10,8 +10,6 @@ public class SettingsMap
     public const string ProjectLogo = "ProjectLogo";
     public const string AllowUserAdjustNickname = "Allow_User_Adjust_Nickname";
     public const string Icp = "Icp";
-    public const string DummyNumber = "DummyNumber";
-    public const string DummyChoice = "DummyChoice";
 
     // Customer Support & AlertCenter Integration
     public const string AlertCenterEnabled = "AlertCenter_Enabled";
@@ -67,7 +65,7 @@ public class SettingsMap
         {
             Key = BrandHomeUrl,
             Name = Localizer["Brand Home URL"],
-            Description = Localizer[" The link to the brand's home page."],
+            Description = Localizer["The link to the brand's home page."],
             Type = SettingType.Text,
             DefaultValue = "https://www.anduinos.com/"
         },
@@ -100,27 +98,6 @@ public class SettingsMap
         },
         new GlobalSettingDefinition
         {
-            Key = DummyNumber,
-            Name = Localizer["Dummy Number"],
-            Description = Localizer["A dummy number for testing."],
-            Type = SettingType.Number,
-            DefaultValue = "0"
-        },
-        new GlobalSettingDefinition
-        {
-            Key = DummyChoice,
-            Name = Localizer["Dummy Choice"],
-            Description = Localizer["A dummy choice for testing."],
-            Type = SettingType.Choice,
-            DefaultValue = "A",
-            ChoiceOptions = new Dictionary<string, string>
-            {
-                { "A", "Option A" },
-                { "B", "Option B" }
-            }
-        },
-        new GlobalSettingDefinition
-        {
             Key = AlertCenterEnabled,
             Name = Localizer["AlertCenter Integration Enabled"],
             Description = Localizer["Automatically create, escalate, and update AlertCenter incidents for customer support tickets."],
@@ -147,7 +124,7 @@ public class SettingsMap
         {
             Key = AlertCenterPublicBaseUrl,
             Name = Localizer["License Server Public Base URL"],
-            Description = Localizer["Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents."],
+            Description = Localizer["Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents."],
             Type = SettingType.Text,
             DefaultValue = ""
         },

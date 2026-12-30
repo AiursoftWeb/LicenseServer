@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>ブランドのホームページへのリンク。</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>テスト用のダミー選択肢です。</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>テスト用のダミー番号です。</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter APIキー</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>送信者メールアドレスの横に表示される表示名。</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>ダミー選択</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>ダミー番号</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro 用に Paddle Billing（Merchant of Record）のチェックアウトと Webhook フルフィルメントを有効化します。</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>Paddle.js の公開クライアントサイドトークン（Sandbox では test_ で、Live では live_ で始まる）。</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>このライセンスサーバーの公開ベースURL（例: https://license.anduinos.com）。AlertCenterのインシデント内でチケットへの直接リンクを生成するために使用されます。</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>このライセンスサーバーの公開ベースURL（例: https://licenses.anduinos.com）。AlertCenterのインシデント内でチケットへの直接リンクを生成するために使用されます。</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTPメール配信を有効化</value>

@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>ब्रांड के होम पेज का लिंक</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>परीक्षण के लिए एक काल्पनिक विकल्प।</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>परीक्षण के लिए एक डमी संख्या।</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter API कुंजी</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>प्रेषक ईमेल पता के आगे दिखाया जाने वाला प्रदर्शित नाम।</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>डमी चयन</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>डमी नंबर</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro के लिए Paddle Billing (Merchant of Record) चेकआउट और वेबहुक पूर्ति सक्षम करें।</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>सार्वजनिक Paddle.js क्लाइंट-साइड टोकन (Sandbox में test_ से और Live में live_ से शुरू होता है).</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>इस लाइसेंस सर्वर का सार्वजनिक बेस URL (उदाहरण के लिए, https://license.anduinos.com) AlertCenter घटनाओं के अंदर प्रत्यक्ष टिकट लिंक बनाने के लिए उपयोग किया जाता है।</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>इस लाइसेंस सर्वर का सार्वजनिक बेस URL (उदाहरण के लिए, https://licenses.anduinos.com) AlertCenter घटनाओं के अंदर प्रत्यक्ष टिकट लिंक बनाने के लिए उपयोग किया जाता है।</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP ईमेल डिलीवरी सक्षम</value>

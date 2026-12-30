@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>Markanın ana sayfasına bağlantı</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Test amaçlı sahte bir seçenek.</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>Test amaçlı bir sahte sayı.</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter API Anahtarı</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>Gönderen e-posta adresinin yanında görünen görünen ad.</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>Test Seçeneği</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>Test Sayısı</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro için Paddle Billing (Merchant of Record) ödeme ve webhook yerine getirmeyi etkinleştirin.</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>Herkese açık Paddle.js istemci tarafı belirteci (Sandbox&apos;da test_ ile, Live&apos;da live_ ile başlar).</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>Bu Lisans Sunucusunun halka açık temel URL&apos;si (örn., https://license.anduinos.com), AlertCenter olayları içinde doğrudan bilet bağlantıları oluşturmak için kullanılır.</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>Bu Lisans Sunucusunun halka açık temel URL&apos;si (örn., https://licenses.anduinos.com), AlertCenter olayları içinde doğrudan bilet bağlantıları oluşturmak için kullanılır.</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP E-posta Teslimatı Etkin</value>

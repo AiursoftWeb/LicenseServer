@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>브랜드 홈페이지 링크</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>테스트용 더미 선택 항목입니다.</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>테스트용 가짜 번호입니다.</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter API 키</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>발신자 이메일 주소 옆에 표시되는 표시 이름.</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>임의 선택</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>임시 번호</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>AnduinOS 2 Pro에 대한 Paddle Billing(Merchant of Record) 체크아웃 및 웹훅 처리를 활성화합니다.</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>공개 Paddle.js 클라이언트 측 토큰 (Sandbox에서는 test_로, Live에서는 live_로 시작).</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>이 License Server의 공개 기본 URL(예: https://license.anduinos.com)로, AlertCenter 인시던트 내에서 티켓 직접 링크를 생성하는 데 사용됩니다.</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>이 License Server의 공개 기본 URL(예: https://licenses.anduinos.com)로, AlertCenter 인시던트 내에서 티켓 직접 링크를 생성하는 데 사용됩니다.</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>SMTP 이메일 전송 활성화</value>
