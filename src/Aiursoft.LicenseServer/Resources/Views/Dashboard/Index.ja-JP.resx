@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>最初のコンピューターへの準備完了</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>初回アクティベーションで開始</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>アクティベーション待ち</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Proライセンスを有効化すると自動的に開始されます。</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro に 1 年間付属。購入時に開始されます。</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>環境変数とデータベースバックエンド設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
@@ -340,4 +340,7 @@
     <value>台の空きデバイススロット</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>アカウント紐付けまたは初回アクティベーション時に開始されます。</value>
+  </data>
 </root>

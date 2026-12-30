@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>첫 번째 PC를 활성화하는 시점부터 1년이 시작됩니다.</value>
+      <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>계정 연동 또는 최초 활성화 시 시작됩니다.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
     <value>25개 표준 / 년</value>
@@ -297,8 +297,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>첫 번째 컴퓨터 준비 완료</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>첫 활성화 시 자동 시작</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>활성화 대기 중</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>이 브라우저에서 최근 미연결 게스트 주문이 발견되었습니다</value>

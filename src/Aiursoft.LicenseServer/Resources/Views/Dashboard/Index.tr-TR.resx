@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>İlk Bilgisayarınız İçin Hazır</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>İlk Etkinleştirmede Başlar</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Etkinleştirme Bekliyor</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Duyarlı Tasarım</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Yeni bir proje başlat</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Bir Pro lisansı etkinleştirdiğinizde otomatik olarak başlar.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro ile 1 yıl dahildir; satın alımla başlar.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Ortam değişkenleri ve veritabanı destekli ayarlar destekler, sorunsuz geçişler için otomatik olarak ortam değişkenlerine öncelik verilir.</value>
@@ -340,4 +340,7 @@
     <value>kullanılabilir cihaz yuvası</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Hesaba bağlandığında veya ilk etkinleştirmede başlar.</value>
+  </data>
 </root>

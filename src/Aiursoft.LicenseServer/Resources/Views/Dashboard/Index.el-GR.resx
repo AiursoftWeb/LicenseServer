@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Έτοιμο για τον πρώτο σας υπολογιστή</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Έτοιμο με την πρώτη ενεργοποίηση</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Εκκρεμεί ενεργοποίηση</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Προσαρμόσιμος Σχεδιασμός</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Ξεκινήστε ένα νέο έργο</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Ενεργοποιείται αυτόματα όταν ενεργοποιήσετε μια άδεια Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Περιλαμβάνεται 1 έτος με το Pro· ξεκινά από την αγορά.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
@@ -340,4 +340,7 @@
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Ξεκινά με τη σύνδεση ή την πρώτη ενεργοποίηση.</value>
+  </data>
 </root>

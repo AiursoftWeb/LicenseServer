@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Sẵn sàng cho máy tính đầu tiên của bạn</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Sẵn sàng khi kích hoạt lần đầu</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Chờ kích hoạt</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Thiết kế đáp ứng</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Bắt đầu một dự án mới</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Tự động bắt đầu khi bạn kích hoạt giấy phép Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Bao gồm 1 năm cùng Pro; bắt đầu từ khi mua.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Hỗ trợ cả biến môi trường và cài đặt dựa trên cơ sở dữ liệu, với ưu tiên tự động dành cho biến môi trường để ghi đè một cách liền mạch.</value>
@@ -340,4 +340,7 @@
     <value>lượt thiết bị khả dụng</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Bắt đầu khi liên kết tài khoản hoặc kích hoạt lần đầu.</value>
+  </data>
 </root>

@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>1 год начнётся с момента активации вашего первого ПК.</value>
+      <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Начинается при привязке или первой активации.</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
     <value>25 стандартных / год</value>
@@ -297,8 +297,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Готово к первому компьютеру</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Готово к первой активации</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Ожидает активации</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>В этом браузере найден недавний непривязанный гостевой заказ</value>

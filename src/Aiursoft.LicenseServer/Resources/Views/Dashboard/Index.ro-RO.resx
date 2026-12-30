@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Pregătit pentru primul dvs. computer</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Pregătit la prima activare</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>În așteptarea activării</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsiv</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Începeți un proiect nou</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Se activează automat când activați o licență Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 an inclus cu Pro; începe de la achiziție.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Suportă atât variabilele de mediu, cât și setările stocate în baza de date, cu prioritate automată acordată variabilelor de mediu pentru suprascrieri fără efort.</value>
@@ -340,4 +340,7 @@
     <value>sloturi de dispozitive disponibile</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Începe la asociere sau la prima activare.</value>
+  </data>
 </root>

@@ -222,8 +222,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Spremno za vaš prvi računar</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Spremno pri prvoj aktivaciji</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Čeka aktivaciju</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responzivni dizajn</value>
@@ -261,8 +261,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Pokreni novi projekt</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Pokreće se automatski kada aktivirate Pro licencu.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 godina uključena uz Pro; počinje kupnjom.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Podržava i varijable okruženja i postavke temeljene na bazi podataka, s automatskom prednošću za varijable okruženja radi besprijekornog preuzimanja.</value>
@@ -316,4 +316,7 @@
     <value>dostupnih slotova uređaja</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Počinje povezivanjem ili prvom aktivacijom.</value>
+  </data>
 </root>

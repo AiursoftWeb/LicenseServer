@@ -170,8 +170,8 @@
                             }
                             else
                             {
-                                <div class="fs-5 fw-semibold text-white mb-1">@Localizer["Ready on First Activation"]</div>
-                                <div class="small lp-benefits-metric-sub">@Localizer["Starts automatically when you activate your first PC."]</div>
+                                <div class="fs-5 fw-semibold text-white mb-1">@Localizer["Pending Activation"]</div>
+                                <div class="small lp-benefits-metric-sub">@Localizer["Starts upon binding or first activation."]</div>
                             }
                         </div>
                     </div>
@@ -417,8 +417,8 @@
                         }
                         else if (isProMember && !Model.SupportSummary.SupportExpiresAtUtc.HasValue)
                         {
-                            <div class="lp-benefit-note-title">@Localizer["Ready on First Activation"]</div>
-                            <div class="lp-benefit-note-text">@Localizer["Starts automatically when you activate your first PC."]</div>
+                            <div class="lp-benefit-note-title">@Localizer["Pending Activation"]</div>
+                            <div class="lp-benefit-note-text">@Localizer["Starts upon binding or first activation."]</div>
                         }
                         else
                         {

@@ -237,21 +237,23 @@ public class BenefitsControllerTests : TestBase
             await db.SaveChangesAsync();
         }
 
-        // /MyLicenses shows "Ready on First Activation" (not scary gray "Not Active"), Pro Benefits pill, and ISO download link
+        // /MyLicenses shows "Pending Activation" (not scary gray "Not Active"), Pro Benefits pill, and ISO download link
         var myLicensesResp = await Http.GetAsync("/MyLicenses");
         myLicensesResp.EnsureSuccessStatusCode();
         var myLicensesHtml = await myLicensesResp.Content.ReadAsStringAsync();
-        Assert.Contains("Ready on First Activation", myLicensesHtml);
+        Assert.Contains("Pending Activation", myLicensesHtml);
+        Assert.Contains("Starts upon binding or first activation.", myLicensesHtml);
         Assert.Contains("href=\"/Benefits\"", myLicensesHtml);
         Assert.Contains("Download AnduinOS 2 ISO", myLicensesHtml);
         Assert.Contains("Same ISO as free AnduinOS 2", myLicensesHtml);
         Assert.DoesNotContain(">Not Active<", myLicensesHtml);
 
-        // /Dashboard also shows "Ready on First Activation" instead of "Not Active"
+        // /Dashboard also shows "Pending Activation" instead of "Not Active"
         var dashResp = await Http.GetAsync("/Dashboard");
         dashResp.EnsureSuccessStatusCode();
         var dashHtml = await dashResp.Content.ReadAsStringAsync();
-        Assert.Contains("Ready on First Activation", dashHtml);
+        Assert.Contains("Pending Activation", dashHtml);
+        Assert.Contains("Starts upon binding or first activation.", dashHtml);
         Assert.DoesNotContain(">Not Active<", dashHtml);
 
         // /Benefits shows the same-ISO quick-start strip when 0 devices activated
