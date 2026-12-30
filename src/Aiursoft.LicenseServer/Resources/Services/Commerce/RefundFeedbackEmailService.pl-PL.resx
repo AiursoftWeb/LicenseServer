@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centrum licencji AnduinOS</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>Zatwierdzono</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>Pomóż nam ulepszyć AnduinOS (30 sekund, 100% anonimowo)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>Pomóż nam ulepszyć AnduinOS (30 sekund, bez logowania)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>Jeśli przycisk nie działa, otwórz ten link:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>Cofnięcie licencji kończy wyłącznie przyszłe oficjalne wsparcie i uprawnienia w portalu. Twój komputer, pliki osobiste i dyski szyfrowane LUKS nigdy nie zostaną zablokowane ani naruszone.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>Prześlij anonimową opinię</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>Podziel się opinią</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Regulamin</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>ID transakcji</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>Szczerze przepraszamy, że Twoje doświadczenie nie spełniło oczekiwań. Jeśli coś Cię sfrustrowało — aktywacja, konfiguracja konta, kompatybilność lub cokolwiek innego — będziemy wdzięczni za szczerą informację. Logowanie nie jest wymagane, a odpowiedź nigdy nie jest powiązana z zamówieniem ani adresem e-mail.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>Szczerze przepraszamy, że Twoje doświadczenie nie spełniło oczekiwań. Jeśli coś Cię sfrustrowało — aktywacja, konfiguracja konta, zgodność lub cokolwiek innego — będziemy bardzo wdzięczni za bezpośrednią informację. Logowanie nie jest wymagane, a skontaktujemy się z Tobą tylko wtedy, gdy podasz adres e-mail.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>Przykro nam, że odchodzisz</value>

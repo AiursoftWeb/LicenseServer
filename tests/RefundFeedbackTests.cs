@@ -140,7 +140,9 @@ public class RefundFeedbackTests : TestBase
         Assert.AreEqual("zh-CN", zh.CultureName);
         Assert.AreEqual("AnduinOS 许可中心", zh.FromDisplayName);
         Assert.Contains("您的本地文件与加密磁盘完全不受影响", zh.HtmlBody);
-        Assert.Contains("提交匿名反馈", zh.HtmlBody);
+        Assert.Contains("提交反馈", zh.HtmlBody);
+        Assert.DoesNotContain("100% 匿名", zh.HtmlBody);
+        Assert.DoesNotContain("100% anonymous", fr.HtmlBody, StringComparison.OrdinalIgnoreCase);
 
         var ar = RefundFeedbackEmailService.BuildRefundApologyEmail(
             MakeOrder("ar-SA"), 3480, token, "https://licenses.anduinos.com", localizer, "AnduinOS License Center", approvedAt);
@@ -252,7 +254,7 @@ public class RefundFeedbackTests : TestBase
         Assert.AreEqual(RefundFeedbackSubmitCode.EmptyFeedback, emptySubmit.Code);
         Assert.AreEqual(RefundFeedbackTokenStatus.Valid, (await feedbackService.InspectTokenAsync(rawToken)).Status);
 
-        // Valid anonymous submission consumes token and saves physically anonymous feedback row
+        // Valid submission consumes token and saves feedback row without order/user PII columns
         var submit = await feedbackService.SubmitFeedbackAsync(
             rawToken,
             ["account_or_portal", "support_hard_to_find"],

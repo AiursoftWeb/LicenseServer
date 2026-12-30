@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>Centrul de licențe AnduinOS</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>Aprobat</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>Ajutați-ne să îmbunătățim AnduinOS (30 de secunde, 100% anonim)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>Ajută-ne să îmbunătățim AnduinOS (30 de secunde, fără autentificare)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>Dacă butonul nu funcționează, deschideți acest link:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>Revocarea unei licențe încetează doar suportul oficial viitor și beneficiile din portal. Computerul dumneavoastră, fișierele personale și unitățile criptate cu LUKS nu vor fi niciodată blocate sau afectate.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>Trimiteți feedback anonim</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>Trimite feedback</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Termeni</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>ID tranzacție</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>Ne pare sincer rău că experiența dumneavoastră nu a fost la înălțimea așteptărilor. Dacă ceva v-a frustrat — activarea, configurarea contului, compatibilitatea sau altceva — am aprecia foarte mult să aflăm direct. Nu este necesară autentificarea, iar răspunsul nu este asociat niciodată comenzii sau adresei de e-mail.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>Ne pare sincer rău că experiența ta nu a fost la înălțimea așteptărilor. Dacă ceva te-a nemulțumit — activarea, configurarea contului, compatibilitatea sau orice altceva — ne-ar ajuta mult să aflăm direct. Nu este necesară autentificarea și te vom contacta doar dacă alegi să lași un e-mail.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>Ne pare rău să vă vedem plecând</value>

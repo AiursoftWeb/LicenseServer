@@ -3,8 +3,8 @@ using System.ComponentModel.DataAnnotations;
 namespace Aiursoft.LicenseServer.Entities;
 
 /// <summary>
-/// Physically anonymous post-refund feedback submitted through a single-use refund link.
-/// By design, this table intentionally stores NO OrderId, NO UserId, NO billing email, and NO IP address.
+/// Post-refund feedback submitted through a single-use refund link.
+/// This table stores feedback without order ID, user ID, billing email, or IP address fields.
 /// </summary>
 public class RefundFeedback
 {

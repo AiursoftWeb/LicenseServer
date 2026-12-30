@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS 라이선스 센터</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>승인 일시</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>AnduinOS 개선에 도움을 주세요 (30초, 100% 익명)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>AnduinOS 개선을 도와주세요 (30초, 로그인 불필요)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>버튼이 작동하지 않으면 다음 링크를 열어주세요:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>라이선스 취소는 향후 공식 지원 및 포털 혜택만 종료합니다. 컴퓨터, 개인 파일 및 LUKS 암호화 드라이브는 절대 잠기거나 영향을 받지 않습니다.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>익명 피드백 남기기</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>피드백 남기기</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>이용약관</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>거래 ID</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>기대에 미치지 못한 경험을 드려 진심으로 죄송합니다. 정품 인증, 계정 등록, 호환성 등 불편했던 점이 있다면 솔직하게 들려주시면 큰 도움이 됩니다. 로그인이 필요 없으며, 응답은 주문이나 이메일과 절대 연결되지 않습니다.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>기대에 미치지 못한 경험을 드려 진심으로 죄송합니다. 인증, 계정 설정, 호환성 등 불편했던 점이 있다면 직접 들려주시면 큰 도움이 됩니다. 로그인은 필요하지 않으며, 이메일을 남겨주신 경우에만 연락드립니다.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>떠나시게 되어 아쉽습니다</value>

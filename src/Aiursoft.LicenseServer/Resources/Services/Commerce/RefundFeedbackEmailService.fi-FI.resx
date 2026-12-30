@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS-lisenssikeskus</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>Hyväksytty</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>Auta meitä parantamaan AnduinOS:ää (30 sekuntia, 100 % anonyymi)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>Auta meitä parantamaan AnduinOS:ia (30 sekuntia, ei kirjautumista)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>Jos painike ei toimi, avaa tämä linkki:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>Lisenssin peruuttaminen päättää vain tulevan virallisen tuen ja portaalioikeudet. Tietokonettasi, henkilökohtaisia tiedostojasi tai LUKS-salattuja levyjäsi ei koskaan lukita tai häiritä.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>Anna anonyymiä palautetta</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>Anna palautetta</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Käyttöehdot</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>Tapahtumatunnus</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>Olemme vilpittömästi pahoillamme, ettei kokemuksesi vastannut odotuksia. Jos jokin turhautti sinua — aktivointi, tilin luonti, yhteensopivuus tai muu — arvostamme suuresti suoraa palautettasi. Kirjautumista ei tarvita, eikä vastaustasi koskaan yhdistetä tilaukseesi tai sähköpostiisi.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>Olemme vilpittömästi pahoillamme, että kokemuksesi ei vastannut odotuksiasi. Jos jokin turhautti sinua — aktivointi, tilin luonti, yhteensopivuus tai jokin muu — arvostaisimme suuresti suoraa palautetta. Kirjautumista ei tarvita, ja otamme yhteyttä vain, jos jätät sähköpostiosoitteen.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>Harmi nähdä sinun lähtevän</value>

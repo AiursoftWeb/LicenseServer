@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Complet opțional)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Opțional — selectați tot ce se aplică)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% anonim · Fără autentificare</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Înregistrarea contului sau portalul de licențe a fost confuz</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Doar testare / nu mai am nevoie</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Lăsați gol pentru a rămâne 100% anonim. Completați doar dacă doriți ca echipa noastră să vă contacteze.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Lasă acest câmp gol dacă nu ai nevoie de răspuns. Completează-l doar dacă dorești să te contacteze echipa noastră.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Nu este necesară autentificarea și vom răspunde doar dacă lași o adresă de e-mail de contact mai jos. Spune-ne deschis ce nu a funcționat ca să putem remedia.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Trimitere unică · Fără mesaje promoționale</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Deschideți un tichet de facturare și cont</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Feedback opțional · Fără autentificare</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Altele</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Înapoi la AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Trimiteți feedback anonim</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Trimite feedback</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Spuneți-ne ce v-a frustrat sau ce putem îmbunătăți</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Ce v-a determinat să solicitați rambursarea?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Răspunsul dumneavoastră anonim a fost trimis direct echipei de inginerie AnduinOS. Fiecare observație sinceră ne ajută să facem AnduinOS mai fluid și mai fiabil.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Răspunsul dumneavoastră este complet anonim și nu este asociat niciodată comenzii, contului sau e-mailului de facturare. Spuneți-ne clar ce nu a mers pentru a putea repara.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Feedback-ul tău a fost trimis direct echipei de inginerie AnduinOS. Fiecare observație sinceră ne ajută să facem AnduinOS mai fluid și mai fiabil.</value>
   </data>
 
 </root>

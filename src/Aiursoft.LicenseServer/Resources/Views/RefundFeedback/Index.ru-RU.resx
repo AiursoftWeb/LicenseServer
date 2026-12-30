@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Полностью необязательно)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Необязательно — выберите подходящие варианты)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% анонимно · Без входа в аккаунт</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Регистрация аккаунта или портал лицензий показались запутанными</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Просто пробовал / больше не нужно</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Оставьте поле пустым, чтобы сохранить 100% анонимность. Заполняйте только если хотите, чтобы наша команда связалась с вами.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Оставьте поле пустым, если вам не нужен ответ. Заполняйте его только в том случае, если хотите, чтобы наша команда связалась с вами.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Вход в аккаунт не требуется, и мы ответим только в том случае, если вы оставите контактный email ниже. Расскажите прямо, что пошло не так, чтобы мы могли это исправить.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Разовая отправка · Без рекламных писем</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Открыть обращение по оплате и аккаунту</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Необязательный отзыв · Вход не требуется</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Другое</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Вернуться в AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Отправить анонимный отзыв</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Отправить отзыв</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Расскажите, что вас расстроило или что мы можем улучшить</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Что побудило вас запросить возврат?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Ваш анонимный отзыв отправлен напрямую команде разработки AnduinOS. Каждое откровенное замечание помогает нам делать AnduinOS удобнее и надёжнее.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Ваш ответ полностью анонимен и никогда не связывается с заказом, аккаунтом или почтой оплаты. Напишите прямо, что пошло не так, чтобы мы могли это исправить.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Ваш отзыв отправлен напрямую команде разработки AnduinOS. Каждое честное замечание помогает нам делать AnduinOS удобнее и надёжнее.</value>
   </data>
 
 </root>

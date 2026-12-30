@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>（完全選填）</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>（選填，可多選）</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% 匿名 · 無需登入</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>帳戶註冊或授權中心流程令人困惑</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>僅作試用 / 暫時不再需要</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>留空即可保持 100% 匿名；僅在您希望團隊回覆聯絡時填寫。</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>如無需回覆請留空。僅在您希望我們團隊主動聯絡跟進時才填寫。</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>無需登入，我們只會在您於下方留下聯絡電郵時回覆您。請坦誠告訴我們哪裏出現問題，以便我們盡快改善。</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>僅限提交一次 · 絕無推廣打擾</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>提交帳單與帳號工單</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>自願意見回饋 · 無需登入</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>其他原因</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>返回 AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>提交匿名意見</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>提交意見回饋</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>請告訴我們哪些地方令您不滿意，或我們可以如何改進</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>是甚麼原因促使您申請退款？</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>您的匿名回覆已直接送達 AnduinOS 工程團隊。每一項坦誠的建議都有助我們令系統更流暢、更可靠。</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>此意見完全匿名，絕不會與您的訂單編號、帳戶或付款電郵關聯。請直接告知問題所在，方便我們及時修正。</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>您的意見回饋已直接送達 AnduinOS 工程團隊。每一則坦誠意見都能幫助我們令 AnduinOS 更流暢可靠。</value>
   </data>
 
 </root>

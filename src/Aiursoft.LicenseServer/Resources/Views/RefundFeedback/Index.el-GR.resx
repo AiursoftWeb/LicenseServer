@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Εντελώς προαιρετικό)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Προαιρετικό — επιλέξτε όσα ισχύουν)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% ανώνυμο · Χωρίς σύνδεση</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Η εγγραφή λογαριασμού ή η πύλη αδειών ήταν μπερδεμένη</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Απλή δοκιμή / δεν το χρειάζομαι πλέον</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Αφήστε το κενό για να παραμείνετε 100% ανώνυμοι. Συμπληρώστε το μόνο αν θέλετε να επικοινωνήσει η ομάδα μας μαζί σας.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Αφήστε το κενό αν δεν χρειάζεστε απάντηση. Συμπληρώστε το μόνο αν θέλετε να επικοινωνήσει μαζί σας η ομάδα μας.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Δεν απαιτείται σύνδεση και θα απαντήσουμε μόνο εάν αφήσετε ένα email επικοινωνίας παρακάτω. Πείτε μας ανοιχτά τι πήγε στραβά ώστε να το διορθώσουμε.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Μία υποβολή · Χωρίς προωθητικές επικοινωνίες</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Άνοιγμα αιτήματος χρέωσης &amp; λογαριασμού</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Προαιρετικά σχόλια · Δεν απαιτείται σύνδεση</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Άλλο</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Επιστροφή στο AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Υποβολή ανώνυμων σχολίων</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Υποβολή σχολίων</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Πείτε μας τι σας ενόχλησε ή τι μπορούμε να βελτιώσουμε</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Τι σας οδήγησε να ζητήσετε επιστροφή χρημάτων;</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Η ανώνυμη απάντησή σας στάλθηκε απευθείας στην ομάδα μηχανικών του AnduinOS. Κάθε ειλικρινές σχόλιο μας βοηθά να κάνουμε το AnduinOS πιο ομαλό και αξιόπιστο.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Η απάντησή σας είναι εντελώς ανώνυμη και δεν συνδέεται ποτέ με την παραγγελία, τον λογαριασμό ή το email χρέωσης. Πείτε μας ξεκάθαρα τι πήγε στραβά για να το διορθώσουμε.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Τα σχόλιά σας στάλθηκαν απευθείας στην ομάδα μηχανικών του AnduinOS. Κάθε ειλικρινής σημείωση μας βοηθά να κάνουμε το AnduinOS πιο ομαλό και αξιόπιστο.</value>
   </data>
 
 </root>

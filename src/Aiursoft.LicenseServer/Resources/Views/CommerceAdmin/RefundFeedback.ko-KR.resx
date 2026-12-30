@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(작성된 코멘트 없음 — 사유 태그만 선택됨.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>정품 인증 또는 설치 문제</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>익명 환불 피드백</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>결제 및 주문으로 돌아가기</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>기타</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>실제 전액 환불 후 고객이 제출한 물리적 익명 피드백입니다. 주문 ID, 사용자 ID 또는 결제 이메일은 저장되지 않습니다.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>실서비스 전액 환불 후 고객이 제출한 환불 후 피드백입니다. 이 테이블에는 주문 ID, 사용자 ID 또는 결제 이메일이 저장되지 않습니다.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>환불 피드백</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>회신 요청</value>

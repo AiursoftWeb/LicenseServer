@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Helt valfritt)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Valfritt — välj allt som passar)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anonymt · Ingen inloggning krävs</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Kontoregistreringen eller licensportalen var förvirrande</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Testade bara / behövs inte längre</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Lämna tomt för att förbli 100 % anonym. Fyll bara i om du vill att vårt team kontaktar dig.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Lämna fältet tomt om du inte behöver något svar. Fyll bara i det om du vill att vårt team ska höra av sig.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Ingen inloggning krävs och vi svarar bara om du anger en kontakt-e-post nedan. Berätta rakt ut vad som gick fel så att vi kan åtgärda det.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Engångsinlämning · Inga reklamutskick</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Öppna ett ärende för fakturering och konto</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Valfri feedback · Ingen inloggning krävs</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Annat</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Tillbaka till AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Skicka anonym feedback</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Skicka feedback</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Berätta vad som frustrerade dig eller vad vi kan göra bättre</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Vad fick dig att begära återbetalning?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Ditt anonyma svar har skickats direkt till AnduinOS-teamet. Varje uppriktig kommentar hjälper oss att göra AnduinOS smidigare och mer pålitligt.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Ditt svar är helt anonymt och kopplas aldrig till din beställning, ditt konto eller din faktureringsmejl. Berätta rakt ut vad som gick fel så att vi kan åtgärda det.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Din feedback har skickats direkt till AnduinOS-utvecklingsteamet. Varje ärlig kommentar hjälper oss att göra AnduinOS smidigare och mer pålitligt.</value>
   </data>
 
 </root>

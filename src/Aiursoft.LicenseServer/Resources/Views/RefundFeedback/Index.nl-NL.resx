@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Volledig optioneel)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Optioneel — selecteer alles wat van toepassing is)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% anoniem · Geen aanmelding vereist</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Accountregistratie of licentieportaal was verwarrend</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Alleen testen / niet meer nodig</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Laat dit leeg om 100% anoniem te blijven. Vul dit alleen in als u wilt dat ons team contact met u opneemt.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Laat dit leeg als je geen reactie nodig hebt. Vul het alleen in als je wilt dat ons team contact met je opneemt.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Aanmelden is niet vereist en we reageren alleen als je hieronder een contact-e-mailadres achterlaat. Vertel ons eerlijk wat er misging zodat we het kunnen oplossen.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Eenmalige inzending · Geen commerciële opvolging</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Open een facturatie- en accountticket</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Optionele feedback · Geen aanmelding vereist</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Anders</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Terug naar AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Anonieme feedback verzenden</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Feedback versturen</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Vertel ons wat u frustreerde of wat we beter kunnen doen</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Waarom heeft u besloten een terugbetaling aan te vragen?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Uw anonieme reactie is rechtstreeks naar het AnduinOS-ontwikkelteam gestuurd. Elke eerlijke opmerking helpt ons AnduinOS soepeler en betrouwbaarder te maken.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Uw reactie is volledig anoniem en wordt nooit gekoppeld aan uw bestelling, account of facturatie-e-mail. Vertel ons rechtuit wat er misging zodat we het kunnen oplossen.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Je feedback is rechtstreeks naar het AnduinOS-engineeringteam gestuurd. Elke eerlijke opmerking helpt ons om AnduinOS soepeler en betrouwbaarder te maken.</value>
   </data>
 
 </root>

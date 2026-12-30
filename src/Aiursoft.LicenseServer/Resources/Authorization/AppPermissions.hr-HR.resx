@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Add New Roles" xml:space="preserve">
+  <data name="Add New Roles" xml:space="preserve">
     <value>Dodaj nove uloge</value>
   </data>
   <data name="Add New Users" xml:space="preserve">
@@ -57,8 +57,8 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
   </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>Omogućuje pregled povijesnih anonimnih povratnih informacija koje su korisnici poslali nakon povrata novca.</value>
+  <data name="Allows viewing historical post-refund feedback submitted by customers." xml:space="preserve">
+    <value>Omogućuje pregled povijesnih povratnih informacija kupaca nakon povrata sredstava.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Omogućuje pregled informacija i postavki na razini sustava.</value>

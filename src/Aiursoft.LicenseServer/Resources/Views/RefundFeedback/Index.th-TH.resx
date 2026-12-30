@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(ไม่บังคับเลย)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(ไม่บังคับ — เลือกได้มากกว่าหนึ่งข้อ)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>ไม่ระบุตัวตน 100% · ไม่ต้องลงชื่อเข้าใช้</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>การสมัครบัญชีหรือพอร์ทัลใบอนุญาตใช้งานสับสน</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>เพียงแค่ทดลอง / ไม่จำเป็นต้องใช้แล้ว</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>เว้นว่างไว้เพื่อไม่ระบุตัวตน 100% กรอกเฉพาะกรณีที่คุณต้องการให้ทีมงานติดต่อกลับ</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>เว้นว่างไว้หากคุณไม่ต้องการคำตอบ กรอกเฉพาะเมื่อคุณต้องการให้ทีมงานติดต่อกลับ</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>ไม่จำเป็นต้องลงชื่อเข้าใช้ และเราจะตอบกลับเฉพาะเมื่อคุณกรอกอีเมลติดต่อด้านล่างเท่านั้น โปรดบอกเราอย่างตรงไปตรงมาว่ามีปัญหาใดเพื่อที่เราจะได้แก้ไข</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>ส่งได้ครั้งเดียว · ไม่มีการติดต่อเพื่อโฆษณา</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>เปิดคำขอการชำระเงินและบัญชี</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>ข้อเสนอแนะเพิ่มเติม · ไม่ต้องลงชื่อเข้าใช้</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>อื่นๆ</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>กลับไปที่ AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>ส่งข้อเสนอแนะแบบไม่ระบุตัวตน</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>ส่งข้อเสนอแนะ</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>บอกเราว่าอะไรทำให้คุณไม่พอใจหรือเราควรปรับปรุงอะไร</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>อะไรทำให้คุณตัดสินใจขอคืนเงิน?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>คำตอบแบบไม่ระบุตัวตนของคุณถูกส่งตรงไปยังทีมวิศวกร AnduinOS แล้ว ทุกความคิดเห็นที่จริงใจช่วยให้เราพัฒนา AnduinOS ให้ลื่นไหลและเชื่อถือได้ยิ่งขึ้น</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>คำตอบของคุณไม่ระบุตัวตนอย่างสมบูรณ์และไม่เชื่อมโยงกับคำสั่งซื้อ บัญชี หรืออีเมลการเรียกเก็บเงินของคุณ บอกเราตรงๆ ได้เลยว่าเกิดปัญหาอะไรเพื่อให้เราแก้ไข</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>ข้อเสนอแนะของคุณถูกส่งตรงไปยังทีมวิศวกรรมของ AnduinOS แล้ว ทุกความเห็นที่ตรงไปตรงมาช่วยให้เราพัฒนา AnduinOS ให้ลื่นไหลและเชื่อถือได้ยิ่งขึ้น</value>
   </data>
 
 </root>

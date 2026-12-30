@@ -203,9 +203,9 @@ public class RefundFeedbackEmailService(
         var approvedLabel = loc["Approved"].Value;
         var dataSafeTitle = loc["Your local files and encrypted disks remain untouched"].Value;
         var dataSafeBody = loc["Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted."].Value;
-        var feedbackTitle = loc["Help us improve AnduinOS (30 seconds, 100% anonymous)"].Value;
-        var feedbackBody = loc["We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email."].Value;
-        var ctaLabel = loc["Share Anonymous Feedback"].Value;
+        var feedbackTitle = loc["Help us improve AnduinOS (30 seconds, no sign-in required)"].Value;
+        var feedbackBody = loc["We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email."].Value;
+        var ctaLabel = loc["Share Feedback"].Value;
         var linkValidityNote = loc["One-time private link · valid for 30 days · no promotional follow-ups."].Value;
         var fallbackIntro = loc["If the button does not work, open this link:"].Value;
         var refundProcessedBy = loc["Refund processed by"].Value;

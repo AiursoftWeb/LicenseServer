@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Fără comentariu scris — doar etichete de motiv.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Problemă de activare sau instalare</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Feedback anonim după rambursare</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Înapoi la Comerț și comenzi</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Altele</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Feedback fizic anonim trimis de clienți după o rambursare integrală Live. Aici nu se stochează ID-uri de comandă, ID-uri de utilizator sau e-mailuri de facturare.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Feedback trimis de clienți după o rambursare completă în producție. În acest tabel nu sunt stocate ID-uri de comandă, ID-uri de utilizator sau adrese de e-mail de facturare.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Feedback rambursări</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Au cerut contact</value>

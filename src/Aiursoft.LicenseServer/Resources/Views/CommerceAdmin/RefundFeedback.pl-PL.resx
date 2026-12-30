@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Brak komentarza tekstowego — tylko wybrane powody.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Problem z aktywacją lub instalacją</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Anonimowe opinie po zwrotach</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Powrót do Płatności i zamówień</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Inne</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Fizycznie anonimowe opinie klientów po pełnym zwrocie Live. Nie są tu zapisywane identyfikatory zamówień, użytkowników ani adresy e-mail rozliczeń.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Opinie przesłane przez klientów po pełnym zwrocie środków w środowisku produkcyjnym. W tej tabeli nie są zapisywane identyfikatory zamówień, użytkowników ani adresy e-mail do rozliczeń.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Opinie po zwrotach</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Prośba o kontakt</value>

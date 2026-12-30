@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(완전 선택 사항)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(선택 사항 — 해당하는 항목 모두 선택)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% 익명 · 로그인 불필요</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>계정 등록 또는 라이선스 포털이 혼란스러움</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>단순 테스트 / 더 이상 필요 없음</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>100% 익명을 유지하려면 비워 두세요. 팀의 회신을 원하시는 경우에만 입력해 주세요.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>답변이 필요하지 않다면 비워 두세요. 팀의 회신을 원하시는 경우에만 입력해 주세요.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>로그인이 필요하지 않으며, 아래에 연락처 이메일을 남기신 경우에만 답변드립니다. 문제를 해결할 수 있도록 불편했던 점을 솔직하게 알려주세요.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>1회 제출 · 홍보성 연락 없음</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>결제 및 계정 티켓 열기</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>선택 피드백 · 로그인 불필요</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>기타</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>AnduinOS로 돌아가기</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>익명 피드백 제출</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>피드백 제출</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>불편했던 점이나 개선할 부분을 알려주세요</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>환불을 요청하게 된 이유가 무엇인가요?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>익명 응답이 AnduinOS 엔지니어링 팀에 직접 전달되었습니다. 솔직한 의견 하나하나가 AnduinOS를 더욱 매끄럽고 안정적으로 만드는 데 도움이 됩니다.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>응답은 완전히 익명으로 처리되며 주문, 계정 또는 결제 이메일과 절대 연결되지 않습니다. 개선할 수 있도록 불편했던 점을 솔직히 알려주세요.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>피드백이 AnduinOS 엔지니어링 팀에 직접 전달되었습니다. 모든 솔직한 의견은 AnduinOS를 더욱 매끄럽고 안정적으로 만드는 데 큰 도움이 됩니다.</value>
   </data>
 
 </root>

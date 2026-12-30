@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Totalmente opcional)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Opcional — selecione tudo o que se aplicar)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% anónimo · Sem início de sessão</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>O registo de conta ou o portal de licenças era confuso</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Apenas a testar / já não preciso</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Deixe em branco para permanecer 100% anónimo. Preencha apenas se pretender que a nossa equipa o contacte.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Deixe em branco se não precisar de resposta. Preencha apenas se pretender que a nossa equipa entre em contacto consigo.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Não é necessário iniciar sessão e só responderemos se deixar um e-mail de contacto abaixo. Diga-nos francamente o que correu mal para que possamos corrigir.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Submissão única · Sem contactos promocionais</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Abrir pedido de faturação e conta</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Feedback opcional · Sem início de sessão</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Outro</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Voltar ao AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Submeter opinião anónima</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Enviar feedback</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Diga-nos o que o frustrou ou o que podemos melhorar</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>O que o levou a pedir o reembolso?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>A sua resposta anónima foi enviada diretamente à equipa de engenharia do AnduinOS. Cada nota sincera ajuda-nos a tornar o AnduinOS mais fluido e fiável.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>A sua resposta é totalmente anónima e nunca é associada à sua encomenda, conta ou e-mail de faturação. Diga-nos claramente o que correu mal para podermos corrigir.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>O seu feedback foi enviado diretamente para a equipa de engenharia do AnduinOS. Cada nota sincera ajuda-nos a tornar o AnduinOS mais fluido e fiável.</value>
   </data>
 
 </root>

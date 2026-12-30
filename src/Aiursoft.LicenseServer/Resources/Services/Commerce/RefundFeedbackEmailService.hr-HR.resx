@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS centar za licence</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>Odobreno</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>Pomozite nam poboljšati AnduinOS (30 sekundi, 100 % anonimno)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>Pomozite nam poboljšati AnduinOS (30 sekundi, bez prijave)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>Ako gumb ne radi, otvorite ovu poveznicu:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>Opoziv licence završava samo buduću službenu podršku i prava na portalu. Vaše računalo, osobne datoteke i svi LUKS šifrirani diskovi nikada neće biti zaključani ni ometeni.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>Pošalji anonimnu povratnu informaciju</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>Podijeli povratne informacije</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Uvjeti</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>ID transakcije</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>Iskreno nam je žao što vaše iskustvo nije ispunilo očekivanja. Ako vas je nešto frustriralo — aktivacija, postavljanje računa, kompatibilnost ili bilo što drugo — vrlo bismo cijenili da nam to izravno kažete. Prijava nije potrebna, a vaš odgovor nikada se ne povezuje s vašom narudžbom ili e-poštom.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>Iskreno nam je žao što vaše iskustvo nije ispunilo očekivanja. Ako vas je nešto frustriralo — aktivacija, postavljanje računa, kompatibilnost ili bilo što drugo — jako bismo cijenili da to čujemo izravno. Prijava nije potrebna, a javit ćemo vam se samo ako odlučite ostaviti e-poštu.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>Žao nam je što odlazite</value>

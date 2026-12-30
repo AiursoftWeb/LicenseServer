@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Hoàn toàn không bắt buộc)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Tùy chọn — chọn mọi mục phù hợp)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>Ẩn danh 100% · Không cần đăng nhập</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Đăng ký tài khoản hoặc cổng giấy phép khó hiểu</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Chỉ dùng thử / không còn nhu cầu</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Để trống để giữ ẩn danh 100%. Chỉ điền nếu bạn muốn đội ngũ của chúng tôi liên hệ lại.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Hãy để trống nếu bạn không cần phản hồi. Chỉ điền nếu bạn muốn đội ngũ của chúng tôi liên hệ lại.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Không cần đăng nhập và chúng tôi chỉ phản hồi nếu bạn để lại email liên hệ bên dưới. Hãy cho chúng tôi biết thẳng thắn điều gì chưa ổn để chúng tôi khắc phục.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Gửi một lần · Không liên hệ quảng cáo</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Mở phiếu Thanh toán &amp; Tài khoản</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Phản hồi tùy chọn · Không cần đăng nhập</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Khác</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Quay lại AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Gửi phản hồi ẩn danh</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Gửi phản hồi</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Cho chúng tôi biết điều gì khiến bạn khó chịu hoặc điều chúng tôi cần cải thiện</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Điều gì khiến bạn quyết định yêu cầu hoàn tiền?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Phản hồi ẩn danh của bạn đã được gửi thẳng tới đội ngũ kỹ thuật AnduinOS. Mọi góp ý thẳng thắn đều giúp chúng tôi hoàn thiện AnduinOS mượt mà và đáng tin cậy hơn.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Phản hồi của bạn hoàn toàn ẩn danh và không bao giờ gắn với đơn hàng, tài khoản hay email thanh toán. Hãy cho chúng tôi biết rõ vấn đề để khắc phục.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Phản hồi của bạn đã được gửi trực tiếp tới đội ngũ kỹ sư AnduinOS. Mỗi góp ý thẳng thắn đều giúp chúng tôi làm cho AnduinOS mượt mà và đáng tin cậy hơn.</value>
   </data>
 
 </root>

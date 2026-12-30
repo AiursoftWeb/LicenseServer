@@ -82,7 +82,7 @@ public class RefundFeedbackController(
         {
             RefundFeedbackSubmitCode.EmptyFeedback => localizer["Please select at least one reason or write a brief comment before submitting."].Value,
             RefundFeedbackSubmitCode.CommentTooLong => localizer["Your feedback cannot exceed 5,000 characters."].Value,
-            RefundFeedbackSubmitCode.InvalidContactEmail => localizer["Please enter a valid email address, or leave the contact field blank to stay completely anonymous."].Value,
+            RefundFeedbackSubmitCode.InvalidContactEmail => localizer["Please enter a valid email address, or leave the contact field blank if you do not need a reply."].Value,
             RefundFeedbackSubmitCode.ContactEmailTooLong => localizer["Contact email address is too long."].Value,
             _ => null
         };

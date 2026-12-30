@@ -7,7 +7,7 @@ public class IndexViewModel : UiStackLayoutViewModel
 {
     public IndexViewModel()
     {
-        PageTitle = "Anonymous Refund Feedback";
+        PageTitle = "Refund Feedback";
     }
 
     public string Token { get; set; } = string.Empty;
