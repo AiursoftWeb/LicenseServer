@@ -102,7 +102,7 @@
                         ? Model.ExpiredDevicesCount * 100.0 / Model.TotalUniqueDevices
                         : 0.0;
                 }
-                <div class="small text-muted">@expiredPct.ToString("F1", CultureInfo.InvariantCulture)% @Localizer["of unique devices"]</div>
+                <div class="small text-muted">@Localizer["{0}% of unique devices", expiredPct.ToString("F1", CultureInfo.InvariantCulture)]</div>
             </div>
         </div>
     </div>

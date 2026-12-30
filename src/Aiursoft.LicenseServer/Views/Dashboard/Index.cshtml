@@ -215,7 +215,7 @@
                                 {
                                     <div class="d-flex align-items-center gap-2">
                                         <h2 class="mb-0 fw-semibold text-success">@Localizer["Active"]</h2>
-                                        <span class="badge bg-success-subtle text-success">@remainingDays @Localizer["days left"]</span>
+                                        <span class="badge bg-success-subtle text-success">@Localizer["{0} days left", remainingDays]</span>
                                     </div>
                                 }
                                 else if (Model.SupportSummary.SupportExpiresAtUtc.HasValue)
