@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Pronto para o Seu Primeiro Computador</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Pronto na primeira ativação</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>A aguardar ativação</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsivo</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Iniciar um novo projeto</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Inicia automaticamente quando ativar uma licença Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 ano incluído no Pro; começa na compra.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Suporta variáveis de ambiente e definições armazenadas em base de dados, com prioridade automática atribuída às variáveis de ambiente para substituições sem problemas.</value>
@@ -340,4 +340,7 @@
     <value>slots de dispositivos disponíveis</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Começa na associação ou na primeira ativação.</value>
+  </data>
 </root>

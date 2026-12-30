@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Siap untuk Komputer Pertama Anda</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Siap saat Aktivasi Pertama</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Menunggu Aktivasi</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Desain Responsif</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Mulai proyek baru</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Mulai secara otomatis saat Anda mengaktifkan lisensi Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 tahun termasuk dalam Pro; dimulai saat pembelian.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Mendukung variabel lingkungan dan pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
@@ -340,4 +340,7 @@
     <value>slot perangkat tersedia</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Dimulai saat penautan atau aktivasi pertama.</value>
+  </data>
 </root>

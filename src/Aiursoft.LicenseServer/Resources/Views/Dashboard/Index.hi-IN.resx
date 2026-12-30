@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>आपके पहले कंप्यूटर के लिए तैयार</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>प्रथम सक्रियण पर प्रारंभ</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>सक्रियण लंबित</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>उत्तरदायी डिज़ाइन</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>नया प्रोजेक्ट शुरू करें</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>जब आप Pro लाइसेंस सक्रिय करते हैं, तो यह स्वतः प्रारंभ होता है।</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro के साथ 1 वर्ष शामिल; खरीद से शुरू होता है।</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>पर्यावरण चर के साथ-साथ डेटाबेस-आधारित सेटिंग्स का समर्थन करता है, जहां पर्यावरण चर को बिना किसी दिक्कत के ओवरराइड करने के लिए स्वचालित प्राथमिकता दी जाती है।</value>
@@ -340,4 +340,7 @@
     <value>उपकरण स्लॉट उपलब्ध</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>खाते से लिंक करने या पहले सक्रियण पर शुरू होता है।</value>
+  </data>
 </root>

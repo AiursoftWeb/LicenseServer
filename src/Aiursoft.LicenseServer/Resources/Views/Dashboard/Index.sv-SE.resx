@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Klar för din första dator</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Redo vid första aktiveringen</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Väntar på aktivering</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsiv design</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Starta ett nytt projekt</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Startar automatiskt när du aktiverar en Pro-licens.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 år ingår med Pro; börjar vid köp.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Stöder både miljövariabler och inställningar som lagras i databasen, med automatisk prioritet till miljövariabler för smidiga åsidosättningar.</value>
@@ -340,4 +340,7 @@
     <value>enhetsplatser tillgängliga</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Börjar vid koppling eller första aktivering.</value>
+  </data>
 </root>

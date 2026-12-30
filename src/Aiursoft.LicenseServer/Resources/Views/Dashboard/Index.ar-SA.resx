@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>جاهز لأول حاسوب لديك</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>جاهز عند أول تفعيل</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>بانتظار التفعيل</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>بدء مشروع جديد</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>يبدأ تلقائيًا عند تفعيل ترخيص Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>تشمل سنة واحدة مع Pro؛ تبدأ عند الشراء.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>يدعم متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
@@ -340,4 +340,7 @@
     <value>خانات أجهزة متاحة</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>يبدأ عند الربط بالحساب أو أول تفعيل.</value>
+  </data>
 </root>

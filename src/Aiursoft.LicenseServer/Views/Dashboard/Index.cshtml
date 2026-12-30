@@ -224,7 +224,7 @@
                                 }
                                 else if (activeLicensesCount > 0)
                                 {
-                                    <h4 class="mb-0 fw-semibold text-primary">@Localizer["Ready on First Activation"]</h4>
+                                    <h4 class="mb-0 fw-semibold text-primary">@Localizer["Pending Activation"]</h4>
                                 }
                                 else
                                 {
@@ -250,7 +250,7 @@
                         else
                         {
                             <div class="d-flex align-items-center justify-content-between gap-2 small">
-                                <span class="text-muted">@Localizer["Starts automatically when you activate a Pro license."]</span>
+                                <span class="text-muted">@(activeLicensesCount > 0 ? Localizer["Starts upon binding or first activation."] : Localizer["1 year included with Pro; starts on purchase."])</span>
                                 <a asp-controller="MySupport" asp-action="Index" class="text-decoration-none fw-medium flex-shrink-0">
                                     @Localizer["Billing & Account Help"] <span class="lp-rtl-flip" aria-hidden="true">&rarr;</span>
                                 </a>

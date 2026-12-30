@@ -18,8 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1 year starts when you activate your first PC." xml:space="preserve">
-    <value>365 天支援期將在您啟用第一台電腦時才開始計時。</value>
+      <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>自綁定帳號或首次啟用起算。</value>
   </data>
   <data name="25 Standard / yr" xml:space="preserve">
     <value>25 標準 / 年</value>
@@ -297,8 +297,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>準備好您的第一台電腦</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>首次啟用後自動生效</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>待啟用</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>在此瀏覽器發現近期未連結的訪客訂單</value>

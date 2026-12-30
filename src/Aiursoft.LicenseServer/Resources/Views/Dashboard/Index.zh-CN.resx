@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>等待激活您的第一台电脑</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>首次激活后自动生效</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>待激活</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>响应式设计</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>开始新项目</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>激活 Pro 许可证后自动开始。</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro 含 1 年官方支持，自购买起算。</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>支持环境变量和数据库配置，环境变量具有自动优先级，可实现无缝覆盖。</value>
@@ -340,4 +340,7 @@
     <value>个可用设备名额</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>自绑定账号或首次激活起算。</value>
+  </data>
 </root>

@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Valmis ensimmäiseen tietokoneeseesi</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Valmiina ensimmäisestä aktivoinnista</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Odottaa aktivointia</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsiivinen suunnittelu</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Aloita uusi projekti</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Käynnistyy automaattisesti, kun aktivoit Pro-lisenssin.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 vuosi sisältyy Pro-lisenssiin; alkaa ostosta.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Tukee sekä ympäristömuuttujia että tietokantaperustaisia asetuksia, ja annetaan ympäristömuuttujille automaattisesti etusija, jotta ylikirjoitukset sujuvat ilman hankaluuksia.</value>
@@ -340,4 +340,7 @@
     <value>laitepaikkaa käytettävissä</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Alkaa liitettäessä tai ensimmäisestä aktivoinnista.</value>
+  </data>
 </root>

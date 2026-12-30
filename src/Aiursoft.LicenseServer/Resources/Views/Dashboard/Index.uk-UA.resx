@@ -243,8 +243,8 @@
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Готово до вашого першого комп&apos;ютера</value>
   </data>
-  <data name="Ready on First Activation" xml:space="preserve">
-    <value>Готово з першої активації</value>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Очікує активації</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Адаптивний дизайн</value>
@@ -285,8 +285,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Розпочати новий проєкт</value>
   </data>
-  <data name="Starts automatically when you activate a Pro license." xml:space="preserve">
-    <value>Починається автоматично, коли ви активуєте ліцензію Pro.</value>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 рік входить у Pro; відлік починається з покупки.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Підтримує як змінні середовища, так і налаштування, що зберігаються в базі даних, з автоматичним пріоритетом для змінних середовища для безшовного перевизначення.</value>
@@ -340,4 +340,7 @@
     <value>слотів пристроїв доступно</value>
   </data>
 
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Починається під час прив'язки або першої активації.</value>
+  </data>
 </root>
