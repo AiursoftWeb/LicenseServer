@@ -811,6 +811,82 @@ public partial class LocalizationQualityTests
             "Views shadowing @inject IViewLocalizer Localizer:\n" + string.Join("\n", violations));
     }
 
+    [TestMethod]
+    public void SupportTicketUploadCopyDoesNotClaimAtRestEncryption()
+    {
+        const string oldKey = "Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives.";
+        const string newKey = "Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives.";
+        string[] forbiddenEncryptionClaims =
+        [
+            "encrypted",
+            "加密",
+            "chiffré",
+            "verschlüsselt",
+            "зашифрован",
+            "暗号化",
+            "암호화",
+            "cifrada",
+            "crittografato",
+            "criptografado",
+            "encriptado",
+            "criptată",
+            "krypteret",
+            "krypterad",
+            "salattu",
+            "šifrirano",
+            "szyfrowane",
+            "terenkripsi",
+            "şifreli",
+            "шифроване",
+            "mã hóa",
+            "เข้ารหัส",
+            "एन्क्रिप्टेड",
+            "مشفّر",
+            "κρυπτογραφημένο",
+            "versleuteld"
+        ];
+
+        var viewPath = Path.Combine(ViewsRoot, "MySupport", "Create.cshtml");
+        var viewContent = File.ReadAllText(viewPath);
+        Assert.DoesNotContain(oldKey, viewContent, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains(newKey, viewContent, StringComparison.Ordinal);
+
+        var violations = new List<string>();
+        foreach (var locale in Expected28Locales)
+        {
+            var resxPath = Path.Combine(ResourcesRoot, "Views", "MySupport", $"Create.{locale}.resx");
+            var map = LoadResxMap(resxPath);
+            if (map.ContainsKey(oldKey))
+            {
+                violations.Add($"[{locale}] still contains obsolete key '{oldKey}'");
+            }
+
+            if (!map.TryGetValue(newKey, out var value) || string.IsNullOrWhiteSpace(value))
+            {
+                violations.Add($"[{locale}] missing new upload helper key");
+                continue;
+            }
+
+            if (!value.Contains("HTTPS", StringComparison.Ordinal))
+            {
+                violations.Add($"[{locale}] expected 'HTTPS' in upload helper copy: {value}");
+            }
+
+            foreach (var bad in forbiddenEncryptionClaims)
+            {
+                if (value.Contains(bad, StringComparison.OrdinalIgnoreCase))
+                {
+                    violations.Add($"[{locale}] still contains encryption claim '{bad}': {value}");
+                }
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            violations.Count,
+            "MySupport/Create upload helper copy violations:\n" + string.Join("\n", violations));
+    }
+
     [GeneratedRegex(@"@inject\s+IViewLocalizer\s+Localizer\b")]
     private static partial Regex ShadowedViewLocalizerRegex();
 

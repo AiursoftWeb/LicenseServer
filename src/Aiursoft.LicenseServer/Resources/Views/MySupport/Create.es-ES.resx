@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Describe el problema técnico y adjunta registros de diagnóstico o capturas.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Subida privada cifrada (hasta 25 MB). Admite capturas de pantalla, archivos de registro, PDF y archivos ZIP/TAR.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Para problemas del sistema que impiden tu trabajo diario. Se gestiona con la máxima prioridad y se escala automáticamente si no se responde en un plazo de {0} horas.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Describe qué ocurrió, los pasos para reproducirlo y cualquier mensaje de error.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Subida privada por HTTPS con enlaces de acceso de duración limitada (hasta 25 MB). Admite capturas de pantalla, archivos de registro, PDF y archivos ZIP/TAR.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Estándar</value>

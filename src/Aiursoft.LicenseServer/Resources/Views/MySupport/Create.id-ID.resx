@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Jelaskan masalah teknis dan lampirkan log diagnostik atau tangkapan layar.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Unggahan privat terenkripsi (maks. 25 MB). Mendukung tangkapan layar, file log, PDF, dan arsip ZIP/TAR.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Untuk masalah sistem yang menghalangi pekerjaan harian Anda. Ditangani dengan prioritas tertinggi dan otomatis ditingkatkan jika tidak dijawab setelah {0} jam.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Silakan jelaskan apa yang terjadi, langkah-langkah untuk mereproduksi, dan pesan kesalahan apa pun.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Unggahan privat melalui HTTPS dengan tautan akses berbatas waktu (maks. 25 MB). Mendukung tangkapan layar, file log, PDF, dan arsip ZIP/TAR.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standar</value>

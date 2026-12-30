@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Teknik sorunu açıklayın ve tanılama günlüklerini veya ekran görüntülerini ekleyin.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Şifreli özel yükleme (en fazla 25 MB). Ekran görüntüleri, günlük dosyaları, PDF&apos;ler ve ZIP/TAR arşivlerini destekler.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Günlük işlerinizi engelleyen sistem sorunları için. En yüksek öncelikle ele alınır ve {0} saat içinde yanıt verilmezse otomatik olarak üst seviyeye eskalasyon yapılır.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Lütfen ne olduğunu, yeniden üretme adımlarını ve varsa hata mesajlarını açıklayın.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Süre sınırlı erişim bağlantılarıyla HTTPS üzerinden özel yükleme (en fazla 25 MB). Ekran görüntüleri, günlük dosyaları, PDF&apos;ler ve ZIP/TAR arşivlerini destekler.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standart</value>

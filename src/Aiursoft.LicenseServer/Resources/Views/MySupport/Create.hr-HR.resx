@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Opišite tehnički problem i priložite dijagnostičke zapise ili snimke zaslona.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Šifrirano privatno otpremanje (do 25 MB). Podržava snimke ekrana, datoteke s dnevnicima, PDF-ove i ZIP/TAR arhive.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Za sustavske probleme koji ometaju vaš dnevni rad. Obrada s najvišom prioritetnošću i automatsko eskaliranje ako ne dobije odgovor nakon {0} sati.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Opišite što se dogodilo, korake za reprodukciju te sve poruke o greškama.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Privatno otpremanje putem HTTPS-a s vremenski ograničenim poveznicama za pristup (do 25 MB). Podržava snimke ekrana, datoteke s dnevnicima, PDF-ove i ZIP/TAR arhive.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standardni</value>
