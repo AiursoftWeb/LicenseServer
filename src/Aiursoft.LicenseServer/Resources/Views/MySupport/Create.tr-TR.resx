@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Taleplere Dön</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Kurulum soruları, donanım önerileri ve genel sorun giderme için uygundur. {0} saat içinde yanıt verilmezse otomatik olarak yükseltilir.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Kurulum soruları, güncellemeler ve genel sorun giderme. 24 saat ilk yanıt hedefi.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Sorununuzun kısa özeti</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>İptal</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Bu sorun günlük işlerinizi engelliyorsa Acil seçin. Yanıtlanmayan talepler {0} saat sonra otomatik olarak üst kademeye iletilir.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Acil, kritik sistem sorunları (açılmama, bozuk kurulum veya kilitli şifreleme) içindir — 7/24 25 dakika hedefi. Standart 24 saat hedeflidir.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Teknik sorunu açıklayın ve tanılama günlüklerini veya ekran görüntülerini ekleyin.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Günlük işlerinizi engelleyen sistem sorunları için. En yüksek öncelikle ele alınır ve {0} saat içinde yanıt verilmezse otomatik olarak üst seviyeye eskalasyon yapılır.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Kritik sistem sorunları (açılamama, kurulamama veya şifreleme açılamaması). 7/24 kapsama, 25 dakika ilk yanıt hedefi.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Mevcut Aktivasyon Kodunu Bağla</value>

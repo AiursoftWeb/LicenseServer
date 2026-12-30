@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>टिकटों पर वापस जाएँ</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>सेटअप प्रश्नों, हार्डवेयर सलाह और सामान्य समस्या निवारण के लिए सबसे उपयुक्त। यदि {0} घंटों के भीतर उत्तर नहीं मिलता, तो स्वतः एस्केलेट किया जाता है।</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>सेटअप प्रश्न, अपडेट और सामान्य समस्या निवारण। 24 घंटे का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>आपके समस्या का संक्षिप्त सारांश</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>यदि यह समस्या आपके दैनिक काम को रोक रही है, तो &apos;आपातकालीन&apos; का चयन करें। जवाब न मिले टिकट {0} घंटों के बाद स्वतः एस्केलेट किए जाते हैं।</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>अत्यावश्यक गंभीर सिस्टम समस्याओं (बूट विफलता, इंस्टॉल विफलता, या लॉक एन्क्रिप्शन) के लिए है — 25 मिनट 24/7 लक्ष्य। मानक: 24 घंटे।</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>तकनीकी समस्या का वर्णन करें और डायग्नोस्टिक लॉग या स्क्रीनशॉट संलग्न करें।</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>जिन सिस्टम समस्याओं से आपका दैनिक काम रुका हुआ है। इसे सर्वोच्च प्राथमिकता के साथ संभाला जाता है और यदि {0} घंटों के बाद भी उत्तर नहीं मिला, तो स्वतः एस्केलेट किया जाता है।</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>गंभीर सिस्टम समस्याएँ (बूट, इंस्टॉल या एन्क्रिप्शन अनलॉक न कर पाना)। 24/7 कवरेज, 25 मिनट का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>मौजूदा एक्टिवेशन कोड लिंक करें</value>

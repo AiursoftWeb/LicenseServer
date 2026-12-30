@@ -17,7 +17,6 @@ public class SupportTicketEmailService(
     TemplateDbContext db,
     ISmtpSettingsProvider smtpSettingsProvider,
     ISmtpEmailTransport emailTransport,
-    IAlertCenterSettingsProvider alertCenterSettingsProvider,
     GlobalSettingsService globalSettings,
     IStringLocalizer<SupportTicketEmailService> localizer,
     ILogger<SupportTicketEmailService> logger) : IScopedDependency
@@ -75,7 +74,6 @@ public class SupportTicketEmailService(
         }
 
         var portalBaseUrl = await ResolvePortalBaseUrlAsync();
-        var alertSettings = await alertCenterSettingsProvider.GetAsync();
         var payload = BuildTicketCreatedEmail(
             ticket: ticket,
             recipientEmail: recipient,
@@ -83,7 +81,6 @@ public class SupportTicketEmailService(
             attachmentFileName: message.AttachmentFileName,
             portalBaseUrl: portalBaseUrl,
             fromAddress: smtp.FromAddress,
-            escalationHours: alertSettings.EscalationThreshold.TotalHours,
             localizer: localizer,
             configuredFromDisplayName: smtp.FromDisplayName);
 
@@ -198,7 +195,6 @@ public class SupportTicketEmailService(
         string? attachmentFileName,
         string portalBaseUrl,
         string? fromAddress = null,
-        double escalationHours = 8d,
         IStringLocalizer? localizer = null,
         string? configuredFromDisplayName = null)
     {
@@ -210,7 +206,6 @@ public class SupportTicketEmailService(
                 attachmentFileName,
                 portalBaseUrl,
                 fromAddress,
-                escalationHours,
                 culture,
                 localizer ?? PassthroughLocalizer.Instance,
                 configuredFromDisplayName));
@@ -272,7 +267,6 @@ public class SupportTicketEmailService(
         string? attachmentFileName,
         string portalBaseUrl,
         string? fromAddress,
-        double escalationHours,
         CultureInfo culture,
         IStringLocalizer loc,
         string? configuredFromDisplayName)
@@ -285,7 +279,7 @@ public class SupportTicketEmailService(
         var emailSubject = $"[{ticket.TicketNumber}] {cleanSubject}";
         var categoryLabel = LocalizeCategory(ticket.Category, loc);
         var statusLabel = LocalizeStatus(ticket.Status, loc);
-        var expectedResponse = FormatExpectedResponse(ticket, escalationHours, loc);
+        var expectedResponse = FormatExpectedResponse(ticket, loc);
         var submittedText = FormatUtcTimestamp(ticket.CreatedAtUtc);
         var summaryExcerpt = TruncateWithEllipsis(initialMessageContent.Trim(), MaxIssueSummaryLength);
 
@@ -825,7 +819,7 @@ public class SupportTicketEmailService(
         _ => status.ToString()
     };
 
-    private static string FormatExpectedResponse(SupportTicket ticket, double escalationHours, IStringLocalizer loc)
+    private static string FormatExpectedResponse(SupportTicket ticket, IStringLocalizer loc)
     {
         if (ticket.Category == SupportTicketCategory.BillingAndAccount)
         {
@@ -834,13 +828,10 @@ public class SupportTicketEmailService(
 
         if (ticket.Priority == SupportTicketPriority.Urgent)
         {
-            var hoursText = escalationHours > 0
-                ? escalationHours.ToString("0.#", CultureInfo.InvariantCulture)
-                : "8";
-            return loc["Urgent priority · Auto-escalates after {0}h without reply", hoursText].Value;
+            return loc["Urgent · 25-minute initial response target (24/7)"].Value;
         }
 
-        return loc["Standard queue · Official Pro support"].Value;
+        return loc["Standard · 24-hour initial response target"].Value;
     }
 
     private static void AppendCategoryPill(StringBuilder html, SupportTicketCategory category, string label, bool isRtl)

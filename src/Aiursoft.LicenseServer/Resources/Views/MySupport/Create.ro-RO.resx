@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Înapoi la tichete</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Potrivit pentru întrebări de configurare, sfaturi privind hardware-ul și depanare generală. Este escaladat automat dacă nu primește răspuns după {0} ore.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Întrebări de configurare, actualizări și depanare generală. Țintă de prim răspuns 24 de ore.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Rezumat scurt al problemei dvs.</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>Anulare</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Alegeți Urgent dacă această problemă vă blochează munca zilnică. Tichetele nerăspunse sunt escaladate automat după {0} ore.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Urgent este pentru erori critice de sistem (nu pornește, instalare eșuată sau criptare blocată) — țintă 25 minute 24/7. Standard: 24 de ore.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Descrieți problema tehnică și atașați jurnale de diagnostic sau capturi de ecran.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Pentru probleme de sistem care blochează munca dvs. zilnică. Tratate cu prioritate maximă și escaladate automat dacă nu primesc răspuns după {0} ore.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Erori critice de sistem (imposibil de pornit, instalat sau deblocat criptarea). Acoperire 24/7, țintă de prim răspuns 25 de minute.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Asociază cod de activare existent</value>

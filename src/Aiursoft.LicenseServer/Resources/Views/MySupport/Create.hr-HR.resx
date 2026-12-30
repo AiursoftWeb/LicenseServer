@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Natrag na zahtjeve</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Najbolje za pitanja o postavljanju, savjete o hardveru i opće uklanjanje grešaka. Automatski se eskalira ako ne dobije odgovor nakon {0} sati.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Pitanja o postavljanju, ažuriranjima i općem rješavanju problema. Cilj prvog odgovora 24 sata.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Kratki sažetak vašeg problema</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>Odustani</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Odaberite Hitno ako vas ovaj problem ometa u svakodnevnom radu. Neodgovoreni zahtjevi se automatski eskaliraju nakon {0} sati.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Hitno je za kritične kvarove sustava (neuspjelo pokretanje, prekinuta instalacija ili zaključano šifriranje) — cilj 25 minuta 24/7. Standardno: 24 sata.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Opišite tehnički problem i priložite dijagnostičke zapise ili snimke zaslona.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Za sustavske probleme koji ometaju vaš dnevni rad. Obrada s najvišom prioritetnošću i automatsko eskaliranje ako ne dobije odgovor nakon {0} sati.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Kritični kvarovi sustava (nemogućnost pokretanja, instalacije ili otključavanja šifriranja). Pokrivenost 24/7, cilj prvog odgovora 25 minuta.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Poveži postojeći aktivacijski kod</value>
