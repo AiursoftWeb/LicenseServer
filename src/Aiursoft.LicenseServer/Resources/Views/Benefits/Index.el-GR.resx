@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>Άνοιγμα κέντρου υποστήριξης</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Εκκρεμεί ενεργοποίηση</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Παρακαλώ αντιγράψτε και αποθηκεύστε τον κωδικό ενεργοποίησης σας παραπάνω.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Οδηγός δυνατοτήτων Pro</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Εκκρεμεί ενεργοποίηση</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Οδηγός Rescue Center</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>Απομένουν {0} ημέρες</value>
   </data>
+
 </root>

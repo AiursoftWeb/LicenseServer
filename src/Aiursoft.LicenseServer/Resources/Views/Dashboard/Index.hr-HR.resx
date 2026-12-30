@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Podrška tipa &quot;pošalji i zaboravi&quot; za dugotrajne zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 godina uključena uz Pro; počinje kupnjom.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 hitna · 25 standardnih / god.</value>
   </data>
@@ -210,6 +213,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integracija OpenID Connecta</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Čeka aktivaciju</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro pogodnosti</value>
   </data>
@@ -221,9 +227,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Spremno za vaš prvi računar</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Čeka aktivaciju</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responzivni dizajn</value>
@@ -261,8 +264,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Pokreni novi projekt</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 godina uključena uz Pro; počinje kupnjom.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Počinje povezivanjem ili prvom aktivacijom.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Podržava i varijable okruženja i postavke temeljene na bazi podataka, s automatskom prednošću za varijable okruženja radi besprijekornog preuzimanja.</value>
@@ -315,11 +318,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>dostupnih slotova uređaja</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Počinje povezivanjem ili prvom aktivacijom.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>Preostalo {0} dana</value>
   </data>
+
 </root>

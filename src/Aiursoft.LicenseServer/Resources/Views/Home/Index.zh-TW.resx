@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+      <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 急件 · 25 標準件 / 年</value>
   </data>
   <data name="Activate Once, Use Offline Forever" xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>前往我的裝置</value>
+  </data>
+  <data name="Home Desktop" xml:space="preserve">
+    <value>家用桌上型電腦</value>
   </data>
   <data name="How It Works" xml:space="preserve">
     <value>運作方式</value>
@@ -169,7 +172,4 @@
     <value>您的檔案永遠屬於您</value>
   </data>
 
-  <data name="Home Desktop" xml:space="preserve">
-    <value>家用桌上型電腦</value>
-  </data>
 </root>

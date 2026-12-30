@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>Ondersteuningscentrum openen</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Wacht op activering</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Kopieer en bewaar uw activeringscode hierboven.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Gids voor Pro-functies</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Wacht op activering</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center-gids</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>apparaatslots beschikbaar</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>Nog {0} dagen</value>
   </data>
+
 </root>

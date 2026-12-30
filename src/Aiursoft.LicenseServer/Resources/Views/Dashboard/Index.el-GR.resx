@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως email ή ΤΝ), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Περιλαμβάνεται 1 έτος με το Pro· ξεκινά από την αγορά.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Επείγοντα · 25 Στάνταρντ / έτος</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Ενσωμάτωση OpenID Connect</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Εκκρεμεί ενεργοποίηση</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Προνόμια Pro</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Έτοιμο για τον πρώτο σας υπολογιστή</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Εκκρεμεί ενεργοποίηση</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Προσαρμόσιμος Σχεδιασμός</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Ξεκινήστε ένα νέο έργο</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>Περιλαμβάνεται 1 έτος με το Pro· ξεκινά από την αγορά.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Ξεκινά με τη σύνδεση ή την πρώτη ενεργοποίηση.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Ξεκινά με τη σύνδεση ή την πρώτη ενεργοποίηση.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>Απομένουν {0} ημέρες</value>
   </data>
+
 </root>

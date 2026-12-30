@@ -24,23 +24,17 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Volver a los tickets</value>
   </data>
-  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
-    <value>Dudas de configuración, actualizaciones y solución de problemas general. Objetivo de primera respuesta en 24 horas.</value>
-  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Breve resumen de tu problema</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
-  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
-    <value>Urgente es para fallos críticos del sistema (no arranca, instalación rota o cifrado bloqueado): objetivo de 25 minutos 24/7. Estándar: 24 horas.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Fallos críticos del sistema (no arranca, no instala o no desbloquea el cifrado). Cobertura 24/7, objetivo de primera respuesta en 25 minutos.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Describe el problema técnico y adjunta registros de diagnóstico o capturas.</value>
-  </data>
-  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
-    <value>Fallos críticos del sistema (no arranca, no instala o no desbloquea el cifrado). Cobertura 24/7, objetivo de primera respuesta en 25 minutos.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Vincular código de activación existente</value>
@@ -65,6 +59,9 @@
   </data>
   <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Subida privada por HTTPS con enlaces de acceso de duración limitada (hasta 25 MB). Admite capturas de pantalla, archivos de registro, PDF y archivos ZIP/TAR.</value>
+  </data>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Dudas de configuración, actualizaciones y solución de problemas general. Objetivo de primera respuesta en 24 horas.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Estándar</value>
@@ -92,6 +89,9 @@
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Ticket urgente</value>
+  </data>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Urgente es para fallos críticos del sistema (no arranca, instalación rota o cifrado bloqueado): objetivo de 25 minutos 24/7. Estándar: 24 horas.</value>
   </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>p. ej., AnduinOS 2.0.7 Pro</value>

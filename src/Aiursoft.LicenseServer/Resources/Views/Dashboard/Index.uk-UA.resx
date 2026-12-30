@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Підтримка «запусти й забудь» (fire-and-forget) для тривалих завдань (наприклад, електронної пошти або ШІ) із графічним інтерфейсом для керування чергою, паралельною обробкою та скасуванням.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 рік входить у Pro; відлік починається з покупки.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 термінові · 25 стандартних / рік</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Інтеграція OpenID Connect</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Очікує активації</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Переваги Pro</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Готово до вашого першого комп&apos;ютера</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Очікує активації</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Адаптивний дизайн</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Розпочати новий проєкт</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 рік входить у Pro; відлік починається з покупки.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Починається під час прив&apos;язки або першої активації.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Підтримує як змінні середовища, так і налаштування, що зберігаються в базі даних, з автоматичним пріоритетом для змінних середовища для безшовного перевизначення.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>слотів пристроїв доступно</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Починається під час прив'язки або першої активації.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>Залишилося {0} дн.</value>
   </data>
+
 </root>

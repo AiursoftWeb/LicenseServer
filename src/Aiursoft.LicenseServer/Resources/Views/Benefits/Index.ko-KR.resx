@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>지원 센터 열기</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>활성화 대기 중</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>위 활성화 코드를 복사하여 저장해 주세요.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro 기능 가이드</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>활성화 대기 중</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center 가이드</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>개 기기 슬롯 남음</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>{0}일 남음</value>
   </data>
+
 </root>

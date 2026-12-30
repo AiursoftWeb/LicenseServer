@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Stöd för &quot;fire-and-forget&quot; för långvariga uppgifter (t.ex. e-post eller AI), med en GUI för köhantering, parallell bearbetning och avbrott.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 år ingår med Pro; börjar vid köp.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 akuta · 25 standard / år</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-integration</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Väntar på aktivering</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro-förmåner</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Klar för din första dator</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Väntar på aktivering</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsiv design</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Starta ett nytt projekt</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 år ingår med Pro; börjar vid köp.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Börjar vid koppling eller första aktivering.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Stöder både miljövariabler och inställningar som lagras i databasen, med automatisk prioritet till miljövariabler för smidiga åsidosättningar.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>enhetsplatser tillgängliga</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Börjar vid koppling eller första aktivering.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>{0} dagar kvar</value>
   </data>
+
 </root>

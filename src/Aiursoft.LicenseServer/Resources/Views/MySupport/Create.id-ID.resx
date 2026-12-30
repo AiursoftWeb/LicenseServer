@@ -24,23 +24,17 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Kembali ke Tiket</value>
   </data>
-  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
-    <value>Pertanyaan pengaturan, pembaruan, dan pemecahan masalah umum. Target respons awal 24 jam.</value>
-  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Ringkasan singkat masalah Anda</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Batal</value>
   </data>
-  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
-    <value>Mendesak untuk gangguan sistem kritis (gagal boot, instalasi gagal, atau enkripsi terkunci) — target 25 menit 24/7. Standar: target 24 jam.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Gangguan sistem kritis (tidak dapat boot, memasang, atau membuka enkripsi). Cakupan 24/7, target respons awal 25 menit.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Jelaskan masalah teknis dan lampirkan log diagnostik atau tangkapan layar.</value>
-  </data>
-  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
-    <value>Gangguan sistem kritis (tidak dapat boot, memasang, atau membuka enkripsi). Cakupan 24/7, target respons awal 25 menit.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Tautkan Kode Aktivasi yang Ada</value>
@@ -65,6 +59,9 @@
   </data>
   <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>Unggahan privat melalui HTTPS dengan tautan akses berbatas waktu (maks. 25 MB). Mendukung tangkapan layar, file log, PDF, dan arsip ZIP/TAR.</value>
+  </data>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Pertanyaan pengaturan, pembaruan, dan pemecahan masalah umum. Target respons awal 24 jam.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standar</value>
@@ -92,6 +89,9 @@
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>Tiket Mendesak</value>
+  </data>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Mendesak untuk gangguan sistem kritis (gagal boot, instalasi gagal, atau enkripsi terkunci) — target 25 menit 24/7. Standar: target 24 jam.</value>
   </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>mis., AnduinOS 2.0.7 Pro</value>

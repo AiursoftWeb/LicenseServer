@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>自綁定帳戶或首次啟用起算。</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 標準 / 年</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>已收到付款（__TX__）。正在簽發您的啟用碼，並發送副本至您的結帳電郵。重新整理或關閉此頁面不會導致啟用碼遺失。</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>待啟用</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>專業版權益</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>準備好迎接你的第一台電腦</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>待啟用</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>此瀏覽器偵測到近期未連結的訪客訂單</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>發生錯誤，請再試一次。</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>自綁定帳戶或首次啟用起算。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>狀態</value>

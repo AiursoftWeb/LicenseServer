@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Începe la asociere sau la prima activare.</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Standard / an</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Plată primită (__TX__). Emit codul de activare și trimitem o copie la adresa de e-mail utilizată la checkout. Reîmprospătarea sau închiderea acestei pagini nu va duce la pierderea codului.</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>În așteptarea activării</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Beneficii Pro</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Pregătit pentru primul dvs. computer</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>În așteptarea activării</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>Comandă de vizitator recentă neasociată găsită în acest browser</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>Ceva nu a mers bine. Te rugăm să încerci din nou.</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Începe la asociere sau la prima activare.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

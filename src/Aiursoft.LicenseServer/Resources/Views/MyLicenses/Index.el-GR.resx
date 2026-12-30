@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Ξεκινά με τη σύνδεση ή την πρώτη ενεργοποίηση.</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Στάδια / έτος</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Η πληρωμή ελήφθη (__TX__). Εκδίδουμε τον κωδικό ενεργοποίησης σας και στέλνουμε ένα αντίγραφο στο email πληρωμής σας. Το ανανέωση ή το κλείσιμο αυτής της σελίδας δεν θα χάσει τον κωδικό σας.</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Εκκρεμεί ενεργοποίηση</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Προνόμια Pro</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Έτοιμο για τον πρώτο σας υπολογιστή</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Εκκρεμεί ενεργοποίηση</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>Βρέθηκε πρόσφατη μη συνδεδεμένη παραγγελία επισκέπτη σε αυτό το πρόγραμμα περιήγησης</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>Κάτι πήγε στραβά. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Ξεκινά με τη σύνδεση ή την πρώτη ενεργοποίηση.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>

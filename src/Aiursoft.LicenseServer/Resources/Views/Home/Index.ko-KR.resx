@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+      <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>긴급 4건 · 표준 25건/년</value>
   </data>
   <data name="Activate Once, Use Offline Forever" xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>내 장치로 이동</value>
+  </data>
+  <data name="Home Desktop" xml:space="preserve">
+    <value>가정용 데스크톱</value>
   </data>
   <data name="How It Works" xml:space="preserve">
     <value>동작 방식</value>
@@ -169,7 +172,4 @@
     <value>파일이 항상 내 것</value>
   </data>
 
-  <data name="Home Desktop" xml:space="preserve">
-    <value>가정용 데스크톱</value>
-  </data>
 </root>

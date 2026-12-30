@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;Käynnistä ja unohda&quot; (Fire-and-forget) -tuki pitkäkestoisille tehtäville (kuten sähköposteille tai tekoälylle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 vuosi sisältyy Pro-lisenssiin; alkaa ostosta.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 kiireellistä · 25 normaalia / vuosi</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect -integraatio</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Odottaa aktivointia</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro-edut</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Valmis ensimmäiseen tietokoneeseesi</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Odottaa aktivointia</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsiivinen suunnittelu</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Aloita uusi projekti</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 vuosi sisältyy Pro-lisenssiin; alkaa ostosta.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Alkaa liitettäessä tai ensimmäisestä aktivoinnista.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Tukee sekä ympäristömuuttujia että tietokantaperustaisia asetuksia, ja annetaan ympäristömuuttujille automaattisesti etusija, jotta ylikirjoitukset sujuvat ilman hankaluuksia.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>laitepaikkaa käytettävissä</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Alkaa liitettäessä tai ensimmäisestä aktivoinnista.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>{0} päivää jäljellä</value>
   </data>
+
 </root>

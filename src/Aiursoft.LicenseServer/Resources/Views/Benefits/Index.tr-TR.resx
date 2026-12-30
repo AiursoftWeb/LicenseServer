@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>Destek Merkezini Aç</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Etkinleştirme Bekliyor</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Lütfen yukarıdaki aktivasyon kodunuzu kopyalayın ve kaydedin.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro Özellikler Rehberi</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Etkinleştirme Bekliyor</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center Rehberi</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>cihaz yuvası kullanılabilir</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>{0} gün kaldı</value>
   </data>
+
 </root>

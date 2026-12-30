@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>Mở trung tâm hỗ trợ</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Chờ kích hoạt</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Vui lòng sao chép và lưu mã kích hoạt ở trên.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Hướng dẫn tính năng Pro</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Chờ kích hoạt</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Hướng dẫn Rescue Center</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>vị trí thiết bị còn trống</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>Còn lại {0} ngày</value>
   </data>
+
 </root>

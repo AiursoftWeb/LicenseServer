@@ -24,23 +24,17 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>返回工單</value>
   </data>
-  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
-    <value>適用於設定諮詢、系統更新與常規排查，24 小時首次回應目標。</value>
-  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>問題簡述</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>取消</value>
   </data>
-  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
-    <value>緊急工單適用於嚴重系統故障（無法開機、安裝失敗或加密無法解鎖），7×24 覆蓋、25 分鐘首次回應目標；一般工單為 24 小時首次回應目標。</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>適用於無法開機、安裝失敗或加密無法解鎖等嚴重系統故障，7×24 覆蓋，25 分鐘首次回應目標。</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>請描述您遇到的技術問題，並可附上診斷記錄或截圖。</value>
-  </data>
-  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
-    <value>適用於無法開機、安裝失敗或加密無法解鎖等嚴重系統故障，7×24 覆蓋，25 分鐘首次回應目標。</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>連結現有啟用碼</value>
@@ -65,6 +59,9 @@
   </data>
   <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>透過 HTTPS 私人上傳並使用限時存取連結（最多 25 MB）。支援截圖、日誌檔案、PDF 及 ZIP/TAR 壓縮檔。</value>
+  </data>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>適用於設定諮詢、系統更新與常規排查，24 小時首次回應目標。</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>標準</value>
@@ -92,6 +89,9 @@
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>緊急工單</value>
+  </data>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>緊急工單適用於嚴重系統故障（無法開機、安裝失敗或加密無法解鎖），7×24 覆蓋、25 分鐘首次回應目標；一般工單為 24 小時首次回應目標。</value>
   </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>例如，AnduinOS 2.0.7 Pro</value>

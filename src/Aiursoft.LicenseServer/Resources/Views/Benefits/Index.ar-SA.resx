@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>فتح مركز الدعم</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>بانتظار التفعيل</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>يرجى نسخ رمز التفعيل أعلاه وحفظه.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>دليل ميزات Pro</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>بانتظار التفعيل</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>دليل مركز الإنقاذ</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>مقاعد أجهزة متاحة</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>متبقي {0} يوم</value>
   </data>
+
 </root>
