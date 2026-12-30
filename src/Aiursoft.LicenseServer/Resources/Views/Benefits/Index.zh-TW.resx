@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · 權益與上手指南</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>與免費版共用同一映像檔：在「關於 AnduinOS」輸入啟用碼即可升級，全磁碟加密須全新安裝。</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>購買 AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>下方列出所有 Pro 權益。隨時連結現有啟用碼，即可解鎖裝置追蹤、官方支援工單與一鍵列印證書。</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>全磁碟加密須全新安裝；復原環境須預設 Btrfs 分割區。</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>全磁碟加密與獨立復原環境</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>透過官方每週發佈的離線更新套件，讓內網隔離或斷網環境下的 AnduinOS 2 Pro 電腦也能安全保持最新，目標電腦全程無需連網。</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 全磁碟加密與獨立 GRUB 復原環境，系統異常時也能直接還原。</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x 系列永久有效</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>每週離線更新套件</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>永久離線，絕不因聯網驗證鎖碟。</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>在已啟用的電腦上開啟「關於 AnduinOS」，一鍵即可安裝專業版專屬桌布包。</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>專業版功能文件</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 全磁碟加密與獨立 GRUB 復原環境，系統異常時也能直接還原。</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次啟用後自動生效</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>救援中心指南</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>與免費版共用同一映像檔：在「關於 AnduinOS」輸入啟用碼即可升級，全磁碟加密須全新安裝。</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>選取後按 Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>您的訂單電子郵件（__EMAIL__）已記錄。電子郵件發送可能需要一點時間——請複製並儲存上方的啟用碼。</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>永久離線，絕不因聯網驗證鎖碟。</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>天剩餘</value>
   </data>
@@ -241,7 +244,4 @@
     <value>個可用裝置名額</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>全磁碟加密須全新安裝；復原環境須預設 Btrfs 分割區。</value>
-  </data>
 </root>

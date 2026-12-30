@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Hướng dẫn quyền lợi</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Cùng tệp ISO với AnduinOS 2 miễn phí — nhập mã này trong Giới thiệu AnduinOS để nâng cấp. Mã hóa ổ đĩa cần cài mới.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Mua AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Khám phá mọi quyền lợi Pro bên dưới. Liên kết mã kích hoạt hiện có bất cứ lúc nào để quản lý thiết bị, gửi yêu cầu hỗ trợ chính thức và in chứng nhận.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Mã hóa cần cài mới; khôi phục cần phân vùng Btrfs mặc định.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Mã hóa toàn bộ ổ đĩa &amp; Khôi phục</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Giữ các máy tính AnduinOS 2 Pro ngoại tuyến hoặc cách ly mạng luôn được cập nhật với gói cập nhật ngoại tuyến hàng tuần chính thức — không cần internet trên máy đích.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Mã hóa toàn bộ ổ đĩa LUKS2 cùng môi trường khôi phục GRUB độc lập khi cấu hình lỗi.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Trọn đời cho AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Gói cập nhật ngoại tuyến</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Ngoại tuyến vĩnh viễn — không bao giờ bị khóa bởi kiểm tra trực tuyến.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Mở Giới thiệu về AnduinOS trên máy tính đã kích hoạt và cài đặt gói hình nền Pro chỉ với một cú nhấp.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Hướng dẫn tính năng Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Mã hóa toàn bộ ổ đĩa LUKS2 cùng môi trường khôi phục GRUB độc lập khi cấu hình lỗi.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Sẵn sàng khi kích hoạt lần đầu</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Hướng dẫn Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Cùng tệp ISO với AnduinOS 2 miễn phí — nhập mã này trong Giới thiệu AnduinOS để nâng cấp. Mã hóa ổ đĩa cần cài mới.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Chọn &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email đơn hàng của bạn (__EMAIL__) đã được ghi nhận. Việc gửi email có thể mất một chút thời gian — vui lòng sao chép và lưu mã của bạn ở trên.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Ngoại tuyến vĩnh viễn — không bao giờ bị khóa bởi kiểm tra trực tuyến.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>ngày còn lại</value>
   </data>
@@ -241,7 +244,4 @@
     <value>vị trí thiết bị còn trống</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Mã hóa cần cài mới; khôi phục cần phân vùng Btrfs mặc định.</value>
-  </data>
 </root>

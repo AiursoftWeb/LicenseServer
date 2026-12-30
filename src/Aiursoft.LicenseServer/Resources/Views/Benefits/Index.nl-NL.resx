@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Voordelengids</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Dezelfde ISO als gratis AnduinOS 2 — voer deze code in via Over AnduinOS om te upgraden. Schijfversleuteling vereist schone installatie.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro kopen</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Ontdek alle Pro-voordelen hieronder. Koppel wanneer je wilt een bestaande activeringscode voor live apparaatbeheer, officiële supporttickets en direct printen van je certificaat.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Versleuteling vereist schone installatie; herstel vereist standaard Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Volledige schijfversleuteling en herstel</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Houd offline of geïsoleerde AnduinOS 2 Pro-computers up-to-date met officiële wekelijkse offline updatepakketten — zonder internetverbinding op de doel-pc.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 volledige schijfversleuteling en een onafhankelijke GRUB-herstelomgeving voor kapotte configuraties.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Levenslang voor AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Offline updatepakketten</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Voor altijd offline — nooit vergrendeld door online controles.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Open Over AnduinOS op uw geactiveerde pc en installeer het Pro-achtergrondenpakket met één klik.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Gids voor Pro-functies</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 volledige schijfversleuteling en een onafhankelijke GRUB-herstelomgeving voor kapotte configuraties.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Klaar bij eerste activering</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center-gids</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Dezelfde ISO als gratis AnduinOS 2 — voer deze code in via Over AnduinOS om te upgraden. Schijfversleuteling vereist schone installatie.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Selecteren &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Uw bestel-e-mail (__EMAIL__) is geregistreerd. De bezorging van de e-mail kan even duren — kopieer en bewaar alstublieft uw code hierboven.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Voor altijd offline — nooit vergrendeld door online controles.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>dagen over</value>
   </data>
@@ -241,7 +244,4 @@
     <value>apparaatslots beschikbaar</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Versleuteling vereist schone installatie; herstel vereist standaard Btrfs.</value>
-  </data>
 </root>

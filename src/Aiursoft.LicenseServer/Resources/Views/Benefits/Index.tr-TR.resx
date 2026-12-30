@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Avantajlar Rehberi</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Ücretsiz AnduinOS 2 ile aynı ISO — yükseltmek için AnduinOS Hakkında'ya bu kodu girin. Disk şifreleme temiz kurulum gerektirir.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro Satın Al</value>
   </data>
@@ -85,7 +82,7 @@
     <value>Çevrimdışı Güncelleme Paketlerini İndir</value>
   </data>
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
-    <value>En son .atgz paketini indirin, bir USB belleğe kopyalayın ve AnduinOS Çevrimdışı Güncelleyici'ye aktarın.</value>
+    <value>En son .atgz paketini indirin, bir USB belleğe kopyalayın ve AnduinOS Çevrimdışı Güncelleyici&apos;ye aktarın.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Aşağıdaki tüm Pro avantajlarını keşfedin. Cihaz takibi, resmi destek talepleri ve tek tıkla sertifika yazdırmak için mevcut etkinleştirme kodunuzu dilediğiniz zaman bağlayın.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Şifreleme temiz kurulum; kurtarma varsayılan Btrfs gerektirir.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Tam Disk Şifreleme ve Kurtarma</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Resmi haftalık çevrimdışı güncelleme paketleriyle internete bağlı olmayan veya izole AnduinOS 2 Pro bilgisayarlarını hedef bilgisayarda internet gerekmeden güncel tutun.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 tam disk şifreleme ve bozuk yapılandırmalar için bağımsız GRUB kurtarma ortamı.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x için ömür boyu</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Çevrimdışı Güncelleme Paketleri</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Sonsuza dek çevrimdışı — çevrimiçi kontrollerle asla kilitlenmez.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Etkinleştirilmiş bilgisayarınızda AnduinOS Hakkında uygulamasını açın ve Pro duvar kağıdı paketini tek tıkla kurun.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro Özellikler Rehberi</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 tam disk şifreleme ve bozuk yapılandırmalar için bağımsız GRUB kurtarma ortamı.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>İlk Etkinleştirmede Başlar</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center Rehberi</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Ücretsiz AnduinOS 2 ile aynı ISO — yükseltmek için AnduinOS Hakkında&apos;ya bu kodu girin. Disk şifreleme temiz kurulum gerektirir.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Seç &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Sonsuza dek çevrimdışı — çevrimiçi kontrollerle asla kilitlenmez.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>gün kaldı</value>
   </data>
@@ -241,7 +244,4 @@
     <value>cihaz yuvası kullanılabilir</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Şifreleme temiz kurulum; kurtarma varsayılan Btrfs gerektirir.</value>
-  </data>
 </root>

@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Ghid de beneficii</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Aceeași imagine ISO ca AnduinOS 2 gratuit — introdu acest cod în Despre AnduinOS pentru upgrade. Criptarea discului necesită instalare nouă.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Cumpără AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Descoperă toate beneficiile Pro mai jos. Asociază oricând un cod de activare existent pentru gestionarea dispozitivelor, tichete de suport oficial și tipărirea certificatului.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Criptarea necesită instalare nouă; recuperarea necesită Btrfs implicit.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Criptare completă a discului și recuperare</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Menține actualizate computerele AnduinOS 2 Pro offline sau izolate cu pachete săptămânale oficiale de actualizare offline — fără conexiune la internet pe PC-ul țintă.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Criptare completă LUKS2 și un mediu independent de recuperare GRUB pentru configurații defecte.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Pe viață pentru AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Pachete de actualizare offline</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline pentru totdeauna — niciodată blocat de verificări online.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Deschide Despre AnduinOS pe PC-ul activat și instalează pachetul de imagini de fundal Pro cu un singur clic.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Ghid de funcții Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Criptare completă LUKS2 și un mediu independent de recuperare GRUB pentru configurații defecte.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pregătit la prima activare</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Ghid Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Aceeași imagine ISO ca AnduinOS 2 gratuit — introdu acest cod în Despre AnduinOS pentru upgrade. Criptarea discului necesită instalare nouă.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Selectați și apăsați Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Offline pentru totdeauna — niciodată blocat de verificări online.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>zile rămase</value>
   </data>
@@ -241,7 +244,4 @@
     <value>locuri de dispozitiv disponibile</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Criptarea necesită instalare nouă; recuperarea necesită Btrfs implicit.</value>
-  </data>
 </root>

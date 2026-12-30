@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guía de beneficios</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>La misma ISO que AnduinOS 2 gratis — introduce este código en Acerca de AnduinOS para actualizar. El cifrado de disco requiere instalación limpia.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Comprar AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Descubre todas las ventajas de Pro a continuación. Vincula un código de activación existente cuando quieras para desbloquear el seguimiento de dispositivos, los tickets de soporte oficial y la impresión del certificado en un clic.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>El cifrado requiere instalación limpia; la recuperación requiere Btrfs predeterminado.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Cifrado de disco completo y recuperación</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Mantén actualizados los equipos AnduinOS 2 Pro sin conexión o aislados con paquetes semanales oficiales de actualización sin conexión, sin necesitar internet en el equipo de destino.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Cifrado de disco completo LUKS2 y un entorno de recuperación GRUB independiente ante fallos de configuración.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>De por vida para AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Paquetes de actualización sin conexión</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Sin conexión para siempre — nunca se bloquea por comprobaciones en línea.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Abre Acerca de AnduinOS en tu PC activado e instala el paquete de fondos Pro con un solo clic.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guía de funciones Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Cifrado de disco completo LUKS2 y un entorno de recuperación GRUB independiente ante fallos de configuración.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Listo en la primera activación</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guía de Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>La misma ISO que AnduinOS 2 gratis — introduce este código en Acerca de AnduinOS para actualizar. El cifrado de disco requiere instalación limpia.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Selecciona y pulsa Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Se ha registrado tu correo electrónico de pedido (__EMAIL__). El envío del correo puede tardar un momento — copia y guarda el código que aparece arriba.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Sin conexión para siempre — nunca se bloquea por comprobaciones en línea.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>días restantes</value>
   </data>
@@ -241,7 +244,4 @@
     <value>espacios de dispositivo disponibles</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>El cifrado requiere instalación limpia; la recuperación requiere Btrfs predeterminado.</value>
-  </data>
 </root>

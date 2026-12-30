@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · 特典ガイド</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>無料版 AnduinOS 2 と同じ ISO です。「AnduinOS について」にこのコードを入力してアップグレードできます（ディスク暗号化は新規インストール時）。</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro を購入</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Pro の全特典を以下でご覧いただけます。既存のアクティベーションコードをいつでも紐づけて、デバイス管理・公式サポート・証明書印刷を利用できます。</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>暗号化は新規インストール、リカバリ環境は標準 Btrfs 構成が必要です。</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>フルディスク暗号化と独立リカバリ</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>公式の週次オフライン更新パッケージにより、ネットワークから隔離された AnduinOS 2 Pro PC をインターネット接続なしで最新状態に保てます。</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 フルディスク暗号化と、設定破損時に復旧できる独立した GRUB リカバリ環境。</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x 永久有効</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>オフライン更新パッケージ</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>永久オフライン — オンライン認証でロックされることはありません。</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>アクティベーション済みの PC で「AnduinOS について」を開き、ワンクリックで Pro 壁紙パックをインストールしてください。</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro 機能ガイド</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 フルディスク暗号化と、設定破損時に復旧できる独立した GRUB リカバリ環境。</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>初回アクティベーションで開始</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center ガイド</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>無料版 AnduinOS 2 と同じ ISO です。「AnduinOS について」にこのコードを入力してアップグレードできます（ディスク暗号化は新規インストール時）。</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>選択して Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>ご注文のメールアドレス（__EMAIL__）を記録しました。メールの配信には少し時間がかかる場合があります。上記のコードをコピーして保存してください。</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>永久オフライン — オンライン認証でロックされることはありません。</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>日残り</value>
   </data>
@@ -241,7 +244,4 @@
     <value>台の空きスロット</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>暗号化は新規インストール、リカバリ環境は標準 Btrfs 構成が必要です。</value>
-  </data>
 </root>

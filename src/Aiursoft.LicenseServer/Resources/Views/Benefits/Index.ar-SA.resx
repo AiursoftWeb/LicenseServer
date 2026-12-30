@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · دليل المزايا</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>نفس ملف ISO الخاص بـ AnduinOS 2 المجاني — أدخل هذا الرمز في «حول AnduinOS» للترقية. تشفير القرص يتطلب تثبيتاً جديداً.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>شراء AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>استكشف جميع مزايا Pro أدناه. اربط رمز تفعيل حالي في أي وقت لفتح متابعة الأجهزة، وتذاكر الدعم الرسمي، وطباعة الشهادة بنقرة واحدة.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>التشفير يتطلب تثبيتاً جديداً؛ والاسترداد يتطلب تقسيم Btrfs الافتراضي.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>تشفير القرص الكامل والاسترداد</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>حافظ على تحديث أجهزة AnduinOS 2 Pro المعزولة أو غير المتصلة بالإنترنت عبر حزم التحديث الأسبوعية الرسمية دون الحاجة لاتصال بالإنترنت على الجهاز المستهدف.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>تشفير القرص الكامل LUKS2 وبيئة استرداد GRUB مستقلة لإصلاح الإعدادات المعطوبة.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>مدى الحياة لنظام AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>حزم التحديث دون اتصال</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>يعمل دون اتصال للأبد — لن يُقفل القرص بأي تحقق عبر الإنترنت.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>افتح «حول AnduinOS» على جهازك المفعّل وثبّت حزمة خلفيات Pro بنقرة واحدة.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>دليل ميزات Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>تشفير القرص الكامل LUKS2 وبيئة استرداد GRUB مستقلة لإصلاح الإعدادات المعطوبة.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>جاهز عند أول تفعيل</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>دليل مركز الإنقاذ</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>نفس ملف ISO الخاص بـ AnduinOS 2 المجاني — أدخل هذا الرمز في «حول AnduinOS» للترقية. تشفير القرص يتطلب تثبيتاً جديداً.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>حدد &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>تم تسجيل بريد الطلب الخاص بك (__EMAIL__). قد يستغرق تسليم البريد الإلكتروني لحظة — يرجى نسخ رمزك وحفظه أعلاه.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>يعمل دون اتصال للأبد — لن يُقفل القرص بأي تحقق عبر الإنترنت.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>يوم متبقي</value>
   </data>
@@ -241,7 +244,4 @@
     <value>مقاعد أجهزة متاحة</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>التشفير يتطلب تثبيتاً جديداً؛ والاسترداد يتطلب تقسيم Btrfs الافتراضي.</value>
-  </data>
 </root>

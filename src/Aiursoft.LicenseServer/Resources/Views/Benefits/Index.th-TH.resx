@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · คู่มือสิทธิประโยชน์</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>ใช้ ISO เดียวกับ AnduinOS 2 รุ่นฟรี — กรอกโค้ดนี้ใน About AnduinOS เพื่ออัปเกรด การเข้ารหัสดิสก์ต้องติดตั้งใหม่</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>ซื้อ AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>สำรวจสิทธิประโยชน์ Pro ทั้งหมดด้านล่าง เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่ได้ทุกเมื่อเพื่อจัดการอุปกรณ์ เปิดตั๋วสนับสนุน และพิมพ์ใบรับรอง</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>การเข้ารหัสต้องติดตั้งใหม่ ส่วนการกู้คืนต้องใช้ Btrfs มาตรฐาน</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>การเข้ารหัสดิสก์เต็มรูปแบบและการกู้คืน</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>อัปเดตคอมพิวเตอร์ AnduinOS 2 Pro ที่ออฟไลน์หรือแยกเครือข่ายให้ทันสมัยอยู่เสมอด้วยแพ็กเกจอัปเดตออฟไลน์รายสัปดาห์อย่างเป็นทางการ โดยไม่ต้องต่ออินเทอร์เน็ตบนเครื่องเป้าหมาย</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>การเข้ารหัสทั้งดิสก์ LUKS2 พร้อมสภาพแวดล้อมกู้คืน GRUB อิสระเมื่อการตั้งค่าระบบเสียหาย</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>ตลอดชีพสำหรับ AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>แพ็กเกจอัปเดตแบบออฟไลน์</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>ออฟไลน์ถาวร — ไม่ถูกล็อกจากการตรวจสอบออนไลน์</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>เปิด About AnduinOS บนพีซีที่เปิดใช้งานแล้ว แล้วติดตั้งชุดวอลเปเปอร์ Pro ได้ในคลิกเดียว</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>คู่มือฟีเจอร์ Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>การเข้ารหัสทั้งดิสก์ LUKS2 พร้อมสภาพแวดล้อมกู้คืน GRUB อิสระเมื่อการตั้งค่าระบบเสียหาย</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>พร้อมเมื่อเปิดใช้งานครั้งแรก</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>คู่มือ Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>ใช้ ISO เดียวกับ AnduinOS 2 รุ่นฟรี — กรอกโค้ดนี้ใน About AnduinOS เพื่ออัปเกรด การเข้ารหัสดิสก์ต้องติดตั้งใหม่</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>เลือก &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>อีเมลคำสั่งซื้อของคุณ (__EMAIL__) ถูกบันทึกแล้ว การจัดส่งอีเมลอาจใช้เวลาสักครู่ — กรุณาคัดลอกและบันทึกโค้ดด้านบนของคุณ</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>ออฟไลน์ถาวร — ไม่ถูกล็อกจากการตรวจสอบออนไลน์</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>วันที่เหลือ</value>
   </data>
@@ -241,7 +244,4 @@
     <value>สล็อตอุปกรณ์ที่ว่างอยู่</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>การเข้ารหัสต้องติดตั้งใหม่ ส่วนการกู้คืนต้องใช้ Btrfs มาตรฐาน</value>
-  </data>
 </root>
