@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>Linkul către pagina principală a mărcii.</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>O alegere dummy pentru testare.</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>Un număr dummy pentru testare.</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>Cheia API AlertCenter</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>Numele afișat afișat lângă adresa de e-mail a expeditorului.</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>Alegere Dummy</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>Număr dummy</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>Activați checkout-ul și îndeplinirea prin webhook pentru facturarea Paddle (Merchant of Record) pentru AnduinOS 2 Pro.</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>Token public client-side pentru Paddle.js (începe cu test_ în Sandbox sau live_ în Live).</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>URL de bază publică al acestui server de licențe (de ex., https://license.anduinos.com), utilizată pentru a genera linkuri directe către tichete în incidentele AlertCenter.</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>URL de bază publică al acestui server de licențe (de ex., https://licenses.anduinos.com), utilizată pentru a genera linkuri directe către tichete în incidentele AlertCenter.</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>Livrare prin e-mail SMTP activată</value>

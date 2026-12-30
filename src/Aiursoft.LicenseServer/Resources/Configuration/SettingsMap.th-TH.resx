@@ -18,14 +18,8 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name=" The link to the brand&apos;s home page." xml:space="preserve">
+      <data name="The link to the brand&apos;s home page." xml:space="preserve">
     <value>ลิงก์ไปยังหน้าหลักของแบรนด์</value>
-  </data>
-  <data name="A dummy choice for testing." xml:space="preserve">
-    <value>ตัวเลือกตัวอย่างสำหรับการทดสอบ</value>
-  </data>
-  <data name="A dummy number for testing." xml:space="preserve">
-    <value>หมายเลขตัวอย่างสำหรับการทดสอบ</value>
   </data>
   <data name="AlertCenter API Key" xml:space="preserve">
     <value>คีย์ API ของ AlertCenter</value>
@@ -59,12 +53,6 @@
   </data>
   <data name="Display name shown next to the sender email address." xml:space="preserve">
     <value>ชื่อที่แสดงถัดจากที่อยู่อีเมลของผู้ส่ง</value>
-  </data>
-  <data name="Dummy Choice" xml:space="preserve">
-    <value>ตัวเลือกจำลอง</value>
-  </data>
-  <data name="Dummy Number" xml:space="preserve">
-    <value>หมายเลขตัวอย่าง</value>
   </data>
   <data name="Enable Paddle Billing (Merchant of Record) checkout and webhook fulfillment for AnduinOS 2 Pro." xml:space="preserve">
     <value>เปิดใช้งานระบบชำระเงิน Paddle Billing (Merchant of Record) และ webhook fulfillment สำหรับ AnduinOS 2 Pro</value>
@@ -114,8 +102,8 @@
   <data name="Public Paddle.js client-side token (starts with test_ in Sandbox or live_ in Live)." xml:space="preserve">
     <value>โทเคนฝั่งไคลเอนต์ของ Paddle.js สาธารณะ (ขึ้นต้นด้วย test_ ใน Sandbox หรือ live_ ใน Live)</value>
   </data>
-  <data name="Public base URL of this License Server (e.g., https://license.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
-    <value>URL พื้นฐานสาธารณะของ License Server นี้ (เช่น https://license.anduinos.com) ที่ใช้เพื่อสร้างลิงก์ใบคำขอโดยตรงภายในเหตุการณ์ของ AlertCenter</value>
+  <data name="Public base URL of this License Server (e.g., https://licenses.anduinos.com) used to generate direct ticket links inside AlertCenter incidents." xml:space="preserve">
+    <value>URL พื้นฐานสาธารณะของ License Server นี้ (เช่น https://licenses.anduinos.com) ที่ใช้เพื่อสร้างลิงก์ใบคำขอโดยตรงภายในเหตุการณ์ของ AlertCenter</value>
   </data>
   <data name="SMTP Email Delivery Enabled" xml:space="preserve">
     <value>เปิดใช้งานการส่งอีเมลผ่าน SMTP</value>

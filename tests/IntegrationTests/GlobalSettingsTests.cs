@@ -19,30 +19,41 @@ public class GlobalSettingsTests : TestBase
     [DataRow("tr-TR")]
     public async Task NumericSettingsKeepInvariantValuesAcrossCultures(string cultureName)
     {
+        const string numberKey = "IntegrationTest_Number";
+        var numberDefinition = new Models.GlobalSettingDefinition
+        {
+            Key = numberKey,
+            Name = "Test number",
+            Description = "Test only",
+            DefaultValue = "0",
+            Type = Models.SettingType.Number
+        };
+        SettingsMap.Definitions.Add(numberDefinition);
         var originalCulture = CultureInfo.CurrentCulture;
         try
         {
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(cultureName);
             using var scope = Server!.Services.CreateScope();
             var settings = scope.ServiceProvider.GetRequiredService<GlobalSettingsService>();
-            await settings.UpdateSettingAsync(SettingsMap.DummyNumber, "123.45");
+            await settings.UpdateSettingAsync(numberKey, "123.45");
 
             var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
             var stored = await db.GlobalSettings.AsNoTracking()
-                .SingleAsync(setting => setting.Key == SettingsMap.DummyNumber);
+                .SingleAsync(setting => setting.Key == numberKey);
             Assert.AreEqual("123.45", stored.Value);
 
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("fr-FR");
-            Assert.AreEqual("123.45", await settings.GetSettingValueAsync(SettingsMap.DummyNumber));
+            Assert.AreEqual("123.45", await settings.GetSettingValueAsync(numberKey));
             await LoginAsAdmin();
             var html = await Http.GetStringAsync("/GlobalSettings/Index");
             Assert.Contains("type=\"number\" step=\"any\" name=\"Value\" value=\"123.45\"", html);
 
-            await settings.UpdateSettingAsync(SettingsMap.DummyNumber, "123");
-            Assert.AreEqual(123, await settings.GetIntSettingAsync(SettingsMap.DummyNumber));
+            await settings.UpdateSettingAsync(numberKey, "123");
+            Assert.AreEqual(123, await settings.GetIntSettingAsync(numberKey));
         }
         finally
         {
+            SettingsMap.Definitions.Remove(numberDefinition);
             CultureInfo.CurrentCulture = originalCulture;
         }
     }
@@ -56,22 +67,33 @@ public class GlobalSettingsTests : TestBase
     [DataRow("1e309")]
     public async Task InvalidNumericSettingsDoNotReplaceStoredValues(string value)
     {
+        const string numberKey = "IntegrationTest_InvalidNumber";
+        var numberDefinition = new Models.GlobalSettingDefinition
+        {
+            Key = numberKey,
+            Name = "Test number",
+            Description = "Test only",
+            DefaultValue = "0",
+            Type = Models.SettingType.Number
+        };
+        SettingsMap.Definitions.Add(numberDefinition);
         var originalCulture = CultureInfo.CurrentCulture;
         try
         {
             using var scope = Server!.Services.CreateScope();
             var settings = scope.ServiceProvider.GetRequiredService<GlobalSettingsService>();
-            await settings.UpdateSettingAsync(SettingsMap.DummyNumber, "12.5");
+            await settings.UpdateSettingAsync(numberKey, "12.5");
             foreach (var cultureName in new[] { "en-US", "de-DE" })
             {
                 CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(cultureName);
                 await Assert.ThrowsExactlyAsync<InvalidOperationException>(() =>
-                    settings.UpdateSettingAsync(SettingsMap.DummyNumber, value));
-                Assert.AreEqual("12.5", await settings.GetSettingValueAsync(SettingsMap.DummyNumber));
+                    settings.UpdateSettingAsync(numberKey, value));
+                Assert.AreEqual("12.5", await settings.GetSettingValueAsync(numberKey));
             }
         }
         finally
         {
+            SettingsMap.Definitions.Remove(numberDefinition);
             CultureInfo.CurrentCulture = originalCulture;
         }
     }
@@ -206,27 +228,60 @@ public class GlobalSettingsTests : TestBase
         }
         catch (InvalidOperationException) { }
 
-        // Test Number validation
+        const string numberKey = "IntegrationTest_ValidationNumber";
+        const string choiceKey = "IntegrationTest_ValidationChoice";
+        var numberDefinition = new Models.GlobalSettingDefinition
+        {
+            Key = numberKey,
+            Name = "Test number",
+            Description = "Test only",
+            DefaultValue = "0",
+            Type = Models.SettingType.Number
+        };
+        var choiceDefinition = new Models.GlobalSettingDefinition
+        {
+            Key = choiceKey,
+            Name = "Test choice",
+            Description = "Test only",
+            DefaultValue = "A",
+            Type = Models.SettingType.Choice,
+            ChoiceOptions = new Dictionary<string, string>
+            {
+                { "A", "Option A" },
+                { "B", "Option B" }
+            }
+        };
+        SettingsMap.Definitions.Add(numberDefinition);
+        SettingsMap.Definitions.Add(choiceDefinition);
         try
         {
-            await settingsService.UpdateSettingAsync(SettingsMap.DummyNumber, "NotANumber");
-            Assert.Fail("Should have thrown InvalidOperationException");
-        }
-        catch (InvalidOperationException) { }
-        
-        await settingsService.UpdateSettingAsync(SettingsMap.DummyNumber, "123.45");
-        Assert.AreEqual("123.45", await settingsService.GetSettingValueAsync(SettingsMap.DummyNumber));
+            // Test Number validation
+            try
+            {
+                await settingsService.UpdateSettingAsync(numberKey, "NotANumber");
+                Assert.Fail("Should have thrown InvalidOperationException");
+            }
+            catch (InvalidOperationException) { }
 
-        // Test Choice validation
-        try
-        {
-            await settingsService.UpdateSettingAsync(SettingsMap.DummyChoice, "InvalidChoice");
-            Assert.Fail("Should have thrown InvalidOperationException");
+            await settingsService.UpdateSettingAsync(numberKey, "123.45");
+            Assert.AreEqual("123.45", await settingsService.GetSettingValueAsync(numberKey));
+
+            // Test Choice validation
+            try
+            {
+                await settingsService.UpdateSettingAsync(choiceKey, "InvalidChoice");
+                Assert.Fail("Should have thrown InvalidOperationException");
+            }
+            catch (InvalidOperationException) { }
+
+            await settingsService.UpdateSettingAsync(choiceKey, "B");
+            Assert.AreEqual("B", await settingsService.GetSettingValueAsync(choiceKey));
         }
-        catch (InvalidOperationException) { }
-        
-        await settingsService.UpdateSettingAsync(SettingsMap.DummyChoice, "B");
-        Assert.AreEqual("B", await settingsService.GetSettingValueAsync(SettingsMap.DummyChoice));
+        finally
+        {
+            SettingsMap.Definitions.Remove(numberDefinition);
+            SettingsMap.Definitions.Remove(choiceDefinition);
+        }
 
         // Test File validation (empty)
         try
