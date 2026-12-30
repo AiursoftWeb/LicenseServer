@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Hỗ trợ &quot;Fire-and-forget&quot; cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Bao gồm 1 năm cùng Pro; bắt đầu từ khi mua.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Cấp bách · 25 Tiêu chuẩn / năm</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Tích hợp OpenID Connect</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Chờ kích hoạt</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Quyền lợi Pro</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Sẵn sàng cho máy tính đầu tiên của bạn</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Chờ kích hoạt</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Thiết kế đáp ứng</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Bắt đầu một dự án mới</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>Bao gồm 1 năm cùng Pro; bắt đầu từ khi mua.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Bắt đầu khi liên kết tài khoản hoặc kích hoạt lần đầu.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Hỗ trợ cả biến môi trường và cài đặt dựa trên cơ sở dữ liệu, với ưu tiên tự động dành cho biến môi trường để ghi đè một cách liền mạch.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>lượt thiết bị khả dụng</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Bắt đầu khi liên kết tài khoản hoặc kích hoạt lần đầu.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>Còn lại {0} ngày</value>
   </data>
+
 </root>

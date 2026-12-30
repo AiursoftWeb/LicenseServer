@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+      <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Cấp bách · 25 Tiêu chuẩn / năm</value>
   </data>
   <data name="Activate Once, Use Offline Forever" xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>Đi tới Thiết bị của tôi</value>
+  </data>
+  <data name="Home Desktop" xml:space="preserve">
+    <value>Máy tính để bàn tại nhà</value>
   </data>
   <data name="How It Works" xml:space="preserve">
     <value>Cách hoạt động</value>
@@ -169,7 +172,4 @@
     <value>Tệp của bạn luôn thuộc về bạn</value>
   </data>
 
-  <data name="Home Desktop" xml:space="preserve">
-    <value>Máy tính để bàn tại nhà</value>
-  </data>
 </root>

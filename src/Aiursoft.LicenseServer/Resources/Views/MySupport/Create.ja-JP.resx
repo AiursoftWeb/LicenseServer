@@ -24,23 +24,17 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>チケット一覧に戻る</value>
   </data>
-  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
-    <value>設定の質問、アップデート、一般的なトラブルシューティング向け。初回応答目標は 24 時間です。</value>
-  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>問題の簡単な概要</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>キャンセル</value>
   </data>
-  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
-    <value>緊急は起動不能・インストール失敗・暗号化解除不能などの重大な障害向け（24時間365日・目標 25 分）。通常は目標 24 時間です。</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>起動不能・インストール不能・暗号化解除不能などの重大障害向け。24時間365日対応、初回応答目標 25 分。</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>技術的な問題の内容を記入し、必要に応じて診断ログやスクリーンショットを添付してください。</value>
-  </data>
-  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
-    <value>起動不能・インストール不能・暗号化解除不能などの重大障害向け。24時間365日対応、初回応答目標 25 分。</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>既存のアクティベーションコードを紐付け</value>
@@ -65,6 +59,9 @@
   </data>
   <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>期限付きアクセスリンクによる HTTPS 経由の非公開アップロード（最大 25 MB）。スクリーンショット、ログファイル、PDF、ZIP/TAR アーカイブに対応しています。</value>
+  </data>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>設定の質問、アップデート、一般的なトラブルシューティング向け。初回応答目標は 24 時間です。</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>標準</value>
@@ -92,6 +89,9 @@
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>緊急チケット</value>
+  </data>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>緊急は起動不能・インストール失敗・暗号化解除不能などの重大な障害向け（24時間365日・目標 25 分）。通常は目標 24 時間です。</value>
   </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>例：AnduinOS 2.0.7 Pro</value>

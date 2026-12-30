@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「即發即忘」支援長時間執行的任務（例如電郵或人工智慧），具備用於佇列管理、平行處理及取消的圖形使用者介面。</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro 含 1 年官方支援，自購買起算。</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 項緊急 · 25 項標準 / 年</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 整合</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>待啟用</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>專業版權益</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>準備好你的第一台電腦</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>待啟用</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>自適應設計</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>Pro 含 1 年官方支援，自購買起算。</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>自綁定帳戶或首次啟用起算。</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>支援環境變數及資料庫支援的設定，並自動優先使用環境變數以實現無縫覆蓋。</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>個可用裝置名額</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>自綁定帳戶或首次啟用起算。</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>剩餘 {0} 天</value>
   </data>
+
 </root>

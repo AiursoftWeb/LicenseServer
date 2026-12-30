@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>打开支持中心</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>待激活</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>请复制并妥善保存上方激活码。</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>专业版功能文档</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>待激活</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>救援中心指南</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>个可用设备名额</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>剩余 {0} 天</value>
   </data>
+
 </root>

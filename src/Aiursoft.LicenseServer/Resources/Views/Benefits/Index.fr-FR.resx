@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>Ouvrir le centre de support</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>En attente d&apos;activation</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>Veuillez copier et enregistrer votre code d&apos;activation ci-dessus.</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide des fonctionnalités Pro</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>En attente d'activation</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide du Centre de secours</value>
@@ -211,7 +211,7 @@
     <value>Connectez-vous et associez votre code à tout moment pour consulter, enregistrer en PDF ou imprimer votre certificat.</value>
   </data>
   <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Débute dès l'association ou la première activation.</value>
+    <value>Débute dès l&apos;association ou la première activation.</value>
   </data>
   <data name="Unlocked" xml:space="preserve">
     <value>Débloqué</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>emplacements d&apos;appareils disponibles</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>{0} jours restants</value>
   </data>
+
 </root>

@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;Fire-and-forget&quot;-støtte til langvarige opgaver (som e-mails eller AI), med en brugergrænseflade til køstyring, parallel behandling og annullering.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 år inkluderet med Pro; starter ved køb.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Højt prioritets · 25 Standard / år</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-integration</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Afventer aktivering</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro-fordele</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Klar til din første computer</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Afventer aktivering</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsivt Design</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Start et nyt projekt</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 år inkluderet med Pro; starter ved køb.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Starter ved tilknytning eller første aktivering.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Understøtter både miljøvariabler og databasebaserede indstillinger med automatisk prioritet til miljøvariabler for problemfrie tilsidesættelser.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>enhedspladser tilgængelige</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Starter ved tilknytning eller første aktivering.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>{0} dage tilbage</value>
   </data>
+
 </root>

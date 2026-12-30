@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Bắt đầu khi liên kết tài khoản hoặc kích hoạt lần đầu.</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 Tiêu chuẩn / năm</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Đã nhận được thanh toán (__TX__). Đang phát hành mã kích hoạt và gửi bản sao đến email thanh toán của bạn. Làm mới hoặc đóng trang này sẽ không làm mất mã của bạn.</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Chờ kích hoạt</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Quyền lợi Pro</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Sẵn sàng cho máy tính đầu tiên của bạn</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Chờ kích hoạt</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>Tìm thấy đơn hàng khách gần đây chưa liên kết trên trình duyệt này</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>Đã xảy ra lỗi. Vui lòng thử lại.</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Bắt đầu khi liên kết tài khoản hoặc kích hoạt lần đầu.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>

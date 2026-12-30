@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Börjar vid koppling eller första aktivering.</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25 standard / år</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>Betalning mottagen (__TX__). Din aktiveringskod utfärdas och en kopia skickas till e-postadressen du angav i kassan. Att uppdatera eller stänga den här sidan gör inte att koden går förlorad.</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Väntar på aktivering</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro-förmåner</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Klar för din första dator</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Väntar på aktivering</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>Senaste okopplade gästbeställning hittad i den här webbläsaren</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>Något gick fel. Försök igen.</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Börjar vid koppling eller första aktivering.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

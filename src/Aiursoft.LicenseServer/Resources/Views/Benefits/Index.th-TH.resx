@@ -171,6 +171,9 @@
   <data name="Open Support Center" xml:space="preserve">
     <value>เปิดศูนย์สนับสนุน</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>รอการเปิดใช้งาน</value>
+  </data>
   <data name="Please copy and save your activation code above." xml:space="preserve">
     <value>กรุณาคัดลอกและบันทึกรหัสเปิดใช้งานด้านบน</value>
   </data>
@@ -188,9 +191,6 @@
   </data>
   <data name="Pro Features Guide" xml:space="preserve">
     <value>คู่มือฟีเจอร์ Pro</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>รอการเปิดใช้งาน</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>คู่มือ Rescue Center</value>
@@ -243,8 +243,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>สล็อตอุปกรณ์ที่ว่างอยู่</value>
   </data>
-
   <data name="{0} days left" xml:space="preserve">
     <value>เหลืออีก {0} วัน</value>
   </data>
+
 </root>

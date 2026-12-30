@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="The link to the brand&apos;s home page." xml:space="preserve">
-    <value>Link til mærkets hjemmeside</value>
-  </data>
-  <data name="AlertCenter API Key" xml:space="preserve">
+      <data name="AlertCenter API Key" xml:space="preserve">
     <value>AlertCenter API-nøgle</value>
   </data>
   <data name="AlertCenter Endpoint" xml:space="preserve">
@@ -155,6 +152,9 @@
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>Brandnavnet, der vises i sidefoden.</value>
+  </data>
+  <data name="The link to the brand&apos;s home page." xml:space="preserve">
+    <value>Link til mærkets hjemmeside</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Projektlogoet, der vises i navigationslinjen og sidefoden. Understøtter jpg, png, svg.</value>

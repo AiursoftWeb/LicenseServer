@@ -24,23 +24,17 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>टिकटों पर वापस जाएँ</value>
   </data>
-  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
-    <value>सेटअप प्रश्न, अपडेट और सामान्य समस्या निवारण। 24 घंटे का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
-  </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>आपके समस्या का संक्षिप्त सारांश</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
-  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
-    <value>अत्यावश्यक गंभीर सिस्टम समस्याओं (बूट विफलता, इंस्टॉल विफलता, या लॉक एन्क्रिप्शन) के लिए है — 25 मिनट 24/7 लक्ष्य। मानक: 24 घंटे।</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>गंभीर सिस्टम समस्याएँ (बूट, इंस्टॉल या एन्क्रिप्शन अनलॉक न कर पाना)। 24/7 कवरेज, 25 मिनट का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>तकनीकी समस्या का वर्णन करें और डायग्नोस्टिक लॉग या स्क्रीनशॉट संलग्न करें।</value>
-  </data>
-  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
-    <value>गंभीर सिस्टम समस्याएँ (बूट, इंस्टॉल या एन्क्रिप्शन अनलॉक न कर पाना)। 24/7 कवरेज, 25 मिनट का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>मौजूदा एक्टिवेशन कोड लिंक करें</value>
@@ -65,6 +59,9 @@
   </data>
   <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
     <value>सीमित समय के एक्सेस लिंक के साथ HTTPS पर निजी अपलोड (25 MB तक)। स्क्रीनशॉट, लॉग फ़ाइलें, PDF और ZIP/TAR आर्काइव का समर्थन करता है।</value>
+  </data>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>सेटअप प्रश्न, अपडेट और सामान्य समस्या निवारण। 24 घंटे का प्रारंभिक प्रतिक्रिया लक्ष्य।</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>मानक</value>
@@ -92,6 +89,9 @@
   </data>
   <data name="Urgent Ticket" xml:space="preserve">
     <value>आपातकालीन टिकट</value>
+  </data>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>अत्यावश्यक गंभीर सिस्टम समस्याओं (बूट विफलता, इंस्टॉल विफलता, या लॉक एन्क्रिप्शन) के लिए है — 25 मिनट 24/7 लक्ष्य। मानक: 24 घंटे।</value>
   </data>
   <data name="e.g., AnduinOS 2.0.7 Pro" xml:space="preserve">
     <value>जैसे, AnduinOS 2.0.7 Pro</value>

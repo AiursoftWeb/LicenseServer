@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>دعم نمط &quot;أطلق وانسَ&quot; (Fire-and-forget) للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع واجهة رسومية لإدارة الطابور والمعالجة المتوازية والإلغاء.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>تشمل سنة واحدة مع Pro؛ تبدأ عند الشراء.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 عاجل · 25 قياسي / سنة</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>دمج OpenID Connect</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>بانتظار التفعيل</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>مزايا Pro</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>جاهز لأول حاسوب لديك</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>بانتظار التفعيل</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>بدء مشروع جديد</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>تشمل سنة واحدة مع Pro؛ تبدأ عند الشراء.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>يبدأ عند الربط بالحساب أو أول تفعيل.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>يدعم متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>خانات أجهزة متاحة</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>يبدأ عند الربط بالحساب أو أول تفعيل.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>متبقي {0} يوم</value>
   </data>
+
 </root>

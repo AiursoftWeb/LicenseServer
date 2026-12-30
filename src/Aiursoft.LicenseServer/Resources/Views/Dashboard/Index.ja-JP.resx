@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>長期実行タスク（メールやAIなど）に対する「ファイア・アンド・フォーゲット」サポート。キュー管理、並列処理、キャンセルに対応するGUIを備えています。</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>Pro に 1 年間付属。購入時に開始されます。</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>緊急4件 · 標準25件 / 年</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect連携</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>アクティベーション待ち</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro 特典</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>最初のコンピューターへの準備完了</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>アクティベーション待ち</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>Pro に 1 年間付属。購入時に開始されます。</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>アカウント紐付けまたは初回アクティベーション時に開始されます。</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>環境変数とデータベースバックエンド設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>台の空きデバイススロット</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>アカウント紐付けまたは初回アクティベーション時に開始されます。</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>残り {0} 日</value>
   </data>
+
 </root>

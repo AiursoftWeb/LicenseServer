@@ -21,6 +21,9 @@
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>&quot;Fire-and-forget&quot;-Unterstützung für langlaufende Aufgaben (z. B. E-Mails oder KI), mit einer GUI zur Warteschlangenverwaltung, paralleler Verarbeitung und Abbruchfunktion.</value>
   </data>
+  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
+    <value>1 Jahr mit Pro enthalten; beginnt ab Kauf.</value>
+  </data>
   <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 Dringend · 25 Standard / Jahr</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-Integration</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>Aktivierung ausstehend</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro-Vorteile</value>
   </data>
@@ -242,9 +248,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>Bereit für Ihren ersten Computer</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>Aktivierung ausstehend</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsives Design</value>
@@ -285,8 +288,8 @@
   <data name="Start a new project" xml:space="preserve">
     <value>Ein neues Projekt starten</value>
   </data>
-  <data name="1 year included with Pro; starts on purchase." xml:space="preserve">
-    <value>1 Jahr mit Pro enthalten; beginnt ab Kauf.</value>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>Beginnt bei Verknüpfung oder erster Aktivierung.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Unterstützt sowohl Umgebungsvariablen als auch datenbankbasierte Einstellungen, wobei Umgebungsvariablen automatisch Vorrang erhalten, um nahtlose Überschreibungen zu ermöglichen.</value>
@@ -339,11 +342,8 @@
   <data name="device slots available" xml:space="preserve">
     <value>Geräteslots verfügbar</value>
   </data>
-
-  <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>Beginnt bei Verknüpfung oder erster Aktivierung.</value>
-  </data>
   <data name="{0} days left" xml:space="preserve">
     <value>Noch {0} Tage</value>
   </data>
+
 </root>

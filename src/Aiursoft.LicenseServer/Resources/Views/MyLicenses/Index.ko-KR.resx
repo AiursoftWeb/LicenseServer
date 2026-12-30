@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Starts upon binding or first activation." xml:space="preserve">
-    <value>계정 연동 또는 최초 활성화 시 시작됩니다.</value>
-  </data>
-  <data name="25 Standard / yr" xml:space="preserve">
+      <data name="25 Standard / yr" xml:space="preserve">
     <value>25개 표준 / 년</value>
   </data>
   <data name="4 Urgent / yr" xml:space="preserve">
@@ -282,6 +279,9 @@
   <data name="Payment received (__TX__). Issuing your activation code and emailing a copy to your checkout email. Refreshing or closing this page will not lose your code." xml:space="preserve">
     <value>결제 완료(__TX__). 활성화 코드를 발급하고 체크아웃 이메일로 사본을 보내고 있습니다. 이 페이지를 새로고침하거나 닫아도 코드가 손실되지 않습니다.</value>
   </data>
+  <data name="Pending Activation" xml:space="preserve">
+    <value>활성화 대기 중</value>
+  </data>
   <data name="Pro Benefits" xml:space="preserve">
     <value>Pro 혜택</value>
   </data>
@@ -296,9 +296,6 @@
   </data>
   <data name="Ready for Your First Computer" xml:space="preserve">
     <value>첫 번째 컴퓨터 준비 완료</value>
-  </data>
-  <data name="Pending Activation" xml:space="preserve">
-    <value>활성화 대기 중</value>
   </data>
   <data name="Recent unlinked guest order found in this browser" xml:space="preserve">
     <value>이 브라우저에서 최근 미연결 게스트 주문이 발견되었습니다</value>
@@ -359,6 +356,9 @@
   </data>
   <data name="Something went wrong. Please try again." xml:space="preserve">
     <value>문제가 발생했습니다. 다시 시도해 주세요.</value>
+  </data>
+  <data name="Starts upon binding or first activation." xml:space="preserve">
+    <value>계정 연동 또는 최초 활성화 시 시작됩니다.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>상태</value>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-  <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
+      <data name="4 Urgent · 25 Standard / yr" xml:space="preserve">
     <value>4 अर्जेंट · 25 स्टैंडर्ड / वर्ष</value>
   </data>
   <data name="Activate Once, Use Offline Forever" xml:space="preserve">
@@ -89,6 +89,9 @@
   </data>
   <data name="Go to My Devices" xml:space="preserve">
     <value>मेरे डिवाइस पर जाएँ</value>
+  </data>
+  <data name="Home Desktop" xml:space="preserve">
+    <value>होम डेस्कटॉप</value>
   </data>
   <data name="How It Works" xml:space="preserve">
     <value>यह कैसे काम करता है</value>
@@ -169,7 +172,4 @@
     <value>आपकी फ़ाइलें हमेशा आपकी ही रहती हैं</value>
   </data>
 
-  <data name="Home Desktop" xml:space="preserve">
-    <value>होम डेस्कटॉप</value>
-  </data>
 </root>
