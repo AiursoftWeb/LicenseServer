@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Beskriv det tekniske problem, og vedhæft diagnostiske logfiler eller skærmbilleder.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Krypteret privat upload (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF&apos;er og ZIP/TAR-arkiver.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Til systemproblemer, der blokerer dit daglige arbejde. Håndteres med højeste prioritet og eskaleres automatisk, hvis der ikke gives svar efter {0} timer.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Beskriv venligst, hvad der skete, trinene til at genskabe problemet, og eventuelle fejlbeskeder.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Privat upload over HTTPS med tidsbegrænsede adgangslinks (op til 25 MB). Understøtter skærmbilleder, logfiler, PDF&apos;er og ZIP/TAR-arkiver.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Standard</value>

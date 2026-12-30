@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Mô tả sự cố kỹ thuật và đính kèm nhật ký chẩn đoán hoặc ảnh chụp màn hình.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Tải lên riêng tư được mã hóa (tối đa 25 MB). Hỗ trợ ảnh chụp màn hình, tệp nhật ký, tệp PDF và tệp nén ZIP/TAR.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Dành cho các vấn đề hệ thống gây cản trở công việc hàng ngày của bạn. Được xử lý với ưu tiên cao nhất và tự động nâng mức ưu tiên nếu không được phản hồi sau {0} giờ.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Vui lòng mô tả những gì đã xảy ra, các bước để tái hiện vấn đề và bất kỳ thông báo lỗi nào.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Tải lên riêng tư qua HTTPS với liên kết truy cập có thời hạn (tối đa 25 MB). Hỗ trợ ảnh chụp màn hình, tệp nhật ký, tệp PDF và tệp nén ZIP/TAR.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Tiêu chuẩn</value>

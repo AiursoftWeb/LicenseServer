@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>请描述您遇到的技术问题，并可附上诊断日志或截图。</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>加密私有上传（最大 25 MB）。支持截图、日志文件、PDF 以及 ZIP/TAR 归档文件。</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>适用于阻碍您日常工作的系统问题。将以最高优先级处理，若 {0} 小时后未得到回复，将自动升级处理。</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>请描述发生了什么、复现步骤以及任何错误信息。</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>通过 HTTPS 私有上传并使用限时访问链接（最大 25 MB）。支持截图、日志文件、PDF 及 ZIP/TAR 压缩包。</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>标准</value>

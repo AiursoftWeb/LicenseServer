@@ -39,9 +39,6 @@
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Kuvaile tekninen ongelma ja liitä diagnostiikkalokit tai kuvakaappaukset.</value>
   </data>
-  <data name="Encrypted private upload (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
-    <value>Salattu yksityinen lataus (enintään 25 Mt). Tukee kuvakaappauksia, lokitiedostoja, PDF-tiedostoja sekä ZIP/TAR-paketteja.</value>
-  </data>
   <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
     <value>Systeemiongelmille, jotka estävät päivittäistä työtäsi. Käsitellään korkeimmalla prioriteetilla ja eskaloidaan automaattisesti, jos siihen ei vastata {0} tunnin jälkeen.</value>
   </data>
@@ -65,6 +62,9 @@
   </data>
   <data name="Please describe what happened, steps to reproduce, and any error messages." xml:space="preserve">
     <value>Kuvaile, mitä tapahtui, toistamisohjeet ja mahdolliset virheilmoitukset.</value>
+  </data>
+  <data name="Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives." xml:space="preserve">
+    <value>Yksityinen lähetys HTTPS-yhteydellä ja määräaikaisilla käyttölinkeillä (enintään 25 Mt). Tukee kuvakaappauksia, lokitiedostoja, PDF-tiedostoja sekä ZIP/TAR-paketteja.</value>
   </data>
   <data name="Standard" xml:space="preserve">
     <value>Tavallinen</value>
