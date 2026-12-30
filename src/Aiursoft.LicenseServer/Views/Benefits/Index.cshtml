@@ -153,7 +153,7 @@
                             {
                                 <div class="d-flex align-items-center gap-2 mb-1">
                                     <span class="fs-4 fw-bold lp-benefits-emerald-text">@Localizer["Active"]</span>
-                                    <span class="badge lp-benefits-emerald-badge">@remainingDays @Localizer["days left"]</span>
+                                    <span class="badge lp-benefits-emerald-badge">@Localizer["{0} days left", remainingDays]</span>
                                 </div>
                                 <div class="small lp-benefits-metric-sub">
                                     @Localizer["Valid through"]
@@ -385,7 +385,7 @@
                         @if (isProMember && Model.SupportSummary.HasActiveSupport)
                         {
                             <span class="badge bg-success-subtle text-success rounded-pill px-2 py-1 flex-shrink-0">
-                                <span class="lp-status-dot lp-status-dot-active me-1"></span>@remainingDays @Localizer["days left"]
+                                <span class="lp-status-dot lp-status-dot-active me-1"></span>@Localizer["{0} days left", remainingDays]
                             </span>
                         }
                         else if (isProMember && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
@@ -409,7 +409,7 @@
                     <div class="lp-benefit-note mb-3">
                         @if (isProMember && Model.SupportSummary.HasActiveSupport && Model.SupportSummary.SupportExpiresAtUtc.HasValue)
                         {
-                            <div class="lp-benefit-note-title text-success">@Localizer["Active"] &middot; @remainingDays @Localizer["days left"]</div>
+                            <div class="lp-benefit-note-title text-success">@Localizer["Active"] &middot; @Localizer["{0} days left", remainingDays]</div>
                             <div class="lp-benefit-note-text">
                                 @Localizer["Valid through"]
                                 <span class="fw-medium" data-utc-time="@Model.SupportSummary.SupportExpiresAtUtc.Value.ToHtmlDateTime()"></span>
