@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Förmånsguide</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 och Pro delar samma ISO. Redan installerat? Öppna Om AnduinOS och ange den här koden för att uppgradera på 30 sekunder utan ominstallation.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Samma ISO som gratis AnduinOS 2 — ange den här koden i Om AnduinOS för att uppgradera. Diskkryptering kräver nyinstallation.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Köp AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Ladda ner offline-uppdateringspaket</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Ladda ner det senaste .atgz-paketet, kopiera det till en USB-enhet och importera det i AnduinOS inbyggda Offline Updater.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Ladda ned det senaste .atgz-paketet, kopiera det till en USB-enhet och importera det i AnduinOS Offline Updater.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Ange denna kod under installationen av AnduinOS 2 Pro eller i Om AnduinOS — inget Aiursoft-konto krävs.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide till Pro-funktioner</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Skydda dina data med LUKS2 heldiskkryptering och återställ trasiga systemkonfigurationer när som helst via den fristående återställningsmiljön (AOS_RECOVERY) från GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2-heldiskkryptering och en oberoende GRUB-återställningsmiljö vid trasiga konfigurationer.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Redo vid första aktiveringen</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din order e-post (__EMAIL__) har registrerats. Leverans av e-posten kan ta en stund – kopiera och spara din kod ovan.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Ingen telemetri, offline för alltid — din krypterade disk låses aldrig av någon onlinekontroll.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline för alltid — låses aldrig av onlinekontroller.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>dagar kvar</value>
@@ -241,4 +241,7 @@
     <value>enhetsplatser tillgängliga</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Kryptering kräver nyinstallation; återställning kräver standard Btrfs.</value>
+  </data>
 </root>

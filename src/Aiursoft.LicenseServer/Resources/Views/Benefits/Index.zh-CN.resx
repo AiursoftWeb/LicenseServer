@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · 权益与上手指南</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 标准版与专业版共用同一 ISO 镜像。如果已安装系统，直接打开「关于 AnduinOS」输入此激活码即可 30 秒原地升级，无需重装。</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>与免费版共用同一镜像：在“关于 AnduinOS”输入激活码即可升级，全盘加密需全新安装。</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>购买 AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>下载离线更新包</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>下载最新的 .atgz 离线包并拷贝至 U 盘，然后在 AnduinOS 内置的离线更新器中导入即可。</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>下载最新的 .atgz 离线更新包，拷贝到 U 盘，并在 AnduinOS 离线更新器中导入安装。</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>请在 AnduinOS 2 Pro 安装过程中或“关于 AnduinOS”中输入此激活码——无需 Aiursoft 账户。</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>专业版功能文档</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>通过 LUKS2 全盘加密保护个人数据，即使系统配置受损也可随时从 GRUB 启动独立恢复环境（AOS_RECOVERY）进行救援与修复。</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 全盘加密与独立 GRUB 恢复环境，系统异常时也能直接还原。</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>首次激活后自动生效</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>已记录订单邮箱（__EMAIL__），邮件投递可能略有延迟，请先复制保存上方激活码。</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>零遥测、永久离线——您的加密磁盘绝不会被任何联网验证锁定。</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>永久离线，绝不因联网校验锁盘。</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>天剩余</value>
@@ -241,4 +241,7 @@
     <value>个可用设备名额</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>全盘加密需全新安装；恢复环境需默认 Btrfs 分区。</value>
+  </data>
 </root>

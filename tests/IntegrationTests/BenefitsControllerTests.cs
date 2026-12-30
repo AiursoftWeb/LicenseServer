@@ -244,7 +244,7 @@ public class BenefitsControllerTests : TestBase
         Assert.Contains("Ready on First Activation", myLicensesHtml);
         Assert.Contains("href=\"/Benefits\"", myLicensesHtml);
         Assert.Contains("Download AnduinOS 2 ISO", myLicensesHtml);
-        Assert.Contains("share the same ISO", myLicensesHtml);
+        Assert.Contains("Same ISO as free AnduinOS 2", myLicensesHtml);
         Assert.DoesNotContain(">Not Active<", myLicensesHtml);
 
         // /Dashboard also shows "Ready on First Activation" instead of "Not Active"
@@ -259,7 +259,7 @@ public class BenefitsControllerTests : TestBase
         benefitsResp.EnsureSuccessStatusCode();
         var benefitsHtml = await benefitsResp.Content.ReadAsStringAsync();
         Assert.Contains("Download AnduinOS 2 ISO", benefitsHtml);
-        Assert.Contains("share the same ISO", benefitsHtml);
+        Assert.Contains("Same ISO as free AnduinOS 2", benefitsHtml);
     }
 
     [TestMethod]

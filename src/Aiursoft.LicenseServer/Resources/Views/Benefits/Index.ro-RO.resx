@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Ghid de beneficii</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 și Pro folosesc aceeași imagine ISO. Este deja instalat? Deschide Despre AnduinOS și introdu acest cod pentru a face upgrade în 30 de secunde fără reinstalare.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Aceeași imagine ISO ca AnduinOS 2 gratuit — introdu acest cod în Despre AnduinOS pentru upgrade. Criptarea discului necesită instalare nouă.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Cumpără AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Descarcă pachetele de actualizare offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Descarcă cel mai recent pachet .atgz, copiază-l pe un stick USB și importă-l în instrumentul integrat Offline Updater din AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Descarcă cel mai recent pachet .atgz, copiază-l pe un stick USB și importă-l în Offline Updater din AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Introduceți acest cod în timpul configurării AnduinOS 2 Pro sau în Despre AnduinOS — nu este necesar un cont Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Ghid de funcții Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Protejează-ți datele cu criptarea completă a discului LUKS2 și recuperează oricând configurațiile de sistem defecte folosind mediul independent de recuperare (AOS_RECOVERY) din GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Criptare completă LUKS2 și un mediu independent de recuperare GRUB pentru configurații defecte.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Pregătit la prima activare</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Adresa de e-mail pentru comandă (__EMAIL__) a fost înregistrată. Livrarea e-mailului poate dura un moment — vă rugăm să copiați și să salvați codul de mai sus.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Zero telemetrie, offline pentru totdeauna — discul tău criptat nu este blocat niciodată de nicio verificare online.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline pentru totdeauna — niciodată blocat de verificări online.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>zile rămase</value>
@@ -241,4 +241,7 @@
     <value>locuri de dispozitiv disponibile</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Criptarea necesită instalare nouă; recuperarea necesită Btrfs implicit.</value>
+  </data>
 </root>

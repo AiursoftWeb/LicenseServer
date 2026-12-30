@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Panduan Manfaat</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 dan Pro menggunakan ISO yang sama. Sudah terpasang? Buka Tentang AnduinOS dan masukkan kode ini untuk upgrade dalam 30 detik tanpa instal ulang.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>ISO yang sama dengan AnduinOS 2 gratis — masukkan kode ini di Tentang AnduinOS untuk meningkatkan. Enkripsi disk perlu instalasi baru.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Beli AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Unduh Paket Pembaruan Offline</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Unduh paket .atgz terbaru, salin ke flashdisk USB, lalu impor melalui Offline Updater bawaan AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Unduh paket .atgz terbaru, salin ke drive USB, lalu impor di Offline Updater AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Masukkan kode ini saat pengaturan AnduinOS 2 Pro atau di Tentang AnduinOS — tidak diperlukan akun Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Panduan Fitur Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Lindungi data Anda dengan enkripsi disk penuh LUKS2 dan pulihkan konfigurasi sistem yang rusak kapan saja menggunakan lingkungan pemulihan independen (AOS_RECOVERY) dari GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Enkripsi penuh disk LUKS2 dan lingkungan pemulihan GRUB independen untuk konfigurasi yang rusak.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Siap saat Aktivasi Pertama</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email pesanan Anda (__EMAIL__) telah dicatat. Pengiriman email mungkin membutuhkan waktu sebentar — silakan salin dan simpan kode Anda di atas.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Tanpa telemetri, offline selamanya — disk terenkripsi Anda tidak pernah dikunci oleh pemeriksaan online apa pun.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline selamanya — tidak pernah dikunci oleh pemeriksaan online.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>hari tersisa</value>
@@ -241,4 +241,7 @@
     <value>slot perangkat tersedia</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Enkripsi perlu instalasi baru; pemulihan perlu Btrfs bawaan.</value>
+  </data>
 </root>

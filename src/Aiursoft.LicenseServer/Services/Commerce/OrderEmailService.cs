@@ -555,7 +555,7 @@ public partial class OrderEmailService(
         const string downloadIsoUrl = "https://www.anduinos.com";
 
         var instructions = emailLocalizer["Enter this code during setup or in AnduinOS's built-in activation tool. Covers up to 7 active PCs for one individual user on the AnduinOS 2.x series."].Value;
-        var sameIsoNote = emailLocalizer["AnduinOS 2 and Pro share the same ISO — already installed? Enter your code in About AnduinOS to upgrade without reinstalling."].Value;
+        var sameIsoNote = emailLocalizer["Same ISO as free AnduinOS 2 — enter your code in About AnduinOS to upgrade. Fresh install needed for disk encryption."].Value;
         var guestClaimNote = !isBound
             ? emailLocalizer["Purchased without signing in? After signing in to the license portal, click the link above (or enter your 20-character activation code) to unlock device management and official support."].Value
             : string.Empty;

@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Οδηγός προνομίων</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>Το AnduinOS 2 και το Pro μοιράζονται το ίδιο ISO. Είναι ήδη εγκατεστημένο; Ανοίξτε το «Περί AnduinOS» και εισαγάγετε τον κωδικό για αναβάθμιση σε 30 δευτερόλεπτα χωρίς επανεγκατάσταση.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Το ίδιο ISO με το δωρεάν AnduinOS 2 — εισαγάγετε αυτόν τον κωδικό στο «Σχετικά με το AnduinOS» για αναβάθμιση. Η κρυπτογράφηση δίσκου απαιτεί καθαρή εγκατάσταση.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Αγορά AnduinOS 2 Pro</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Λήψη πακέτων ενημερώσεων εκτός σύνδεσης</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>Κατεβάστε το πιο πρόσφατο πακέτο .atgz, αντιγράψτε το σε μονάδα USB και εισαγάγετέ το στο ενσωματωμένο Offline Updater του AnduinOS.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>Κατεβάστε το πιο πρόσφατο πακέτο .atgz, αντιγράψτε το σε μονάδα USB και εισαγάγετέ το στο Offline Updater του AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Εισαγάγετε αυτόν τον κωδικό κατά την εγκατάσταση του AnduinOS 2 Pro ή στο «Σχετικά με το AnduinOS» — δεν απαιτείται λογαριασμός Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Οδηγός δυνατοτήτων Pro</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Προστατέψτε τα δεδομένα σας με πλήρη κρυπτογράφηση LUKS2 και ανακτήστε κατεστραμμένες ρυθμίσεις συστήματος ανά πάσα στιγμή μέσω του ανεξάρτητου περιβάλλοντος ανάκτησης (AOS_RECOVERY) από το GRUB.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Πλήρης κρυπτογράφηση δίσκου LUKS2 και ανεξάρτητο περιβάλλον αποκατάστασης GRUB για κατεστραμμένες ρυθμίσεις.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Έτοιμο με την πρώτη ενεργοποίηση</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Το email παραγγελίας σας (__EMAIL__) έχει καταχωρηθεί. Η αποστολή του email μπορεί να χρειαστεί λίγο χρόνο — παρακαλούμε αντιγράψτε και αποθηκεύστε τον κωδικό σας παραπάνω.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Μηδενική τηλεμετρία, εκτός σύνδεσης για πάντα — ο κρυπτογραφημένος δίσκος σας δεν κλειδώνεται ποτέ από διαδικτυακό έλεγχο.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Εκτός σύνδεσης για πάντα — δεν κλειδώνεται ποτέ από διαδικτυακούς ελέγχους.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>ημέρες απομένουν</value>
@@ -241,4 +241,7 @@
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Η κρυπτογράφηση απαιτεί καθαρή εγκατάσταση· η αποκατάσταση απαιτεί προεπιλεγμένο Btrfs.</value>
+  </data>
 </root>

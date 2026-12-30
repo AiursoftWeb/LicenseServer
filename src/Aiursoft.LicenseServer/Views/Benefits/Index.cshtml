@@ -181,7 +181,7 @@
                 {
                     <div class="lp-benefits-metric lp-benefits-metric-dark mt-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
                         <div class="small lp-benefits-metric-sub">
-                            @Localizer["AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed."]
+                            @Localizer["Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption."]
                         </div>
                         <a href="https://www.anduinos.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm lp-benefits-hero-ghost-btn rounded-3 px-3 flex-shrink-0">
                             <i class="align-middle me-1" data-lucide="download"></i> @Localizer["Download AnduinOS 2 ISO"]
@@ -286,7 +286,7 @@
                     <div class="lp-benefit-note mb-3">
                         <div class="lp-benefit-note-title">@Localizer["How to use"]</div>
                         <div class="lp-benefit-note-text">
-                            @Localizer["Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's built-in Offline Updater."]
+                            @Localizer["Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS's Offline Updater."]
                         </div>
                     </div>
                     <div class="mt-auto pt-1">
@@ -474,11 +474,12 @@
                         }
                     </div>
                     <p class="lp-benefit-desc mb-3">
-                        @Localizer["Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB."]
+                        @Localizer["LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs."]
                     </p>
                     <div class="lp-benefit-note mb-3">
                         <div class="lp-benefit-note-text">
-                            @Localizer["Zero telemetry, offline forever — your encrypted disk is never locked by any online check."]
+                            <div>@Localizer["Offline forever — never locked by online checks."]</div>
+                            <div class="mt-1">@Localizer["Fresh install needed for encryption; default Btrfs needed for recovery."]</div>
                         </div>
                     </div>
                     <div class="mt-auto pt-1 d-flex flex-wrap gap-2">

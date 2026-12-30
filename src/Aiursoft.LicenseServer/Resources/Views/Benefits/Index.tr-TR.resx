@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Avantajlar Rehberi</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 ve Pro aynı ISO dosyasını paylaşır. Zaten kuruluysa AnduinOS Hakkında uygulamasını açıp bu kodu girerek yeniden kurmadan 30 saniyede yükseltin.</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Ücretsiz AnduinOS 2 ile aynı ISO — yükseltmek için AnduinOS Hakkında'ya bu kodu girin. Disk şifreleme temiz kurulum gerektirir.</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro Satın Al</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>Çevrimdışı Güncelleme Paketlerini İndir</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>En son .atgz paketini indirin, bir USB sürücüye kopyalayın ve AnduinOS&apos;in yerleşik Offline Updater aracına aktarın.</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>En son .atgz paketini indirin, bir USB belleğe kopyalayın ve AnduinOS Çevrimdışı Güncelleyici'ye aktarın.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Bu kodu AnduinOS 2 Pro kurulumu sırasında veya AnduinOS Hakkında bölümünde girin — Aiursoft hesabı gerekmez.</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro Özellikler Rehberi</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>Verilerinizi LUKS2 tam disk şifreleme ile koruyun ve GRUB üzerinden bağımsız kurtarma ortamını (AOS_RECOVERY) kullanarak bozuk sistem yapılandırmalarını istediğiniz zaman kurtarın.</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 tam disk şifreleme ve bozuk yapılandırmalar için bağımsız GRUB kurtarma ortamı.</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>İlk Etkinleştirmede Başlar</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Sipariş e-posta adresiniz (__EMAIL__) kaydedildi. E-posta gönderimi biraz zaman alabilir — lütfen yukarıdaki kodu kopyalayın ve kaydedin.</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>Sıfır telemetri, sonsuza dek çevrimdışı — şifreli diskiniz hiçbir çevrimiçi kontrol tarafından kilitlenmez.</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Sonsuza dek çevrimdışı — çevrimiçi kontrollerle asla kilitlenmez.</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>gün kaldı</value>
@@ -241,4 +241,7 @@
     <value>cihaz yuvası kullanılabilir</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Şifreleme temiz kurulum; kurtarma varsayılan Btrfs gerektirir.</value>
+  </data>
 </root>

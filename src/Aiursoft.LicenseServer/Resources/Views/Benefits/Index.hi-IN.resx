@@ -54,8 +54,8 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · लाभ मार्गदर्शिका</value>
   </data>
-  <data name="AnduinOS 2 and Pro share the same ISO. Already installed? Open About AnduinOS and enter this code to upgrade in 30 seconds — no reinstall needed." xml:space="preserve">
-    <value>AnduinOS 2 और Pro एक ही ISO साझा करते हैं। पहले से इंस्टॉल है? About AnduinOS खोलें और बिना पुनः इंस्टॉल किए 30 सेकंड में अपग्रेड करने के लिए यह कोड दर्ज करें।</value>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>मुफ़्त AnduinOS 2 वाला ही ISO — अपग्रेड करने के लिए About AnduinOS में यह कोड दर्ज करें। डिस्क एन्क्रिप्शन के लिए नई इंस्टॉलेशन ज़रूरी है।</value>
   </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro खरीदें</value>
@@ -84,8 +84,8 @@
   <data name="Download Offline Update Packages" xml:space="preserve">
     <value>ऑफ़लाइन अपडेट पैकेज डाउनलोड करें</value>
   </data>
-  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s built-in Offline Updater." xml:space="preserve">
-    <value>नवीनतम .atgz पैकेज डाउनलोड करें, इसे USB ड्राइव में कॉपी करें और AnduinOS के अंतर्निहित Offline Updater में आयात करें।</value>
+  <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
+    <value>नवीनतम .atgz पैकेज डाउनलोड करें, इसे USB ड्राइव में कॉपी करें और AnduinOS के Offline Updater में आयात करें।</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>AnduinOS 2 Pro सेटअप के दौरान या About AnduinOS में यह कोड दर्ज करें — Aiursoft खाता आवश्यक नहीं है।</value>
@@ -183,8 +183,8 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro सुविधा मार्गदर्शिका</value>
   </data>
-  <data name="Protect your data with LUKS2 full-disk encryption and recover from broken system configs anytime using the independent recovery environment (AOS_RECOVERY) from GRUB." xml:space="preserve">
-    <value>LUKS2 पूर्ण-डिस्क एन्क्रिप्शन से अपने डेटा की सुरक्षा करें और GRUB से स्वतंत्र रिकवरी वातावरण (AOS_RECOVERY) का उपयोग करके खराब सिस्टम कॉन्फ़िगरेशन से कभी भी पुनर्प्राप्त करें।</value>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 फ़ुल-डिस्क एन्क्रिप्शन और खराब कॉन्फ़िगरेशन के लिए स्वतंत्र GRUB रिकवरी एनवायरनमेंट।</value>
   </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>प्रथम सक्रियण पर प्रारंभ</value>
@@ -231,8 +231,8 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>आपका ऑर्डर ईमेल (__EMAIL__) दर्ज कर लिया गया है। ईमेल डिलीवरी में कुछ समय लग सकता है — कृपया ऊपर दिया गया कोड कॉपी करें और सुरक्षित रखें।</value>
   </data>
-  <data name="Zero telemetry, offline forever — your encrypted disk is never locked by any online check." xml:space="preserve">
-    <value>शून्य टेलीमेट्री, हमेशा ऑफ़लाइन — आपकी एन्क्रिप्टेड डिस्क कभी भी किसी ऑनलाइन जांच से लॉक नहीं होती।</value>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>हमेशा ऑफ़लाइन — किसी ऑनलाइन जाँच से कभी लॉक नहीं होता।</value>
   </data>
   <data name="days left" xml:space="preserve">
     <value>दिन शेष</value>
@@ -241,4 +241,7 @@
     <value>डिवाइस स्लॉट उपलब्ध</value>
   </data>
 
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>एन्क्रिप्शन के लिए नई इंस्टॉलेशन; रिकवरी के लिए डिफ़ॉल्ट Btrfs आवश्यक है।</value>
+  </data>
 </root>
