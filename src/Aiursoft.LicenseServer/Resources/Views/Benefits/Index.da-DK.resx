@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Fordelsguide</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Samme ISO som gratis AnduinOS 2 — indtast denne kode i Om AnduinOS for at opgradere. Diskkryptering kræver ny installation.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Køb AnduinOS 2 Pro</value>
   </data>
@@ -85,7 +82,7 @@
     <value>Download offline opdateringspakker</value>
   </data>
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
-    <value>Download den nyeste .atgz-pakke, kopiér den til et USB-drev, og importér den i AnduinOS' Offline Updater.</value>
+    <value>Download den nyeste .atgz-pakke, kopiér den til et USB-drev, og importér den i AnduinOS&apos; Offline Updater.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Indtast denne kode under AnduinOS 2 Pro-installationen eller i Om AnduinOS — der kræves ikke en Aiursoft-konto.</value>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Udforsk alle Pro-fordelene herunder. Tilknyt en eksisterende aktiveringskode når som helst for enhedsoversigt, officielle supportsager og udskrivning af certifikat.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Kryptering kræver ny installation; gendannelse kræver standard Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Fuld diskkryptering og gendannelse</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Hold offline eller netværksisolerede AnduinOS 2 Pro-computere opdateret med officielle ugentlige offline opdateringspakker — ingen internetforbindelse kræves på mål-pc&apos;en.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2-fulddiskkryptering og et uafhængigt GRUB-gendannelsesmiljø ved ødelagte opsætninger.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Livstid til AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Offline opdateringspakker</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline for altid — låses aldrig af online-tjek.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Åbn Om AnduinOS på din aktiverede pc, og installer Pro-baggrundspakken med ét klik.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide til Pro-funktioner</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2-fulddiskkryptering og et uafhængigt GRUB-gendannelsesmiljø ved ødelagte opsætninger.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Klar ved første aktivering</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide til Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Samme ISO som gratis AnduinOS 2 — indtast denne kode i Om AnduinOS for at opgradere. Diskkryptering kræver ny installation.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Markér &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din ordre-e-mail (__EMAIL__) er blevet registreret. E-mail-levering kan tage et øjeblik — kopier og gem venligst din kode ovenfor.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Offline for altid — låses aldrig af online-tjek.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>dage tilbage</value>
   </data>
@@ -241,7 +244,4 @@
     <value>enhedspladser tilgængelige</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Kryptering kræver ny installation; gendannelse kræver standard Btrfs.</value>
-  </data>
 </root>

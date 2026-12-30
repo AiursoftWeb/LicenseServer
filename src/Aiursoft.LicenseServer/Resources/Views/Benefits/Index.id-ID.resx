@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Panduan Manfaat</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>ISO yang sama dengan AnduinOS 2 gratis — masukkan kode ini di Tentang AnduinOS untuk meningkatkan. Enkripsi disk perlu instalasi baru.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Beli AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Jelajahi semua manfaat Pro di bawah. Tautkan kode aktivasi yang ada kapan saja untuk pelacakan perangkat, tiket dukungan resmi, dan cetak sertifikat sekali klik.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Enkripsi perlu instalasi baru; pemulihan perlu Btrfs bawaan.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Enkripsi Disk Penuh &amp; Pemulihan</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Jaga komputer AnduinOS 2 Pro yang offline atau terisolasi tetap mutakhir dengan paket pembaruan offline mingguan resmi — tanpa koneksi internet di PC tujuan.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Enkripsi penuh disk LUKS2 dan lingkungan pemulihan GRUB independen untuk konfigurasi yang rusak.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Seumur hidup untuk AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Paket Pembaruan Offline</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline selamanya — tidak pernah dikunci oleh pemeriksaan online.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Buka Tentang AnduinOS di PC yang sudah diaktifkan dan pasang paket wallpaper Pro dengan satu klik.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Panduan Fitur Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Enkripsi penuh disk LUKS2 dan lingkungan pemulihan GRUB independen untuk konfigurasi yang rusak.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Siap saat Aktivasi Pertama</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Panduan Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>ISO yang sama dengan AnduinOS 2 gratis — masukkan kode ini di Tentang AnduinOS untuk meningkatkan. Enkripsi disk perlu instalasi baru.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Pilih &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Email pesanan Anda (__EMAIL__) telah dicatat. Pengiriman email mungkin membutuhkan waktu sebentar — silakan salin dan simpan kode Anda di atas.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Offline selamanya — tidak pernah dikunci oleh pemeriksaan online.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>hari tersisa</value>
   </data>
@@ -241,7 +244,4 @@
     <value>slot perangkat tersedia</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Enkripsi perlu instalasi baru; pemulihan perlu Btrfs bawaan.</value>
-  </data>
 </root>

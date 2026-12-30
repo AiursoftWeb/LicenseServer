@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Förmånsguide</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Samma ISO som gratis AnduinOS 2 — ange den här koden i Om AnduinOS för att uppgradera. Diskkryptering kräver nyinstallation.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Köp AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Utforska alla Pro-förmåner nedan. Koppla en befintlig aktiveringskod när som helst för enhetsspårning, officiella supportärenden och certifikatutskrift.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Kryptering kräver nyinstallation; återställning kräver standard Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Heldiskkryptering och återställning</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Håll offline- eller nätverksisolerade AnduinOS 2 Pro-datorer uppdaterade med officiella veckovisa offline-uppdateringspaket — ingen internetanslutning krävs på måldatorn.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2-heldiskkryptering och en oberoende GRUB-återställningsmiljö vid trasiga konfigurationer.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Livstid för AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Offline-uppdateringspaket</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Offline för alltid — låses aldrig av onlinekontroller.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Öppna Om AnduinOS på din aktiverade dator och installera Pro-bakgrundspaketet med ett klick.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide till Pro-funktioner</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2-heldiskkryptering och en oberoende GRUB-återställningsmiljö vid trasiga konfigurationer.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Redo vid första aktiveringen</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide för Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Samma ISO som gratis AnduinOS 2 — ange den här koden i Om AnduinOS för att uppgradera. Diskkryptering kräver nyinstallation.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Markera &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Din order e-post (__EMAIL__) har registrerats. Leverans av e-posten kan ta en stund – kopiera och spara din kod ovan.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Offline för alltid — låses aldrig av onlinekontroller.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>dagar kvar</value>
   </data>
@@ -241,7 +244,4 @@
     <value>enhetsplatser tillgängliga</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Kryptering kräver nyinstallation; återställning kräver standard Btrfs.</value>
-  </data>
 </root>

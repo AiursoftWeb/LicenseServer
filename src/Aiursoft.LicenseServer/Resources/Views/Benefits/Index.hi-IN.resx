@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · लाभ मार्गदर्शिका</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>मुफ़्त AnduinOS 2 वाला ही ISO — अपग्रेड करने के लिए About AnduinOS में यह कोड दर्ज करें। डिस्क एन्क्रिप्शन के लिए नई इंस्टॉलेशन ज़रूरी है।</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>AnduinOS 2 Pro खरीदें</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>नीचे सभी Pro सुविधाएँ देखें। लाइव डिवाइस प्रबंधन, आधिकारिक सहायता टिकट और प्रमाणपत्र प्रिंट करने के लिए कभी भी मौजूदा सक्रियण कोड लिंक करें।</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>एन्क्रिप्शन के लिए नई इंस्टॉलेशन; रिकवरी के लिए डिफ़ॉल्ट Btrfs आवश्यक है।</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>पूर्ण-डिस्क एन्क्रिप्शन और रिकवरी</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>आधिकारिक साप्ताहिक ऑफ़लाइन अपडेट पैकेज के साथ ऑफ़लाइन या एयर-गैप्ड AnduinOS 2 Pro कंप्यूटरों को अपडेट रखें — लक्ष्य पीसी पर इंटरनेट की आवश्यकता नहीं है।</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 फ़ुल-डिस्क एन्क्रिप्शन और खराब कॉन्फ़िगरेशन के लिए स्वतंत्र GRUB रिकवरी एनवायरनमेंट।</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>AnduinOS 2.x के लिए आजीवन</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>ऑफ़लाइन अपडेट पैकेज</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>हमेशा ऑफ़लाइन — किसी ऑनलाइन जाँच से कभी लॉक नहीं होता।</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>अपने सक्रिय पीसी पर About AnduinOS खोलें और एक क्लिक में Pro वॉलपेपर पैक इंस्टॉल करें।</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro सुविधा मार्गदर्शिका</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 फ़ुल-डिस्क एन्क्रिप्शन और खराब कॉन्फ़िगरेशन के लिए स्वतंत्र GRUB रिकवरी एनवायरनमेंट।</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>प्रथम सक्रियण पर प्रारंभ</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center मार्गदर्शिका</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>मुफ़्त AnduinOS 2 वाला ही ISO — अपग्रेड करने के लिए About AnduinOS में यह कोड दर्ज करें। डिस्क एन्क्रिप्शन के लिए नई इंस्टॉलेशन ज़रूरी है।</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>चुनें और Ctrl+C दबाएं</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>आपका ऑर्डर ईमेल (__EMAIL__) दर्ज कर लिया गया है। ईमेल डिलीवरी में कुछ समय लग सकता है — कृपया ऊपर दिया गया कोड कॉपी करें और सुरक्षित रखें।</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>हमेशा ऑफ़लाइन — किसी ऑनलाइन जाँच से कभी लॉक नहीं होता।</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>दिन शेष</value>
   </data>
@@ -241,7 +244,4 @@
     <value>डिवाइस स्लॉट उपलब्ध</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>एन्क्रिप्शन के लिए नई इंस्टॉलेशन; रिकवरी के लिए डिफ़ॉल्ट Btrfs आवश्यक है।</value>
-  </data>
 </root>

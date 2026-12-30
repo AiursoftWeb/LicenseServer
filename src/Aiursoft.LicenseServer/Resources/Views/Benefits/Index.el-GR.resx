@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Οδηγός προνομίων</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Το ίδιο ISO με το δωρεάν AnduinOS 2 — εισαγάγετε αυτόν τον κωδικό στο «Σχετικά με το AnduinOS» για αναβάθμιση. Η κρυπτογράφηση δίσκου απαιτεί καθαρή εγκατάσταση.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Αγορά AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Δείτε όλα τα προνόμια Pro παρακάτω. Συνδέστε έναν υπάρχοντα κωδικό ενεργοποίησης όποτε θέλετε για διαχείριση συσκευών, αιτήματα υποστήριξης και εκτύπωση πιστοποιητικού.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Η κρυπτογράφηση απαιτεί καθαρή εγκατάσταση· η αποκατάσταση απαιτεί προεπιλεγμένο Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Πλήρης κρυπτογράφηση δίσκου και ανάκτηση</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Διατηρήστε ενημερωμένους τους απομονωμένους ή εκτός σύνδεσης υπολογιστές AnduinOS 2 Pro με επίσημα εβδομαδιαία πακέτα ενημερώσεων εκτός σύνδεσης — χωρίς σύνδεση στο διαδίκτυο.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Πλήρης κρυπτογράφηση δίσκου LUKS2 και ανεξάρτητο περιβάλλον αποκατάστασης GRUB για κατεστραμμένες ρυθμίσεις.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Εφ&apos; όρου ζωής για AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Πακέτα ενημερώσεων εκτός σύνδεσης</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Εκτός σύνδεσης για πάντα — δεν κλειδώνεται ποτέ από διαδικτυακούς ελέγχους.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Ανοίξτε το «Περί AnduinOS» στον ενεργοποιημένο υπολογιστή σας και εγκαταστήστε το πακέτο ταπετσαριών Pro με ένα κλικ.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Οδηγός δυνατοτήτων Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Πλήρης κρυπτογράφηση δίσκου LUKS2 και ανεξάρτητο περιβάλλον αποκατάστασης GRUB για κατεστραμμένες ρυθμίσεις.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Έτοιμο με την πρώτη ενεργοποίηση</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Οδηγός Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Το ίδιο ISO με το δωρεάν AnduinOS 2 — εισαγάγετε αυτόν τον κωδικό στο «Σχετικά με το AnduinOS» για αναβάθμιση. Η κρυπτογράφηση δίσκου απαιτεί καθαρή εγκατάσταση.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Επιλέξτε &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Το email παραγγελίας σας (__EMAIL__) έχει καταχωρηθεί. Η αποστολή του email μπορεί να χρειαστεί λίγο χρόνο — παρακαλούμε αντιγράψτε και αποθηκεύστε τον κωδικό σας παραπάνω.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Εκτός σύνδεσης για πάντα — δεν κλειδώνεται ποτέ από διαδικτυακούς ελέγχους.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>ημέρες απομένουν</value>
   </data>
@@ -241,7 +244,4 @@
     <value>διαθέσιμες θέσεις συσκευών</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Η κρυπτογράφηση απαιτεί καθαρή εγκατάσταση· η αποκατάσταση απαιτεί προεπιλεγμένο Btrfs.</value>
-  </data>
 </root>

@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Etuopas</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Sama ISO kuin maksuttomassa AnduinOS 2:ssa — syötä tämä koodi Tietoja AnduinOS:stä -näkymässä päivittääksesi. Levysalaus vaatii puhtaan asennuksen.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Osta AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Tutustu kaikkiin Pro-etuihin alla. Liitä olemassa oleva aktivointikoodi milloin tahansa saadaksesi laitehallinnan, viralliset tukipyynnöt ja todistuksen tulostuksen.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Salaus vaatii puhtaan asennuksen; palautus vaatii oletusarvoisen Btrfs:n.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Koko levyn salaus ja palautus</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Pidä verkkoon kytkemättömät AnduinOS 2 Pro -tietokoneet ajan tasalla virallisilla viikoittaisilla offline-päivityspaketeilla — kohdekone ei tarvitse internetyhteyttä.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2-kokolevysalaus ja itsenäinen GRUB-palautusympäristö rikkinäisiä asetuksia varten.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Elinikäinen AnduinOS 2.x:lle</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Offline-päivityspaketit</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Aina offline — ei koskaan lukittu verkkotarkistusten vuoksi.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Avaa Tietoja AnduinOS:sta aktivoidulla tietokoneellasi ja asenna Pro-taustakuvapaketti yhdellä napsautuksella.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Pro-ominaisuuksien opas</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2-kokolevysalaus ja itsenäinen GRUB-palautusympäristö rikkinäisiä asetuksia varten.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Valmiina ensimmäisestä aktivoinnista</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Rescue Center -opas</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Sama ISO kuin maksuttomassa AnduinOS 2:ssa — syötä tämä koodi Tietoja AnduinOS:stä -näkymässä päivittääksesi. Levysalaus vaatii puhtaan asennuksen.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Valitse &amp; Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Tilauksesi sähköpostiosoite (__EMAIL__) on tallennettu. Sähköpostin toimitus voi kestää hetken — kopioi ja tallenna koodisi ylhäältä.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Aina offline — ei koskaan lukittu verkkotarkistusten vuoksi.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>päivää jäljellä</value>
   </data>
@@ -241,7 +244,4 @@
     <value>laitepaikkaa vapaana</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Salaus vaatii puhtaan asennuksen; palautus vaatii oletusarvoisen Btrfs:n.</value>
-  </data>
 </root>

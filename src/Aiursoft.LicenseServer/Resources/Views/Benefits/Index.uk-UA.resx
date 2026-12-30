@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Довідник переваг</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Той самий ISO, що й у безкоштовного AnduinOS 2 — введіть цей код у «Про AnduinOS» для оновлення. Шифрування диска потребує чистого встановлення.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Придбати AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Ознайомтеся з усіма перевагами Pro нижче. Прив’яжіть наявний код активації будь-коли, щоб відкрити керування пристроями, офіційну підтримку та друк сертифіката.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Шифрування потребує чистого встановлення; відновлення — стандартного Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Повне шифрування диска та відновлення</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Підтримуйте актуальність офлайн- та ізольованих ПК з AnduinOS 2 Pro за допомогою офіційних щотижневих пакетів офлайн-оновлень — без інтернету на цільовому ПК.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Повне шифрування диска LUKS2 та незалежне середовище відновлення GRUB на випадок збою конфігурації.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Безстроково для AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Пакети офлайн-оновлень</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Офлайн назавжди — ніколи не блокується онлайн-перевірками.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Відкрийте «Про AnduinOS» на активованому ПК і встановіть пакет шпалер Pro в один клік.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Посібник із функцій Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Повне шифрування диска LUKS2 та незалежне середовище відновлення GRUB на випадок збою конфігурації.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Готово з першої активації</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Посібник Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Той самий ISO, що й у безкоштовного AnduinOS 2 — введіть цей код у «Про AnduinOS» для оновлення. Шифрування диска потребує чистого встановлення.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Виділіть та натисніть Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Вашу електронну адресу замовлення (__EMAIL__) було записано. Доставка листа може зайняти деякий час — будь ласка, скопіюйте та збережіть ваш код вище.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Офлайн назавжди — ніколи не блокується онлайн-перевірками.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>днів залишилось</value>
   </data>
@@ -241,7 +244,4 @@
     <value>вільних слотів пристроїв</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Шифрування потребує чистого встановлення; відновлення — стандартного Btrfs.</value>
-  </data>
 </root>

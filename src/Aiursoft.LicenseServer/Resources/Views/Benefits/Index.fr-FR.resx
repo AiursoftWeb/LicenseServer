@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Guide des avantages</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Même ISO qu'AnduinOS 2 gratuit — saisissez ce code dans À propos d'AnduinOS pour passer à Pro. Chiffrement complet sur nouvelle installation.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Acheter AnduinOS 2 Pro</value>
   </data>
@@ -85,7 +82,7 @@
     <value>Télécharger les paquets hors ligne</value>
   </data>
   <data name="Download the latest .atgz package, copy it to a USB drive, and import it in AnduinOS&apos;s Offline Updater." xml:space="preserve">
-    <value>Téléchargez le dernier paquet .atgz, copiez-le sur une clé USB et importez-le dans le programme de mise à jour hors ligne d'AnduinOS.</value>
+    <value>Téléchargez le dernier paquet .atgz, copiez-le sur une clé USB et importez-le dans le programme de mise à jour hors ligne d&apos;AnduinOS.</value>
   </data>
   <data name="Enter this code during AnduinOS 2 Pro setup or in About AnduinOS — no Aiursoft account required." xml:space="preserve">
     <value>Saisissez ce code lors de l&apos;installation d&apos;AnduinOS 2 Pro ou dans À propos d&apos;AnduinOS — aucun compte Aiursoft requis.</value>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Découvrez tous les avantages Pro ci-dessous. Associez un code d’activation existant à tout moment pour débloquer le suivi des appareils en temps réel, les tickets de support officiel et l’impression du certificat en un clic.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Chiffrement sur nouvelle installation ; récupération avec Btrfs par défaut.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Chiffrement complet du disque et récupération</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Maintenez à jour vos ordinateurs AnduinOS 2 Pro hors ligne ou isolés grâce aux paquets de mise à jour hebdomadaires officiels, sans connexion Internet sur le PC cible.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>Chiffrement complet LUKS2 et environnement de récupération GRUB indépendant en cas de configuration cassée.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>À vie pour AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Paquets de mise à jour hors ligne</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Hors ligne pour toujours — jamais verrouillé par une vérification en ligne.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Ouvrez À propos d&apos;AnduinOS sur votre PC activé et installez le pack de fonds d&apos;écran Pro en un clic.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Guide des fonctionnalités Pro</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>Chiffrement complet LUKS2 et environnement de récupération GRUB indépendant en cas de configuration cassée.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Prêt dès la première activation</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Guide du Centre de secours</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Même ISO qu&apos;AnduinOS 2 gratuit — saisissez ce code dans À propos d&apos;AnduinOS pour passer à Pro. Chiffrement complet sur nouvelle installation.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Sélectionner et Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Votre e-mail de commande (__EMAIL__) a été enregistré. La livraison de l&apos;e-mail peut prendre un instant — veuillez copier et enregistrer votre code ci-dessus.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Hors ligne pour toujours — jamais verrouillé par une vérification en ligne.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>jours restants</value>
   </data>
@@ -241,7 +244,4 @@
     <value>emplacements d&apos;appareils disponibles</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Chiffrement sur nouvelle installation ; récupération avec Btrfs par défaut.</value>
-  </data>
 </root>

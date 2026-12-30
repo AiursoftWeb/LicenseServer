@@ -54,9 +54,6 @@
   <data name="AnduinOS 2 Pro · Benefits Guide" xml:space="preserve">
     <value>AnduinOS 2 Pro · Vodič pogodnosti</value>
   </data>
-  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
-    <value>Ista ISO slika kao besplatni AnduinOS 2 — unesite ovaj kod u O sustavu AnduinOS za nadogradnju. Šifriranje diska zahtijeva novu instalaciju.</value>
-  </data>
   <data name="Buy AnduinOS 2 Pro" xml:space="preserve">
     <value>Kupi AnduinOS 2 Pro</value>
   </data>
@@ -105,6 +102,9 @@
   <data name="Explore all Pro perks below. Link an existing activation code anytime to unlock live device tracking, official support tickets, and one-click certificate printing." xml:space="preserve">
     <value>Istražite sve Pro pogodnosti u nastavku. Povežite postojeći aktivacijski kod bilo kada za praćenje uređaja, službene zahtjeve podrške i ispis certifikata jednim klikom.</value>
   </data>
+  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
+    <value>Šifriranje zahtijeva novu instalaciju; oporavak zahtijeva zadani Btrfs.</value>
+  </data>
   <data name="Full-Disk Encryption &amp; Recovery" xml:space="preserve">
     <value>Potpuna enkripcija diska i oporavak</value>
   </data>
@@ -119,6 +119,9 @@
   </data>
   <data name="Keep offline or air-gapped AnduinOS 2 Pro computers up to date with official weekly offline update packages — no internet connection required on the target PC." xml:space="preserve">
     <value>Održavajte izvanmrežna ili izolirana AnduinOS 2 Pro računala ažurnima pomoću službenih tjednih izvanmrežnih paketa ažuriranja — bez internetske veze na ciljnom računalu.</value>
+  </data>
+  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
+    <value>LUKS2 potpuno šifriranje diska i neovisno GRUB okruženje za oporavak pokvarenih postavki.</value>
   </data>
   <data name="Lifetime for AnduinOS 2.x" xml:space="preserve">
     <value>Doživotno za AnduinOS 2.x</value>
@@ -159,6 +162,9 @@
   <data name="Offline Update Packages" xml:space="preserve">
     <value>Izvanmrežni paketi ažuriranja</value>
   </data>
+  <data name="Offline forever — never locked by online checks." xml:space="preserve">
+    <value>Zauvijek izvan mreže — nikada zaključan internetskim provjerama.</value>
+  </data>
   <data name="Open About AnduinOS on your activated PC and install the Pro wallpaper pack in one click." xml:space="preserve">
     <value>Otvorite O sustavu AnduinOS na svom aktiviranom računalu i jednim klikom instalirajte Pro paket pozadina.</value>
   </data>
@@ -183,14 +189,14 @@
   <data name="Pro Features Guide" xml:space="preserve">
     <value>Vodič za Pro značajke</value>
   </data>
-  <data name="LUKS2 full-disk encryption and an independent GRUB recovery environment for broken configs." xml:space="preserve">
-    <value>LUKS2 potpuno šifriranje diska i neovisno GRUB okruženje za oporavak pokvarenih postavki.</value>
-  </data>
   <data name="Ready on First Activation" xml:space="preserve">
     <value>Spremno pri prvoj aktivaciji</value>
   </data>
   <data name="Rescue Center Guide" xml:space="preserve">
     <value>Vodič za Rescue Center</value>
+  </data>
+  <data name="Same ISO as free AnduinOS 2 — enter this code in About AnduinOS to upgrade. Fresh install needed for disk encryption." xml:space="preserve">
+    <value>Ista ISO slika kao besplatni AnduinOS 2 — unesite ovaj kod u O sustavu AnduinOS za nadogradnju. Šifriranje diska zahtijeva novu instalaciju.</value>
   </data>
   <data name="Select &amp; Ctrl+C" xml:space="preserve">
     <value>Odaberite i Ctrl+C</value>
@@ -231,9 +237,6 @@
   <data name="Your order email (__EMAIL__) has been recorded. Email delivery may take a moment — please copy and save your code above." xml:space="preserve">
     <value>Vaša e-mail adresa za narudžbu (__EMAIL__) je zabilježena. Dostava e-pošte može potrajati nekoliko trenutaka — molimo kopirajte i spremite svoju kodnu riječ iznad.</value>
   </data>
-  <data name="Offline forever — never locked by online checks." xml:space="preserve">
-    <value>Zauvijek izvan mreže — nikada zaključan internetskim provjerama.</value>
-  </data>
   <data name="days left" xml:space="preserve">
     <value>dana preostalo</value>
   </data>
@@ -241,7 +244,4 @@
     <value>slobodnih mjesta za uređaje</value>
   </data>
 
-  <data name="Fresh install needed for encryption; default Btrfs needed for recovery." xml:space="preserve">
-    <value>Šifriranje zahtijeva novu instalaciju; oporavak zahtijeva zadani Btrfs.</value>
-  </data>
 </root>
