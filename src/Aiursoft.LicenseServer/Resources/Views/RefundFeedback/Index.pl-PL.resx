@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Całkowicie opcjonalne)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Opcjonalne — zaznacz wszystkie pasujące)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% anonimowo · Bez logowania</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Rejestracja konta lub portal licencji był niejasny</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Tylko testy / już niepotrzebne</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Pozostaw puste, aby pozostać w 100% anonimowym. Wypełnij tylko wtedy, gdy chcesz, aby nasz zespół się z Tobą skontaktował.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Pozostaw to pole puste, jeśli nie potrzebujesz odpowiedzi. Wypełnij je tylko wtedy, gdy chcesz, aby nasz zespół się z Tobą skontaktował.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Logowanie nie jest wymagane, a odpowiemy wyłącznie wtedy, gdy zostawisz poniżej adres e-mail do kontaktu. Napisz wprost, co poszło nie tak, abyśmy mogli to naprawić.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Jednorazowe wysłanie · Bez wiadomości promocyjnych</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Otwórz zgłoszenie płatności i konta</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Opcjonalna opinia · Logowanie niewymagane</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Inne</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Wróć do AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Wyślij anonimową opinię</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Prześlij opinię</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Powiedz nam, co Cię sfrustrowało lub co możemy poprawić</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Co skłoniło Cię do poproszenia o zwrot?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Twoja anonimowa odpowiedź trafiła bezpośrednio do zespołu inżynierów AnduinOS. Każda szczera uwaga pomaga nam czynić AnduinOS bardziej płynnym i niezawodnym.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Twoja odpowiedź jest całkowicie anonimowa i nigdy nie jest łączona z zamówieniem, kontem ani adresem e-mail rozliczeń. Powiedz nam otwarcie, co poszło nie tak, abyśmy mogli to naprawić.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Twoja opinia została przekazana bezpośrednio do zespołu inżynierów AnduinOS. Każda szczera uwaga pomaga nam sprawić, by AnduinOS działał płynniej i bardziej niezawodnie.</value>
   </data>
 
 </root>

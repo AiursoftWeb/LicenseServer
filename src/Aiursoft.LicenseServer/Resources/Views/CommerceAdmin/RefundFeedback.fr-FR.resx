@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Aucun commentaire écrit — motifs sélectionnés uniquement.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Problème d&apos;activation ou d&apos;installation</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Avis anonymes après remboursement</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Retour à Commerce et commandes</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Autre</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Retours physiquement anonymes envoyés par les clients après un remboursement intégral réel. Aucun numéro de commande, identifiant utilisateur ni e-mail de facturation n&apos;est enregistré ici.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Retours soumis par les clients après un remboursement intégral en production. Aucun identifiant de commande, identifiant utilisateur ou e-mail de facturation n&apos;est enregistré dans cette table.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Avis de remboursement</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Suivi souhaité</value>

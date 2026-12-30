@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS licenscentrum</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>Godkänd</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>Hjälp oss förbättra AnduinOS (30 sekunder, 100 % anonymt)</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>Hjälp oss förbättra AnduinOS (30 sekunder, ingen inloggning krävs)</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>Om knappen inte fungerar kan du öppna den här länken:</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>Att återkalla en licens avslutar endast framtida officiell support och portalrättigheter. Din dator, dina personliga filer och eventuella LUKS-krypterade diskar låses eller störs aldrig.</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>Dela anonym feedback</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>Dela feedback</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>Villkor</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>Transaktions-ID</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>Vi är uppriktigt ledsna att din upplevelse inte levde upp till förväntningarna. Om något frustrerade dig — aktivering, kontoregistrering, kompatibilitet eller något annat — uppskattar vi verkligen att höra det direkt. Ingen inloggning krävs och ditt svar kopplas aldrig till din beställning eller e-post.</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>Vi beklagar verkligen att din upplevelse inte levde upp till förväntningarna. Om något frustrerade dig — aktivering, kontoinställning, kompatibilitet eller något annat — skulle vi uppskatta att höra det direkt. Ingen inloggning krävs och vi kontaktar dig bara om du väljer att lämna en e-postadress.</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>Tråkigt att se dig gå</value>

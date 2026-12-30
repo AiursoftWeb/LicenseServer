@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Täysin valinnainen)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Valinnainen — valitse kaikki sopivat)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anonyymi · Ei kirjautumista</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Tilin rekisteröinti tai lisenssiportaali oli sekava</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Vain kokeilussa / ei enää tarvetta</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Jätä tyhjäksi pysyäksesi 100 % anonyyminä. Täytä vain, jos haluat tiimimme ottavan sinuun yhteyttä.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Jätä tämä tyhjäksi, jos et tarvitse vastausta. Täytä se vain, jos haluat tiimimme ottavan sinuun yhteyttä.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Kirjautumista ei tarvita, ja vastaamme vain, jos jätät alle yhteyssähköpostin. Kerro suoraan, mikä meni pieleen, jotta voimme korjata sen.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Kertaluonteinen lähetys · Ei markkinointiviestejä</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Avaa laskutus- ja tilipyyntö</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Valinnainen palaute · Ei vaadi kirjautumista</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Muu</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Palaa AnduinOS:ään</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Lähetä anonyymi palaute</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Lähetä palaute</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Kerro meille, mikä turhautti sinua tai mitä voisimme tehdä paremmin</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Mikä sai sinut pyytämään hyvitystä?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Anonyymi vastauksesi on lähetetty suoraan AnduinOS-kehitystiimille. Jokainen rehellinen huomio auttaa tekemään AnduinOS:stä sujuvamman ja luotettavamman.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Vastauksesi on täysin anonyymi, eikä sitä koskaan yhdistetä tilaukseesi, tiliisi tai laskutussähköpostiisi. Kerro suoraan, mikä meni pieleen, jotta voimme korjata sen.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Palautteesi on lähetetty suoraan AnduinOS-kehitystiimille. Jokainen rehellinen huomio auttaa meitä tekemään AnduinOS:sta sujuvamman ja luotettavamman.</value>
   </data>
 
 </root>

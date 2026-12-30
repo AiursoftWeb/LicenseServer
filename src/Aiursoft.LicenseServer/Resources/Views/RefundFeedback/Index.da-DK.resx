@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Helt valgfrit)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Valgfrit — vælg alle relevante)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anonym · Intet login påkrævet</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Kontooprettelse eller licensportal var forvirrende</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Bare til test / ikke længere nødvendigt</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Lad feltet stå tomt for at forblive 100 % anonym. Udfyld det kun, hvis du ønsker, at vores team kontakter dig.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Lad feltet stå tomt, hvis du ikke ønsker et svar. Udfyld det kun, hvis du vil have vores team til at kontakte dig.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Intet login er påkrævet, og vi svarer kun, hvis du angiver en kontakt-e-mail nedenfor. Fortæl os åbent, hvad der gik galt, så vi kan rette det.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Engangsindsendelse · Ingen salgsopfølgning</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Opret en billet om fakturering og konto</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Valgfri feedback · Intet login påkrævet</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Andet</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Tilbage til AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Indsend anonym feedback</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Send feedback</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Fortæl os hvad der frustrerede dig, eller hvad vi kan gøre bedre</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Hvad fik dig til at anmode om en refusion?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Dit anonyme svar er sendt direkte til AnduinOS-udviklingsteamet. Hver ærlig bemærkning hjælper os med at gøre AnduinOS mere stabilt og brugervenligt.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Dit svar er helt anonymt og kobles aldrig til din ordre, konto eller fakturerings-e-mail. Fortæl os åbent, hvad der gik galt, så vi kan rette det.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Din feedback er sendt direkte til AnduinOS-ingeniørteamet. Hver eneste ærlige bemærkning hjælper os med at gøre AnduinOS mere smidigt og pålideligt.</value>
   </data>
 
 </root>

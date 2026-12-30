@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Nenhum comentário escrito — apenas motivos selecionados.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Problema de ativação ou instalação</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Feedback anônimo de reembolsos</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Voltar para Comércio e Pedidos</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Outro</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Feedback fisicamente anônimo enviado por clientes após um reembolso total Live. Nenhum ID de pedido, ID de usuário ou e-mail de faturamento é armazenado aqui.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Feedback pós-reembolso enviado por clientes após um reembolso total em produção. Nenhum ID de pedido, ID de usuário ou e-mail de cobrança é armazenado nesta tabela.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Feedback de reembolsos</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Pediram retorno</value>

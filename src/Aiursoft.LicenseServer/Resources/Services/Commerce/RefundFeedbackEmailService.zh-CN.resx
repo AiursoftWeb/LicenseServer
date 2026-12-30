@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS 许可中心</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>批准时间</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>花 30 秒帮我们改进 AnduinOS（100% 匿名）</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>花 30 秒帮我们改进 AnduinOS（无需登录）</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>如果按钮无法打开，请访问以下链接：</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>注销许可证仅会终止后续官方支持与门户权益。您的电脑、个人文件以及任何 LUKS 加密磁盘绝不会被锁定或受到任何影响。</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>提交匿名反馈</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>提交反馈</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>服务条款</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>交易编号</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>我们真诚地为没能给您带来满意体验而致歉。无论是激活流程、账号注册、硬件兼容还是其他任何让您不愉快的地方，我们都非常希望能直接听到您的真实声音。无需登录，您的反馈也绝不会关联到订单或邮箱。</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>我们真诚地为没能给您带来满意体验而致歉。无论是激活流程、账号注册、硬件兼容还是其他任何让您不愉快的地方，我们都非常希望能直接听到您的真实声音。无需登录，只有当您主动留下联系邮箱时我们才会联系您。</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>很抱歉没能留住您</value>

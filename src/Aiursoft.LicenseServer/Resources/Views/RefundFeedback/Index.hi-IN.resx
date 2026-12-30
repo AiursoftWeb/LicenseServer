@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(पूरी तरह वैकल्पिक)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(वैकल्पिक — जो लागू हों वे चुनें)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100% गुमनाम · साइन इन आवश्यक नहीं</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>खाता पंजीकरण या लाइसेंस पोर्टल भ्रमित करने वाला था</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>केवल परीक्षण / अब आवश्यकता नहीं</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>100% गुमनाम रहने के लिए इसे खाली छोड़ दें। केवल तभी भरें जब आप चाहते हों कि हमारी टीम आपसे संपर्क करे।</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>यदि आपको उत्तर नहीं चाहिए तो इसे खाली छोड़ दें। इसे केवल तभी भरें जब आप चाहते हों कि हमारी टीम आपसे संपर्क करे।</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>साइन-इन आवश्यक नहीं है, और हम केवल तभी उत्तर देंगे यदि आप नीचे संपर्क ईमेल छोड़ते हैं। हमें स्पष्ट बताएं कि क्या गलत हुआ ताकि हम उसे ठीक कर सकें।</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>एक बार सबमिट · कोई प्रचार संदेश नहीं</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>बिलिंग और खाता टिकट खोलें</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>वैकल्पिक फ़ीडबैक · साइन-इन आवश्यक नहीं</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>अन्य</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>AnduinOS पर लौटें</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>गुमनाम प्रतिक्रिया सबमिट करें</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>फ़ीडबैक सबमिट करें</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>हमें बताएं कि किस बात ने आपको परेशान किया या हम क्या बेहतर कर सकते हैं</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>आपने रिफंड मांगने का निर्णय क्यों लिया?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>आपका गुमनाम उत्तर सीधे AnduinOS इंजीनियरिंग टीम को भेज दिया गया है। हर ईमानदार सुझाव हमें AnduinOS को अधिक सहज और विश्वसनीय बनाने में मदद करता है।</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>आपका उत्तर पूरी तरह गुमनाम है और कभी भी आपके ऑर्डर, खाते या बिलिंग ईमेल से नहीं जोड़ा जाता। कृपया सीधे बताएं कि क्या गलत हुआ ताकि हम इसे सुधार सकें।</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>आपका फ़ीडबैक सीधे AnduinOS इंजीनियरिंग टीम को भेज दिया गया है। हर ईमानदार सुझाव हमें AnduinOS को अधिक सुगम और विश्वसनीय बनाने में मदद करता है।</value>
   </data>
 
 </root>

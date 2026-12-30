@@ -18,11 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Contact email address is too long." xml:space="preserve">
+  <data name="Contact email address is too long." xml:space="preserve">
     <value>L&apos;adresse e-mail de contact est trop longue.</value>
   </data>
-  <data name="Please enter a valid email address, or leave the contact field blank to stay completely anonymous." xml:space="preserve">
-    <value>Veuillez saisir une adresse e-mail valide ou laisser ce champ vide pour rester totalement anonyme.</value>
+  <data name="Please enter a valid email address, or leave the contact field blank if you do not need a reply." xml:space="preserve">
+    <value>Veuillez saisir une adresse e-mail valide, ou laisser le champ de contact vide si vous n&apos;avez pas besoin de réponse.</value>
   </data>
   <data name="Please select at least one reason or write a brief comment before submitting." xml:space="preserve">
     <value>Veuillez sélectionner au moins une raison ou écrire un bref commentaire avant d&apos;envoyer.</value>

@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Potpuno neobavezno)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Neobavezno — odaberite sve što se odnosi)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anonimno · Bez prijave</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Registracija računa ili portal za licence bio je zbunjujući</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Samo isprobavanje / više nije potrebno</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Ostavite prazno da ostanete 100 % anonimni. Ispunite samo ako želite da vam se naš tim javi.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Ostavite ovo prazno ako ne trebate odgovor. Ispunite samo ako želite da vam se naš tim javi.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Prijava nije potrebna, a odgovorit ćemo samo ako u nastavku ostavite adresu e-pošte za kontakt. Recite nam otvoreno što je pošlo po zlu kako bismo to popravili.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Jednokratno slanje · Bez promotivnih poruka</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Otvorite zahtjev za naplatu i račun</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Neobavezne povratne informacije · Prijava nije potrebna</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Ostalo</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Povratak na AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Pošalji anonimnu povratnu informaciju</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Pošalji povratne informacije</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Recite nam što vas je frustriralo ili što možemo učiniti bolje</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Što vas je potaknulo da zatražite povrat novca?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Vaš anonimni odgovor poslan je izravno inženjerskom timu AnduinOS-a. Svaka iskrena primjedba pomaže nam učiniti AnduinOS uglađenijim i pouzdanijim.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Vaš je odgovor potpuno anoniman i nikada se ne povezuje s vašom narudžbom, računom ili e-poštom za naplatu. Recite nam otvoreno što je pošlo po zlu kako bismo to ispravili.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Vaše su povratne informacije poslane izravno inženjerskom timu AnduinOS-a. Svaka iskrena primjedba pomaže nam učiniti AnduinOS uglađenijim i pouzdanijim.</value>
   </data>
 
 </root>

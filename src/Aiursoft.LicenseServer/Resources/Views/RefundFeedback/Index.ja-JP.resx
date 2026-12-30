@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>（完全任意）</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>（任意・複数選択可）</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>完全匿名 · サインイン不要</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>アカウント登録やライセンスポータルが分かりにくかった</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>試用のみ・不要になった</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>完全匿名のままにする場合は空欄にしてください。チームからの返信を希望される場合のみご記入ください。</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>返信が不要な場合は空欄のままにしてください。チームからの連絡をご希望の場合のみご入力ください。</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>サインインは不要です。下に連絡先メールアドレスを入力された場合のみ返信いたします。改善のため、問題があった点を率直にお知らせください。</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>1 回限りの送信 · 営業連絡なし</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>請求・アカウントチケットを開く</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>任意フィードバック · サインイン不要</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>その他</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>AnduinOS に戻る</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>匿名フィードバックを送信</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>フィードバックを送信</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>ご不満だった点や改善してほしい点をお聞かせください</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>返金を希望された理由を教えてください</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>匿名のご回答は AnduinOS 開発チームへ直接送信されました。いただいた率直なご意見は、より快適で信頼性の高いシステムづくりに活かします。</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>ご回答は完全に匿名であり、注文・アカウント・請求メールアドレスとは一切紐づけられません。改善のため、問題点をご遠慮なくお聞かせください。</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>フィードバックは AnduinOS エンジニアリングチームへ直接送信されました。率直なご意見は AnduinOS をより快適で信頼性の高いものにするために役立てられます。</value>
   </data>
 
 </root>

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Tidak ada komentar tertulis — hanya tag alasan.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Masalah aktivasi atau instalasi</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Masukan Pengembalian Dana Anonim</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Kembali ke Perdagangan &amp; Pesanan</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Lainnya</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Masukan anonim secara fisik dari pelanggan setelah pengembalian dana penuh Live. Tidak ada ID pesanan, ID pengguna, atau email penagihan yang disimpan di sini.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Masukan pasca-pengembalian dana yang dikirim pelanggan setelah pengembalian dana penuh Live. Tidak ada ID pesanan, ID pengguna, atau email penagihan yang disimpan di tabel ini.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Masukan Pengembalian Dana</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Meminta Tindak Lanjut</value>

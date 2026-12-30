@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(اختياري تمامًا)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(اختياري — اختر كل ما ينطبق)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>مجهول الهوية 100% · دون الحاجة لتسجيل الدخول</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>تسجيل الحساب أو بوابة التراخيص كان مربكًا</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>مجرد تجربة / لم أعد بحاجة إليه</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>اتركه فارغًا للبقاء مجهول الهوية 100%. لا تملأه إلا إذا رغبت أن يتواصل فريقنا معك.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>اترك هذا الحقل فارغًا إذا كنت لا تحتاج إلى رد. املأه فقط إذا كنت ترغب في أن يتواصل فريقنا معك.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>لا يلزم تسجيل الدخول، ولن نرد عليك إلا إذا تركت بريدًا إلكترونيًا للتواصل أدناه. أخبرنا بصراحة بما حدث حتى نتمكن من إصلاحه.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>إرسال لمرة واحدة · دون أي متابعات ترويجية</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>فتح تذكرة فوترة وحساب</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>ملاحظات اختيارية · لا يلزم تسجيل الدخول</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>أخرى</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>العودة إلى AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>إرسال ملاحظات مجهولة الهوية</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>إرسال الملاحظات</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>أخبرنا بما أزعجك أو بما يمكننا تحسينه</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>ما الذي جعلك تقرر طلب الاسترداد؟</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>تم إرسال ردك المجهول مباشرة إلى فريق هندسة AnduinOS. كل ملاحظة صريحة تساعدنا على جعل AnduinOS أكثر سلاسة وموثوقية.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>ردك مجهول الهوية تمامًا ولا يرتبط أبدًا بطلبك أو حسابك أو بريد الفوترة. أخبرنا بصراحة ما الذي سار بشكل خاطئ حتى نتمكن من إصلاحه.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>تم إرسال ملاحظاتك مباشرة إلى فريق هندسة AnduinOS. كل ملاحظة صريحة تساعدنا على جعل AnduinOS أكثر سلاسة وموثوقية.</value>
   </data>
 
 </root>

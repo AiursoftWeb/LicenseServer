@@ -84,7 +84,7 @@ public class AppPermissions
                 localizer["Allows replying to customer support tickets, adding internal notes, assigning agents, changing ticket status, and syncing with AlertCenter."]),
             new(AppPermissionNames.CanReadRefundFeedback,
                 localizer["Read Refund Feedback"],
-                localizer["Allows viewing historical anonymous post-refund feedback submitted by customers."])
+                localizer["Allows viewing historical post-refund feedback submitted by customers."])
         ];
         return allPermission;
     }

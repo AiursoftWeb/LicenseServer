@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Kein schriftlicher Kommentar — nur Grund-Tags.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Aktivierungs- oder Installationsproblem</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Anonymes Erstattungs-Feedback</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Zurück zu Handel &amp; Bestellungen</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Sonstiges</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Physisch anonymes Feedback von Kunden nach einer vollständigen Live-Rückerstattung. Hier werden keine Bestell-IDs, Benutzer-IDs oder Abrechnungs-E-Mails gespeichert.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Feedback nach Rückerstattung, das Kunden nach einer vollständigen Live-Rückerstattung eingereicht haben. In dieser Tabelle werden keine Bestell-IDs, Benutzer-IDs oder Rechnungs-E-Mails gespeichert.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Erstattungs-Feedback</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Rückmeldung gewünscht</value>

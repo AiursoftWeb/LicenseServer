@@ -18,14 +18,14 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="AnduinOS License Center" xml:space="preserve">
+  <data name="AnduinOS License Center" xml:space="preserve">
     <value>AnduinOS ライセンスセンター</value>
   </data>
   <data name="Approved" xml:space="preserve">
     <value>承認日時</value>
   </data>
-  <data name="Help us improve AnduinOS (30 seconds, 100% anonymous)" xml:space="preserve">
-    <value>AnduinOS の改善にご協力ください（約 30 秒・完全匿名）</value>
+  <data name="Help us improve AnduinOS (30 seconds, no sign-in required)" xml:space="preserve">
+    <value>AnduinOS の改善にご協力ください（30 秒・サインイン不要）</value>
   </data>
   <data name="If the button does not work, open this link:" xml:space="preserve">
     <value>ボタンが機能しない場合は、次のリンクを開いてください：</value>
@@ -60,8 +60,8 @@
   <data name="Revoking a license only ends future official support and portal entitlements. Your computer, personal files, and any LUKS-encrypted drives will never be locked or disrupted." xml:space="preserve">
     <value>ライセンスの無効化によって終了するのは、今後の公式サポートおよびポータル特典のみです。お使いのパソコン、個人ファイル、LUKS 暗号化ドライブがロックされたり影響を受けたりすることは一切ありません。</value>
   </data>
-  <data name="Share Anonymous Feedback" xml:space="preserve">
-    <value>匿名でフィードバックを送る</value>
+  <data name="Share Feedback" xml:space="preserve">
+    <value>フィードバックを送る</value>
   </data>
   <data name="Terms" xml:space="preserve">
     <value>利用規約</value>
@@ -69,8 +69,8 @@
   <data name="Transaction ID" xml:space="preserve">
     <value>取引 ID</value>
   </data>
-  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and your response is never linked to your order or email." xml:space="preserve">
-    <value>ご期待に沿えず誠に申し訳ございません。アクティベーション、アカウント登録、互換性など、ご不便を感じた点があればぜひ率直にお聞かせください。サインインは不要で、ご回答が注文情報やメールアドレスと紐づけられることは一切ありません。</value>
+  <data name="We are genuinely sorry that your experience fell short. If something frustrated you — activation, account setup, compatibility, or anything else — we would deeply appreciate hearing it directly. No sign-in is required, and we will only contact you if you choose to leave an email." xml:space="preserve">
+    <value>ご期待に沿えず誠に申し訳ございません。アクティベーション、アカウント設定、互換性など、ご不便を感じた点があればぜひ率直にお聞かせください。サインインは不要で、メールアドレスをご記入いただいた場合のみご連絡いたします。</value>
   </data>
   <data name="We are sorry to see you go" xml:space="preserve">
     <value>ご利用いただきありがとうございました</value>

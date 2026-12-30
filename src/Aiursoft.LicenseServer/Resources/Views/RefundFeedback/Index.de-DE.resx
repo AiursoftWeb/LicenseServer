@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Vollständig optional)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Optional — Zutreffendes auswählen)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anonym · Keine Anmeldung erforderlich</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Kontoregistrierung oder Lizenzportal war verwirrend</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Nur zum Testen / nicht mehr benötigt</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Lassen Sie dieses Feld leer, um 100 % anonym zu bleiben. Füllen Sie es nur aus, wenn unser Team Sie kontaktieren darf.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Lassen Sie dieses Feld leer, wenn Sie keine Antwort benötigen. Füllen Sie es nur aus, wenn sich unser Team bei Ihnen melden soll.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Eine Anmeldung ist nicht erforderlich, und wir antworten nur, wenn Sie unten eine Kontakt-E-Mail angeben. Sagen Sie uns offen, was schiefgelaufen ist, damit wir es beheben können.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Einmalige Übermittlung · Keine Werbe-Nachrichten</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Abrechnungs- &amp; Kontoticket öffnen</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Optionales Feedback · Keine Anmeldung erforderlich</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Sonstiges</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Zurück zu AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Anonymes Feedback absenden</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Feedback senden</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Sagen Sie uns, was Sie frustriert hat oder was wir verbessern können</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>Was hat Sie dazu bewogen, eine Rückerstattung zu beantragen?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Ihre anonyme Rückmeldung wurde direkt an das AnduinOS-Entwicklungsteam gesendet. Jeder offene Hinweis hilft uns, AnduinOS reibungsloser und zuverlässiger zu machen.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Ihre Antwort ist vollständig anonym und wird niemals mit Ihrer Bestellung, Ihrem Konto oder Ihrer Abrechnungs-E-Mail verknüpft. Sagen Sie uns offen, was schiefgelaufen ist, damit wir es beheben können.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Ihr Feedback wurde direkt an das AnduinOS-Entwicklungsteam gesendet. Jeder offene Hinweis hilft uns, AnduinOS reibungsloser und zuverlässiger zu machen.</value>
   </data>
 
 </root>

@@ -102,7 +102,6 @@ public class ViewModelArgsInjector(
         _ = localizer["Commerce & Orders"];
         _ = localizer["Preview Activations"];
         _ = localizer["New Billing & Account Ticket"];
-        _ = localizer["Anonymous Refund Feedback"];
         _ = localizer["Refund Feedback"];
     }
 

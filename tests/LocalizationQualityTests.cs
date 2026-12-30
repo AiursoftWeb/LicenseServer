@@ -887,6 +887,96 @@ public partial class LocalizationQualityTests
             "MySupport/Create upload helper copy violations:\n" + string.Join("\n", violations));
     }
 
+    [TestMethod]
+    public void RefundFeedbackCopyDoesNotMakeExaggeratedAnonymityPromises()
+    {
+        string[] targetSourceFiles =
+        [
+            Path.Combine(ViewsRoot, "RefundFeedback", "Index.cshtml"),
+            Path.Combine(ViewsRoot, "CommerceAdmin", "RefundFeedback.cshtml"),
+            Path.Combine(SourceRoot, "Controllers", "RefundFeedbackController.cs"),
+            Path.Combine(SourceRoot, "Services", "Commerce", "RefundFeedbackEmailService.cs"),
+            Path.Combine(SourceRoot, "Authorization", "AppPermissions.cs"),
+            Path.Combine(SourceRoot, "Models", "RefundFeedbackViewModels", "IndexViewModel.cs")
+        ];
+
+        string[] forbiddenSourcePhrases =
+        [
+            "100% Anonymous",
+            "100% anonymous",
+            "completely anonymous",
+            "Physically anonymous",
+            "physically anonymous",
+            "never linked to your order",
+            "Your anonymous response",
+            "Anonymous Refund Feedback"
+        ];
+
+        var violations = new List<string>();
+        foreach (var file in targetSourceFiles)
+        {
+            var text = File.ReadAllText(file);
+            foreach (var bad in forbiddenSourcePhrases)
+            {
+                if (text.Contains(bad, StringComparison.Ordinal))
+                {
+                    violations.Add($"[Source {Path.GetRelativePath(SourceRoot, file)}] still contains '{bad}'");
+                }
+            }
+        }
+
+        string[] resourceBases =
+        [
+            "Views/RefundFeedback/Index",
+            "Views/CommerceAdmin/RefundFeedback",
+            "Controllers/RefundFeedbackController",
+            "Services/Commerce/RefundFeedbackEmailService",
+            "Authorization/AppPermissions"
+        ];
+
+        string[] forbiddenResxSubstrings =
+        [
+            "100%",
+            "物理匿名",
+            "物理级匿名",
+            "Physically anonymous",
+            "physically anonymous",
+            "绝不会关联",
+            "绝不会关联到"
+        ];
+
+        foreach (var baseRel in resourceBases)
+        {
+            foreach (var locale in Expected28Locales)
+            {
+                var path = Path.Combine(ResourcesRoot, $"{baseRel}.{locale}.resx");
+                foreach (var (key, val) in LoadResxMap(path))
+                {
+                    foreach (var bad in forbiddenSourcePhrases)
+                    {
+                        if (key.Contains(bad, StringComparison.OrdinalIgnoreCase))
+                        {
+                            violations.Add($"[{baseRel}.{locale}.resx] obsolete key contains '{bad}': {key}");
+                        }
+                    }
+
+                    foreach (var bad in forbiddenResxSubstrings)
+                    {
+                        if (val.Contains(bad, StringComparison.OrdinalIgnoreCase))
+                        {
+                            violations.Add($"[{baseRel}.{locale}.resx] value contains '{bad}': {val}");
+                        }
+                    }
+                }
+            }
+        }
+
+        Assert.AreEqual(
+            0,
+            violations.Count,
+            "Refund feedback exaggerated anonymity copy violations:\n" + string.Join("\n", violations.Take(30)));
+    }
+
     [GeneratedRegex(@"@inject\s+IViewLocalizer\s+Localizer\b")]
     private static partial Regex ShadowedViewLocalizerRegex();
 

@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
+  <data name="(No written comment provided — reason tags only.)" xml:space="preserve">
     <value>(Ei kirjallista kommenttia — vain syytunnisteet.)</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
@@ -26,9 +26,6 @@
   </data>
   <data name="Activation or installation issue" xml:space="preserve">
     <value>Aktivointi- tai asennusongelma</value>
-  </data>
-  <data name="Anonymous Refund Feedback" xml:space="preserve">
-    <value>Anonyymi hyvityspalaute</value>
   </data>
   <data name="Back to Commerce &amp; Orders" xml:space="preserve">
     <value>Takaisin kauppaan ja tilauksiin</value>
@@ -51,8 +48,11 @@
   <data name="Other" xml:space="preserve">
     <value>Muu</value>
   </data>
-  <data name="Physically anonymous post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored here." xml:space="preserve">
-    <value>Fyysisesti anonyymi asiakaspalaute täyden Live-hyvityksen jälkeen. Tänne ei tallenneta tilaustunnuksia, käyttäjätunnuksia tai laskutussähköposteja.</value>
+  <data name="Post-refund feedback submitted by customers after a full Live refund. No order IDs, user IDs, or billing emails are stored in this table." xml:space="preserve">
+    <value>Asiakkaiden hyvityksen jälkeen lähettämä palaute täyden tuotantohyvityksen yhteydessä. Tähän tauluun ei tallenneta tilaustunnuksia, käyttäjätunnuksia tai laskutussähköposteja.</value>
+  </data>
+  <data name="Refund Feedback" xml:space="preserve">
+    <value>Hyvityspalaute</value>
   </data>
   <data name="Requested Follow-Up" xml:space="preserve">
     <value>Pyysi yhteydenottoa</value>

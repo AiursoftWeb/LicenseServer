@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Totalmente opcional)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(Opcional — selecciona los que correspondan)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>100 % anónimo · Sin iniciar sesión</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>El registro de cuenta o el portal de licencias resultó confuso</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Solo probando / ya no lo necesito</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>Déjalo en blanco para mantener el 100 % de anonimato. Rellénalo solo si deseas que nuestro equipo te contacte.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Deja este campo vacío si no necesitas respuesta. Complétalo solo si deseas que nuestro equipo se ponga en contacto contigo.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>No es necesario iniciar sesión y solo responderemos si dejas un correo de contacto abajo. Cuéntanos con claridad qué salió mal para que podamos solucionarlo.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Envío único · Sin seguimiento promocional</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Abrir ticket de facturación y cuenta</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>Comentarios opcionales · Sin iniciar sesión</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Otro</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>Volver a AnduinOS</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Enviar comentarios anónimos</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Enviar comentarios</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Cuéntanos qué te frustró o qué podemos mejorar</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>¿Qué te llevó a solicitar un reembolso?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Tu respuesta anónima se ha enviado directamente al equipo de ingeniería de AnduinOS. Cada comentario sincero nos ayuda a hacer AnduinOS más fluido y fiable.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Tu respuesta es totalmente anónima y nunca se vincula a tu pedido, cuenta ni correo de facturación. Cuéntanos con claridad qué falló para poder solucionarlo.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Tus comentarios se han enviado directamente al equipo de ingeniería de AnduinOS. Cada opinión sincera nos ayuda a hacer que AnduinOS sea más fluido y fiable.</value>
   </data>
 
 </root>

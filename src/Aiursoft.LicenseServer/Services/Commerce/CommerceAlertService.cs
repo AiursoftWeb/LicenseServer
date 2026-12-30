@@ -365,8 +365,8 @@ public class CommerceAlertService(
     }
 
     /// <summary>
-    /// Reports a standalone Sev2 anonymous refund feedback alert to AlertCenter.
-    /// Security &amp; privacy invariant: intentionally omits any order ID, transaction ID, or billing email.
+    /// Reports a standalone Sev2 post-refund feedback alert to AlertCenter.
+    /// Intentionally omits order ID, transaction ID, and billing email from the alert payload.
     /// </summary>
     public async Task TryNotifyRefundFeedbackSubmittedAsync(
         int feedbackId,
@@ -389,17 +389,17 @@ public class CommerceAlertService(
             var tagSummary = reasonLabels.Count > 0
                 ? string.Join(", ", reasonLabels)
                 : "Free-text comment";
-            var title = $"[Refund Feedback] Anonymous refund feedback #{feedbackId}: {tagSummary}";
+            var title = $"[Refund Feedback] Post-refund feedback #{feedbackId}: {tagSummary}";
 
             var lines = new List<string>
             {
-                "A customer submitted anonymous post-refund feedback after a full refund.",
+                "A customer submitted post-refund feedback after a full refund.",
                 string.Empty,
                 $"- Feedback ID: #{feedbackId}",
                 $"- Submitted (UTC): {occurredAtUtc:yyyy-MM-dd HH:mm} UTC",
                 $"- Locale: {(string.IsNullOrWhiteSpace(locale) ? "en-US" : locale)}",
                 $"- Selected Reasons: {tagSummary}",
-                $"- Optional Contact Email: {(string.IsNullOrWhiteSpace(optionalContactEmail) ? "(anonymous — none provided)" : optionalContactEmail.Trim())}"
+                $"- Optional Contact Email: {(string.IsNullOrWhiteSpace(optionalContactEmail) ? "(none provided)" : optionalContactEmail.Trim())}"
             };
 
             if (!string.IsNullOrWhiteSpace(comment))
@@ -440,7 +440,7 @@ public class CommerceAlertService(
 
             var response = await alertCenter.CreateIncidentAsync(request);
             logger.LogInformation(
-                "Created AlertCenter Sev2 incident {IncidentId} for anonymous RefundFeedback #{FeedbackId}.",
+                "Created AlertCenter Sev2 incident {IncidentId} for RefundFeedback #{FeedbackId}.",
                 response.IncidentId,
                 feedbackId);
         }
@@ -448,7 +448,7 @@ public class CommerceAlertService(
         {
             logger.LogWarning(
                 ex,
-                "Failed to report AlertCenter Sev2 incident for anonymous RefundFeedback #{FeedbackId}.",
+                "Failed to report AlertCenter Sev2 incident for RefundFeedback #{FeedbackId}.",
                 feedbackId);
         }
     }

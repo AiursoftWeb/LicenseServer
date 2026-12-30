@@ -18,14 +18,11 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="(Completely optional)" xml:space="preserve">
+  <data name="(Completely optional)" xml:space="preserve">
     <value>(Tamamen isteğe bağlı)</value>
   </data>
   <data name="(Optional — select any that apply)" xml:space="preserve">
     <value>(İsteğe bağlı — uygun olanları seçin)</value>
-  </data>
-  <data name="100% Anonymous · No Sign-In Required" xml:space="preserve">
-    <value>%100 Anonim · Oturum Açma Gerekmez</value>
   </data>
   <data name="Account registration or license portal was confusing" xml:space="preserve">
     <value>Hesap kaydı veya lisans portalı kafa karıştırıcıydı</value>
@@ -54,14 +51,20 @@
   <data name="Just testing / no longer needed" xml:space="preserve">
     <value>Sadece deniyordum / artık gerekmiyor</value>
   </data>
-  <data name="Leave this blank to stay 100% anonymous. Only fill it in if you would like our team to reach back out." xml:space="preserve">
-    <value>%100 anonim kalmak için boş bırakın. Yalnızca ekibimizin size ulaşmasını istiyorsanız doldurun.</value>
+  <data name="Leave this blank if you do not need a reply. Only fill it in if you would like our team to reach back out." xml:space="preserve">
+    <value>Yanıt gerekmiyorsa bu alanı boş bırakın. Yalnızca ekibimizin sizinle iletişime geçmesini istiyorsanız doldurun.</value>
+  </data>
+  <data name="No sign-in is required, and we will only reply if you leave a contact email below. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
+    <value>Oturum açmanız gerekmez ve yalnızca aşağıda bir iletişim e-postası bırakırsanız yanıt veririz. Düzeltebilmemiz için neyin ters gittiğini açıkça paylaşın.</value>
   </data>
   <data name="One-time submission · No promotional follow-ups" xml:space="preserve">
     <value>Tek seferlik gönderim · Tanıtım mesajı yok</value>
   </data>
   <data name="Open a Billing &amp; Account ticket" xml:space="preserve">
     <value>Faturalama ve Hesap talebi aç</value>
+  </data>
+  <data name="Optional Feedback · No Sign-In Required" xml:space="preserve">
+    <value>İsteğe Bağlı Geri Bildirim · Oturum Açma Gerekmez</value>
   </data>
   <data name="Other" xml:space="preserve">
     <value>Diğer</value>
@@ -75,8 +78,8 @@
   <data name="Return to AnduinOS" xml:space="preserve">
     <value>AnduinOS&apos;e Dön</value>
   </data>
-  <data name="Submit Anonymous Feedback" xml:space="preserve">
-    <value>Anonim Geri Bildirim Gönder</value>
+  <data name="Submit Feedback" xml:space="preserve">
+    <value>Geri Bildirim Gönder</value>
   </data>
   <data name="Tell us what frustrated you or what we could do better" xml:space="preserve">
     <value>Sizi neyin zorladığını veya neyi daha iyi yapabileceğimizi anlatın</value>
@@ -99,11 +102,8 @@
   <data name="What made you decide to request a refund?" xml:space="preserve">
     <value>İade talep etmenize ne sebep oldu?</value>
   </data>
-  <data name="Your anonymous response has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
-    <value>Anonim yanıtınız doğrudan AnduinOS mühendislik ekibine iletildi. Her samimi not, AnduinOS&apos;i daha akıcı ve güvenilir hale getirmemize yardımcı oluyor.</value>
-  </data>
-  <data name="Your response is completely anonymous and is never linked to your order, account, or billing email. Tell us plainly what went wrong so we can fix it." xml:space="preserve">
-    <value>Yanıtınız tamamen anonimdir ve asla siparişiniz, hesabınız veya fatura e-postanızla ilişkilendirilmez. Düzeltebilmemiz için neyin ters gittiğini açıkça anlatın.</value>
+  <data name="Your feedback has been sent directly to the AnduinOS engineering team. Every candid note helps us make AnduinOS smoother and more reliable." xml:space="preserve">
+    <value>Geri bildiriminiz doğrudan AnduinOS mühendislik ekibine iletildi. Her samimi not, AnduinOS&apos;i daha akıcı ve güvenilir hâle getirmemize yardımcı olur.</value>
   </data>
 
 </root>

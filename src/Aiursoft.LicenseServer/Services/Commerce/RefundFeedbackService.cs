@@ -237,7 +237,7 @@ public class RefundFeedbackService(
                               ?? OrderEmailService.NormalizeLocale(order.CustomerLocale)
                               ?? "en-US";
 
-        // Consume the single-use token on the order while keeping the saved feedback row physically anonymous:
+        // Consume the single-use token on the order and store the feedback row without order/user PII columns:
         // NO OrderId, NO UserId, NO billing email, and NO IP address are stored in RefundFeedbacks.
         order.RefundFeedbackSubmittedAtUtc = now;
         order.RefundFeedbackTokenHash = null;
@@ -278,7 +278,7 @@ public class RefundFeedbackService(
         {
             taskQueue.QueueWithDependency<CommerceAlertService>(
                 queueName: RefundFeedbackAlertQueueName,
-                taskName: $"Notify AlertCenter (Sev2) of anonymous refund feedback #{feedbackId}",
+                taskName: $"Notify AlertCenter (Sev2) of post-refund feedback #{feedbackId}",
                 task: alertService => alertService.TryNotifyRefundFeedbackSubmittedAsync(
                     feedbackId,
                     submittedAtUtc,
@@ -291,7 +291,7 @@ public class RefundFeedbackService(
         {
             logger.LogWarning(
                 ex,
-                "Failed to enqueue AlertCenter Sev2 notification for anonymous RefundFeedback #{FeedbackId}.",
+                "Failed to enqueue AlertCenter Sev2 notification for RefundFeedback #{FeedbackId}.",
                 feedbackId);
         }
     }

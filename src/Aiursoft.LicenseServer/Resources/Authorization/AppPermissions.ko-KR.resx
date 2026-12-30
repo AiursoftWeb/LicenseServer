@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Add New Roles" xml:space="preserve">
+  <data name="Add New Roles" xml:space="preserve">
     <value>새 역할 추가</value>
   </data>
   <data name="Add New Users" xml:space="preserve">
@@ -57,8 +57,8 @@
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
     <value>전역 애플리케이션 설정을 확인하고 수정할 수 있습니다.</value>
   </data>
-  <data name="Allows viewing historical anonymous post-refund feedback submitted by customers." xml:space="preserve">
-    <value>환불 후 고객이 제출한 과거 익명 피드백 내역을 조회할 수 있습니다.</value>
+  <data name="Allows viewing historical post-refund feedback submitted by customers." xml:space="preserve">
+    <value>고객이 제출한 과거 환불 후 피드백을 볼 수 있습니다.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>시스템 수준 정보 및 설정을 볼 수 있습니다.</value>
