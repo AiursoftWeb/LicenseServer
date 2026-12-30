@@ -113,7 +113,7 @@
                              aria-valuemax="100"></div>
                     </div>
                     <div class="small text-muted">
-                        @string.Format(CultureInfo.CurrentUICulture, Localizer["For blocking issues. Automatically prioritized if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
+                        @Localizer["Critical system issues · 25-minute 24/7 initial response target."]
                     </div>
                 </div>
             </div>
@@ -135,7 +135,7 @@
                              aria-valuemax="100"></div>
                     </div>
                     <div class="small text-muted">
-                        @string.Format(CultureInfo.CurrentUICulture, Localizer["For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
+                        @Localizer["General questions and troubleshooting · 24-hour initial response target."]
                     </div>
                 </div>
             </div>
@@ -392,8 +392,6 @@ else
 }
 
 @* Localization keys referenced inside C# expressions so dotlang extracts them:
-   @Localizer["For blocking issues. Automatically prioritized if unanswered after {0} hours."]
-   @Localizer["For general questions and troubleshooting. Automatically prioritized if unanswered after {0} hours."]
    @Localizer["Open: {0} / {1} max · Resets monthly."]
    @Localizer["Up to {0} open tickets at a time · Free for orders, missing codes, and invoices."]
 *@

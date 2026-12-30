@@ -105,7 +105,6 @@ public class SupportTicketEmailServiceTests : TestBase
             attachmentFileName: "receipt.png",
             portalBaseUrl: "https://licenses.anduinos.com",
             fromAddress: "service@aiursoft.com",
-            escalationHours: 8,
             localizer: localizer);
 
         Assert.AreEqual("[SUP-20261229-ABC123] Cannot find my activation code", created.Subject);
@@ -265,13 +264,29 @@ public class SupportTicketEmailServiceTests : TestBase
         };
 
         var zhCreated = SupportTicketEmailService.BuildTicketCreatedEmail(
-            zhTicket, "zh@example.com", "更新后重启黑屏，已附日志。", "dmesg.log", "https://licenses.anduinos.com", "service@aiursoft.com", 8, localizer);
+            zhTicket, "zh@example.com", "更新后重启黑屏，已附日志。", "dmesg.log", "https://licenses.anduinos.com", "service@aiursoft.com", localizer);
         Assert.AreEqual("zh-CN", zhCreated.CultureName);
         Assert.AreEqual("AnduinOS 许可中心", zhCreated.FromDisplayName);
         Assert.Contains("AnduinOS 官方支持", zhCreated.HtmlBody);
         Assert.Contains("查看工单", zhCreated.HtmlBody);
-        Assert.Contains("紧急优先 · 若 8 小时未获回复将自动升级处理", zhCreated.TextBody);
-        Assert.Contains("紧急优先 &#183; 若 8 小时未获回复将自动升级处理", zhCreated.HtmlBody);
+        Assert.Contains("紧急优先 · 7×24 覆盖，25 分钟首次响应目标", zhCreated.TextBody);
+        Assert.Contains("紧急优先 &#183; 7&#215;24 覆盖，25 分钟首次响应目标", zhCreated.HtmlBody);
+        Assert.DoesNotContain("8 小时", zhCreated.TextBody);
+
+        var enStandardTicket = new SupportTicket
+        {
+            Id = 89,
+            TicketNumber = "SUP-20261229-STD889",
+            Category = SupportTicketCategory.Technical,
+            Priority = SupportTicketPriority.Standard,
+            Status = SupportTicketStatus.Open,
+            Subject = "Question about monitor scaling",
+            CustomerLocale = "en-US",
+            CreatedAtUtc = new DateTime(2026, 12, 29, 7, 5, 0, DateTimeKind.Utc)
+        };
+        var enStandard = SupportTicketEmailService.BuildTicketCreatedEmail(
+            enStandardTicket, "en@example.com", "How do I tune fractional scaling?", null, "https://licenses.anduinos.com", "service@aiursoft.com", localizer);
+        Assert.Contains("Standard · 24-hour initial response target", enStandard.TextBody);
     }
 
     [TestMethod]
@@ -307,7 +322,6 @@ public class SupportTicketEmailServiceTests : TestBase
             db,
             new StaticSmtpSettingsProvider(TestSmtp),
             transport,
-            new StaticAlertCenterSettingsProvider(),
             globalSettings,
             CreateRealLocalizer(),
             NullLogger<SupportTicketEmailService>.Instance);

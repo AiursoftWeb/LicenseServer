@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Volver a los tickets</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Ideal para preguntas de configuración, asesoramiento sobre hardware y resolución de problemas general. Se escala automáticamente si no se responde en {0} horas.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Dudas de configuración, actualizaciones y solución de problemas general. Objetivo de primera respuesta en 24 horas.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Breve resumen de tu problema</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Selecciona Urgente si este problema está impidiendo tu trabajo diario. Los tickets sin respuesta se escalan automáticamente después de {0} horas.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Urgente es para fallos críticos del sistema (no arranca, instalación rota o cifrado bloqueado): objetivo de 25 minutos 24/7. Estándar: 24 horas.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Describe el problema técnico y adjunta registros de diagnóstico o capturas.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Para problemas del sistema que impiden tu trabajo diario. Se gestiona con la máxima prioridad y se escala automáticamente si no se responde en un plazo de {0} horas.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Fallos críticos del sistema (no arranca, no instala o no desbloquea el cifrado). Cobertura 24/7, objetivo de primera respuesta en 25 minutos.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Vincular código de activación existente</value>

@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>티켓 목록으로 돌아가기</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>설치 관련 문의, 하드웨어 조언, 일반 문제 해결에 적합합니다. {0}시간 동안 답변이 없으면 자동으로 상급으로 이관됩니다.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>설정 문의, 업데이트 및 일반 문제 해결용입니다. 최초 응답 목표는 24시간입니다.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>문제 요약</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>취소</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>이 문제가 일상적인 업무를 방해하고 있다면 긴급(Urgent)을 선택하세요. 답변되지 않은 티켓은 {0}시간 후 자동으로 에스컬레이션됩니다.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>긴급은 부팅 불가, 설치 실패, 암호화 잠금 등 치명적 시스템 장애용(연중무휴 25분 목표)입니다. 일반은 24시간 목표입니다.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>기술적 문제를 설명하고 진단 로그나 스크린샷을 첨부해 주세요.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>일상 업무를 방해하는 시스템 문제를 위한 티켓입니다. 최우선 순위로 처리되며, {0}시간 동안 답변이 없으면 자동으로 에스컬레이션됩니다.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>부팅 불가, 설치 불가, 암호화 해제 불가 등 치명적 시스템 장애용. 연중무휴 25분 최초 응답 목표.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>기존 활성화 코드 연결</value>

@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>Tilbage til tickets</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Bedst egnet til opsætningsspørgsmål, hardware-rådgivning og generel fejlfinding. Videresendes automatisk, hvis der ikke er svar efter {0} timer.</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>Opsætningsspørgsmål, opdateringer og generel fejlfinding. 24-timers første svarmål.</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>Kort resumé af dit problem</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>Annuller</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>Vælg Haster, hvis dette problem blokerer dit daglige arbejde. Ubesvarede tickets eskaleres automatisk efter {0} timer.</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>Haster er til kritiske systemfejl (kan ikke starte, mislykket installation eller låst kryptering) — 25-minutters 24/7-mål. Standard har 24-timers mål.</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>Beskriv det tekniske problem, og vedhæft diagnostiske logfiler eller skærmbilleder.</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>Til systemproblemer, der blokerer dit daglige arbejde. Håndteres med højeste prioritet og eskaleres automatisk, hvis der ikke gives svar efter {0} timer.</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>Kritiske systemfejl (kan ikke starte, installere eller låse kryptering op). 24/7-dækning, 25-minutters første svarmål.</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>Tilknyt eksisterende aktiveringskode</value>

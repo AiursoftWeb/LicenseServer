@@ -24,8 +24,8 @@
   <data name="Back to Tickets" xml:space="preserve">
     <value>กลับไปที่ใบงาน</value>
   </data>
-  <data name="Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>เหมาะสำหรับคำถามเกี่ยวกับการตั้งค่า คำแนะนำด้านฮาร์ดแวร์ และการแก้ไขปัญหาทั่วไป จะถูกยกระดับโดยอัตโนมัติหากไม่ได้รับการตอบกลับภายใน {0} ชั่วโมง</value>
+  <data name="Setup questions, updates, and general troubleshooting. 24-hour initial response target." xml:space="preserve">
+    <value>คำถามการตั้งค่า การอัปเดต และการแก้ไขปัญหาทั่วไป เป้าหมายตอบกลับครั้งแรกภายใน 24 ชั่วโมง</value>
   </data>
   <data name="Brief summary of your issue" xml:space="preserve">
     <value>สรุปปัญหาของคุณอย่างย่อ</value>
@@ -33,14 +33,14 @@
   <data name="Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
   </data>
-  <data name="Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours." xml:space="preserve">
-    <value>เลือก &quot;เร่งด่วน&quot; หากปัญหานี้ขัดขวางการทำงานประจำวันของคุณ ใบคำขอที่ยังไม่ได้รับการตอบกลับจะถูกยกระดับโดยอัตโนมัติหลังจาก {0} ชั่วโมง</value>
+  <data name="Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target." xml:space="preserve">
+    <value>เร่งด่วนสำหรับปัญหาระบบร้ายแรง (บูตไม่ได้ ติดตั้งล้มเหลว หรือปลดล็อกการเข้ารหัสไม่ได้) เป้าหมาย 25 นาที 24/7 ส่วนปกติเป้าหมาย 24 ชั่วโมง</value>
   </data>
   <data name="Describe the technical issue and attach diagnostic logs or screenshots." xml:space="preserve">
     <value>อธิบายปัญหาทางเทคนิคและแนบบันทึกการวินิจฉัยหรือภาพหน้าจอ</value>
   </data>
-  <data name="For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours." xml:space="preserve">
-    <value>สำหรับปัญหาของระบบที่ขัดขวางการทำงานประจำวันของคุณ จะได้รับการจัดการด้วยความสำคัญสูงสุด และจะถูกยกระดับโดยอัตโนมัติหากไม่ได้รับการตอบกลับภายใน {0} ชั่วโมง</value>
+  <data name="Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target." xml:space="preserve">
+    <value>ปัญหาระบบร้ายแรง (บูตไม่ได้ ติดตั้งไม่ได้ หรือปลดล็อกการเข้ารหัสไม่ได้) ครอบคลุม 24/7 เป้าหมายตอบกลับครั้งแรกภายใน 25 นาที</value>
   </data>
   <data name="Link Existing Activation Code" xml:space="preserve">
     <value>เชื่อมโยงรหัสเปิดใช้งานที่มีอยู่</value>

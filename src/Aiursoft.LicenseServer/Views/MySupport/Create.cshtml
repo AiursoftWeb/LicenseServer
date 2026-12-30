@@ -1,4 +1,3 @@
-@using System.Globalization
 @using Aiursoft.LicenseServer.Entities
 @using Aiursoft.LicenseServer.Services.Licensing
 @using Aiursoft.LicenseServer.Services.Support
@@ -75,7 +74,7 @@ else
                                     </option>
                                 </select>
                                 <div class="form-text">
-                                    @string.Format(CultureInfo.CurrentUICulture, Localizer["Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
+                                    @Localizer["Urgent is for critical system issues (boot failure, broken install, or locked encryption) — 25-minute 24/7 target. Standard has a 24-hour target."]
                                 </div>
                             </div>
 
@@ -144,11 +143,11 @@ else
                     </div>
                     <p class="mb-2">
                         <strong>@Localizer["Standard Ticket"]</strong>:
-                        @string.Format(CultureInfo.CurrentUICulture, Localizer["Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
+                        @Localizer["Setup questions, updates, and general troubleshooting. 24-hour initial response target."]
                     </p>
                     <p class="mb-3">
                         <strong>@Localizer["Urgent Ticket"]</strong>:
-                        @string.Format(CultureInfo.CurrentUICulture, Localizer["For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours."].Value, Model.EscalationHours.ToString("0.#", CultureInfo.InvariantCulture))
+                        @Localizer["Critical system issues (unable to boot, install, or unlock encryption). 24/7 coverage, 25-minute initial response target."]
                     </p>
                     <hr />
                     <div class="text-muted">
@@ -172,9 +171,3 @@ else
 @section scripts {
     <script src="~/node_modules/dropify/dist/js/dropify.min.js" asp-append-version="true"></script>
 }
-
-@* Localization keys referenced inside C# expressions so dotlang extracts them:
-   @Localizer["Choose Urgent if this issue is blocking your daily work. Unanswered tickets are automatically escalated after {0} hours."]
-   @Localizer["Best for setup questions, hardware advice, and general troubleshooting. Automatically escalated if unanswered after {0} hours."]
-   @Localizer["For system issues blocking your daily work. Handled with top priority and automatically escalated if unanswered after {0} hours."]
-*@
