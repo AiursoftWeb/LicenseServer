@@ -584,7 +584,11 @@ public class LicenseServerTests : TestBase
 
         try
         {
-            var setZh = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/MyLicenses");
+            var setZh = await Http.PostAsync("/Culture/Set", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["culture"] = "zh-CN",
+                ["returnUrl"] = "/MyLicenses"
+            }));
             Assert.AreEqual(HttpStatusCode.Found, setZh.StatusCode);
 
             var redeemResp = await PostForm("/MyLicenses/Redeem", new Dictionary<string, string>
@@ -620,7 +624,11 @@ public class LicenseServerTests : TestBase
         }
         finally
         {
-            await Http.GetAsync("/Culture/Set?culture=en-US&returnUrl=/");
+            await Http.PostAsync("/Culture/Set", new FormUrlEncodedContent(new Dictionary<string, string>
+            {
+                ["culture"] = "en-US",
+                ["returnUrl"] = "/"
+            }));
         }
     }
 

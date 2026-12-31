@@ -110,7 +110,14 @@ public class MySupportCreateUiTests : BrowserTestBase
         await Expect(Page).ToHaveURLAsync(new Regex("/Manage/Index(?:\\?.*)?$", RegexOptions.IgnoreCase));
 
         // 1. Verify en-US rendering
-        var enResp = await Page.GotoAsync("/Culture/Set?culture=en-US&returnUrl=%2FMySupport%2FCreate", new PageGotoOptions { WaitUntil = WaitUntilState.NetworkIdle });
+        var setEnResp = await Page.APIRequest.PostAsync("/Culture/Set", new()
+        {
+            DataString = "culture=en-US&returnUrl=%2FMySupport%2FCreate",
+            Headers = new Dictionary<string, string> { ["Content-Type"] = "application/x-www-form-urlencoded" },
+            MaxRedirects = 0
+        });
+        Assert.AreEqual(302, setEnResp.Status);
+        var enResp = await Page.GotoAsync("/MySupport/Create", new PageGotoOptions { WaitUntil = WaitUntilState.NetworkIdle });
         Assert.IsNotNull(enResp);
         Assert.IsTrue(enResp.Ok);
         await Expect(Page.GetByText("Private upload over HTTPS with time-limited access links (up to 25 MB). Supports screenshots, log files, PDFs, and ZIP/TAR archives.")).ToBeVisibleAsync();
@@ -131,7 +138,14 @@ public class MySupportCreateUiTests : BrowserTestBase
         }
 
         // 2. Verify zh-CN rendering
-        var zhResp = await Page.GotoAsync("/Culture/Set?culture=zh-CN&returnUrl=%2FMySupport%2FCreate", new PageGotoOptions { WaitUntil = WaitUntilState.NetworkIdle });
+        var setZhResp = await Page.APIRequest.PostAsync("/Culture/Set", new()
+        {
+            DataString = "culture=zh-CN&returnUrl=%2FMySupport%2FCreate",
+            Headers = new Dictionary<string, string> { ["Content-Type"] = "application/x-www-form-urlencoded" },
+            MaxRedirects = 0
+        });
+        Assert.AreEqual(302, setZhResp.Status);
+        var zhResp = await Page.GotoAsync("/MySupport/Create", new PageGotoOptions { WaitUntil = WaitUntilState.NetworkIdle });
         Assert.IsNotNull(zhResp);
         Assert.IsTrue(zhResp.Ok);
         await Expect(Page.GetByText("通过 HTTPS 私有上传并使用限时访问链接（最大 25 MB）。支持截图、日志文件、PDF 及 ZIP/TAR 压缩包。")).ToBeVisibleAsync();
