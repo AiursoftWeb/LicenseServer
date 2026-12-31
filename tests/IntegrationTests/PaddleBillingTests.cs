@@ -603,7 +603,7 @@ public class PaddleLiveCheckoutTests : TestBase
         Assert.Contains(LiveClientToken, buyHtml);
         Assert.Contains(LiveProPriceId, buyHtml);
         Assert.Contains("buy without an account", buyHtml);
-        Assert.Contains("mailto:leadership@aiursoft.com", buyHtml);
+        Assert.Contains("<!--email_off--><a href=\"mailto:support@aiursoft.com", buyHtml);
         Assert.Contains("Sign in first", buyHtml);
         Assert.Contains("returnUrl=%2FBuy", buyHtml);
         Assert.Contains("https://www.anduinos.com/pro", buyHtml);

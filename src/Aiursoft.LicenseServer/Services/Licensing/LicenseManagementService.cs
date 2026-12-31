@@ -331,7 +331,7 @@ public class LicenseManagementService(
         if (existing == null && lifetimeCount >= license.MaxLifetimeDevices)
         {
             return new LicensePrecheckResult(true, false, LicenseErrorCodes.LifetimeLimitReached,
-                "This activation code has reached its lifetime hardware activation limit. Please contact leadership@aiursoft.com.",
+                "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
                 activeCount, license.MaxActiveDevices, false, license.Id, suffix);
         }
 
@@ -481,7 +481,7 @@ public class LicenseManagementService(
                     if (lifetimeCount >= license.MaxLifetimeDevices)
                     {
                         return new LicenseActivateResult(false, LicenseErrorCodes.LifetimeLimitReached,
-                            "This activation code has reached its lifetime hardware activation limit. Please contact leadership@aiursoft.com.",
+                            "This activation code has reached its lifetime hardware activation limit. Please contact support@aiursoft.com.",
                             activeCount, license.MaxActiveDevices, license.Id, suffix);
                     }
 

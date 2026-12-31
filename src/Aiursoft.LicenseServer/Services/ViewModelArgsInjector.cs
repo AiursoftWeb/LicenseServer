@@ -164,7 +164,7 @@ public class ViewModelArgsInjector(
                 new Link { Text = localizer["Terms of Service"], Href = "https://www.anduinos.com/terms.html" },
                 new Link { Text = localizer["Privacy Policy"], Href = "https://www.anduinos.com/privacy.html" },
                 new Link { Text = localizer["Refund Policy"], Href = "https://www.anduinos.com/refund.html" },
-                new Link { Text = localizer["Contact"], Href = "mailto:leadership@aiursoft.com" },
+                new Link { Text = localizer["Contact"], Href = "mailto:support@aiursoft.com" },
             ]
         };
         toInject.Navbar = new NavbarViewModel

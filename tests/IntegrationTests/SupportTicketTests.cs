@@ -903,7 +903,7 @@ public class SupportTicketTests : TestBase
     {
         // 1. Anonymous /Account/Login includes fallback mailto link.
         var loginPageHtml = await (await Http.GetAsync("/Account/Login")).Content.ReadAsStringAsync();
-        Assert.Contains("mailto:leadership@aiursoft.com", loginPageHtml);
+        Assert.Contains("<!--email_off--><a href=\"mailto:support@aiursoft.com", loginPageHtml);
 
         // 2. Register 0-license user.
         await RegisterAndLoginAsync();
