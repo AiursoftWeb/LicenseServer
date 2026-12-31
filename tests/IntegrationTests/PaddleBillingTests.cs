@@ -864,7 +864,11 @@ public class PaddleLiveCheckoutTests : TestBase
     [TestMethod]
     public async Task BuyPage_ZhCnCulture_RendersLocalizedCheckoutFeedbackAndRetryButton()
     {
-        var setResp = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/Buy");
+        var setResp = await Http.PostAsync("/Culture/Set", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            ["culture"] = "zh-CN",
+            ["returnUrl"] = "/Buy"
+        }));
         Assert.AreEqual(HttpStatusCode.Found, setResp.StatusCode);
         var resp = await Http.GetAsync("/Buy");
         Assert.AreEqual(HttpStatusCode.OK, resp.StatusCode);
