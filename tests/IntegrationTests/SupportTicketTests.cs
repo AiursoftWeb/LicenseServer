@@ -982,6 +982,104 @@ public class SupportTicketTests : TestBase
         Assert.Contains("/CommerceAdmin?searchQuery=txn_http_2790", adminDetailsHtml);
     }
 
+    [TestMethod]
+    public async Task SupportAdminIndex_SortsByUpdatedAtUtcDescendingAcrossRepliesStatusesAndFilters()
+    {
+        var t0 = new DateTime(2027, 1, 1, 8, 0, 0, DateTimeKind.Utc);
+        int olderTicketId;
+        int newerUrgentTicketId;
+        int staffRepliedTicketId;
+        int tieOlderId;
+        int tieNewerId;
+
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var sp = scope.ServiceProvider;
+            var fakeAlert = new FakeSupportAlertCenterClient();
+            var service = CreateServiceWithFakeAlertCenter(sp, fakeAlert);
+            var db = sp.GetRequiredService<TemplateDbContext>();
+            var customer = await CreateUserWithActiveProLicenseAsync(sp, "sort-queue", t0.AddDays(-5));
+            var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+            // 1. Oldest ticket (created at t0, Standard)
+            var tOlder = await service.CreateTicketAsync(
+                customer, "SORT_TICKET_OLDER_REPLIED", SupportTicketPriority.Standard, "Initial old ticket.", nowUtc: t0);
+            Assert.IsTrue(tOlder.Success);
+            olderTicketId = tOlder.Ticket!.Id;
+
+            // 2. Newer Urgent ticket created at t0 + 2h (and even escalated at t0 + 3h)
+            var tNewer = await service.CreateTicketAsync(
+                customer, "SORT_TICKET_NEWER_URGENT", SupportTicketPriority.Urgent, "Newer urgent ticket.", nowUtc: t0.AddHours(2));
+            Assert.IsTrue(tNewer.Success);
+            newerUrgentTicketId = tNewer.Ticket!.Id;
+
+            // 3. Another older ticket created at t0 + 1h that receives a staff reply (status -> WaitingForCustomer) at t0 + 6h
+            var tStaff = await service.CreateTicketAsync(
+                customer, "SORT_TICKET_STAFF_REPLIED", SupportTicketPriority.Standard, "Ticket answered by staff.", nowUtc: t0.AddHours(1));
+            Assert.IsTrue(tStaff.Success);
+            staffRepliedTicketId = tStaff.Ticket!.Id;
+
+            // 4. Two tickets with identical UpdatedAtUtc (t0 + 1.5h) to verify deterministic Id DESC tie-breaking
+            var tieTime = t0.AddMinutes(90);
+            var tTie1 = await service.CreateTicketAsync(
+                customer, "SORT_TICKET_TIE_FIRST", SupportTicketPriority.Standard, "Tie 1.", nowUtc: tieTime);
+            var tTie2 = await service.CreateTicketAsync(
+                customer, "SORT_TICKET_TIE_SECOND", SupportTicketPriority.Standard, "Tie 2.", nowUtc: tieTime);
+            Assert.IsTrue(tTie1.Success);
+            Assert.IsTrue(tTie2.Success);
+            tieOlderId = tTie1.Ticket!.Id;
+            tieNewerId = tTie2.Ticket!.Id;
+            Assert.IsTrue(tieNewerId > tieOlderId);
+
+            // Customer replies to the oldest ticket at t0 + 5h -> must jump ahead of newer urgent ticket!
+            var customerReply = await service.AddCustomerReplyAsync(
+                olderTicketId, customer, "Customer follow-up bumps UpdatedAtUtc.", nowUtc: t0.AddHours(5));
+            Assert.IsTrue(customerReply.Success);
+
+            // Staff replies to tStaff at t0 + 6h (status becomes WaitingForCustomer) -> must rank #1 overall!
+            var staffReply = await service.AddStaffReplyAsync(
+                staffRepliedTicketId,
+                admin,
+                "Staff reply bumps UpdatedAtUtc.",
+                isInternalNote: false,
+                targetStatus: SupportTicketStatus.WaitingForCustomer,
+                nowUtc: t0.AddHours(6));
+            Assert.IsTrue(staffReply.Success);
+
+            // Even mark newerUrgentTicket as escalated without touching its UpdatedAtUtc (remains t0 + 2h)
+            var newerRow = await db.SupportTickets.FirstAsync(t => t.Id == newerUrgentTicketId);
+            newerRow.IsEscalated = true;
+            await db.SaveChangesAsync();
+        }
+
+        await LoginAsAdmin();
+
+        // Unfiltered /SupportAdmin/Index must sort strictly by UpdatedAtUtc DESC, then Id DESC:
+        // SORT_TICKET_STAFF_REPLIED (t0+6h) > SORT_TICKET_OLDER_REPLIED (t0+5h) > SORT_TICKET_NEWER_URGENT (t0+2h)
+        // > SORT_TICKET_TIE_SECOND (t0+1.5h, higher Id) > SORT_TICKET_TIE_FIRST (t0+1.5h, lower Id)
+        var allHtml = await (await Http.GetAsync("/SupportAdmin/Index")).Content.ReadAsStringAsync();
+        var idxStaff = allHtml.IndexOf("SORT_TICKET_STAFF_REPLIED", StringComparison.Ordinal);
+        var idxOlder = allHtml.IndexOf("SORT_TICKET_OLDER_REPLIED", StringComparison.Ordinal);
+        var idxNewer = allHtml.IndexOf("SORT_TICKET_NEWER_URGENT", StringComparison.Ordinal);
+        var idxTieSecond = allHtml.IndexOf("SORT_TICKET_TIE_SECOND", StringComparison.Ordinal);
+        var idxTieFirst = allHtml.IndexOf("SORT_TICKET_TIE_FIRST", StringComparison.Ordinal);
+
+        Assert.IsTrue(idxStaff >= 0 && idxOlder >= 0 && idxNewer >= 0 && idxTieSecond >= 0 && idxTieFirst >= 0,
+            "All test tickets must appear on /SupportAdmin/Index.");
+        Assert.IsTrue(idxStaff < idxOlder, "Most recently updated ticket (staff reply t0+6h) must appear before t0+5h.");
+        Assert.IsTrue(idxOlder < idxNewer, "Older ticket updated by customer reply (t0+5h) must appear before newer urgent ticket (t0+2h).");
+        Assert.IsTrue(idxNewer < idxTieSecond, "Newer ticket (t0+2h) must appear before tie tickets (t0+1.5h).");
+        Assert.IsTrue(idxTieSecond < idxTieFirst, "Equal UpdatedAtUtc tickets must tie-break deterministically by Id DESC.");
+
+        // Under Status=Open filter, SORT_TICKET_OLDER_REPLIED (t0+5h) must still precede SORT_TICKET_NEWER_URGENT (t0+2h)
+        var openHtml = await (await Http.GetAsync($"/SupportAdmin/Index?statusFilter={(int)SupportTicketStatus.Open}")).Content.ReadAsStringAsync();
+        Assert.DoesNotContain("SORT_TICKET_STAFF_REPLIED", openHtml);
+        var openIdxOlder = openHtml.IndexOf("SORT_TICKET_OLDER_REPLIED", StringComparison.Ordinal);
+        var openIdxNewer = openHtml.IndexOf("SORT_TICKET_NEWER_URGENT", StringComparison.Ordinal);
+        Assert.IsTrue(openIdxOlder >= 0 && openIdxNewer >= 0);
+        Assert.IsTrue(openIdxOlder < openIdxNewer, "Status-filtered queue must preserve UpdatedAtUtc DESC ordering.");
+    }
+
     private static async Task<string> SaveVaultTextAsync(StorageService storage, string logicalPath, string content)
     {
         await using var stream = new MemoryStream(System.Text.Encoding.UTF8.GetBytes(content));

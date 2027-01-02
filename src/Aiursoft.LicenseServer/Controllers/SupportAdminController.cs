@@ -94,11 +94,8 @@ public class SupportAdminController(
         }
 
         var tickets = await query
-            .OrderByDescending(t => t.Status == SupportTicketStatus.Open)
-            .ThenByDescending(t => t.IsEscalated)
-            .ThenByDescending(t => t.Priority)
-            .ThenBy(t => t.AwaitingSupportSinceUtc ?? DateTime.MaxValue)
-            .ThenByDescending(t => t.UpdatedAtUtc)
+            .OrderByDescending(t => t.UpdatedAtUtc)
+            .ThenByDescending(t => t.Id)
             .Take(200)
             .ToListAsync(cancellationToken);
 
