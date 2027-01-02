@@ -1362,11 +1362,18 @@ public class SupportTicketService(
         }
     }
 
+    // AlertCenter Incident.Status values (Aiursoft.AlertCenter.Entities.Incident):
+    // "new" (active open), "acked" (legacy active status retained for compatibility), "mitigated", "resolved".
+    private const string AlertCenterStatusNew = "new";
+    private const string AlertCenterStatusAcked = "acked";
+    private const string AlertCenterStatusResolved = "resolved";
+
     private static bool IsActiveAlertStatus(string? status) =>
-        string.Equals(status, "Active", StringComparison.OrdinalIgnoreCase);
+        string.Equals(status, AlertCenterStatusNew, StringComparison.OrdinalIgnoreCase) ||
+        string.Equals(status, AlertCenterStatusAcked, StringComparison.OrdinalIgnoreCase);
 
     private static bool IsResolvedAlertStatus(string? status) =>
-        string.Equals(status, "Resolved", StringComparison.OrdinalIgnoreCase);
+        string.Equals(status, AlertCenterStatusResolved, StringComparison.OrdinalIgnoreCase);
 
     private async Task<string> GenerateUniqueTicketNumberAsync(DateTime nowUtc, CancellationToken cancellationToken)
     {

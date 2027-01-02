@@ -30,7 +30,7 @@ public class SupportTicketTests : TestBase
         public string Title { get; set; } = string.Empty;
         public string Content { get; set; } = string.Empty;
         public string Level { get; set; } = "sev3";
-        public string Status { get; set; } = "Active";
+        public string Status { get; set; } = "new";
         public string? InvestigateUrl { get; set; }
         public List<string> Comments { get; } = [];
         public List<string> SeverityHistory { get; } = [];
@@ -84,7 +84,7 @@ public class SupportTicketTests : TestBase
                 Title = request.Title,
                 Content = request.Content ?? string.Empty,
                 Level = request.Level,
-                Status = "Active",
+                Status = "new",
                 InvestigateUrl = request.InvestigateUrl
             };
             record.SeverityHistory.Add(request.Level);
@@ -138,7 +138,11 @@ public class SupportTicketTests : TestBase
         {
             var record = Incidents[incidentId];
             Assert.AreEqual(record.Version, request.Version);
-            record.Status = "Mitigated";
+            Assert.IsTrue(
+                string.Equals(record.Status, "new", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(record.Status, "acked", StringComparison.OrdinalIgnoreCase),
+                $"AlertCenter MitigateAsync expects an active incident status ('new' or legacy 'acked'), got '{record.Status}'.");
+            record.Status = "mitigated";
             record.Version = Guid.NewGuid();
             MitigatedIds.Add(incidentId);
             return Task.FromResult(new MitigateIncidentResponse());
@@ -148,7 +152,7 @@ public class SupportTicketTests : TestBase
         {
             var record = Incidents[incidentId];
             Assert.AreEqual(record.Version, request.Version);
-            record.Status = "Resolved";
+            record.Status = "resolved";
             record.Version = Guid.NewGuid();
             ResolvedIds.Add(incidentId);
             return Task.FromResult(new ResolveIncidentResponse());
@@ -158,7 +162,7 @@ public class SupportTicketTests : TestBase
         {
             var record = Incidents[incidentId];
             Assert.AreEqual(record.Version, request.Version);
-            record.Status = "Active";
+            record.Status = "new";
             record.Version = Guid.NewGuid();
             ReopenedIds.Add(incidentId);
             return Task.FromResult(new ReopenIncidentResponse());
@@ -274,6 +278,7 @@ public class SupportTicketTests : TestBase
         Assert.AreEqual(SupportTicket.Sev2, incident.Level);
         Assert.HasCount(1, fakeAlert.SeverityChanges);
         Assert.AreEqual(SupportTicket.Sev2, fakeAlert.SeverityChanges[0].Level);
+        Assert.IsEmpty(fakeAlert.ReopenedIds, "SLA escalation on an already 'new' AlertCenter incident must not call ReopenAsync.");
         CollectionAssert.AreEqual(new[] { SupportTicket.Sev3, SupportTicket.Sev2 }, incident.SeverityHistory);
         Assert.IsTrue(incident.Comments.Any(c => c.Contains("SLA Escalation", StringComparison.Ordinal)));
 
@@ -376,7 +381,7 @@ public class SupportTicketTests : TestBase
         Assert.AreEqual(SupportTicketStatus.WaitingForCustomer, afterReply.Status);
         Assert.IsNull(afterReply.AwaitingSupportSinceUtc);
         Assert.AreEqual(t0.AddHours(3), afterReply.FirstAgentReplyAtUtc);
-        Assert.AreEqual("Mitigated", fakeAlert.Incidents[incidentId].Status);
+        Assert.AreEqual("mitigated", fakeAlert.Incidents[incidentId].Status);
 
         // T+15h (12h later, waiting on customer): must NOT escalate!
         var sweepWaiting = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(15));
@@ -394,25 +399,136 @@ public class SupportTicketTests : TestBase
         var afterCustomerReply = await db.SupportTickets.AsNoTracking().FirstAsync(t => t.Id == ticketId);
         Assert.AreEqual(SupportTicketStatus.Open, afterCustomerReply.Status);
         Assert.AreEqual(t0.AddHours(20), afterCustomerReply.AwaitingSupportSinceUtc);
-        Assert.AreEqual("Active", fakeAlert.Incidents[incidentId].Status);
+        Assert.AreEqual("new", fakeAlert.Incidents[incidentId].Status);
 
         // T+27h (7h after customer follow-up): still sev3.
         var sweep7h = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(27));
         Assert.AreEqual(0, sweep7h.EscalatedCount);
         Assert.AreEqual(SupportTicket.Sev3, fakeAlert.Incidents[incidentId].Level);
 
-        // T+28h 05m (8h+ after customer follow-up): escalates sev3 -> sev2!
+        // T+28h 05m (8h+ after customer follow-up): escalates sev3 -> sev2 without spurious reopen!
         var sweep8h = await service.ProcessEscalationsAndPendingSyncsAsync(t0.AddHours(28).AddMinutes(5));
         Assert.AreEqual(1, sweep8h.EscalatedCount);
         Assert.AreEqual(SupportTicket.Sev2, fakeAlert.Incidents[incidentId].Level);
+        Assert.HasCount(1, fakeAlert.MitigatedIds);
+        Assert.HasCount(1, fakeAlert.ReopenedIds);
         CollectionAssert.Contains(fakeAlert.MitigatedIds, incidentId);
         CollectionAssert.Contains(fakeAlert.ReopenedIds, incidentId);
 
         // Customer marks ticket resolved -> AlertCenter incident resolves cleanly.
         var resolveRes = await service.ResolveByCustomerAsync(ticketId, customer, nowUtc: t0.AddHours(29));
         Assert.IsTrue(resolveRes.Success);
-        Assert.AreEqual("Resolved", fakeAlert.Incidents[incidentId].Status);
+        Assert.AreEqual("resolved", fakeAlert.Incidents[incidentId].Status);
         CollectionAssert.Contains(fakeAlert.ResolvedIds, incidentId);
+    }
+
+    [TestMethod]
+    public async Task AlertCenterLifecycleSync_MatchesRealNewAndAckedStatusesWithoutSpuriousReopen()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var sp = scope.ServiceProvider;
+        var fakeAlert = new FakeSupportAlertCenterClient();
+        var service = CreateServiceWithFakeAlertCenter(sp, fakeAlert);
+        var db = sp.GetRequiredService<TemplateDbContext>();
+
+        var t0 = new DateTime(2027, 1, 2, 10, 0, 0, DateTimeKind.Utc);
+        var customer = await CreateUserWithActiveProLicenseAsync(sp, "ac-status-sync", t0.AddDays(-2));
+        var admin = await db.Users.FirstAsync(u => u.Email == "admin@default.com");
+
+        var created = await service.CreateTicketAsync(
+            customer,
+            "Billing question on Pro activation",
+            SupportTicketPriority.Standard,
+            "Initial inquiry.",
+            nowUtc: t0,
+            category: SupportTicketCategory.BillingAndAccount);
+        Assert.IsTrue(created.Success, created.Message);
+        var ticketId = created.Ticket!.Id;
+        var incidentId = created.Ticket.AlertCenterIncidentId!.Value;
+        Assert.AreEqual("new", fakeAlert.Incidents[incidentId].Status);
+
+        // 1. Customer follow-up while AlertCenter incident is already "new" must NOT call ReopenAsync.
+        var followUpWhileNew = await service.AddCustomerReplyAsync(
+            ticketId,
+            customer,
+            "Adding extra detail before staff replies.",
+            nowUtc: t0.AddMinutes(10));
+        Assert.IsTrue(followUpWhileNew.Success, followUpWhileNew.Message);
+        Assert.IsEmpty(fakeAlert.ReopenedIds, "Customer follow-up on a 'new' incident must not trigger ReopenAsync.");
+        Assert.AreEqual("new", fakeAlert.Incidents[incidentId].Status);
+
+        // 2. Staff public reply transitions ticket to WaitingForCustomer and MUST auto-mitigate "new" -> "mitigated".
+        var staffReply = await service.AddStaffReplyAsync(
+            ticketId,
+            admin,
+            "Sorry. Currently crypto is not supported yet.",
+            isInternalNote: false,
+            targetStatus: SupportTicketStatus.WaitingForCustomer,
+            nowUtc: t0.AddMinutes(20));
+        Assert.IsTrue(staffReply.Success, staffReply.Message);
+        Assert.HasCount(1, fakeAlert.MitigatedIds);
+        Assert.AreEqual("mitigated", fakeAlert.Incidents[incidentId].Status);
+
+        // 3. A second staff reply while already "mitigated" must NOT call MitigateAsync again.
+        var secondStaffReply = await service.AddStaffReplyAsync(
+            ticketId,
+            admin,
+            "Please let us know if you need another payment option.",
+            isInternalNote: false,
+            targetStatus: SupportTicketStatus.WaitingForCustomer,
+            nowUtc: t0.AddMinutes(25));
+        Assert.IsTrue(secondStaffReply.Success, secondStaffReply.Message);
+        Assert.HasCount(1, fakeAlert.MitigatedIds);
+
+        // 4. Customer follow-up while "mitigated" MUST call ReopenAsync ("mitigated" -> "new").
+        var followUpWhileMitigated = await service.AddCustomerReplyAsync(
+            ticketId,
+            customer,
+            "Got it, thanks for clarifying.",
+            nowUtc: t0.AddMinutes(30));
+        Assert.IsTrue(followUpWhileMitigated.Success, followUpWhileMitigated.Message);
+        Assert.HasCount(1, fakeAlert.ReopenedIds);
+        Assert.AreEqual("new", fakeAlert.Incidents[incidentId].Status);
+
+        // 5. Legacy "acked" status (case-insensitive) is treated as active:
+        //    - Open/follow-up does NOT spuriously reopen;
+        //    - InProgress/WaitingForCustomer DOES mitigate.
+        fakeAlert.Incidents[incidentId].Status = "ACKED";
+        var followUpWhileAcked = await service.AddCustomerReplyAsync(
+            ticketId,
+            customer,
+            "One more question while legacy acked.",
+            nowUtc: t0.AddMinutes(35));
+        Assert.IsTrue(followUpWhileAcked.Success, followUpWhileAcked.Message);
+        Assert.HasCount(1, fakeAlert.ReopenedIds, "Customer follow-up on a legacy 'acked' incident must not trigger ReopenAsync.");
+
+        var statusInProgress = await service.UpdateTicketStatusAsync(
+            ticketId,
+            SupportTicketStatus.InProgress,
+            admin,
+            nowUtc: t0.AddMinutes(40));
+        Assert.IsTrue(statusInProgress.Success, statusInProgress.Message);
+        Assert.HasCount(2, fakeAlert.MitigatedIds);
+        Assert.AreEqual("mitigated", fakeAlert.Incidents[incidentId].Status);
+
+        // 6. Staff moves ticket to Closed -> resolves AlertCenter incident ("mitigated" -> "resolved").
+        var closedRes = await service.UpdateTicketStatusAsync(
+            ticketId,
+            SupportTicketStatus.Closed,
+            admin,
+            nowUtc: t0.AddMinutes(45));
+        Assert.IsTrue(closedRes.Success, closedRes.Message);
+        Assert.HasCount(1, fakeAlert.ResolvedIds);
+        Assert.AreEqual("resolved", fakeAlert.Incidents[incidentId].Status);
+
+        // 7. Re-marking Closed while already "resolved" must NOT call ResolveAsync again.
+        var closedAgain = await service.UpdateTicketStatusAsync(
+            ticketId,
+            SupportTicketStatus.Closed,
+            admin,
+            nowUtc: t0.AddMinutes(46));
+        Assert.IsTrue(closedAgain.Success, closedAgain.Message);
+        Assert.HasCount(1, fakeAlert.ResolvedIds);
     }
 
     [TestMethod]
